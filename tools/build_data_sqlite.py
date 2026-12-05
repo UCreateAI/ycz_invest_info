@@ -52,6 +52,20 @@ USING VACUUM VALUES VIEW VIRTUAL WHEN WHERE WINDOW WITH WITHOUT
 _RENAME = {"index": "row_no", "key": "key_name", "group": "group_name",
            "table": "source_table", "rows": "row_count", "end": "end_"}
 
+# 维度表：让单库自带公司/证券名称、行业与指数成分，便于直接做筛选。
+DIM_DBS = {
+    "company_intel": config.DB_COMPANY,
+    "a_share_base": config.DB_ASHARE,
+}
+DIM_EXPORTS = [
+    ("company_intel", "dim_company"),
+    ("company_intel", "dim_group"),
+    ("company_intel", "dim_source"),
+    ("a_share_base", "dim_security"),
+    ("a_share_base", "dim_industry_member"),
+    ("a_share_base", "dim_index_member"),
+]
+
 
 def safe_name(col: str) -> str:
     if str(col).upper() not in _RESERVED:
@@ -125,6 +139,20 @@ def load_csv(conn: sqlite3.Connection, path: Path, table: str,
     return rows, cols
 
 
+def load_source_table(conn: sqlite3.Connection, db_key: str, table: str) -> tuple[int, list[str]]:
+    """从 ai_data_miner 源库读取一张维度表，写入单库。"""
+    import pandas as pd
+
+    src_path = DIM_DBS[db_key]
+    src = sqlite3.connect(f"file:{src_path.as_posix()}?mode=ro", uri=True)
+    try:
+        df = pd.read_sql_query(f'SELECT * FROM "{table}"', src)
+    finally:
+        src.close()
+    _write_df(df, table, conn, "replace")
+    return len(df), [str(c) for c in df.columns]
+
+
 def main() -> int:
     t0 = time.time()
     conn = new_conn(TMP_PATH)
@@ -186,6 +214,12 @@ def main() -> int:
         table = f"snap_{p.stem}"
         n, cols = load_csv(conn, p, table)
         record(table, p, "snapshot", n, cols)
+
+    # ---------------------------------------------------------------- 维度表
+    _t("导入维度表（名称 / 行业 / 指数成分）")
+    for db_key, table in DIM_EXPORTS:
+        n, cols = load_source_table(conn, db_key, table)
+        record(table, f"{db_key}.{table}", "dim", n, cols)
 
     # ---------------------------------------------------------------- wiki
     _t("导入 data/wiki/*.csv")

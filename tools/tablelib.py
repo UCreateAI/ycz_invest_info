@@ -936,3 +936,225 @@ def _company_data_inventory():
             n = None
         rows.append({"库": db, "表": tab, "行数": n, "主要内容": desc})
     return pd.DataFrame(rows)
+
+
+# ================================================================ 25 月频仪表盘
+
+@table("dash_snapshot", "一体化投资月频快照",
+       "各指标最新可得值；不同指标截止日不同，见表内「截止」。",
+       "data/ycz_invest.db + 现有数据集")
+def _dash_snapshot():
+    rows = []
+
+    def add(label, key, col, unit):
+        try:
+            v, d = _last_valid(key, col)
+            rows.append({"指标": label, "最新": v, "单位": unit, "截止": d})
+        except Exception:
+            rows.append({"指标": label, "最新": np.nan, "单位": unit, "截止": "—"})
+
+    add("沪深300", "cn_index", "CSI300", "点")
+    add("制造业 PMI", "cn_pmi", "mfg", "指数")
+    add("M2 同比", "cn_money", "m2_yoy", "%")
+    add("美国失业率", "us_labor", "unrate", "%")
+    add("A 股 PE 中位数", "cn_valuation", "pe_median", "倍")
+    add("A 股六维总分", "cn_scores", "total_score", "分")
+    add("全球公司评分中位数", "company_score_panel", "median", "分")
+    add("招投标中标金额", "tender_monthly_panel", "win_yi", "亿元")
+    add("负面事件密度", "neg_monthly_panel", "density", "%")
+
+    # 美国 CPI 同比（由指数计算）
+    try:
+        s = clean(ds("us_cpi")["cpi"])
+        if len(s) > 12:
+            v = float((s.iloc[-1] / s.iloc[-13] - 1) * 100)
+            rows.insert(3, {"指标": "美国 CPI 同比", "最新": v, "单位": "%",
+                            "截止": str(s.index[-1])[:10]})
+    except Exception:
+        pass
+    return pd.DataFrame(rows)
+
+
+@table("dash_scorecard", "一体化决策记分卡",
+       "方向 = 最新 vs 3 个月前；“偏多/偏空”只是方向映射，不构成投资建议。各指标截止日不同。",
+       "data/ycz_invest.db + 现有数据集")
+def _dash_scorecard():
+    rows = []
+
+    def add(dim, key, col, label, unit, better, drop_partial=False):
+        try:
+            s = clean(ds(key)[col]).dropna()
+            if len(s) < 4:
+                return
+            if drop_partial:
+                prev3 = float(np.median(s.iloc[-4:-1].values))
+                if prev3 > 0 and float(s.iloc[-1]) < 0.6 * prev3:
+                    s = s.iloc[:-1]
+            cur, prev = float(s.iloc[-1]), float(s.iloc[-4])
+            diff = cur - prev
+            arrow = "↑" if diff > 0 else ("↓" if diff < 0 else "→")
+            if better == "up":
+                stance = "偏多" if diff > 0 else ("偏空" if diff < 0 else "中性")
+            else:
+                stance = "偏多" if diff < 0 else ("偏空" if diff > 0 else "中性")
+            rows.append({"维度": dim, "指标": label, "最新": round(cur, 2),
+                         "3个月前": round(prev, 2), "方向": arrow,
+                         "解读": stance, "单位": unit,
+                         "截止": str(s.index[-1])[:10]})
+        except Exception:
+            pass
+
+    add("宏观增长", "cn_pmi", "mfg", "制造业 PMI", "指数", "up")
+    add("宏观流动性", "cn_money", "m2_yoy", "M2 同比", "%", "up")
+    add("估值", "cn_valuation", "pe_median", "A 股 PE 中位数", "倍", "down")
+    add("A 股评分", "cn_scores", "total_score", "六维总分", "分", "up")
+    add("公司评分", "company_score_panel", "median", "公司评分中位数", "分", "up")
+    add("实体活动", "tender_monthly_panel", "win_yi", "招投标中标金额", "亿元", "up",
+        drop_partial=True)
+    add("风险", "neg_monthly_panel", "density", "负面事件密度", "%", "down")
+    add("海外通胀", "us_cpi", "cpi", "美国 CPI（指数）", "指数", "down")
+    add("海外就业", "us_labor", "unrate", "美国失业率", "%", "down")
+    return pd.DataFrame(rows)
+
+
+@table("cn_score_screen", "A 股月频评分优选（最新月，前 30）",
+       "六维评分 v1.0，按总分排序；PE/PB 为最新月末，20/250 日收益取最近可得月份。",
+       "data/ycz_invest.db: a_share_score_monthly + valuation + factor")
+def _cn_score_screen():
+    df = sql("local", """
+        WITH s AS (
+          SELECT * FROM a_share_score_monthly
+          WHERE month = (SELECT MAX(month) FROM a_share_score_monthly)
+            AND method = 'v1.0'
+        ), v AS (
+          SELECT symbol, pe_ttm, pb, market_cap FROM a_share_valuation_monthly
+          WHERE month = (SELECT MAX(month) FROM a_share_valuation_monthly)
+        ), f AS (
+          SELECT symbol, ret20, ret250 FROM a_share_factor_monthly
+          WHERE month = (SELECT MAX(month) FROM a_share_factor_monthly)
+        )
+        SELECT s.symbol AS 代码, d.name AS 名称, d.industry_l1 AS 行业,
+               s.total_score AS 总分, s.grade AS 评级,
+               s.quality AS 质量, s.growth AS 成长, s.value AS 价值,
+               s.balance AS 平衡, s.momentum AS 动量, s.stability AS 稳定,
+               v.pe_ttm AS PE, v.pb AS PB, v.market_cap / 1e8 AS 市值亿元,
+               f.ret20 * 100 AS "20日收益", f.ret250 * 100 AS "250日收益"
+        FROM s
+        LEFT JOIN dim_security d ON d.symbol = s.symbol
+        LEFT JOIN v ON v.symbol = s.symbol
+        LEFT JOIN f ON f.symbol = s.symbol
+        ORDER BY s.total_score DESC
+        LIMIT 30
+    """)
+    return df.round(2)
+
+
+@table("company_score_screen", "公司月频评分优选（全样本，前 30）",
+       "A 股为主、含少量海外龙头；按总分排序。估值取最新月末，营收/利润率/ROE 取最近可得月份。",
+       "data/ycz_invest.db: company_score_total + valuation + metric")
+def _company_score_screen():
+    df = sql("local", """
+        WITH s AS (
+          SELECT *,
+                 CASE WHEN company_id LIKE '%.SH' OR company_id LIKE '%.SZ'
+                           OR company_id LIKE '%.BJ'
+                      THEN substr(company_id, -2) || substr(company_id, 1, 6)
+                      ELSE company_id END AS symbol_std
+          FROM company_score_total
+          WHERE month = (SELECT MAX(month) FROM company_score_total)
+        ), v AS (
+          SELECT company_id, pe_ttm, pb, market_cap FROM company_valuation_monthly
+          WHERE month = (SELECT MAX(month) FROM company_valuation_monthly)
+        ), av AS (
+          SELECT symbol, pe_ttm, pb, market_cap FROM a_share_valuation_monthly
+          WHERE month = (SELECT MAX(month) FROM a_share_valuation_monthly)
+        ), m AS (
+          SELECT company_id,
+                 MAX(CASE WHEN metric='revenue_yoy' THEN value END) AS revenue_yoy,
+                 MAX(CASE WHEN metric='net_margin' THEN value END) AS net_margin,
+                 MAX(CASE WHEN metric='roe' THEN value END) AS roe
+          FROM company_metric_monthly
+          WHERE month = (SELECT MAX(month) FROM company_metric_monthly)
+          GROUP BY company_id
+        )
+        SELECT s.company_id AS 代码,
+               COALESCE(d.name_cn, d.name_en, sec.name, s.company_id) AS 名称,
+               d.country AS 国家,
+               COALESCE(d.sector, sec.industry_l1, sec.industry_l2) AS 行业,
+               s.total_score AS 总分, s.grade AS 评级,
+               COALESCE(v.pe_ttm, av.pe_ttm) AS PE,
+               COALESCE(v.pb, av.pb) AS PB,
+               COALESCE(v.market_cap, av.market_cap) / 1e8 AS 市值亿元,
+               m.revenue_yoy AS 营收同比, m.net_margin AS 净利率,
+               m.roe AS ROE
+        FROM s
+        LEFT JOIN dim_company d ON d.company_id = s.company_id
+        LEFT JOIN dim_security sec ON sec.symbol = s.symbol_std
+        LEFT JOIN v ON v.company_id = s.company_id
+        LEFT JOIN av ON av.symbol = s.symbol_std
+        LEFT JOIN m ON m.company_id = s.company_id
+        ORDER BY s.total_score DESC
+        LIMIT 30
+    """)
+    return df.round(2)
+
+
+@table("company_value_screen", "公司月频价值优选（全样本，前 30）",
+       "按 FCF 收益率排序，要求 PE>0 且 FCF 收益率为正；收益率字段已是百分数。",
+       "data/ycz_invest.db: company_valuation_monthly + metric")
+def _company_value_screen():
+    df = sql("local", """
+        WITH v AS (
+          SELECT *,
+                 CASE WHEN company_id LIKE '%.SH' OR company_id LIKE '%.SZ'
+                           OR company_id LIKE '%.BJ'
+                      THEN substr(company_id, -2) || substr(company_id, 1, 6)
+                      ELSE company_id END AS symbol_std
+          FROM company_valuation_monthly
+          WHERE month = (SELECT MAX(month) FROM company_valuation_monthly)
+        ), m AS (
+          SELECT company_id,
+                 MAX(CASE WHEN metric='revenue_yoy' THEN value END) AS revenue_yoy,
+                 MAX(CASE WHEN metric='roe' THEN value END) AS roe
+          FROM company_metric_monthly
+          WHERE month = (SELECT MAX(month) FROM company_metric_monthly)
+          GROUP BY company_id
+        )
+        SELECT v.company_id AS 代码,
+               COALESCE(d.name_cn, d.name_en, sec.name, v.company_id) AS 名称,
+               d.country AS 国家,
+               COALESCE(d.sector, sec.industry_l1, sec.industry_l2) AS 行业,
+               v.pe_ttm AS PE, v.pb AS PB,
+               v.fcf_yield AS "FCF收益率",
+               v.earnings_yield AS "盈利收益率",
+               m.revenue_yoy AS 营收同比, m.roe AS ROE
+        FROM v
+        LEFT JOIN dim_company d ON d.company_id = v.company_id
+        LEFT JOIN dim_security sec ON sec.symbol = v.symbol_std
+        LEFT JOIN m ON m.company_id = v.company_id
+        WHERE v.pe_ttm > 0 AND v.fcf_yield > 0 AND v.fcf_yield <= 50
+        ORDER BY v.fcf_yield DESC
+        LIMIT 30
+    """)
+    return df.round(2)
+
+
+@table("db_table_inventory", "单库数据表清单",
+       "完整列名见 _tables；行数为当前单库计数。", "data/ycz_invest.db: _tables")
+def _db_table_inventory():
+    return sql("local", """
+        SELECT source_table AS 表名, group_name AS 分组,
+               row_count AS 行数, n_cols AS 列数, source AS 来源
+        FROM _tables ORDER BY row_count DESC
+    """)
+
+
+@table("db_monthly_coverage", "月频序列覆盖（按来源）",
+       "仅统计 freq='M' 的序列；观测数为源库登记值。", "data/ycz_invest.db: catalog_eco_series")
+def _db_monthly_coverage():
+    return sql("local", """
+        SELECT source AS 来源, COUNT(*) AS 序列数, SUM(n_obs) AS 观测数,
+               MIN(first_date) AS 最早, MAX(last_date) AS 最新
+        FROM catalog_eco_series
+        GROUP BY source ORDER BY 序列数 DESC LIMIT 20
+    """)

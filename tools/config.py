@@ -25,6 +25,8 @@ DB_ASHARE = MINER_ROOT / "db" / "a_share_base.db"
 DB_COMPANY = MINER_ROOT / "db" / "company_intel.db"
 DB_MARKET = MINER_ROOT / "db" / "nonconsensus.db"
 DB_NEGATIVE = MINER_ROOT / "db" / "negative.db"
+# 本项目自有的单库（data/ 下 CSV+JSON 的合并副本 + 月频表 + 维度表）
+DB_LOCAL = DATA_DIR / "ycz_invest.db"
 
 # ---------------------------------------------------------------- 主题
 
@@ -106,6 +108,7 @@ PARTS = [
     ("22_people_wiki", "22 · 投资人物志"),
     ("23_history_wiki", "23 · 投资史案例"),
     ("24_future_wiki", "24 · AI 与未来"),
+    ("25_monthly_dashboard", "25 · 月频投资仪表盘"),
 ]
 
 PART_TITLES = dict(PARTS)
@@ -120,6 +123,7 @@ PART_DESCS = {
     "22_people_wiki": "投资大师、量化先驱、做市商与中国金融人物的可迁移经验（68 篇）。",
     "23_history_wiki": "1602–2026 的四百年投资史、成功/失败案例与共同规律（23 篇）。",
     "24_future_wiki": "AI 原生平台、AI 与就业/分配、值得关注的人与技术路线（187 篇）。",
+    "25_monthly_dashboard": "基于 data/ycz_invest.db 的月频一体化仪表盘：宏观、A 股、全球公司与实体信号。",
 }
 
 WIKI_PARTS = {p for p, _ in PARTS if p[:2].isdigit() and int(p[:2]) >= 16}

@@ -20,6 +20,7 @@ _DBS = {
     "company": config.DB_COMPANY,
     "market": config.DB_MARKET,
     "negative": config.DB_NEGATIVE,
+    "local": config.DB_LOCAL,
 }
 
 QUERY_LOG: list[tuple[str, str, int]] = []

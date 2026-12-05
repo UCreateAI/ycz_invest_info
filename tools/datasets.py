@@ -1265,3 +1265,98 @@ def instrument_catalog(db: str = "eco") -> pd.DataFrame:
                MAX(last_date) AS last_date, SUM(n_obs) AS n_obs
         FROM dim_instrument GROUP BY asset_class ORDER BY n DESC
     """)
+
+
+# ================================================================ 月频一体化（data/ycz_invest.db）
+#
+# 这些数据集直接读取本项目自有的单库，覆盖全球公司、招投标与负面事件的月频面板，
+# 用于 25 分册的「一体化仪表盘」。宏观与 A 股面板沿用上面的既有数据集。
+
+
+@dataset("company_score_panel", "公司月频评分面板（A 股为主）", "分",
+         "data/ycz_invest.db: company_score_total", "M",
+         note="每月全样本评分的分位数；评分是横截面相对分。")
+def _company_score_panel():
+    df = sql("local", "SELECT month, total_score FROM company_score_total")
+    if df.empty:
+        return df
+    df["month"] = pd.to_datetime(df["month"])
+    g = df.groupby("month")["total_score"]
+    return pd.DataFrame({
+        "n": g.size(),
+        "p25": g.quantile(0.25),
+        "median": g.median(),
+        "p75": g.quantile(0.75),
+        "mean": g.mean(),
+    })
+
+
+@dataset("company_fundamental_panel", "公司月频基本面（A 股为主，截面中位数）", "%",
+         "data/ycz_invest.db: company_metric_monthly", "M",
+         note="逐月对全部公司取中位数，降低极端值影响。")
+def _company_fundamental_panel():
+    df = sql("local", """
+        SELECT month, metric, value FROM company_metric_monthly
+        WHERE metric IN ('revenue_yoy','net_income_yoy','roe','net_margin',
+                         'gross_margin','debt_to_equity','ret_12m','vol_12m')
+    """)
+    if df.empty:
+        return df
+    df["month"] = pd.to_datetime(df["month"])
+    return df.pivot_table(index="month", columns="metric", values="value",
+                          aggfunc="median")
+
+
+@dataset("company_valuation_panel", "公司月频估值（A 股为主，截面中位数）", "倍",
+         "data/ycz_invest.db: company_valuation_monthly", "M",
+         note="PE 仅取正盈利样本；FCF 收益率为中位数。")
+def _company_valuation_panel():
+    df = sql("local", """
+        SELECT month, pe_ttm, pb, ps_ttm, ev_ebitda, fcf_yield
+        FROM company_valuation_monthly
+    """)
+    if df.empty:
+        return df
+    df["month"] = pd.to_datetime(df["month"])
+    df["pe_ttm"] = df["pe_ttm"].where(df["pe_ttm"] > 0)
+    g = df.groupby("month")
+    return pd.DataFrame({
+        "pe_median": g["pe_ttm"].median(),
+        "pb_median": g["pb"].median(),
+        "ps_median": g["ps_ttm"].median(),
+        "ev_ebitda_median": g["ev_ebitda"].median(),
+        "fcf_yield_median": g["fcf_yield"].median(),
+    })
+
+
+@dataset("tender_monthly_panel", "招投标月度活动", "条 / 亿元",
+         "data/ycz_invest.db: tender_tender_monthly", "M")
+def _tender_monthly_panel():
+    df = sql("local", """
+        SELECT month, SUM(n) AS n, SUM(win_sum) AS win_sum,
+               SUM(budget_sum) AS budget_sum, SUM(n_winner) AS n_winner
+        FROM tender_tender_monthly GROUP BY month ORDER BY month
+    """)
+    if df.empty:
+        return df
+    df["month"] = pd.to_datetime(df["month"] + "-01", errors="coerce")
+    df = df.dropna(subset=["month"]).set_index("month")
+    df["win_yi"] = df["win_sum"] / 1e8
+    df["budget_yi"] = df["budget_sum"] / 1e8
+    return df[["n", "win_yi", "budget_yi", "n_winner"]]
+
+
+@dataset("neg_monthly_panel", "负面事件月度密度", "条 / %",
+         "data/ycz_invest.db: negative_industry_month", "M")
+def _neg_monthly_panel():
+    df = sql("local", """
+        SELECT month, SUM(n_neg) AS n_neg, AVG(density) AS density,
+               AVG(avg_severity) AS severity
+        FROM negative_industry_month GROUP BY month ORDER BY month
+    """)
+    if df.empty:
+        return df
+    df["month"] = pd.to_datetime(df["month"] + "-01", errors="coerce")
+    df = df.dropna(subset=["month"]).set_index("month")
+    df["density"] = df["density"] * 100
+    return df

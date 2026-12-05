@@ -122,3 +122,4 @@ def cols(data) -> pd.DataFrame:
 from . import part_00_04  # noqa: E402,F401
 from . import part_05_09  # noqa: E402,F401
 from . import part_10_15  # noqa: E402,F401
+from . import part_25  # noqa: E402,F401

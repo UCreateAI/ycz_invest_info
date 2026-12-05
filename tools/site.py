@@ -292,7 +292,11 @@ def build() -> dict:
     if config.CHARTS_DIR.exists():
         shutil.copytree(config.CHARTS_DIR, config.SITE_DIR / "charts")
     if config.DATA_DIR.exists():
-        shutil.copytree(config.DATA_DIR, config.SITE_DIR / "data")
+        # 单库与月度大文件不随站点复制；站点只保留可下载的小型 CSV/JSON。
+        shutil.copytree(
+            config.DATA_DIR, config.SITE_DIR / "data",
+            ignore=shutil.ignore_patterns("month", "*.db", "*.db-*"),
+        )
 
     by_part: dict[str, list[dict]] = {}
     for p in pages:
