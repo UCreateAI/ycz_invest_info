@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="19_model_ops_index.html">19 · 模型运维</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<ul>
+<li><a href="19_model_ops_000.html">AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></li>
+<li><a class="cur" href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></li>
+<li><a href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警</a></li>
+<li><a href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></li>
+<li><a href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估</a></li>
+<li><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></li>
+<li><a href="19_model_ops_006.html">06 · 选择能力：怎么知道&quot;我会不会选模型</a></li>
+<li><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著</a></li>
+<li><a href="19_model_ops_008.html">08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></li>
+<li><a href="19_model_ops_009.html">09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></li>
+<li><a href="19_model_ops_010.html">10 · 模板与清单：直接抄</a></li>
+<li><a href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法</a></li>
+<li><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天</a></li>
+<li><a href="19_model_ops_013.html">13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据</a></li>
+</ul></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">19 · 模型运维　·　第 2/14 篇　·　专题文库：ai_model_ops/01_问题定义_模型坏了还是环境变了.md</div><h1>01 · 模型坏了，还是环境变了？——把"不行"拆成七种死因</h1>
+<blockquote>
+<p>一句话：<strong>"不赚钱"不是一个诊断，只是一个症状。</strong> 七种死因的处方完全不同，用错药比不治更贵。</p>
+</blockquote>
+<hr />
+<h2>0. 一个几乎每个人都遇到过的场景</h2>
+<blockquote>
+<p>2026-08，你把一个 B 级 ML 选股模型放进 10 万小资金。<br />
+前 6 周 +4.2%，第 7 周起连跌 3 周，累计 −7.8%。你判断"模型不行了"，停掉。<br />
+停掉后第 2 周，市场反弹，同族模型平均 +3.1%，你开始怀疑人生：<br />
+"是不是我不该停？是不是它其实没问题？"</p>
+</blockquote>
+<p>这个场景里有 <strong>四种完全不同的世界</strong>，而你在当时<strong>无法区分</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>世界</th>
+<th>真相</th>
+<th>你停掉是对是错</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W1</td>
+<td>模型信号真的失效了（特征漂移/逻辑被套利）</td>
+<td>停对了</td>
+</tr>
+<tr>
+<td>W2</td>
+<td>模型没坏，只是这三个月的市场不在它的能力圈</td>
+<td>停错了（但不算离谱）</td>
+</tr>
+<tr>
+<td>W3</td>
+<td>模型没坏，市场也没变，就是运气差（回撤在正常分布内）</td>
+<td>停错了</td>
+</tr>
+<tr>
+<td>W4</td>
+<td>模型没坏，但你的执行/数据/对账出了问题，亏损是假的</td>
+<td>停错了，而且该修的是工程</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键：这四种世界在"停掉后的第 2 周"看起来一模一样。</strong><br />
+市场反弹不能区分它们——因为反弹是市场的事，不是模型的事。</p>
+<p>所以本文的第一条纪律：</p>
+<pre><code class="language-text">不要用「停掉之后市场涨了」来证明「模型没坏」。
+那只是证明了「市场涨了」。
+</code></pre>
+<hr />
+<h2>1. 为什么这个问题天然难：三个统计错觉</h2>
+<h3>1.1 错觉一：停在大跌之后，反弹是算术</h3>
+<p>设想一个<strong>完全没有 alpha</strong> 的随机策略：每天收益独立，均值 0，波动 1%。</p>
+<ul>
+<li>你规定"连续亏 5 天就停"；</li>
+<li>20 个交易日里至少出现一次"连续 5 天亏损"的概率约为 <strong>1/4</strong>；</li>
+<li>也就是说，<strong>即使模型完全无效，你也有很大概率会在某个"连亏"之后停掉它</strong>；</li>
+<li>停掉之后，未来收益的期望仍然是 0——但<strong>从你停掉的那个低点往右看，曲线大概率是向上的</strong>。</li>
+</ul>
+<p>这不是模型复活，这是<strong>你在最低点画了一条起跑线</strong>。</p>
+<blockquote>
+<p>生活版：你每次都在体重最高的那天开始节食，然后惊讶地发现"节食真有效"。<br />
+其实只是<strong>回归均值</strong>。</p>
+</blockquote>
+<p><strong>推论</strong>：任何"停在大跌后→随后反弹"的观察，都<strong>不能</strong>作为模型有效的证据。<br />
+要证明有效，必须看<strong>同一时间、同一规则、没有停</strong>的影子账本（见 04）。</p>
+<h3>1.2 错觉二：选择性观察（在因变量上做选择）</h3>
+<p>人只会回看"让自己难受的那次决定"。</p>
+<ul>
+<li>你停了 10 次，其中 7 次停对了（后面继续跌），3 次停错了（后面涨了）；</li>
+<li>你的记忆里只会反复播放那 3 次；</li>
+<li>于是你得出"我总是停错"——这也是一个<strong>被选择出来的样本</strong>。</li>
+</ul>
+<p>统计上这叫 <strong>selection on the dependent variable</strong>：你用"结果好坏"筛选了要回顾的案例，<br />
+再用这些案例去推断"决策质量"。必然失真。</p>
+<p><strong>解药</strong>：<strong>全量决策日志</strong>。每一次停/换/降权都记，不许只复盘难受的那几次（见 06）。</p>
+<h3>1.3 错觉三：反事实缺失</h3>
+<p>停掉之后，你不再持有仓位，于是：</p>
+<ul>
+<li>你看不到"如果没停，这个模型今天会买什么、会亏多少"；</li>
+<li>你只能用<strong>市场涨跌</strong>或<strong>同族表现</strong>去猜；</li>
+<li>而这两者都不是你的模型。</li>
+</ul>
+<blockquote>
+<p>这就是为什么"停了以后它又行了"永远吵不出结论：<br />
+<strong>一方说"你看市场涨了"，另一方说"那又不是我的模型赚的"。两边都对，因为反事实已经消失了。</strong></p>
+</blockquote>
+<p><strong>解药</strong>：停用但<strong>不停观测</strong>——影子账本（04）。它是唯一能重建反事实的东西。</p>
+<h3>1.4 附加错觉：把 beta 当成 alpha</h3>
+<p>市场跌 8%，你的模型跌 7%，你觉得自己"亏了 7%"；<br />
+其实它<strong>跑赢基准 1%</strong>。反过来，市场涨 20%，模型涨 18%，你觉得"还行"，<br />
+其实它<strong>跑输 2%</strong>，而且可能承担了更高的 beta。</p>
+<p><strong>永远先减掉基准，再谈模型好坏。</strong> 这一条在 03 会展开。</p>
+<hr />
+<h2>2. 七种死因 + 一种"非死因"</h2>
+<p>把"不行"拆开，只有下面八种可能。<strong>每一种都有不同的可观测签名、不同的证据、不同的处方。</strong></p>
+<h3>2.1 总表</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>死因</th>
+<th>典型签名（你能看到的）</th>
+<th>关键证据</th>
+<th>可逆？</th>
+<th>处置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>信号失效</strong></td>
+<td>IC 持续趋零、十分位单调性消失、命中率→50%</td>
+<td>滚动 IC、特征漂移 PSI、标签审计</td>
+<td>难</td>
+<td>暂停→重训/退役</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>环境错配</strong></td>
+<td>IC 仍为正，但收益为负；亏损集中在某一状态</td>
+<td>按 regime 分组的条件收益、同族表现</td>
+<td>是</td>
+<td>降权、设 regime 开关</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>执行/成本恶化</strong></td>
+<td>毛收益为正、净收益为负；滑点/冲击/拒单上升</td>
+<td>TCA、实现差额、成交率</td>
+<td>是</td>
+<td>修执行，不是修模型</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>数据/工程事故</strong></td>
+<td>信号突然"很怪"、持仓与前一日断裂、对账不平</td>
+<td>数据新鲜度、缺失率、对账差异、版本哈希</td>
+<td>是</td>
+<td>fail-closed，先停后修</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>拥挤/容量</strong></td>
+<td>规模越大 alpha 越小；与同族相关性上升</td>
+<td>容量曲线、冲击成本弹性、持仓重叠度</td>
+<td>部分</td>
+<td>缩规模/降换手</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>过拟合原罪</strong></td>
+<td>样本外/纸面≈0；参数一动就崩；PBO 高</td>
+<td>真 OOS、DSR、PBO、参数高原</td>
+<td>否</td>
+<td>退役，别救</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>制度/结构变化</strong></td>
+<td>某条规则改了之后逻辑不再成立</td>
+<td>规则变更清单、成本/借券/涨跌停/指数编制</td>
+<td>部分</td>
+<td>重写假设或退役</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>纯运气</strong>（非死因）</td>
+<td>什么都没变；回撤在历史包络内；同族一起跌</td>
+<td>bootstrap 回撤包络、同族中位数、L1/L2 稳定</td>
+<td>—</td>
+<td>持有/降权，别停</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>记住这个比例感：<strong>真实世界里，"信号失效"和"过拟合原罪"加起来通常不到一半；<br />
+更多的是环境错配、执行恶化、数据事故和纯运气。</strong><br />
+但人的直觉恰好相反——一亏就觉得"模型坏了"。</p>
+</blockquote>
+<h3>2.2 逐条展开</h3>
+<h4>死因 1：信号失效（真坏）</h4>
+<p>模型还在输出分数，但分数和市场未来的关系断了。</p>
+<p><strong>怎么看出来（不看盈亏）</strong>：</p>
+<ul>
+<li>20 日 rank IC 从 0.05 掉到 0.01 以下，且连续 20 个交易日；</li>
+<li>十分位组合的收益不再单调（D1 和 D10 差不多）；</li>
+<li>命中率从 55% 回到 50%（像抛硬币）；</li>
+<li>特征分布漂移（PSI &gt; 0.25），但模型没重训；</li>
+<li>用新数据重跑标签，发现标签定义被上游改了（例如复权方式变了）。</li>
+</ul>
+<p><strong>注意</strong>：IC 下降也可能是"市场变得更难预测"，而不是"模型坏了"。<br />
+区分方法：<strong>同族其他模型的 IC 是否也同步下降</strong>。都降 = 环境；只有它降 = 它坏了。</p>
+<h4>死因 2：环境错配（假坏，最容易被误杀）</h4>
+<p>模型的<strong>预测关系还在</strong>，但当前市场的收益结构不利于它。</p>
+<p>经典例子：趋势跟踪在震荡市。</p>
+<ul>
+<li>它仍然能识别"过去 60 天涨得好的股票"，IC 甚至还是正的；</li>
+<li>但"涨得好的继续涨"这个<strong>溢价</strong>在当前状态是负的（动量反转）；</li>
+<li>于是信号对、下注方向错，持续小亏。</li>
+</ul>
+<p><strong>签名</strong>：</p>
+<ul>
+<li>IC 正、但多空组合收益为负；</li>
+<li>亏损集中在低趋势强度 / 高波动 / 低离散度的状态；</li>
+<li>同族策略一起亏；</li>
+<li>把状态变量（ADX、20 日波动率、离散度）一分组，条件收益立刻翻转。</li>
+</ul>
+<p><strong>处置</strong>：不是退役，是<strong>降权 + 状态条件化</strong>。例如"ADX &lt; 20 时权重减半"。<br />
+但注意：<strong>状态开关本身就是一个新模型</strong>，也要走样本外验证，否则你只是把过拟合从选股搬到了择时。</p>
+<h4>死因 3：执行/成本恶化</h4>
+<p>模型的毛 alpha 还在，但被摩擦吃掉了。</p>
+<p><strong>签名</strong>：</p>
+<ul>
+<li>回测假设 5bps，实盘 TCA 显示 18bps；</li>
+<li>成交率从 95% 掉到 70%（限价单挂不上）；</li>
+<li>冲击成本随下单金额上升；</li>
+<li>毛收益为正、净收益为负，且差额正好等于成本差。</li>
+</ul>
+<p><strong>处置</strong>：改执行（拆单、改时段、改标的），不是改模型。<br />
+<strong>在没做 TCA 之前，不要讨论"模型行不行"。</strong> 你连亏损属于谁都不知道。</p>
+<h4>死因 4：数据/工程事故</h4>
+<p>这是最"冤"的一种：模型没坏，是喂给它的数据坏了。</p>
+<p><strong>签名</strong>：</p>
+<ul>
+<li>某天信号突然全部相同 / 全部为空；</li>
+<li>持仓与前一日完全不连续（universe 变了）；</li>
+<li>价格出现 0 或异常跳变（未复权、停牌填充）；</li>
+<li>对账不平（券商持仓 ≠ 本地账本）；</li>
+<li>特征值出现未来函数（用了当天收盘后才知道的数据）。</li>
+</ul>
+<p><strong>处置</strong>：<strong>fail-closed</strong>。宁可今天不交易，也不要用坏数据下单。<br />
+先停、再修、再补一条数据校验规则。</p>
+<h4>死因 5：拥挤/容量</h4>
+<p>策略本身没错，但钱太多了。</p>
+<p><strong>签名</strong>：</p>
+<ul>
+<li>规模从 100 万到 1000 万，单位alpha 下降 40%+；</li>
+<li>与同族策略的持仓重叠度上升、相关性上升；</li>
+<li>换手没变但冲击成本上升；</li>
+<li>容量曲线（<code>ai_prop_desk/capacity.py</code>）显示边际收益转负。</li>
+</ul>
+<p><strong>处置</strong>：缩规模、降换手、改标的池。<strong>不要用"再训一个模型"来治容量问题。</strong></p>
+<h4>死因 6：过拟合原罪</h4>
+<p>它从来就没真正有效过，只是回测里看起来有效。</p>
+<p><strong>签名</strong>：</p>
+<ul>
+<li>真样本外（holdout）一塌糊涂；</li>
+<li>纸面/影子 60 日净收益 ≈ 0；</li>
+<li>参数 ±20% 绩效保留率 &lt; 0.3（针尖参数）；</li>
+<li>PBO 高（CSCV 显示"样本内最优在样本外经常跌到中位数以下"）；</li>
+<li>全仓库多重检验后 DSR 很低。</li>
+</ul>
+<p><strong>本仓库的真实例子</strong>（<code>ai_trading_DSR_PBO</code>）：</p>
+<ul>
+<li><code>j7_ens</code> 样本内 2022-11~2026-10 年化 <strong>20.2%</strong>、Sharpe 1.37；</li>
+<li>同样参数跑 2016-01~2022-10 真样本外，年化 <strong>6.0%</strong>、Sharpe 0.58；</li>
+<li>结论不是"模型假"，而是<strong>"20% 不能外推，合理预期 5%~8%"</strong>。</li>
+</ul>
+<p><strong>处置</strong>：退役，或者降级为"低 beta 卫星/防御仓"，<strong>不要按样本内收益配预算</strong>。<br />
+过拟合原罪不可"修"，只能"重新研究"。</p>
+<h4>死因 7：制度/结构变化</h4>
+<p>游戏规则变了，原来的假设不成立。</p>
+<p>例子：</p>
+<ul>
+<li>印花税/佣金/过户费变化 → 高换手策略直接死亡；</li>
+<li>融券成本从 8% 涨到 61% → 市场中性/配对策略的腿断了；</li>
+<li>T+1、涨跌停、停牌规则变化 → 日内策略无法执行；</li>
+<li>指数编制方法改变 → 成分股效应消失；</li>
+<li>程序化交易报备/撤单率限制 → 高频玩法受限。</li>
+</ul>
+<p><strong>签名</strong>：亏损的起点能和某条规则变更的日期对上；成本项发生台阶式跳变。</p>
+<p><strong>处置</strong>：重写假设。这类"死"通常不是模型的问题，是<strong>商业可行性</strong>的问题。</p>
+<h4>非死因 8：纯运气</h4>
+<p>什么都没变，就是这段时间运气差。</p>
+<p><strong>签名</strong>：</p>
+<ul>
+<li>L1（IC/命中率）稳定；</li>
+<li>L2（暴露/约束/换手）稳定；</li>
+<li>回撤仍在历史 bootstrap 包络的 90% 分位以内；</li>
+<li>同族、基准同步回撤；</li>
+<li>亏损可以用一个共同因子解释。</li>
+</ul>
+<p><strong>处置</strong>：<strong>不要停</strong>（或者只做小幅降权）。停了就是把"正常的波动"当成"模型的死亡"，<br />
+然后在反弹时又追回来——这就是"高买低卖模型"的来源。</p>
+<hr />
+<h2>3. 四层证据：从"账对不对"查到"赚不赚钱"</h2>
+<p>判断死因，必须<strong>自下而上</strong>查，不能一上来就看收益。</p>
+<pre><code class="language-text">L3 盈亏层   净收益 / 回撤 / 成本拖累          ← 症状（滞后）
+      ▲
+L2 组合层   暴露漂移 / 约束绑定 / 集中度 / 换手  ← 传导
+      ▲
+L1 信号层   IC / 命中率 / 校准 / 特征漂移      ← 领先
+      ▲
+L0 事实层   数据 / 成交 / 对账 / 版本哈希      ← 地基
+</code></pre>
+<p><strong>规则</strong>：</p>
+<ol>
+<li><strong>L0 是红灯，就不许往下结论。</strong> 账都不平，谈什么模型。</li>
+<li><strong>L1 是领先指标。</strong> 它坏了，盈亏迟早坏；它没坏，盈亏坏了大概率是环境/运气。</li>
+<li><strong>L2 是"信号→仓位"的传导。</strong> 信号对但仓位错，是组合构建/约束的问题。</li>
+<li><strong>L3 单独变红，不构成任何证据。</strong> 它只能触发调查，不能触发判决。</li>
+</ol>
+<blockquote>
+<p>医生的类比：L3 是"病人发烧"，L1 是"血检"，L0 是"体温计有没有坏"。<br />
+你不会因为体温计坏了就给病人做手术。</p>
+</blockquote>
+<hr />
+<h2>4. 2×2 决策矩阵（先做这张表，再谈停不停）</h2>
+<p>横轴：<strong>L1 信号是否健康</strong>；纵轴：<strong>L3 盈亏是否健康</strong>。</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>盈亏健康</th>
+<th>盈亏不健康</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>信号健康</strong></td>
+<td>✅ 正常：维持，继续监控</td>
+<td>🟡 <strong>最可能是环境/运气</strong>：查回撤包络、同族、因子；降权而非停用</td>
+</tr>
+<tr>
+<td><strong>信号不健康</strong></td>
+<td>🟠 <strong>最危险</strong>：赚钱掩盖了坏信号，未来会突然失效</td>
+<td>🔴 <strong>最可能是真坏</strong>：先查 L0，再查结构，暂停并进入归因</td>
+</tr>
+</tbody>
+</table>
+<h3>4.1 四个象限的处方</h3>
+<p><strong>✅ 信号好 + 盈亏好</strong>：什么都不用做。别手痒。</p>
+<p><strong>🟡 信号好 + 盈亏差</strong>（最常见的误杀区）：</p>
+<ul>
+<li>先算回撤是否在 bootstrap 包络内（07）；</li>
+<li>看同族中位数：大家一起亏 → 环境；</li>
+<li>看因子归因：亏损是否全来自市场/风格暴露（03）；</li>
+<li>动作：<strong>权重 × 0.5 ~ 0.7</strong>，不停用；设一个 60 天复核日。</li>
+<li>如果 60 天后信号仍好、盈亏仍差，再考虑"环境长期改变"。</li>
+</ul>
+<p><strong>🟠 信号差 + 盈亏好</strong>（最危险，最容易被忽略）：</p>
+<ul>
+<li>赚钱让你放松了警惕，但模型已经在"输出噪音"；</li>
+<li>一旦环境转向，会一次性还回去；</li>
+<li>动作：<strong>降杠杆、限期修复（如 30 天）</strong>，同时查是不是 beta 在赚钱。</li>
+</ul>
+<p><strong>🔴 信号差 + 盈亏差</strong>：</p>
+<ul>
+<li>先查 L0（数据/对账/版本），排除"假亏损"；</li>
+<li>再查 L2（是不是约束把好股票挡在外面）；</li>
+<li>再看结构假设是否还成立；</li>
+<li>动作：<strong>暂停</strong>（不是立刻退役），进入 04 的影子评估。</li>
+</ul>
+<h3>4.2 别忽略第三个维度：相对表现</h3>
+<p>上表是"绝对"判断。真实决策还要加一层<strong>相对</strong>：</p>
+<pre><code class="language-text">模型超额 = 模型收益 − 同风格基准
+同族超额 = 同族中位数收益 − 同风格基准
+模型的特异部分 = 模型超额 − 同族超额
+</code></pre>
+<ul>
+<li>模型超额 &lt; 0 但同族超额也 &lt; 0 → 环境；</li>
+<li>模型超额 &lt; 0、同族超额 &gt; 0 → 这个模型相对坏了；</li>
+<li>两者都 &gt; 0 但模型 &lt; 同族 → 它只是"没那么好"，不一定"坏了"。</li>
+</ul>
+<hr />
+<h2>5. 把"坏"写成可证伪的命题</h2>
+<p>"这个模型不行"是一句无法验证的话。要变成可验证的假设：</p>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>命题（示例，阈值需按你的模型卡设定）</th>
+<th>需要的数据</th>
+<th>判定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1 信号死</td>
+<td>20 日 rank IC 均值 &lt; 0.01，且 90% 置信上界 &lt; 0.02</td>
+<td>每日横截面 IC</td>
+<td>支持"真坏"</td>
+</tr>
+<tr>
+<td>H2 环境错配</td>
+<td>在波动率 &gt; 80% 分位的子样本里条件净收益 ≤ 0；&lt; 60% 分位 &gt; 0</td>
+<td>regime 标签 + 逐日收益</td>
+<td>支持"假坏"</td>
+</tr>
+<tr>
+<td>H3 执行坏</td>
+<td>实现差额 &gt; 回测假设 1.5 倍，且毛收益 &gt; 0</td>
+<td>TCA 逐笔</td>
+<td>支持"修执行"</td>
+</tr>
+<tr>
+<td>H4 数据坏</td>
+<td>关键字段缺失/延迟/重复超阈值，或对账差异 ≠ 0</td>
+<td>数据质量 + 对账</td>
+<td>支持"先修工程"</td>
+</tr>
+<tr>
+<td>H5 容量坏</td>
+<td>规模翻倍后单位 alpha 降 &gt; 40%，冲击弹性 &gt; 1</td>
+<td>容量曲线</td>
+<td>支持"缩规模"</td>
+</tr>
+<tr>
+<td>H6 过拟合</td>
+<td>纸面 60 日净收益 ≤ 0，且 OOS IC ≤ 0，且参数 ±20% 保留 &lt; 0.3</td>
+<td>OOS + 影子 + 参数扰动</td>
+<td>支持"退役"</td>
+</tr>
+<tr>
+<td>H7 结构变</td>
+<td>亏损起点与规则变更日吻合，成本项台阶跳变</td>
+<td>规则变更清单 + 成本序列</td>
+<td>支持"重写假设"</td>
+</tr>
+<tr>
+<td>H8 运气</td>
+<td>回撤在 bootstrap 90% 包络内，且同族同步，L1/L2 稳定</td>
+<td>包络 + 同族 + 监控</td>
+<td>支持"别停"</td>
+</tr>
+</tbody>
+</table>
+<p><strong>写法要求</strong>：</p>
+<ol>
+<li>每条都要有<strong>阈值、窗口、数据源、判定人</strong>；</li>
+<li>阈值必须在<strong>看到结果之前</strong>写（预注册）；</li>
+<li>一次只验证 1~2 条，不要用同一段数据同时验证 8 条（多重检验）；</li>
+<li>验证结果写进决策日志，哪怕是"证据不足"。</li>
+</ol>
+<blockquote>
+<p>反例："我感觉它最近不太行"——这不是假设，这是情绪。<br />
+正例："若未来 20 个交易日 rank IC 均值 &lt; 0.01 且同族中位数 IC &gt; 0.02，则判定为信号失效。"</p>
+</blockquote>
+<hr />
+<h2>6. 三种"停"：降权、暂停、退役</h2>
+<p>大多数人只有"开/关"两个档位，这是所有痛苦的根源。</p>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>含义</th>
+<th>资金</th>
+<th>观测</th>
+<th>可逆性</th>
+<th>适用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>降权</strong> reduce</td>
+<td>权重 × 0.3~0.7</td>
+<td>仍在跑</td>
+<td>正常</td>
+<td>随时可加回</td>
+<td>环境存疑、信号尚可</td>
+</tr>
+<tr>
+<td><strong>暂停</strong> pause</td>
+<td>不再开新仓，逐步平旧仓</td>
+<td>退出</td>
+<td><strong>影子继续跑</strong></td>
+<td>有复活评审</td>
+<td>信号/执行/数据出问题</td>
+</tr>
+<tr>
+<td><strong>退役</strong> retire</td>
+<td>归档，不再复活（除非重新研究）</td>
+<td>退出</td>
+<td>停止（保留历史）</td>
+<td>需新证据 + 新版本</td>
+<td>过拟合原罪、结构死亡</td>
+</tr>
+<tr>
+<td><strong>冻结</strong> freeze</td>
+<td>紧急刹车，立刻停手</td>
+<td>退出</td>
+<td>保留现场</td>
+<td>事故复盘后决定</td>
+<td>对账不平、异常亏损、系统故障</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键区分</strong>：</p>
+<ul>
+<li><strong>暂停 ≠ 退役</strong>。暂停是"留校察看"，退役是"开除"。</li>
+<li>大多数情况应该是<strong>降权</strong>，而不是停。降权保留了"它可能只是暂时不适"的期权。</li>
+<li><strong>退役必须写葬礼报告</strong>（见 <code>ai_quant_fund_know/05_evaluation/04</code>），否则你会重复犯同样的错。</li>
+</ul>
+<hr />
+<h2>7. 一张判断流程图</h2>
+<pre><code class="language-text">发现亏损 / 回撤超阈值
+        │
+        ▼
+① 对账与数据校验（L0）
+   ├─ 不平/缺失/异常 → 冻结 → 修工程 → 补一条校验规则
+   └─ 正常 ↓
+② 信号健康检查（L1）
+   ├─ IC/命中率/单调性明显坏
+   │     ├─ 同族也坏 → 环境（去 ④）
+   │     └─ 只有它坏 → 查特征漂移/标签 → 暂停 → 归因
+   └─ 信号正常 ↓
+③ 组合与执行检查（L2 + TCA）
+   ├─ 暴露漂移/约束绑定/成本飙升 → 修组合或执行
+   └─ 正常 ↓
+④ 相对与统计检查
+   ├─ 同族同步回撤 + 回撤在包络内 → 运气/环境 → 降权，别停
+   ├─ 回撤超包络 + 同族正常 → 真问题 → 暂停
+   └─ 证据不足 → 设复核日，继续观察（不要现在决定）
+⑤ 动作
+   降权 / 暂停 / 退役 / 冻结，写入决策日志
+</code></pre>
+<blockquote>
+<p>注意最后那条"证据不足 → 设复核日"。<br />
+<strong>"现在不决定"也是一个合法决定</strong>，而且往往是最优的。<br />
+大部分误停，都是因为"必须今天做点什么"的焦虑。</p>
+</blockquote>
+<hr />
+<h2>8. 十个最常见的错误</h2>
+<ol>
+<li><strong>用 3 个月盈亏判断模型</strong>——统计上几乎不可能显著（07 会算给你看）。</li>
+<li><strong>停了之后用市场涨跌代替模型表现</strong>——反事实已经消失，必须靠影子。</li>
+<li><strong>只看绝对收益，不减基准</strong>——把 beta 当成 alpha。</li>
+<li><strong>不做 TCA 就怪模型</strong>——你连亏损属于谁都不知道。</li>
+<li><strong>把"环境错配"当"信号失效"</strong>——误杀最优秀的那类策略。</li>
+<li><strong>把"信号失效"当"环境错配"</strong>——死扛一个已经坏掉的模型。</li>
+<li><strong>赚钱时不查信号</strong>——最危险的象限。</li>
+<li><strong>一次改多个东西</strong>（模型+参数+仓位+执行）——出问题无法归因。</li>
+<li><strong>用同一段数据决定停、又决定复活</strong>——双重 dipping，必然过拟合。</li>
+<li><strong>不复盘"停对了/停错了"</strong>——永远学不会"怎么停"。</li>
+</ol>
+<hr />
+<h2>9. 本项目映射</h2>
+<table>
+<thead>
+<tr>
+<th>本文概念</th>
+<th>仓库落点</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L0 对账/数据</td>
+<td><code>ai_trading_ops/reconcile.py</code>、<code>ai_prop_desk/reconcile.py</code>、<code>ai_fund_ops/daily_close.py</code></td>
+<td>账不平 → fail-closed</td>
+</tr>
+<tr>
+<td>版本/引擎指纹</td>
+<td><code>ai_trading_ops</code> 的 engine fingerprint（sha256）、<code>engine/model_registry.py</code></td>
+<td>防止"悄悄改"</td>
+</tr>
+<tr>
+<td>模型卡（死因/停机线）</td>
+<td><code>engine/model_card.py</code> + 本文 10 的扩展字段</td>
+<td>把"坏"写成可证伪命题</td>
+</tr>
+<tr>
+<td>L1 信号</td>
+<td><code>trading/worker/models.py:rank_ic</code>、<code>engine/evaluation.py</code></td>
+<td>ic/icir/ic_hit + 评估闸门</td>
+</tr>
+<tr>
+<td>L2 组合</td>
+<td><code>engine/attribution*.py</code>、<code>engine/factor_model.py</code></td>
+<td>暴露/风险/行业</td>
+</tr>
+<tr>
+<td>L3 成本</td>
+<td><code>ai_trading_ops/tca.py</code>、<code>ai_prop_desk/tca.py</code></td>
+<td>实现差额分解</td>
+</tr>
+<tr>
+<td>容量</td>
+<td><code>ai_prop_desk/capacity.py</code></td>
+<td>规模-收益曲线</td>
+</tr>
+<tr>
+<td>信号/运气统计</td>
+<td><code>ai_trading_alpha_vs_luck/infer.py</code>、<code>engine/statistics.py</code></td>
+<td>HAC t、PSR/DSR、bootstrap、regime</td>
+</tr>
+<tr>
+<td>停机动作</td>
+<td><code>engine/kill_switch.py</code>（warn/deleverage/stop_buy/kill/freeze）</td>
+<td>分级响应，不是只有开/关</td>
+</tr>
+<tr>
+<td>上线/复活闸门</td>
+<td><code>engine/live_gate.py</code>（paper≥60、shadow≥20）</td>
+<td>状态机落地</td>
+</tr>
+<tr>
+<td>真样本外</td>
+<td><code>ai_trading_ops/holdout.py</code>（截止 2026-10-23）</td>
+<td><strong>停用期不许偷看</strong></td>
+</tr>
+<tr>
+<td>多重检验</td>
+<td><code>ai_trading_ops/trials.py</code>、<code>ai_trading_DSR_PBO/</code></td>
+<td>831 条试验、全局 N_eff≈15.5</td>
+</tr>
+<tr>
+<td>准入等级</td>
+<td><code>ai_quant_fund_know/05_evaluation/03</code></td>
+<td>A=0 / B=6 / C=11</td>
+</tr>
+<tr>
+<td>退役与葬礼</td>
+<td><code>ai_quant_fund_know/05_evaluation/04</code></td>
+<td>负结果博物馆</td>
+</tr>
+</tbody>
+</table>
+<p><strong>本项目的一条现实提醒</strong>：</p>
+<p>全仓库 831 条候选里，Top40 的家族口径 DSR 中位 0.96，但换成全局口径（N_eff≈15.5）后<br />
+中位只有 <strong>0.60</strong>、最高 0.84，全局 PBO ≈ 0.35。<br />
+这意味着：<strong>你看到的"优秀模型"，很大一部分优秀来自"你搜了很多次"。</strong><br />
+这正是"选模型的运气"的定量版本——所以 05/06 要用并行影子与菜单基准来校正。</p>
+<hr />
+<h2>10. 三句话带走</h2>
+<ol>
+<li><strong>先分层，再判断</strong>：L0 账 → L1 信号 → L2 组合 → L3 盈亏，不能倒着来。</li>
+<li><strong>信号好、盈亏差，大概率是环境或运气</strong>：降权，别停；给它一个复核日。</li>
+<li><strong>信号差、盈亏好，最危险</strong>：别被赚钱麻痹，限期修复。</li>
+</ol>
+<blockquote>
+<p>下一章 <a href="19_model_ops_002.html">02</a> 把这张"四层证据"变成每天能看的指标和告警。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="19_model_ops_000.html">← AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></span><span><a href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警 →</a></span></div></main>
+</div></body></html>

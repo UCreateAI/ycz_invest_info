@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>城堡 Citadel LLC 深度拆解：把“交易”做成一家工业公司 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<ul>
+<li><a href="21_org_wiki_000.html">全球金融机构 Wiki · 投资 / 量化 / 对冲 / 做市 / AI 金融</a></li>
+<li><a href="21_org_wiki_001.html">00 · 全球金融版图与榜单</a></li>
+<li><a href="21_org_wiki_002.html">01 · 十种盈利模式：金融机构到底怎么赚钱</a></li>
+<li><a href="21_org_wiki_003.html">02 · AI 盈利地图：AI 在金融里到底怎么赚钱</a></li>
+<li><a href="21_org_wiki_004.html">03 · 策略、模型与算法总谱</a></li>
+<li><a href="21_org_wiki_005.html">04 · 风险管理：金融机构的“第二利润表”</a></li>
+<li><a href="21_org_wiki_006.html">05 · 机构尽调清单：怎么判断一家金融机构靠不靠谱</a></li>
+<li><a href="21_org_wiki_007.html">06 · 中国金融机构地图（投行/公募/量化/金融科技）</a></li>
+<li><a href="21_org_wiki_008.html">07 · 金融术语速查（通俗版）</a></li>
+<li><a href="21_org_wiki_009.html">08 · AI 金融案例库：10 个“AI 怎么变成钱”的拆解</a></li>
+<li><a href="21_org_wiki_010.html">09 · 中国金融机构榜单与速览（投行/公募/量化/保险资管/PE/金融科技）</a></li>
+<li><a href="21_org_wiki_011.html">10 · 65 家核心机构横向对比矩阵</a></li>
+<li><a href="21_org_wiki_012.html">11 · 金融机构财报阅读指南：从报表到商业模式</a></li>
+<li><a href="21_org_wiki_013.html">12 · 数据附录：上市机构 2024 财年关键指标</a></li>
+<li><a href="21_org_wiki_014.html">13 · 2020–2024 趋势：七家上市机构五年复盘</a></li>
+<li><a href="21_org_wiki_015.html">14 · 机构组合：怎么把 95 家机构放进一个投资组合</a></li>
+<li><a href="21_org_wiki_016.html">旗舰机构深度拆解 · 写作模板</a></li>
+<li><a href="21_org_wiki_017.html">机构事实包（写作参考）</a></li>
+<li><a href="21_org_wiki_018.html">{中文名} {English Name}</a></li>
+<li><a href="21_org_wiki_019.html">写作指南 · 金融机构 Wiki</a></li>
+<li><a href="21_org_wiki_020.html">金融科技/AI 金融平台 AI Fintech</a></li>
+<li><a href="21_org_wiki_021.html">蚂蚁集团 Ant Group</a></li>
+<li><a href="21_org_wiki_022.html">蚂蚁集团 深度拆解：从支付入口到金融货架，再到 AI 重估</a></li>
+<li><a href="21_org_wiki_023.html">顶点软件 Apex Software</a></li>
+<li><a href="21_org_wiki_024.html">度小满 Du Xiaoman</a></li>
+<li><a href="21_org_wiki_025.html">恒生电子 Hundsun Technologies</a></li>
+<li><a href="21_org_wiki_026.html">京东科技 JD Technology</a></li>
+<li><a href="21_org_wiki_027.html">奇富科技 Qifu Technology</a></li>
+<li><a href="21_org_wiki_028.html">腾讯金融科技 Tencent Fintech</a></li>
+<li><a href="21_org_wiki_029.html">微众银行 WeBank</a></li>
+<li><a href="21_org_wiki_030.html">易鑫集团 Yixin Group</a></li>
+<li><a href="21_org_wiki_031.html">AI 原生金融 AI-Native Finance</a></li>
+<li><a href="21_org_wiki_032.html">阿尔法感知 AlphaSense</a></li>
+<li><a href="21_org_wiki_033.html">高盈量化 Going Quant</a></li>
+<li><a href="21_org_wiki_034.html">态势感知 Situational Awareness</a></li>
+<li><a href="21_org_wiki_035.html">上启 Upstart</a></li>
+<li><a href="21_org_wiki_036.html">另类资管 Alternatives</a></li>
+<li><a href="21_org_wiki_037.html">安宏资本 Advent International</a></li>
+<li><a href="21_org_wiki_038.html">阿波罗 Apollo Global Management</a></li>
+<li><a href="21_org_wiki_039.html">Ares Management</a></li>
+<li><a href="21_org_wiki_040.html">贝恩资本 Bain Capital</a></li>
+<li><a href="21_org_wiki_041.html">BC 合伙人 BC Partners</a></li>
+<li><a href="21_org_wiki_042.html">黑石 Blackstone</a></li>
+<li><a href="21_org_wiki_043.html">黑石 深度拆解：把&quot;项目制&quot;做成&quot;类年金&quot;的四十年</a></li>
+<li><a href="21_org_wiki_044.html">凯雷 Carlyle</a></li>
+<li><a href="21_org_wiki_045.html">CVC 资本 CVC Capital Partners</a></li>
+<li><a href="21_org_wiki_046.html">殷拓集团 EQT AB</a></li>
+<li><a href="21_org_wiki_047.html">高瓴 Hillhouse Investment</a></li>
+<li><a href="21_org_wiki_048.html">KKR KKR &amp; Co.</a></li>
+<li><a href="21_org_wiki_049.html">太盟投资集团 PAG</a></li>
+<li><a href="21_org_wiki_050.html">璞米 Permira</a></li>
+<li><a href="21_org_wiki_051.html">TPG</a></li>
+<li><a href="21_org_wiki_052.html">华平投资 Warburg Pincus</a></li>
+<li><a href="21_org_wiki_053.html">资产管理 Asset Management</a></li>
+<li><a href="21_org_wiki_054.html">东方汇理资产管理 Amundi</a></li>
+<li><a href="21_org_wiki_055.html">贝莱德 BlackRock</a></li>
+<li><a href="21_org_wiki_056.html">贝莱德 BlackRock 深度拆解：把风控系统做成第二门生意</a></li>
+<li><a href="21_org_wiki_057.html">纽约梅隆投资 BNY Investments</a></li>
+<li><a href="21_org_wiki_058.html">资本集团 Capital Group</a></li>
+<li><a href="21_org_wiki_059.html">华夏基金 ChinaAMC</a></li>
+<li><a href="21_org_wiki_060.html">易方达基金 E Fund Management</a></li>
+<li><a href="21_org_wiki_061.html">富达投资 Fidelity Investments</a></li>
+<li><a href="21_org_wiki_062.html">广发基金 GF Fund Management</a></li>
+<li><a href="21_org_wiki_063.html">高盛资产管理 Goldman Sachs Asset Management（GSAM）</a></li>
+<li><a href="21_org_wiki_064.html">摩根大通资产管理 J.P. Morgan Asset Management</a></li>
+<li><a href="21_org_wiki_065.html">品浩 PIMCO</a></li>
+<li><a href="21_org_wiki_066.html">南方基金 China Southern Asset Management</a></li>
+<li><a href="21_org_wiki_067.html">道富集团 State Street</a></li>
+<li><a href="21_org_wiki_068.html">先锋领航 Vanguard</a></li>
+<li><a href="21_org_wiki_069.html">数据目录 · orgmetrics2024.csv</a></li>
+<li><a href="21_org_wiki_070.html">金融数据/终端 Fintech Data &amp; Terminals</a></li>
+<li><a href="21_org_wiki_071.html">彭博 Bloomberg</a></li>
+<li><a href="21_org_wiki_072.html">伦敦证券交易所集团 LSEG</a></li>
+<li><a href="21_org_wiki_073.html">明晟 MSCI</a></li>
+<li><a href="21_org_wiki_074.html">标普全球 S&amp;P Global</a></li>
+<li><a href="21_org_wiki_075.html">对冲基金 Hedge Funds</a></li>
+<li><a href="21_org_wiki_076.html">AQR 资本管理 AQR Capital Management</a></li>
+<li><a href="21_org_wiki_077.html">巴尔亚斯尼 Balyasny Asset Management</a></li>
+<li><a href="21_org_wiki_078.html">桥水 Bridgewater Associates</a></li>
+<li><a href="21_org_wiki_079.html">城堡 Citadel LLC</a></li>
+<li><a class="cur" href="21_org_wiki_080.html">城堡 Citadel LLC 深度拆解：把“交易”做成一家工业公司</a></li>
+<li><a href="21_org_wiki_081.html">德劭 D.E. Shaw</a></li>
+<li><a href="21_org_wiki_082.html">埃利奥特 Elliott Investment Management</a></li>
+<li><a href="21_org_wiki_083.html">英仕曼 Man Group</a></li>
+<li><a href="21_org_wiki_084.html">千禧 Millennium Management</a></li>
+<li><a href="21_org_wiki_085.html">Point72 资产管理 Point72 Asset Management</a></li>
+<li><a href="21_org_wiki_086.html">文艺复兴科技 Renaissance Technologies</a></li>
+<li><a href="21_org_wiki_087.html">双西格玛 Two Sigma Investments</a></li>
+<li><a href="21_org_wiki_088.html">保险资管 Insurance Asset Management</a></li>
+<li><a href="21_org_wiki_089.html">中国人寿资产管理 China Life Asset Management</a></li>
+<li><a href="21_org_wiki_090.html">太平洋资产管理 Pacific Asset Management</a></li>
+<li><a href="21_org_wiki_091.html">平安资产管理 Ping An Asset Management</a></li>
+<li><a href="21_org_wiki_092.html">泰康资产管理 Taikang Asset Management</a></li>
+<li><a href="21_org_wiki_093.html">保险控股/综合投资 Insurance Holding</a></li>
+<li><a href="21_org_wiki_094.html">伯克希尔·哈撒韦 Berkshire Hathaway</a></li>
+<li><a href="21_org_wiki_095.html">伯克希尔·哈撒韦 深度拆解：用保险浮存金滚了六十年的复利机器</a></li>
+<li><a href="21_org_wiki_096.html">投资银行/券商 Investment Banks &amp; Brokerages</a></li>
+<li><a href="21_org_wiki_097.html">美银证券 BofA Securities</a></li>
+<li><a href="21_org_wiki_098.html">招商证券 China Merchants Securities</a></li>
+<li><a href="21_org_wiki_099.html">中金公司 CICC</a></li>
+<li><a href="21_org_wiki_100.html">中信证券 CITIC Securities</a></li>
+<li><a href="21_org_wiki_101.html">花旗集团 Citigroup</a></li>
+<li><a href="21_org_wiki_102.html">中信建投 CSC Financial</a></li>
+<li><a href="21_org_wiki_103.html">广发证券 GF Securities</a></li>
+<li><a href="21_org_wiki_104.html">高盛 Goldman Sachs</a></li>
+<li><a href="21_org_wiki_105.html">高盛 Goldman Sachs 深度拆解：从合伙制顾问到资产负债表机器</a></li>
+<li><a href="21_org_wiki_106.html">国泰海通 Guotai Haitong Securities</a></li>
+<li><a href="21_org_wiki_107.html">华泰证券 Huatai Securities</a></li>
+<li><a href="21_org_wiki_108.html">摩根大通企业与投资银行 J.P. Morgan CIB</a></li>
+<li><a href="21_org_wiki_109.html">摩根士丹利 Morgan Stanley</a></li>
+<li><a href="21_org_wiki_110.html">东方证券 Orient Securities</a></li>
+<li><a href="21_org_wiki_111.html">瑞银集团 UBS</a></li>
+<li><a href="21_org_wiki_112.html">做市商/自营交易 Market Makers &amp; Prop Trading</a></li>
+<li><a href="21_org_wiki_113.html">城堡证券 Citadel Securities</a></li>
+<li><a href="21_org_wiki_114.html">哈德逊河交易 Hudson River Trading (HRT)</a></li>
+<li><a href="21_org_wiki_115.html">简街 Jane Street</a></li>
+<li><a href="21_org_wiki_116.html">简街 Jane Street 深度拆解：把“报价”写成一套可验证的软件</a></li>
+<li><a href="21_org_wiki_117.html">跳跃交易 Jump Trading</a></li>
+<li><a href="21_org_wiki_118.html">澳普达 Optiver</a></li>
+<li><a href="21_org_wiki_119.html">海纳国际 Susquehanna International Group (SIG)</a></li>
+<li><a href="21_org_wiki_120.html">维图 Virtu Financial</a></li>
+<li><a href="21_org_wiki_121.html">XTX Markets</a></li>
+<li><a href="21_org_wiki_122.html">中国量化私募 China Quant Private Funds</a></li>
+<li><a href="21_org_wiki_123.html">世纪前沿 Century Frontier</a></li>
+<li><a href="21_org_wiki_124.html">诚奇资产 Chengqi Asset</a></li>
+<li><a href="21_org_wiki_125.html">幻方量化 High-Flyer</a></li>
+<li><a href="21_org_wiki_126.html">幻方量化 深度拆解：把算力变成超额，再把算力变成故事</a></li>
+<li><a href="21_org_wiki_127.html">灵均投资 Lingjun Investment</a></li>
+<li><a href="21_org_wiki_128.html">龙旗科技 Longqi Technology</a></li>
+<li><a href="21_org_wiki_129.html">明汯投资 Minghong Investment</a></li>
+<li><a href="21_org_wiki_130.html">鸣石基金 Mingshi Fund</a></li>
+<li><a href="21_org_wiki_131.html">宽德投资 Quantstar</a></li>
+<li><a href="21_org_wiki_132.html">九坤投资 Ubiquant</a></li>
+<li><a href="21_org_wiki_133.html">顽岩资产 Wanyan Asset</a></li>
+<li><a href="21_org_wiki_134.html">衍复投资 Yanfu Investment</a></li>
+</ul></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">21 · 金融机构图谱　·　第 81/135 篇　·　专题文库：financial_org/hedge_fund/citadel/01_deep_dive.md</div><h1>城堡 Citadel LLC 深度拆解：把“交易”做成一家工业公司</h1>
+<blockquote>
+<p><strong>一句话</strong>：Citadel 真正卖的不是某只基金，而是“<strong>资本配置 + 中央风控 + 交易基础设施</strong>”这套平台；策略只是插在这套平台上的模块。</p>
+<p>先读主页面：<a href="21_org_wiki_079.html">城堡 Citadel LLC</a> · 返回类别：<a href="21_org_wiki_075.html">← 返回对冲基金索引</a></p>
+</blockquote>
+<hr />
+<h2>1. 为什么值得深挖</h2>
+<p>主页面已经讲过“多策略、2/20、五大业务线”。深度版只回答三个更硬的问题：</p>
+<ol>
+<li><strong>它凭什么在 2008 年差点死掉，又能在 2022 年一年赚出约 160 亿美元量级的利润？</strong></li>
+<li><strong>一家基金公司，为什么要自己养几百人的工程团队、自己写交易和风控系统？</strong></li>
+<li><strong>Citadel LLC 与 Citadel Securities 到底怎么分账？为什么不能把两者的数字加在一起？</strong></li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>观察角度</th>
+<th>常见误读</th>
+<th>拆开看</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>商业模式</td>
+<td>“多策略 = 分散 = 低风险”</td>
+<td>多策略分散的是<strong>策略相关性</strong>，不是杠杆和尾部风险</td>
+</tr>
+<tr>
+<td>收入</td>
+<td>“AUM 大 = 赚得多”</td>
+<td>平年里管理费只够覆盖成本，利润几乎全来自业绩报酬</td>
+</tr>
+<tr>
+<td>组织</td>
+<td>“一堆明星基金经理各自为战”</td>
+<td>中央统一分配资本与杠杆，pod 只是执行单元</td>
+</tr>
+<tr>
+<td>兄弟公司</td>
+<td>“Citadel 做市很赚钱”</td>
+<td>做市的是 Citadel Securities，独立主体、独立监管、独立收入</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>结论</strong>：Citadel 的护城河不在“选股”，而在<strong>把不确定性切成很多小块，再用一套中央系统管住总量</strong>。看懂这一点，才能看懂它所有历史选择。</p>
+</blockquote>
+<hr />
+<h2>2. 时间线：关键转折</h2>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>事件</th>
+<th>当时的意义</th>
+<th>事后看</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1986</td>
+<td>Griffin 在哈佛宿舍开始交易可转债（公开报道）</td>
+<td>发现“定价错误 + 杠杆”可以放大收益</td>
+<td>可转债/信用成为最早的能力圈</td>
+</tr>
+<tr>
+<td>1990</td>
+<td>在芝加哥创立 Citadel，初始资本约数百万美元量级（公开报道）</td>
+<td>从个人交易转向机构化</td>
+<td>起点极小，靠业绩与再投资滚动</td>
+</tr>
+<tr>
+<td>1990s</td>
+<td>形成多策略 + 中央风控雏形</td>
+<td>单一策略波动太大，活不长</td>
+<td>为后来的“平台化”打底</td>
+</tr>
+<tr>
+<td>2002</td>
+<td>Citadel Securities 从集团分拆为独立做市商（公开资料）</td>
+<td>做市与资管在法律和账目上分开</td>
+<td>今天两者收入、监管、估值完全独立</td>
+</tr>
+<tr>
+<td>2008</td>
+<td>旗舰基金大幅回撤，年底对赎回设限（公开报道）</td>
+<td>杠杆 + 流动性双杀</td>
+<td>“先活下来”变成文化内核</td>
+</tr>
+<tr>
+<td>2009–2011</td>
+<td>降杠杆、留团队、逐步修复</td>
+<td>没有清盘、没有散伙</td>
+<td>证明平台能在危机后重启</td>
+</tr>
+<tr>
+<td>2010s</td>
+<td>扩到商品、信用、量化；引入更多 pod</td>
+<td>策略容量变大</td>
+<td>多策略平台成型</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>3 月大幅回撤后，全年仍实现双位数收益（公开报道）</td>
+<td>危机中敢加仓</td>
+<td>反脆弱性第一次被市场看见</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>旗舰基金约 +38%，公司利润约 160 亿美元（公开报道）；总部迁往迈阿密</td>
+<td>高通胀 + 加息周期里大赚</td>
+<td>平台模式最好的一次展示</td>
+</tr>
+<tr>
+<td>2023–2024</td>
+<td>平台延续；Citadel Securities 2024 年净交易收入约 97 亿美元（公开报道）</td>
+<td>资管与做市两条腿同时变大</td>
+<td>“双引擎”结构定型</td>
+</tr>
+</tbody>
+</table>
+<p><strong>这张表说明什么</strong>：Citadel 的每一次跃迁，都发生在<strong>市场最难受的年份</strong>——2008 之后重建、2020 之后扩张、2022 年爆发。它的能力不是“预测危机”，而是“危机里还能交易”。</p>
+<hr />
+<h2>3. 收入桥：从规模到利润</h2>
+<h3>3.1 先分清三个主体</h3>
+<p>这是读 Citadel 最容易出错的地方。三个主体的“规模”根本不是一回事：</p>
+<table>
+<thead>
+<tr>
+<th>主体</th>
+<th>是什么</th>
+<th>规模口径</th>
+<th>收入口径</th>
+<th>公开参考数字</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Citadel LLC</td>
+<td>多策略对冲基金管理人</td>
+<td>AUM，约 600–700 亿美元量级</td>
+<td>管理费 + 业绩报酬 + 费用穿透（未披露）</td>
+<td>2022 年公司利润约 160 亿美元（公开报道）</td>
+</tr>
+<tr>
+<td>Citadel 旗下基金（Wellington 等）</td>
+<td>LP 出钱的载体</td>
+<td>基金净资产</td>
+<td>投资收益，归 LP</td>
+<td>2022 年旗舰约 +38%（公开报道）</td>
+</tr>
+<tr>
+<td>Citadel Securities</td>
+<td>独立做市商</td>
+<td>没有 AUM；看成交量与份额</td>
+<td>净交易收入</td>
+<td>2024 年约 97 亿美元（公开报道）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>硬规则</strong>：AUM ≠ 收入 ≠ 利润。160 亿美元是“利润”，97 亿美元是“净交易收入”，两者主体不同、口径不同，<strong>不能相加，也不能互相换算</strong>。</p>
+<h3>3.2 收入公式</h3>
+<pre><code class="language-text">基金层：LP 净收益 = 组合毛收益 − 管理费(约2%) − 业绩报酬(20%, 有高水位线) − 费用穿透
+公司层：公司收入   = 管理费 + 业绩报酬 + 穿透费用报销
+公司利润 = 公司收入 − 人员薪酬与分成 − 技术/数据 − 交易/融资 − 合规/行政
+</code></pre>
+<h3>3.3 收入桥（示意，非公司财报）</h3>
+<p>假设某年 AUM 650 亿美元、毛收益 10%：</p>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>计算</th>
+<th style="text-align: right;">金额（亿美元）</th>
+<th style="text-align: right;">占 AUM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>毛投资收益</td>
+<td>650 × 10%</td>
+<td style="text-align: right;">65.0</td>
+<td style="text-align: right;">10.0%</td>
+</tr>
+<tr>
+<td>管理费</td>
+<td>650 × 2%</td>
+<td style="text-align: right;">13.0</td>
+<td style="text-align: right;">2.0%</td>
+</tr>
+<tr>
+<td>业绩报酬</td>
+<td>(65 − 13) × 20%</td>
+<td style="text-align: right;">10.4</td>
+<td style="text-align: right;">1.6%</td>
+</tr>
+<tr>
+<td>费用穿透（示意）</td>
+<td>650 × 0.4%</td>
+<td style="text-align: right;">2.6</td>
+<td style="text-align: right;">0.4%</td>
+</tr>
+<tr>
+<td><strong>LP 净收益</strong></td>
+<td>65 − 13 − 10.4 − 2.6</td>
+<td style="text-align: right;"><strong>39.0</strong></td>
+<td style="text-align: right;"><strong>6.0%</strong></td>
+</tr>
+<tr>
+<td>公司毛收入</td>
+<td>13 + 10.4 + 2.6</td>
+<td style="text-align: right;">26.0</td>
+<td style="text-align: right;">4.0%</td>
+</tr>
+<tr>
+<td>人员薪酬与分成</td>
+<td>假设毛收入 45%</td>
+<td style="text-align: right;">11.7</td>
+<td style="text-align: right;">1.8%</td>
+</tr>
+<tr>
+<td>技术/数据/交易/合规</td>
+<td>假设</td>
+<td style="text-align: right;">6.5</td>
+<td style="text-align: right;">1.0%</td>
+</tr>
+<tr>
+<td><strong>公司税前利润（示意）</strong></td>
+<td>26.0 − 11.7 − 6.5</td>
+<td style="text-align: right;"><strong>7.8</strong></td>
+<td style="text-align: right;"><strong>1.2%</strong></td>
+</tr>
+</tbody>
+</table>
+<p>再算一个“收益归零”的年份：管理费 13 + 穿透 2.6 = 15.6 亿美元收入；人员底薪约 8 亿、技术/数据约 6.5 亿，利润只剩 1 亿美元出头，利润率不到 10%。</p>
+<blockquote>
+<p><strong>结论</strong>：Citadel 是<strong>高经营杠杆</strong>生意。好年份利润被业绩报酬放大，平年份只剩管理费垫底。这也解释了它为什么极端在意回撤——回撤同时打击当年业绩报酬和下一年 AUM。</p>
+</blockquote>
+<hr />
+<h2>4. 业务解剖：哪条线真正赚钱</h2>
+<table>
+<thead>
+<tr>
+<th>业务线</th>
+<th style="text-align: right;">收入占比（估算）</th>
+<th>增长驱动</th>
+<th style="text-align: right;">边际利润率</th>
+<th>资本占用</th>
+<th>最大风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股票多空</td>
+<td style="text-align: right;">约 35%</td>
+<td>覆盖广度、催化剂判断</td>
+<td style="text-align: right;">中高</td>
+<td>中（需借券）</td>
+<td>逼空、拥挤</td>
+</tr>
+<tr>
+<td>固收与宏观</td>
+<td style="text-align: right;">约 25%</td>
+<td>利率波动、曲线错价</td>
+<td style="text-align: right;">高</td>
+<td>高（久期/保证金）</td>
+<td>利率冲击、基差</td>
+</tr>
+<tr>
+<td>商品</td>
+<td style="text-align: right;">约 10%</td>
+<td>供需错配、能源转型</td>
+<td style="text-align: right;">高</td>
+<td>中高</td>
+<td>地缘、政策</td>
+</tr>
+<tr>
+<td>信用/可转债</td>
+<td style="text-align: right;">约 15%</td>
+<td>条款错价、违约回收</td>
+<td style="text-align: right;">中高</td>
+<td>中</td>
+<td>信用周期</td>
+</tr>
+<tr>
+<td>量化/系统化</td>
+<td style="text-align: right;">约 15%</td>
+<td>数据、执行、短周期信号</td>
+<td style="text-align: right;">中</td>
+<td>低中</td>
+<td>模型失效</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>占比为主页面行业口径估算，非公司披露。</p>
+</blockquote>
+<p><strong>哪条最赚钱？</strong> 单看边际利润率是商品和宏观；单看稳定性是股票多空和量化。真正的利润引擎是<strong>跨策略资本再配置</strong>：某条线风险收益比变好，中央就把资本和杠杆挪过去。2022 年就是典型——商品与固收贡献了大部分利润，股票线反而拖累（公开报道）。</p>
+<p><strong>哪条最脆弱？</strong> 固收与宏观。它吃的是资产负债表和融资条件，一旦回购市场或保证金规则变化，杠杆会被动收缩，且这类仓位最难在压力下平掉。</p>
+<h3>4.1 pod 制度：把大基金拆成小公司</h3>
+<table>
+<thead>
+<tr>
+<th>层级</th>
+<th>谁负责</th>
+<th>权限</th>
+<th>考核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中央（风险/资本）</td>
+<td>管理层 + 独立风险团队</td>
+<td>分配资本、杠杆、行业与因子限额；可强制砍仓</td>
+<td>全公司 VaR、回撤、流动性</td>
+</tr>
+<tr>
+<td>策略平台</td>
+<td>各策略负责人</td>
+<td>在限额内调整 pod 配额</td>
+<td>平台层收益/风险</td>
+</tr>
+<tr>
+<td>pod / PM</td>
+<td>基金经理 + 分析师 + 交易员</td>
+<td>具体持仓与对冲</td>
+<td>单位资本回报、回撤、团队配合</td>
+</tr>
+</tbody>
+</table>
+<p>这套结构和 Millennium 相似，但 Citadel 的中央干预更强：它更像“<strong>一个组合</strong>由很多人在管”，而不是“很多小基金共用一个后台”。代价是明星 PM 的独立性较弱，好处是危机时能一键降险。</p>
+<hr />
+<h2>5. 单位经济与算例（示意）</h2>
+<h3>5.1 一个 pod 的一年</h3>
+<p>假设某股票多空 pod 获配资本 5 亿美元，实际总敞口 12 亿美元（约 2.4 倍）：</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>计算</th>
+<th style="text-align: right;">金额（万美元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>毛收益（对资本）</td>
+<td>5 亿 × 9%</td>
+<td style="text-align: right;">4,500</td>
+</tr>
+<tr>
+<td>交易/融资/借券</td>
+<td>—</td>
+<td style="text-align: right;">−400</td>
+</tr>
+<tr>
+<td>净 P&amp;L</td>
+<td>—</td>
+<td style="text-align: right;">4,100</td>
+</tr>
+<tr>
+<td>团队分成</td>
+<td>4,100 × 22%</td>
+<td style="text-align: right;">−900</td>
+</tr>
+<tr>
+<td>平台分摊（技术/数据/风控/合规/场地）</td>
+<td>按资本比例</td>
+<td style="text-align: right;">−1,100</td>
+</tr>
+<tr>
+<td><strong>对公司贡献</strong></td>
+<td>—</td>
+<td style="text-align: right;"><strong>2,100</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>打平线</strong>：平台分摊 1,100 万 ÷ 5 亿资本 ≈ <strong>2.2%</strong>。也就是说，一个 pod 一年做不到 2.2% 净收益，就是在消耗公司资源。</p>
+<h3>5.2 一个 pod 亏钱的一年</h3>
+<p>毛收益 −6%（−3,000 万），交易成本 400 万，平台分摊 1,100 万 → 公司承担 −4,500 万。团队当年分成归零，底薪照发。</p>
+<blockquote>
+<p><strong>结论</strong>：pod 制度的本质是“<strong>收益非线性、成本线性</strong>”。赚钱时公司拿走大头，亏钱时公司兜底。所以中央必须做两件事：限制单 pod 资本、快速关停连续亏损的 pod。这也是为什么平台化的基金都在拼“<strong>关得快</strong>”。</p>
+</blockquote>
+<h3>5.3 规模边界</h3>
+<p><strong>规模边界（示意）</strong>：假设 AUM 从 300 亿涨到 650 亿，管理费翻倍，但 alpha 会被稀释：同一只股票、同一个可转债，仓位越大越难进出。Citadel 的应对是<strong>增加策略数量</strong>而不是单纯放大单策略——用新 pod 吸收新资本。代价是组织复杂度上升，中央风控的难度指数级增加。</p>
+<hr />
+<h2>6. 技术与 AI 架构</h2>
+<pre><code class="language-text">行情/成交/持仓/另类数据
+      ↓
+统一数据层（持仓、价格、参考数据、事件）
+      ↓
+研究环境（因子、回测、归因）—— 与生产同一套库
+      ↓
+组合与风险（VaR、压力测试、限额、相关性）
+      ↓
+执行（算法、询价、滑点模型）
+      ↓
+成交 → P&amp;L → 归因 → 反馈
+</code></pre>
+<p><strong>关键设计</strong>：全公司一本“风险账”。所有 pod 的仓位实时汇总到中央，风险团队看到的是<strong>净敞口和共同因子</strong>，而不是几十个孤立账户。这是它能“一键降险”的前提。</p>
+<table>
+<thead>
+<tr>
+<th>AI 环节</th>
+<th>具体用法</th>
+<th>改善的经济性</th>
+<th>成熟度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究</td>
+<td>LLM 抽取公告/电话会/新闻事件，生成结构化摘要</td>
+<td>分析师覆盖标的数量</td>
+<td>高</td>
+</tr>
+<tr>
+<td>信号</td>
+<td>另类数据 + ML 预测短周期收益</td>
+<td>组合 alpha</td>
+<td>中高</td>
+</tr>
+<tr>
+<td>执行</td>
+<td>滑点预测、算法选择、询价路由</td>
+<td>交易成本</td>
+<td>高</td>
+</tr>
+<tr>
+<td>风控</td>
+<td>异常成交、相关性突变、拥挤度监控</td>
+<td>减少尾部损失</td>
+<td>中高</td>
+</tr>
+</tbody>
+</table>
+<p><strong>算例（示意）</strong>：假设 150 名投研人员，AI 每天每人省 1.5 小时，250 个工作日，全成本时薪 300 美元：</p>
+<ul>
+<li>节省 = 150 × 1.5 × 250 × 300 ≈ <strong>1,700 万美元/年</strong></li>
+</ul>
+<p>对一家年收入几十亿美元的机构，这点钱不算什么。<strong>真正的价值不是省钱，而是覆盖广度</strong>：原来一个分析师跟 80 家公司，现在能跟 150 家，漏掉的机会变少。AI 在 Citadel 是“<strong>放大人的边际产出</strong>”，不是“替代人做决策”。</p>
+<p><strong>边界</strong>：LLM 对没有历史样本的流动性危机无能为力；模型同质化会让拥挤交易更拥挤；合规上，AI 生成的研究内容仍需留痕与复核。</p>
+<hr />
+<h2>7. 竞争与护城河</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>Citadel</th>
+<th>主要对手</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>规模</td>
+<td>约 600–700 亿美元</td>
+<td>Millennium、Point72、Balyasny</td>
+<td>单基金体量大，策略更集中</td>
+</tr>
+<tr>
+<td>组织</td>
+<td>中央强干预的“一个组合”</td>
+<td>Millennium 更接近 pod 联邦</td>
+<td>危机时更快，平时更依赖中央判断</td>
+</tr>
+<tr>
+<td>费率</td>
+<td>2/20 + 费用穿透</td>
+<td>同行类似但穿透程度不同</td>
+<td>贵，必须用净收益证明</td>
+</tr>
+<tr>
+<td>技术</td>
+<td>自建全栈 + 统一风险账</td>
+<td>D.E. Shaw、Two Sigma 更强于纯量化</td>
+<td>交易工程强，纯统计略逊</td>
+</tr>
+<tr>
+<td>人才</td>
+<td>高薪 + 平台品牌</td>
+<td>全行业争抢同一批 PM</td>
+<td>成本只会涨</td>
+</tr>
+</tbody>
+</table>
+<p><strong>护城河的四个零件</strong>：</p>
+<ol>
+<li><strong>资本</strong>：自有资本 + 长期锁定的 LP 钱，能在别人被迫卖出时接货。</li>
+<li><strong>人才</strong>：能同时理解基本面、宏观和风险的人极少，平台品牌降低招聘成本。</li>
+<li><strong>技术</strong>：统一数据与风险系统，复制需要数年 + 每年数亿美元投入。</li>
+<li><strong>风控记录</strong>：LP 愿意付 2/20，买的是“危机里不会清零”的历史。</li>
+</ol>
+<p><strong>最容易被颠覆的点</strong>：费率（LP 议价能力上升）、拥挤（多策略同行做同样的交易）、监管（费用穿透与杠杆披露）、关键人（Griffin 仍是最终决策者）。</p>
+<hr />
+<h2>8. 关键事件复盘</h2>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>事件</th>
+<th>冲击</th>
+<th>应对</th>
+<th>教训</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2008</td>
+<td>金融危机，旗舰基金大幅回撤并限制赎回（公开报道）</td>
+<td>杠杆组合遇到流动性断裂，LP 无法按原条款退出</td>
+<td>降杠杆、保团队、与 LP 沟通、用时间换空间</td>
+<td>流动性条款要写在危机之前</td>
+</tr>
+<tr>
+<td>2020-03</td>
+<td>疫情引发全球流动性危机</td>
+<td>信用与股票同时下跌，保证金上升</td>
+<td>快速降险后反手加仓，全年双位数收益</td>
+<td>有现金和授权，才敢在底部买</td>
+</tr>
+<tr>
+<td>2021-01</td>
+<td>GameStop 逼空，Citadel Securities 的 PFOF 模式被国会审视</td>
+<td>声誉与监管压力集中到做市业务</td>
+<td>听证、公开解释订单路由与执行质量</td>
+<td>做市与资管必须切割清楚</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>通胀与加息，股债双杀</td>
+<td>多数基金亏损</td>
+<td>商品/宏观发力，旗舰约 +38%</td>
+<td>多策略的价值在“总有一条线对”</td>
+</tr>
+<tr>
+<td>2023–2024</td>
+<td>SEC 私募基金新规出台后被法院推翻（公开报道）</td>
+<td>费用穿透与侧信披露压力反复</td>
+<td>合规投入加大、与 LP 沟通</td>
+<td>监管是长期变量，不是一次性事件</td>
+</tr>
+</tbody>
+</table>
+<p><strong>复盘主线</strong>：Citadel 每次危机后的动作都相似——<strong>先降杠杆保命，再留住核心团队，最后用下一次机会把规模做回来</strong>。2008 年它失去了规模，但没有失去组织；这比当年少亏几个点重要得多。</p>
+<hr />
+<h2>9. 风险与监管</h2>
+<table>
+<thead>
+<tr>
+<th>风险</th>
+<th>传导链</th>
+<th>计量</th>
+<th>限额/对冲</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>杠杆</td>
+<td>融资收紧 → 保证金上升 → 被动卖出 → 价格下跌 → 再追加</td>
+<td>总杠杆、净杠杆、保证金占用</td>
+<td>中央杠杆上限、现金缓冲</td>
+</tr>
+<tr>
+<td>流动性</td>
+<td>LP 赎回 + 持仓难卖 → 折价甩卖 → 净值再跌</td>
+<td>流动性覆盖率、变现天数</td>
+<td>赎回门槛、锁定期、现金</td>
+</tr>
+<tr>
+<td>拥挤</td>
+<td>同行同向 → 同时平仓 → 价差异常</td>
+<td>因子相关性、持仓重叠度</td>
+<td>暴露监控、策略分散</td>
+</tr>
+<tr>
+<td>尾部</td>
+<td>地缘/政策跳空 → 对冲失效</td>
+<td>情景损失、压力测试</td>
+<td>期权对冲、降仓、kill switch</td>
+</tr>
+<tr>
+<td>监管</td>
+<td>费用穿透/杠杆披露收紧 → 成本上升/条款改变</td>
+<td>合规成本、备案义务</td>
+<td>法务前置、LP 披露</td>
+</tr>
+<tr>
+<td>关键人</td>
+<td>Griffin 离任/健康事件</td>
+<td>治理清单</td>
+<td>联席管理层、制度化管理</td>
+</tr>
+</tbody>
+</table>
+<p><strong>监管地图</strong>：美国 SEC 注册投顾（Form ADV/Form PF）、主经纪商与回购监管、做市端另有 FINRA/Reg SHO/PFOF 规则；跨境还要面对欧盟、英国、亚洲各地牌照。<strong>资管端最敏感的是费用与杠杆披露，做市端最敏感的是订单路由与市场公平</strong>——两条线的监管逻辑完全不同。</p>
+<hr />
+<h2>10. 对投资者/从业者的启示</h2>
+<p><strong>给 LP（出资人）的 6 个尽调问题</strong>：</p>
+<ol>
+<li>费后、穿透后的<strong>全口径成本</strong>是多少？平年里 LP 净收益剩多少？</li>
+<li>赎回条款在压力情形下如何执行？历史上是否修改过？</li>
+<li>中央风控团队向谁汇报？有没有强制砍仓的先例？</li>
+<li>前五大 pod 的资本与 P&amp;L 集中度是多少？</li>
+<li>杠杆的计量口径（总/净/保证金）与压力下的变化？</li>
+<li>关键人离开后，资本分配机制是否还能运转？</li>
+</ol>
+<p><strong>给从业者的 4 条</strong>：</p>
+<ul>
+<li>平台化基金里，<strong>风险预算比策略研究更重要</strong>；不会控制回撤的 alpha 会被中央砍掉。</li>
+<li>工程能力是复利：统一数据与风险账，做得越早，后面越省。</li>
+<li>费用穿透是把双刃剑：短期改善公司现金流，长期消耗 LP 信任。</li>
+<li>危机中的“敢买”不是胆量，是<strong>提前留好的现金和授权</strong>。</li>
+</ul>
+<p><strong>给研究者的 1 条</strong>：看到“Citadel 赚了 XX 亿”时，先问三个问题——哪个主体、什么口径、哪一年。</p>
+<hr />
+<h2>11. 10 个关键问题</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">#</th>
+<th>问题</th>
+<th>为什么重要</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>它最初靠什么活下来？</td>
+<td>可转债/信用的定价能力，而不是多策略</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>哪个决定让它从小公司变成巨头？</td>
+<td>把风控与资本分配中央化，允许规模扩张</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>收入桥里哪段最赚钱？</td>
+<td>业绩报酬；平年里几乎不赚钱</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>哪段最脆弱？</td>
+<td>固收/宏观的杠杆与融资条件</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>规模效应来自哪里？边界在哪？</td>
+<td>技术与管理费摊薄；边界是 alpha 容量</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>它真正怕什么？</td>
+<td>流动性螺旋 + 监管改变条款，而不是“看错方向”</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td>差点死在哪一年？怎么活的？</td>
+<td>2008：降杠杆 + 留人 + 限制赎回</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td>组织激励有什么特别？</td>
+<td>pod 分成 + 中央资本配置，收益非线性</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td>AI 是护城河还是成本？</td>
+<td>目前在研究/执行端放大产出，尚未成为 alpha 主源</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td>今天从零还能复制吗？</td>
+<td>资本与人才可买，风控记录与 LP 信任买不到</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>12. 数据与口径</h2>
+<table>
+<thead>
+<tr>
+<th>数字/说法</th>
+<th>口径</th>
+<th>来源类型</th>
+<th>可靠度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1990 年成立、Griffin 创立</td>
+<td>公司历史</td>
+<td>公开资料/报道</td>
+<td>高</td>
+</tr>
+<tr>
+<td>AUM 约 600–700 亿美元</td>
+<td>Citadel LLC 管理规模，不含 Securities</td>
+<td>公开报道量级</td>
+<td>中高</td>
+</tr>
+<tr>
+<td>2022 年旗舰约 +38%</td>
+<td>基金收益，费后口径以报道为准</td>
+<td>公开报道</td>
+<td>中高</td>
+</tr>
+<tr>
+<td>2022 年利润约 160 亿美元</td>
+<td>公司层面利润，非管理费收入</td>
+<td>公开报道</td>
+<td>中</td>
+</tr>
+<tr>
+<td>Citadel Securities 2024 年净交易收入约 97 亿美元</td>
+<td>做市业务净交易收入</td>
+<td>公开报道</td>
+<td>中高</td>
+</tr>
+<tr>
+<td>2% / 20% / 费用穿透</td>
+<td>行业与 LPA 讨论口径</td>
+<td>行业估算</td>
+<td>中</td>
+</tr>
+<tr>
+<td>各策略收入占比</td>
+<td>分析估算</td>
+<td>估算</td>
+<td>低（仅作结构参考）</td>
+</tr>
+<tr>
+<td>文内所有算例</td>
+<td>假设数字</td>
+<td><strong>示意</strong></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>三个不要</strong>：不要把 AUM 当收入；不要把 160 亿利润和 97 亿净交易收入相加；不要把 Citadel LLC 与 Citadel Securities 当成一家公司。</p>
+<hr />
+<blockquote>
+<p><strong>数据说明</strong>：本文历史/财务数字来自公开财报、公司公告与公开报道；未披露部分为量级估算或示意算例，口径不同不可直接比较。仅用于研究商业模式，不构成投资建议。</p>
+</blockquote>
+<p><a href="21_org_wiki_079.html">← 返回主页面</a> · <a href="21_org_wiki_075.html">← 返回类别索引</a> · <a href="21_org_wiki_002.html">盈利模式总论</a></p>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="21_org_wiki_079.html">← 城堡 Citadel LLC</a></span><span><a href="21_org_wiki_081.html">德劭 D.E. Shaw →</a></span></div></main>
+</div></body></html>

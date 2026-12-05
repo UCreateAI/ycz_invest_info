@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K线与量价 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="06_technical_index.html">06 · 技术分析</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<ul>
+<li><a href="06_technical_00.html">技术分析的定位</a></li>
+<li><a class="cur" href="06_technical_01.html">K线与量价</a></li>
+<li><a href="06_technical_02.html">趋势与均线</a></li>
+<li><a href="06_technical_03.html">形态与支撑阻力</a></li>
+<li><a href="06_technical_04.html">技术指标</a></li>
+<li><a href="06_technical_05.html">技术分析的统计检验</a></li>
+</ul></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">06 · 技术分析　·　第 2/6 篇</div><h1>K线与量价</h1>
+<h2>1. 一根 K 线的四个价格</h2>
+<table>
+<thead>
+<tr>
+<th>价格</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开盘价</td>
+<td>集合竞价结果</td>
+</tr>
+<tr>
+<td>收盘价</td>
+<td>当日最后一笔成交</td>
+</tr>
+<tr>
+<td>最高价</td>
+<td>日内最高</td>
+</tr>
+<tr>
+<td>最低价</td>
+<td>日内最低</td>
+</tr>
+</tbody>
+</table>
+<p>实体 = 开盘与收盘之间；影线 = 最高/最低与实体之间。</p>
+<ul>
+<li><strong>长下影</strong>：买盘承接强；</li>
+<li><strong>长上影</strong>：卖压重；</li>
+<li><strong>光头光脚大阳线</strong>：单边上涨。</li>
+</ul>
+<h2>2. 常见形态与它们的统计含义</h2>
+<table>
+<thead>
+<tr>
+<th>形态</th>
+<th>常见解读</th>
+<th>统计上是否有效</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>十字星</td>
+<td>多空平衡，可能变盘</td>
+<td>弱</td>
+</tr>
+<tr>
+<td>锤子线</td>
+<td>底部反转</td>
+<td>弱，需配合成交量</td>
+</tr>
+<tr>
+<td>吞没形态</td>
+<td>反转信号</td>
+<td>中等（样本内）</td>
+</tr>
+<tr>
+<td>三只乌鸦</td>
+<td>见顶</td>
+<td>弱</td>
+</tr>
+<tr>
+<td>缺口</td>
+<td>强趋势</td>
+<td>中等（缺口回补概率高）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>形态的可靠性普遍被高估</strong>。原因是：形态定义主观，事后挑选（hindsight）严重。</p>
+<h2>3. 量价关系</h2>
+<table>
+<thead>
+<tr>
+<th>价</th>
+<th>量</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>涨</td>
+<td>增</td>
+<td>健康上涨</td>
+</tr>
+<tr>
+<td>涨</td>
+<td>减</td>
+<td>上涨乏力（背离）</td>
+</tr>
+<tr>
+<td>跌</td>
+<td>增</td>
+<td>恐慌抛售</td>
+</tr>
+<tr>
+<td>跌</td>
+<td>减</td>
+<td>缩量阴跌（无人接盘）</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="沪深300 日 K：均线纠缠时方向不明，放量突破才有意义" src="charts/06_technical/kline_csi300.png" /></p>
+<p><em>图 1　沪深300 日 K：均线纠缠时方向不明，放量突破才有意义。近 400 个交易日；红涨绿跌（中国习惯），下图为成交量。</em></p>
+<h2>4. 换手率的意义</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>换手率</mtext><mo>&#x0003D;</mo><mfrac><mrow><mtext>成交额</mtext></mrow><mrow><mtext>流通市值</mtext></mrow></mfrac></mrow></math></div></p>
+<ul>
+<li>换手率上升 → 交易活跃、分歧加大；</li>
+<li>换手率极低 → 无人关注（可能是底部，也可能是"僵尸股"）。</li>
+</ul>
+<p>A 股换手率远高于美股，因此<strong>换手率的绝对水平不可跨市场比较</strong>，只能用自身的 z 值。</p>
+<h2>5. 量价背离</h2>
+<p><strong>价创新高、量未创新高</strong> → 上涨动能减弱。</p>
+<p>这是最常被引用的量价信号，但要注意：</p>
+<ul>
+<li>成交量有长期趋势（市场扩容、量化交易增加），需用<strong>相对量</strong>（量比、成交额比）而非绝对量；</li>
+<li>背离可以持续很久，不是即时卖出信号。</li>
+</ul>
+<h2>6. 一个实用的做法</h2>
+<p>不要试图用 K 线"预测"，而是用它<strong>确认</strong>：</p>
+<ol>
+<li>基本面判断方向；</li>
+<li>K 线与量能确认"市场是否认同"；</li>
+<li>用止损位控制错误成本。</li>
+</ol>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 成交量是绝对量还是相对量？</li>
+<li>[ ] 是否考虑了除权除息导致的缺口？</li>
+<li>[ ] 形态是事后挑选的吗？</li>
+<li>[ ] 换手率处于自身历史的什么分位？</li>
+<li>[ ] 这个信号能定义止损位吗？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="06_technical_00.html">技术分析的定位</a> · <strong>下一篇</strong>：<a href="06_technical_02.html">趋势与均线</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="06_technical_00.html">← 技术分析的定位</a></span><span><a href="06_technical_02.html">趋势与均线 →</a></span></div></main>
+</div></body></html>

@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="19_model_ops_index.html">19 · 模型运维</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<ul>
+<li><a href="19_model_ops_000.html">AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></li>
+<li><a href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></li>
+<li><a href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警</a></li>
+<li><a href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></li>
+<li><a href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估</a></li>
+<li><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></li>
+<li><a href="19_model_ops_006.html">06 · 选择能力：怎么知道&quot;我会不会选模型</a></li>
+<li><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著</a></li>
+<li><a href="19_model_ops_008.html">08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></li>
+<li><a href="19_model_ops_009.html">09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></li>
+<li><a href="19_model_ops_010.html">10 · 模板与清单：直接抄</a></li>
+<li><a href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法</a></li>
+<li><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天</a></li>
+<li><a class="cur" href="19_model_ops_013.html">13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据</a></li>
+</ul></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">19 · 模型运维　·　第 14/14 篇　·　专题文库：ai_model_ops/13_重训练节奏_模型的保质期.md</div><h1>13 · 重训练节奏：模型的保质期、半衰期与"什么时候该喂新数据"</h1>
+<blockquote>
+<p>一句话：<strong>重训不是给模型"做保养"，是给它"换发动机"。</strong><br />
+它只能延缓衰老，不能逆转死亡；而且换得太勤，会把噪音当成营养，把过拟合当成进步。</p>
+</blockquote>
+<p>本章回答四个具体问题：</p>
+<ol>
+<li>什么时候该把新数据加进去重训？</li>
+<li>重训能不能保证模型稳定、持续赚钱？</li>
+<li>一个模型"起作用"的有效期到底有多长？</li>
+<li>能不能一个模型一直用下去？</li>
+</ol>
+<hr />
+<h2>0. 先把四个问题翻译成能回答的问题</h2>
+<table>
+<thead>
+<tr>
+<th>你问的</th>
+<th>真正要判断的</th>
+<th>判断依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>什么时候加新数据重训？</td>
+<td>是<strong>输入分布</strong>变了，还是<strong>输入与收益的关系</strong>变了？</td>
+<td>PSI / IC 滚动 / 残差 / 结构假设</td>
+</tr>
+<tr>
+<td>怎么保证稳定和盈利？</td>
+<td>不能"保证"，只能让<strong>失效可检测、代价可控、收益可归因</strong></td>
+<td>四层监控 + 组合化 + 成本纪律</td>
+</tr>
+<tr>
+<td>模型有效期多久？</td>
+<td><strong>半衰期</strong>，不是日历天数</td>
+<td>滚动 IC 的衰减速度 + 结构判断</td>
+</tr>
+<tr>
+<td>可以一直用吗？</td>
+<td>取决于它赚的是<strong>风险溢价</strong>还是<strong>暂时性错误定价</strong></td>
+<td>三类死法：漂移 / 结构断裂 / 拥挤</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>一句更重要的话：<br />
+<strong>"多久重训一次"是一个结果，不是一个输入。</strong><br />
+你先回答"我的信号靠什么活着"，才能回答"它多久会死"。</p>
+</blockquote>
+<hr />
+<h2>1. 模型为什么会"过期"：五种死法</h2>
+<h3>1.1 五种死法对照表</h3>
+<table>
+<thead>
+<tr>
+<th>死法</th>
+<th>通俗解释</th>
+<th>典型信号</th>
+<th>重训能救吗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>概念漂移</strong>（concept drift）</td>
+<td>同样的输入，市场给出的答案变了</td>
+<td>输入分布正常、IC 持续下降、残差系统性偏移</td>
+<td>✅ 通常能，延缓为主</td>
+</tr>
+<tr>
+<td><strong>协变量漂移</strong>（covariate shift）</td>
+<td>市场"长相"变了，模型没见过的股票/波动状态变多</td>
+<td>PSI &gt; 0.25，覆盖率下降</td>
+<td>⚠️ 需要新数据 + 可能改特征</td>
+</tr>
+<tr>
+<td><strong>结构断裂</strong></td>
+<td>游戏规则改了：涨跌停、T+1、印花税、指数编制、数据口径</td>
+<td>某天起 IC 断崖、回测与实盘同时失效</td>
+<td>❌ 重训救不了，要改假设</td>
+</tr>
+<tr>
+<td><strong>拥挤 / 套利</strong></td>
+<td>赚钱的方法被太多人用，价差被抹平</td>
+<td>IC 缓慢下滑、多空价差收窄、换手上升但收益不增</td>
+<td>❌ 只能降权/退役</td>
+</tr>
+<tr>
+<td><strong>过拟合 / 泄漏</strong></td>
+<td>模型学的是历史噪音，或偷看了未来</td>
+<td>回测漂亮、样本外一塌糊涂、重训后更差</td>
+<td>❌ 重训只会换一种方式过拟合</td>
+</tr>
+</tbody>
+</table>
+<h3>1.2 一个比喻：三种"过期"</h3>
+<ul>
+<li>
+<p><strong>概念漂移 = 天气预报员的经验过期了。</strong><br />
+  他过去靠"蚂蚁搬家要下雨"很准，但城市热岛效应让这条规律变弱了。<br />
+  → 给他<strong>新数据</strong>（最近三年的观测）重训，有用。</p>
+</li>
+<li>
+<p><strong>协变量漂移 = 天气预报员被派到了另一个城市。</strong><br />
+  他还在用沿海城市的规律预报内陆。模型本身没坏，是<strong>域外</strong>了。<br />
+  → 先判断"该不该在这个域里用它"，再谈重训。</p>
+</li>
+<li>
+<p><strong>结构断裂 = 天气预报员改行去预报股市。</strong><br />
+  规则完全变了。重训一个选股模型去适应"T+0 改成 T+1"，等于让鱼学爬树。<br />
+  → 这是<strong>换模型/改假设</strong>的问题，不是重训问题。</p>
+</li>
+</ul>
+<blockquote>
+<p><strong>运维第一原则：先分清"病"和"天气"。</strong><br />
+把结构断裂当概念漂移去重训，是量化里最贵的错误之一。</p>
+</blockquote>
+<hr />
+<h2>2. 重训的三个层次：别一上来就"全量重训"</h2>
+<p>很多人把"加新数据"直接等同于"重新训练整个模型"。这是最贵、最容易过拟合的做法。<br />
+实际有三级阶梯，<strong>从便宜到贵，能低不高</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>层级</th>
+<th>做什么</th>
+<th>成本</th>
+<th>什么时候用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>L1 重校准</strong>（recalibration）</td>
+<td>不改模型参数，只调截距/缩放/概率校准</td>
+<td>极低，半天</td>
+<td>排序还准，但分数水平偏了（概率模型常见）</td>
+</tr>
+<tr>
+<td><strong>L2 重拟合</strong>（refit）</td>
+<td>固定特征和结构，用新数据重估参数</td>
+<td>中，1~3 天</td>
+<td>关系缓慢变化，特征仍有意义</td>
+</tr>
+<tr>
+<td><strong>L3 重训练</strong>（retrain）</td>
+<td>改特征/改标签/改模型结构</td>
+<td>高，1~4 周 + 重新过闸门</td>
+<td>旧特征失效、新数据源出现、结构性变化</td>
+</tr>
+</tbody>
+</table>
+<h3>2.1 判断该用哪一级</h3>
+<pre><code class="language-text">IC 还在，只是分数整体偏高/偏低      → L1 重校准
+IC 下滑，但特征分布正常、同族也下滑  → 先别重训，可能是环境（regime）
+IC 下滑，PSI 高，同族正常            → L2 重拟合（加新数据）
+IC 断崖，结构假设被打破              → 不是重训，是暂停/退役
+回测好、实盘差、重训后更差           → 先查泄漏/成本，不要重训
+</code></pre>
+<blockquote>
+<p><strong>铁律：重训之前，先用 03 的归因把"哪一层坏了"写清楚。</strong><br />
+如果坏在 L0（数据）、L2（组合约束）、执行（成本），重训 100 次也没用。</p>
+</blockquote>
+<hr />
+<h2>3. 什么时候加新数据：三种触发器</h2>
+<h3>3.1 日历触发：兜底下限，不是主力</h3>
+<pre><code class="language-text">日频量价模型：每月或每季重拟合一次
+周频/月频模型：每季或每半年
+低频基本面：每年
+事件/LLM 类：事件驱动 + 季度校准
+</code></pre>
+<p>日历触发的作用是<strong>防止"忘了重训"</strong>，不是"到点就必须换模型"。<br />
+到点了，先跑诊断；诊断说不用换，就<strong>记录"本次不重训"及理由</strong>。</p>
+<h3>3.2 监控触发：真正该看的东西</h3>
+<table>
+<thead>
+<tr>
+<th>触发条件</th>
+<th>阈值（示例）</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>特征 PSI</td>
+<td>&gt; 0.25 连续 10 日</td>
+<td>启动重训评估</td>
+</tr>
+<tr>
+<td>IC20</td>
+<td>从基线下降 &gt; 50%，持续 20 日</td>
+<td>启动重训评估</td>
+</tr>
+<tr>
+<td>ICIR</td>
+<td>转负持续 20 日</td>
+<td>启动重训评估</td>
+</tr>
+<tr>
+<td>十分位单调性</td>
+<td>&lt; 0.3</td>
+<td>查极端分位，考虑重校准</td>
+</tr>
+<tr>
+<td>残差</td>
+<td>滚动 60 日残差均值显著偏离 0</td>
+<td>关系可能变了</td>
+</tr>
+<tr>
+<td>覆盖率</td>
+<td>有分数股票占比下降 &gt; 20%</td>
+<td>新股票/新行业未被覆盖</td>
+</tr>
+</tbody>
+</table>
+<p><strong>注意</strong>：PSI 高只说明"输入变了"，不说明"模型错了"。<br />
+<strong>PSI 高 + IC 掉 + 同族正常</strong>，才是"该重训"的强证据。</p>
+<h3>3.3 事件触发：最容易被忽略、也最致命</h3>
+<ul>
+<li>交易规则变化（T+1、涨跌停、印花税、融券规则）；</li>
+<li>指数成分/行业分类大调整；</li>
+<li>数据源换供应商、字段口径变化；</li>
+<li>财报准则变化（如新收入准则）；</li>
+<li>市场微观结构变化（量化占比、注册制、做市机制）；</li>
+<li>公司行动/停复牌规则变化。</li>
+</ul>
+<p>这些事件发生时，<strong>不要等 IC 掉</strong>，直接做一次"结构假设复核"。<br />
+复核不通过 → 暂停；通过 → 记录"本次事件不影响假设"。</p>
+<hr />
+<h2>4. 重训频率怎么定：一条公式 + 一张经验表</h2>
+<h3>4.1 核心矛盾</h3>
+<pre><code class="language-text">重训太慢 → 模型在旧世界里赚钱，在新世界里亏钱
+重训太快 → 模型把最近一段噪音当成规律，反复追涨杀跌
+</code></pre>
+<h3>4.2 一个够用的"信息量"判断</h3>
+<p>重训的本质是"用新数据估计参数"。新数据能提供多少<strong>独立信息</strong>，决定了你能不能重训。</p>
+<pre><code class="language-text">独立样本量  n_eff ≈ (样本天数 / 标签期限) × 横截面股票数 × 有效因子折扣
+</code></pre>
+<p>举例（虚构，只为讲口径）：</p>
+<pre><code class="language-text">3 年日频数据、20 日标签、每次 300 只股票：
+n_eff ≈ (750 / 20) × 300 × 0.3 ≈ 3375
+
+如果模型有 20 个自由参数：
+每个参数约 168 个独立样本 → 勉强够
+
+如果模型是深度网络、几百万参数：
+n_eff / 参数量 ≈ 0.001 → 重训 = 记住噪音
+</code></pre>
+<p><strong>结论</strong>：<br />
+- 参数越多的模型，<strong>越不该频繁重训</strong>，越该靠"正则化 + 集成 + 更长窗口"；<br />
+- 参数少、逻辑清晰的模型（如打分/线性/规则），可以更频繁重拟合；<br />
+- 高频/短标签模型，独立样本来得快，可以月度甚至周度重校准。</p>
+<h3>4.3 经验频率表（需要用你自己的数据校准）</h3>
+<table>
+<thead>
+<tr>
+<th>模型类型</th>
+<th>标签期限</th>
+<th>建议重拟合频率</th>
+<th>建议全量重训</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>日频量价选股（GBDT/线性）</td>
+<td>5~20 日</td>
+<td>月度~季度</td>
+<td>半年~1 年</td>
+<td>重点看 PSI 和 IC</td>
+</tr>
+<tr>
+<td>日频深度学习</td>
+<td>5~20 日</td>
+<td>季度</td>
+<td>1 年或更久</td>
+<td>参数多，频繁重训易过拟合</td>
+</tr>
+<tr>
+<td>周频/月频基本面</td>
+<td>1~3 月</td>
+<td>半年</td>
+<td>1~2 年</td>
+<td>财报节奏决定</td>
+</tr>
+<tr>
+<td>事件驱动 / 新闻情绪</td>
+<td>1~5 日</td>
+<td>季度校准</td>
+<td>事件驱动</td>
+<td>语义漂移快，但样本少</td>
+</tr>
+<tr>
+<td>日内高频/微观结构</td>
+<td>分钟~小时</td>
+<td>周~月</td>
+<td>季度</td>
+<td>结构变化快，容量小</td>
+</tr>
+<tr>
+<td>纯规则/风险溢价（如动量、价值）</td>
+<td>月~季</td>
+<td>年度复核</td>
+<td>很少</td>
+<td>靠经济逻辑，不靠拟合</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>表里的数字是<strong>起点</strong>，不是真理。<br />
+你要用自己的数据做一件事：<strong>把"重训频率"当成超参数，在 walk-forward 里一起验证</strong>。</p>
+</blockquote>
+<h3>4.4 三种窗口：扩展、滚动、加权</h3>
+<table>
+<thead>
+<tr>
+<th>窗口</th>
+<th>做法</th>
+<th>优点</th>
+<th>缺点</th>
+<th>适用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>扩展窗口</strong>（expanding）</td>
+<td>从最早到现在，越加越多</td>
+<td>样本多、稳定</td>
+<td>老数据可能已无关</td>
+<td>结构性稳定的信号</td>
+</tr>
+<tr>
+<td><strong>滚动窗口</strong>（rolling）</td>
+<td>只保留最近 N 年</td>
+<td>适应新环境</td>
+<td>样本少、易过拟合</td>
+<td>漂移快的信号</td>
+</tr>
+<tr>
+<td><strong>指数加权</strong>（weighted）</td>
+<td>越近权重越大</td>
+<td>平滑过渡</td>
+<td>需要选半衰期</td>
+<td>大多数场景的折中</td>
+</tr>
+</tbody>
+</table>
+<p><strong>实操建议</strong>：默认用<strong>扩展窗口 + 时间衰减权重</strong>；<br />
+只有当你有证据"老数据有害"时，才改纯滚动窗口。</p>
+<hr />
+<h2>5. 怎么验证"这次重训真的有用"</h2>
+<h3>5.1 三重对照，缺一不可</h3>
+<p>重训后模型变好，可能只是<strong>市场变好</strong>。必须同时看三个对象：</p>
+<pre><code class="language-text">A. 旧模型（冻结版）        —— 控制&quot;市场变化&quot;
+B. 新模型（重训版）        —— 待验证对象
+C. 同族模型 / 基准          —— 控制&quot;整个家族都在变好&quot;
+</code></pre>
+<p>判断：</p>
+<table>
+<thead>
+<tr>
+<th>A（旧）</th>
+<th>B（新）</th>
+<th>C（同族）</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>差</td>
+<td>好</td>
+<td>差</td>
+<td><strong>可能是真提升</strong>，但仍需样本外确认</td>
+</tr>
+<tr>
+<td>差</td>
+<td>好</td>
+<td>好</td>
+<td>大概率是环境回暖，不是重训的功劳</td>
+</tr>
+<tr>
+<td>好</td>
+<td>差</td>
+<td>差</td>
+<td>重训把好模型训坏了（过拟合/数据问题）</td>
+</tr>
+<tr>
+<td>好</td>
+<td>好</td>
+<td>好</td>
+<td>都别急着下结论，样本太短</td>
+</tr>
+</tbody>
+</table>
+<h3>5.2 时间顺序：先冻结，再比较</h3>
+<pre><code class="language-text">T0：决定重训，写下假设与成功标准（预注册）
+T0：冻结旧模型版本，继续出信号（影子）
+T1：用截至 T0 的数据重训新版本
+T1~T2：新版本先跑影子，不碰真钱
+T2：用&quot;T0 之后&quot;的数据同时比较 A/B/C
+</code></pre>
+<p><strong>关键</strong>：<br />
+- 重训只能使用 <strong>T0 之前</strong>的数据，不能偷看 T0 之后；<br />
+- 比较必须用 <strong>T0 之后</strong>的数据，不能拿训练集里的表现吹牛；<br />
+- 训练/验证/测试之间要按标签期限做 <strong>purge + embargo</strong>，否则标签重叠会泄漏。</p>
+<h3>5.3 一个数字例子（虚构）</h3>
+<p>某日频选股模型，IC 基线 0.045。</p>
+<table>
+<thead>
+<tr>
+<th>轮次</th>
+<th>重训原因</th>
+<th>重训后 IC（样本外 20 日）</th>
+<th>同族 IC</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 1 次</td>
+<td>PSI 0.31</td>
+<td>0.052</td>
+<td>0.048</td>
+<td>分不清是重训还是环境</td>
+</tr>
+<tr>
+<td>第 2 次</td>
+<td>IC 下降</td>
+<td>0.038</td>
+<td>0.041</td>
+<td><strong>重训无效</strong>，甚至更差</td>
+</tr>
+<tr>
+<td>第 3 次</td>
+<td>新数据源接入</td>
+<td>0.061</td>
+<td>0.044</td>
+<td>可能有效，继续观察 60 日</td>
+</tr>
+<tr>
+<td>第 4 次</td>
+<td>又一轮 PSI</td>
+<td>0.033</td>
+<td>0.039</td>
+<td><strong>越训越差</strong>，停止重训</td>
+</tr>
+</tbody>
+</table>
+<p><strong>这个例子的教训</strong>：<br />
+- 4 次重训里，可能只有 1 次真的带来了增量；<br />
+- 另外 3 次是"把噪音学进去"；<br />
+- 如果你每次都因为"重训后短期变好"就加预算，会把运气当成能力。</p>
+<blockquote>
+<p>所以：<strong>重训也要登记 trials。</strong><br />
+你试了 4 次，就要按 4 次来扣减显著性（DSR），否则你只是在做多重检验。</p>
+</blockquote>
+<h3>5.4 重训后不许直接上实盘</h3>
+<p>重训 = 新版本。按 08 的规则：</p>
+<pre><code class="language-text">改参数/改特征 → 回 P（至少 30 天影子）
+改 universe/频率 → 回 P
+结构性改动 → 回 C（重走闸门）
+</code></pre>
+<p><strong>"重训完立刻加仓"是最常见的自杀方式。</strong></p>
+<hr />
+<h2>6. 稳定性不是"模型稳"，是"系统稳"</h2>
+<p>没有任何单模型能"保证稳定"。稳定来自<strong>五个稳定器</strong>：</p>
+<h3>6.1 组合化：用权重代替开关</h3>
+<pre><code class="language-text">不要：模型 A 不行 → 全停 → 全换 B
+而要：A 降权到 40%，B 加到 40%，现金 20%
+</code></pre>
+<p>理由：你不知道 A 是"真死"还是"暂时不适合"。<br />
+降权让你<strong>留在牌桌上</strong>，同时降低错误代价。</p>
+<h3>6.2 集成：让多个"半对"的模型互相纠错</h3>
+<ul>
+<li>多模型（不同家族：动量/价值/质量/情绪）；</li>
+<li>多种子（同一模型不同随机种子）；</li>
+<li>多窗口（不同训练窗口）；</li>
+<li>多频率（日频/周频信号融合）。</li>
+</ul>
+<p><strong>集成的本质不是"更准"，是"更不容易同时错"。</strong><br />
+代价是收益被平滑，暴利变少。</p>
+<h3>6.3 风险预算与波动率目标</h3>
+<ul>
+<li>按波动率倒数分配权重；</li>
+<li>设组合/行业/个股上限；</li>
+<li>设最大回撤硬线；</li>
+<li>用 regime 调整总暴露（高波降杠杆）。</li>
+</ul>
+<p><strong>稳定性的第一来源不是 alpha，是"别在一次事故里死掉"。</strong></p>
+<h3>6.4 成本与容量纪律</h3>
+<pre><code class="language-text">净 alpha = 毛 alpha − 交易成本 − 冲击成本 − 机会成本
+</code></pre>
+<p>很多模型"重训后变好"是因为换手变高、短期踩中热点；<br />
+扣掉成本后可能更差。<strong>永远用扣费后的数字做决策。</strong></p>
+<h3>6.5 预注册的 kill rule + 健康证</h3>
+<ul>
+<li>上线前写清楚"什么条件下必须停"；</li>
+<li>健康证有有效期，到期续期；</li>
+<li>停用期继续跑影子，不占资金但保留证据。</li>
+</ul>
+<blockquote>
+<p><strong>稳定 = 可检测 + 可降权 + 可退出 + 可复盘。</strong><br />
+不是"永远不亏"。</p>
+</blockquote>
+<hr />
+<h2>7. 盈利性从哪来：一条收益分解</h2>
+<h3>7.1 选股收益的"四要素"</h3>
+<pre><code class="language-text">期望超额收益 ≈ IC × 横截面离散度 × √(独立下注次数) − 成本
+</code></pre>
+<p>用大白话：</p>
+<table>
+<thead>
+<tr>
+<th>要素</th>
+<th>通俗解释</th>
+<th>重训能改善吗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IC（准不准）</strong></td>
+<td>你排序排得对不对</td>
+<td>有限，且边际递减</td>
+</tr>
+<tr>
+<td><strong>离散度（有没有得选）</strong></td>
+<td>股票之间差异大不大</td>
+<td>❌ 市场决定</td>
+</tr>
+<tr>
+<td><strong>广度（能下多少注）</strong></td>
+<td>你能同时选多少只、多频繁</td>
+<td>❌ 策略/容量决定</td>
+</tr>
+<tr>
+<td><strong>成本（摩擦）</strong></td>
+<td>换手、冲击、税费</td>
+<td>❌ 重训不解决，甚至更糟</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<br />
+- 重训主要作用于 <strong>IC</strong>，而且只能"减缓衰减"；<br />
+- 如果 IC 本身接近 0，重训只是<strong>换一种方式亏钱</strong>；<br />
+- 真正决定你能不能赚钱的，是"信号强度 × 广度 − 成本"，不是"模型新不新"。</p>
+<h3>7.2 一个残酷的算术</h3>
+<p>假设：</p>
+<pre><code class="language-text">年化换手 6 倍（单边），双边成本 20bps
+年化成本拖累 ≈ 6 × 0.0020 = 1.2%
+
+模型毛 alpha 只有 2%
+净 alpha ≈ 0.8%
+</code></pre>
+<p>这时候你每季度重训一次，把 IC 从 0.030 提到 0.033（+10%），<br />
+毛 alpha 到 2.2%，净 alpha 到 1.0%——<strong>改善 0.2 个百分点</strong>，<br />
+但你可能为此多做了 4 次试验、增加了过拟合风险和运维成本。</p>
+<blockquote>
+<p><strong>重训的收益是线性的，过拟合的风险是指数的。</strong><br />
+这就是为什么"频繁重训"经常是负期望。</p>
+</blockquote>
+<hr />
+<h2>8. 模型能用多久：半衰期怎么估</h2>
+<h3>8.1 先定义"有效期"</h3>
+<p>模型没有"到期日"，只有<strong>半衰期</strong>：</p>
+<pre><code class="language-text">半衰期 = 信号强度（IC / 超额收益 / 多空价差）衰减到初始一半所需的时间
+</code></pre>
+<p>注意：半衰期不是"模型死亡时间"。<br />
+半衰期到了，模型可能还有正收益，只是<strong>性价比下降</strong>。</p>
+<h3>8.2 三种估法</h3>
+<p><strong>方法 A：滚动 IC 拟合指数衰减</strong></p>
+<pre><code class="language-text">IC(t) ≈ IC0 · exp(−λt)
+half_life = ln(2) / λ
+</code></pre>
+<p>用滚动 60 日 IC 序列做非线性拟合，得到 λ。<br />
+样本要足够长（至少覆盖 2~3 个半衰期），否则估出来的是噪音。</p>
+<p><strong>方法 B：按"模型年龄"分组（vintage analysis）</strong></p>
+<pre><code class="language-text">把历史上所有模型按&quot;上线后第 k 个月&quot;分组，
+看第 1 月、第 3 月、第 6 月、第 12 月的平均 IC。
+</code></pre>
+<p>优点：不需要假设指数形式；缺点：需要很多模型（或很多次重训版本）。</p>
+<p><strong>方法 C：结构判断（最可靠，也最容易被忽略）</strong></p>
+<p>问三个问题：</p>
+<ol>
+<li>它赚的是<strong>风险溢价</strong>（长期存在）还是<strong>错误定价</strong>（会被套利）？</li>
+<li>这个溢价/错误定价有没有<strong>容量上限</strong>？</li>
+<li>有没有<strong>规则/参与者结构</strong>在改变它？</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>信号来源</th>
+<th>典型半衰期量级</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>风险溢价（价值/动量/ carry）</td>
+<td>数年到十几年</td>
+<td>会波动，但不容易"死"</td>
+</tr>
+<tr>
+<td>基本面质量/盈利修正</td>
+<td>3~5 年</td>
+<td>随财报周期和会计准则变化</td>
+</tr>
+<tr>
+<td>日频量价/技术类</td>
+<td>1~3 年</td>
+<td>拥挤速度快</td>
+</tr>
+<tr>
+<td>短期反转/微观结构</td>
+<td>数周到数月</td>
+<td>被高频/做市吃掉</td>
+</tr>
+<tr>
+<td>新闻情绪/LLM 语义</td>
+<td>数周到数月</td>
+<td>语言和叙事漂移快</td>
+</tr>
+<tr>
+<td>纯数据挖掘（无经济逻辑）</td>
+<td>可能上线即死</td>
+<td>过拟合，不是"衰减"</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>表中的量级是<strong>经验参考</strong>，不是承诺。<br />
+你必须用<strong>自己的数据</strong>估，而且要按 regime 分层估。</p>
+</blockquote>
+<h3>8.3 "可以一直用吗"：三种答案</h3>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>能一直用吗</th>
+<th>条件</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>风险溢价型</strong></td>
+<td>✅ 可以很久</td>
+<td>经济逻辑成立 + 成本可控 + 容量够</td>
+<td>价值、动量、carry</td>
+</tr>
+<tr>
+<td><strong>关系漂移型</strong></td>
+<td>⚠️ 需要定期重训</td>
+<td>每次重训都过闸门 + 影子验证</td>
+<td>量价 ML 选股</td>
+</tr>
+<tr>
+<td><strong>结构依赖型</strong></td>
+<td>❌ 必然退役</td>
+<td>规则/数据/参与者一变就死</td>
+<td>特定制度套利、单一数据源事件策略</td>
+</tr>
+</tbody>
+</table>
+<p><strong>所以正确的问法不是"能不能一直用"，而是：</strong></p>
+<pre><code class="language-text">它属于哪一类？
+它的半衰期大概多长？
+我有没有能力在它死之前发现？
+发现之后我是降权、暂停，还是退役？
+</code></pre>
+<hr />
+<h2>9. 一个完整故事：老张的模型活了 24 个月（虚构示例）</h2>
+<blockquote>
+<p>以下数字全部为讲清逻辑而构造，不是本仓库回测结论。</p>
+</blockquote>
+<p>老张训练了一个日频量价选股模型，回测 Sharpe 1.3，2025 年 1 月上线。</p>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>状态</th>
+<th>发生了什么</th>
+<th>老张的动作</th>
+<th>事后看对不对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-01</td>
+<td>L1</td>
+<td>上线，20% 仓位</td>
+<td>按计划跑</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>2025-04</td>
+<td>L2</td>
+<td>3 个月超额 +1.8%</td>
+<td>加到 60%</td>
+<td>⚠️ 样本太短，加太快</td>
+</tr>
+<tr>
+<td>2025-09</td>
+<td>W</td>
+<td>回撤 −7%，PSI 0.28</td>
+<td>降到 30%，查归因</td>
+<td>✅ 正确降权</td>
+</tr>
+<tr>
+<td>2025-10</td>
+<td>L2</td>
+<td>反弹 +4%</td>
+<td>加回 50%，认为"只是波动"</td>
+<td>❌ 停在大跌后的反弹</td>
+</tr>
+<tr>
+<td>2026-01</td>
+<td>W</td>
+<td>IC 从 0.045 降到 0.028</td>
+<td>第一次重训</td>
+<td>✅ 时机合理</td>
+</tr>
+<tr>
+<td>2026-02</td>
+<td>L2</td>
+<td>重训后 1 个月 IC 0.041</td>
+<td>加仓到 70%</td>
+<td>❌ 可能是环境回暖</td>
+</tr>
+<tr>
+<td>2026-05</td>
+<td>H</td>
+<td>IC 0.012，同族 0.030</td>
+<td>暂停、冻结、写停机单</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>2026-07</td>
+<td>V</td>
+<td>影子 60 日 −2.1%，同族 +0.8%</td>
+<td>复活失败</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>2026-09</td>
+<td>X</td>
+<td>退役</td>
+<td>葬礼：漂移 + 拥挤</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>2026-11</td>
+<td>—</td>
+<td>复盘发现：第一次重训其实没带来增量</td>
+<td>把"重训"加入 trials 计数</td>
+<td>✅ 流程改进</td>
+</tr>
+</tbody>
+</table>
+<p><strong>三个教训</strong>：</p>
+<ol>
+<li><strong>重训后的短期反弹，不能证明重训有效</strong>——要看同期旧模型和同族。</li>
+<li><strong>重训不能阻止结构性死亡</strong>——IC 掉到 0.012、同族正常，说明是这个模型自己不行了。</li>
+<li><strong>每次重训都要留记录</strong>——否则你永远不知道"重训到底有没有用"。</li>
+</ol>
+<h3>9.1 反例：该重训却没重训</h3>
+<p>另一个模型，2024 年上线后一直没动。</p>
+<table>
+<thead>
+<tr>
+<th>信号</th>
+<th>数值</th>
+<th>老张的想法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PSI</td>
+<td>0.34（持续 3 个月）</td>
+<td>"指标而已，别大惊小怪"</td>
+</tr>
+<tr>
+<td>IC20</td>
+<td>0.041 → 0.036 → 0.031</td>
+<td>"还能赚，不用管"</td>
+</tr>
+<tr>
+<td>同族 IC</td>
+<td>0.040</td>
+<td>"大家都差不多"</td>
+</tr>
+<tr>
+<td>换手</td>
+<td>从 4 倍升到 7 倍</td>
+<td>"模型更活跃了"</td>
+</tr>
+<tr>
+<td>净收益</td>
+<td>毛收益 +3%，净收益 +0.4%</td>
+<td>"还是正的"</td>
+</tr>
+</tbody>
+</table>
+<p><strong>问题</strong>：他把"净收益还是正的"当成了"模型没问题"。<br />
+实际上：PSI 高 + IC 缓降 + 换手上升 = <strong>典型的漂移早期</strong>，应该做一次重拟合评估。</p>
+<blockquote>
+<p><strong>盈亏是滞后指标，PSI 和换手是领先指标。</strong><br />
+等到净收益转负，往往已经错过了最好的处理窗口。</p>
+</blockquote>
+<hr />
+<h2>10. 决策表：现在到底该做什么</h2>
+<h3>10.1 四象限</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>同族也变差</strong></th>
+<th><strong>同族正常</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PSI 高</strong></td>
+<td>环境变了（regime）→ 降权/等</td>
+<td><strong>你的模型域外了</strong> → 重训评估</td>
+</tr>
+<tr>
+<td><strong>PSI 正常</strong></td>
+<td>环境变了 → 降权/等</td>
+<td><strong>你的模型自己坏了</strong> → 归因 → 暂停/退役</td>
+</tr>
+</tbody>
+</table>
+<h3>10.2 重训前五问（缺一不可）</h3>
+<pre><code class="language-text">1. 坏在哪一层？        L0 数据 / L1 信号 / L2 组合 / L3 盈亏 / 执行
+2. 是同族都坏吗？      是 → 环境；否 → 模型
+3. 结构假设还成立吗？  不成立 → 不要重训，暂停/退役
+4. 新数据够吗？        独立样本量 / 参数量是否够支撑重训
+5. 成功标准是什么？    事前写：IC、影子超额、回撤、成本，各到什么水平算成功
+</code></pre>
+<h3>10.3 什么时候<strong>不要</strong>重训</h3>
+<ul>
+<li>❌ L0 数据/对账有问题（先修数据）；</li>
+<li>❌ 亏损来自成本/冲击/约束（先修执行）；</li>
+<li>❌ 只是短期 regime 不利、同族也差（降权即可）；</li>
+<li>❌ 结构假设已被打破（重训是浪费时间）；</li>
+<li>❌ 样本量不足以支撑参数数量（重训=过拟合）；</li>
+<li>❌ 你只是"想让它变好"而没有假设（这是赌博，不是运维）。</li>
+</ul>
+<hr />
+<h2>11. 最小落地：一年只做六件事</h2>
+<table>
+<thead>
+<tr>
+<th>频率</th>
+<th>动作</th>
+<th>产物</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>每日</strong></td>
+<td>看 L0 + L1 红绿灯</td>
+<td>监控快照</td>
+</tr>
+<tr>
+<td><strong>每周</strong></td>
+<td>看 IC/PSI/换手趋势，不决策</td>
+<td>周报</td>
+</tr>
+<tr>
+<td><strong>每月</strong></td>
+<td>模型委员会：是否需要重训评估</td>
+<td>决策记录</td>
+</tr>
+<tr>
+<td><strong>每季</strong></td>
+<td>重训评审：跑三重对照，决定是否重训</td>
+<td>重训单</td>
+</tr>
+<tr>
+<td><strong>每半年</strong></td>
+<td>全量重训 + 走闸门 + 影子</td>
+<td>新版本 + 审批</td>
+</tr>
+<tr>
+<td><strong>每年</strong></td>
+<td>半衰期复盘 + 退役审计 + 流程改进</td>
+<td>年度报告</td>
+</tr>
+</tbody>
+</table>
+<h3>11.1 重训单（可直接抄）</h3>
+<pre><code class="language-yaml"># state/retrain/&lt;model_id&gt;/&lt;date&gt;.yaml
+model_id: sm_xsec_lgbm
+old_version: v3
+new_version: v4
+trigger:
+  type: psi+ic            # calendar | psi | ic | event | structural
+  evidence:
+    psi_max: 0.31
+    ic20_before: 0.028
+    ic20_peer: 0.041
+    days_persisted: 20
+diagnosis:
+  layer: L1_signal
+  same_family_healthy: true
+  structural_assumptions_ok: true
+data:
+  train: [2019-01-01, 2025-12-31]
+  valid: [2026-01-01, 2026-06-30]
+  test:  [2026-07-01, 2026-10-31]
+  purge_days: 20
+  embargo_days: 5
+method: refit             # recalibrate | refit | retrain
+pre_registered_success:
+  ic20_min: 0.035
+  shadow_excess_min: 0.005
+  turnover_max: 5.0
+  cost_bps_max: 25
+result:
+  ic20_after: null        # 影子期结束后回填
+  peer_ic20: null
+  verdict: pending        # pending | effective | ineffective | harmful
+next_review: 2027-01-15
+</code></pre>
+<hr />
+<h2>12. 本项目映射</h2>
+<table>
+<thead>
+<tr>
+<th>概念</th>
+<th>仓库落点</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Walk-forward（5 年训练 / 1 年验证 / 1 年测试 + purge）</td>
+<td><code>ai_invest/ai_trading/ai_model/CTALoop/cta_common/walkforward.py</code></td>
+<td>直接可复用的滚动重训框架</td>
+</tr>
+<tr>
+<td>历史基金 walk-forward</td>
+<td><code>ai_invest/ai_history_fund/tools/run_walkforward.py</code>、<code>tests/test_walkforward.py</code></td>
+<td>带测试的窗口切分参考</td>
+</tr>
+<tr>
+<td>稳定性/晋升/门控</td>
+<td><code>ai_invest/ai_trading_models_improve/common/stability.py</code>、<code>promotion.py</code>、<code>gating.py</code></td>
+<td>重训后的稳健性与准入判断</td>
+</tr>
+<tr>
+<td>Regime 切片</td>
+<td><code>ai_invest/ai_trading_models_improve/common/regime.py</code>、<code>ai_data_miner/miner/regime.py</code></td>
+<td>判断"环境变了"还是"模型坏了"</td>
+</tr>
+<tr>
+<td>多重检验/试验计数</td>
+<td><code>ai_trading_ops/trials.py</code>、<code>ai_invest/ai_trading_DSR_PBO/</code></td>
+<td>每次重训都计入 N，防止"试出来的显著"</td>
+</tr>
+<tr>
+<td>真样本外</td>
+<td><code>ai_invest/ai_trading_ops/holdout.py</code></td>
+<td>重训不许偷看 holdout</td>
+</tr>
+<tr>
+<td>版本/注册/模型卡</td>
+<td><code>engine/model_registry.py</code>、<code>engine/model_card.py</code></td>
+<td>重训=新版本，必须登记</td>
+</tr>
+<tr>
+<td>上线/复活闸门</td>
+<td><code>engine/live_gate.py</code></td>
+<td>重训后回 P/L1，不直接加仓</td>
+</tr>
+<tr>
+<td>影子账本</td>
+<td><code>engine/shadow.py</code>、<code>engine/realtime.py</code></td>
+<td>新旧版本同期对照</td>
+</tr>
+<tr>
+<td>监控指标</td>
+<td><code>ai_prop_desk/monitor.py</code>、<code>engine/metrics.py</code></td>
+<td>PSI/IC/换手/回撤</td>
+</tr>
+<tr>
+<td>成本归因</td>
+<td><code>ai_trading_ops/tca.py</code>、<code>ai_prop_desk/tca.py</code></td>
+<td>判断"重训变好"是不是被成本吃掉</td>
+</tr>
+</tbody>
+</table>
+<p><strong>建议的落盘结构</strong>（在 08 的审计包上扩展）：</p>
+<pre><code class="language-text">state/
+├─ models/&lt;model_id&gt;/
+│   ├─ model_card.yaml
+│   ├─ versions/v3/…
+│   └─ versions/v4/…
+├─ retrain/
+│   └─ &lt;model_id&gt;/2026-11-24.yaml     # 重训单
+├─ shadow/
+│   ├─ &lt;model_id&gt;/v3/                 # 旧版本继续跑
+│   └─ &lt;model_id&gt;/v4/                 # 新版本影子
+└─ decisions/decisions.jsonl
+</code></pre>
+<hr />
+<h2>13. 三句话带走</h2>
+<ol>
+<li><strong>重训是"换发动机"，不是"做保养"</strong>：先诊断哪一层坏了，再决定是重校准、重拟合，还是根本不重训。</li>
+<li><strong>重训能不能赚钱，取决于 IC × 广度 − 成本</strong>；重训只延缓 IC 衰减，不创造 alpha，更救不了结构断裂。</li>
+<li><strong>模型没有到期日，只有半衰期和健康证</strong>：能一直用的，是风险溢价；需要重训的，是关系漂移；必然退役的，是结构依赖。</li>
+</ol>
+<blockquote>
+<p>上一章 <a href="19_model_ops_012.html">12</a>：先搭最小系统，再谈节奏。<br />
+相关：<a href="19_model_ops_002.html">02 监控</a> · <a href="19_model_ops_003.html">03 归因</a> · <a href="19_model_ops_004.html">04 影子</a> · <a href="19_model_ops_008.html">08 状态机</a> · <a href="19_model_ops_009.html">09 组合化</a></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="19_model_ops_012.html">← 12 · 落地路线图：30 / 60 / 90 天</a></span><span></span></div></main>
+</div></body></html>

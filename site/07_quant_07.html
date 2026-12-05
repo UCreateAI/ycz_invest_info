@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实盘运维与归因 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="07_quant_index.html">07 · 量化投资</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<ul>
+<li><a href="07_quant_00.html">量化投资全景</a></li>
+<li><a href="07_quant_01.html">数据与PIT</a></li>
+<li><a href="07_quant_02.html">因子体系</a></li>
+<li><a href="07_quant_03.html">组合优化</a></li>
+<li><a href="07_quant_04.html">回测偏差与DSR</a></li>
+<li><a href="07_quant_05.html">交易成本与容量</a></li>
+<li><a href="07_quant_06.html">机器学习与深度学习</a></li>
+<li><a class="cur" href="07_quant_07.html">实盘运维与归因</a></li>
+</ul></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">07 · 量化投资　·　第 8/8 篇</div><h1>实盘运维与归因</h1>
+<h2>1. 归因的三个层次</h2>
+<pre><code>1. 资产配置（配置效应）：大类资产的权重偏离贡献多少？
+2. 行业/风格（结构效应）：行业与风格暴露贡献多少？
+3. 个股选择（选择效应）：个股相对行业的表现贡献多少？
+</code></pre>
+<p><img alt="组合收益归因：股票贡献了几乎全部收益，债券主要提供稳定性" src="charts/07_quant/attribution_waterfall.png" /></p>
+<p><em>图 1　组合收益归因：股票贡献了几乎全部收益，债券主要提供稳定性。60/40 组合（标普500+长期美债）2014 年以来的收益贡献分解（%）。</em></p>
+<p>这张图把组合收益分解到资产。读法：</p>
+<ul>
+<li>股票的贡献最大，但也贡献了波动；</li>
+<li>债券在十四年维度上贡献为负（因为 2022 年后的加息），但它降低了组合回撤；</li>
+<li><strong>贡献为负 ≠ 应该剔除</strong>，还要看它对组合风险的贡献。</li>
+</ul>
+<h2>2. 风格归因</h2>
+<p>用 Fama-French 因子回归：</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>r</mi><mi>p</mi></msub><mo>&#x0003D;</mo><mi>&#x003B1;</mi><mo>&#x0002B;</mo><msub><mi>&#x003B2;</mi><mn>1</mn></msub><mi>M</mi><mi>k</mi><mi>t</mi><mo>&#x0002B;</mo><msub><mi>&#x003B2;</mi><mn>2</mn></msub><mi>S</mi><mi>M</mi><mi>B</mi><mo>&#x0002B;</mo><msub><mi>&#x003B2;</mi><mn>3</mn></msub><mi>H</mi><mi>M</mi><mi>L</mi><mo>&#x0002B;</mo><msub><mi>&#x003B2;</mi><mn>4</mn></msub><mi>R</mi><mi>M</mi><mi>W</mi><mo>&#x0002B;</mo><msub><mi>&#x003B2;</mi><mn>5</mn></msub><mi>C</mi><mi>M</mi><mi>A</mi><mo>&#x0002B;</mo><msub><mi>&#x003B2;</mi><mn>6</mn></msub><mi>M</mi><mi>O</mi><mi>M</mi><mo>&#x0002B;</mo><mi>&#x003F5;</mi></mrow></math></div></p>
+<ul>
+<li><strong>Alpha</strong>：因子解释不了的部分；</li>
+<li><strong>Beta</strong>：风格暴露。</li>
+</ul>
+<p>如果 Alpha 不显著、Beta 显著，说明你赚的是风格的钱，不是选股能力。</p>
+<h2>3. 风险监控的五张表</h2>
+<table>
+<thead>
+<tr>
+<th>表</th>
+<th>内容</th>
+<th>频率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>暴露表</td>
+<td>行业/风格/因子暴露</td>
+<td>日</td>
+</tr>
+<tr>
+<td>集中度表</td>
+<td>前十大持仓、单票上限</td>
+<td>日</td>
+</tr>
+<tr>
+<td>流动性表</td>
+<td>持仓的变现天数</td>
+<td>周</td>
+</tr>
+<tr>
+<td>回撤表</td>
+<td>当前回撤、历史分位</td>
+<td>日</td>
+</tr>
+<tr>
+<td>归因表</td>
+<td>收益/风险归因</td>
+<td>周/月</td>
+</tr>
+</tbody>
+</table>
+<h2>4. 异常处理</h2>
+<table>
+<thead>
+<tr>
+<th>异常</th>
+<th>可能原因</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>净值与预期偏离</td>
+<td>数据错误/成交异常</td>
+<td>核对成交与持仓</td>
+</tr>
+<tr>
+<td>单票权重超限</td>
+<td>涨跌停无法调仓</td>
+<td>记录并限期调整</td>
+</tr>
+<tr>
+<td>因子暴露漂移</td>
+<td>模型失效/风格切换</td>
+<td>检查因子 IC</td>
+</tr>
+<tr>
+<td>换手率骤升</td>
+<td>信号不稳定</td>
+<td>加入换手惩罚</td>
+</tr>
+<tr>
+<td>回撤超阈值</td>
+<td>市场 regime 变化</td>
+<td>降杠杆/暂停</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 复盘机制</h2>
+<p>复盘不是"看亏了多少"，而是回答四个问题：</p>
+<ol>
+<li><strong>决策时</strong>的信息是什么？（当时是否可得）</li>
+<li><strong>决策逻辑</strong>是什么？（写下来了吗）</li>
+<li><strong>结果</strong>与预期的差异在哪？</li>
+<li><strong>下次</strong>如何改进？（具体到规则）</li>
+</ol>
+<p>建议维护"决策日志"：每次调仓记录理由、预期、止损条件。</p>
+<h2>6. 一个运维检查表</h2>
+<p><strong>每日</strong></p>
+<ul>
+<li>[ ] 净值、持仓、成交是否正常？</li>
+<li>[ ] 是否有异常权重/停牌/退市？</li>
+<li>[ ] 风控指标是否超限？</li>
+</ul>
+<p><strong>每周</strong></p>
+<ul>
+<li>[ ] 因子 IC 是否衰减？</li>
+<li>[ ] 换手率是否异常？</li>
+<li>[ ] 归因是否与预期一致？</li>
+</ul>
+<p><strong>每月</strong></p>
+<ul>
+<li>[ ] 策略是否仍满足准入条件？</li>
+<li>[ ] 容量是否接近上限？</li>
+<li>[ ] 是否需要调整参数？</li>
+</ul>
+<h2>7. 什么时候应该停掉一个策略</h2>
+<p>三个信号：</p>
+<ol>
+<li><strong>Alpha 持续为负超过 6 个月</strong>，且无法用市场环境解释；</li>
+<li><strong>回撤超过历史最大回撤的 1.5 倍</strong>；</li>
+<li><strong>核心逻辑被证伪</strong>（如政策改变、因子失效）。</li>
+</ol>
+<p>停策略的依据应该是<strong>规则</strong>，而不是"再等等看"。</p>
+<hr />
+<p><strong>上一篇</strong>：<a href="07_quant_06.html">机器学习与深度学习</a> · <strong>下一篇</strong>：<a href="08_derivatives_00.html">衍生品全景</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="07_quant_06.html">← 机器学习与深度学习</a></span><span></span></div></main>
+</div></body></html>

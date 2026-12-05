@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="19_model_ops_index.html">19 · 模型运维</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<ul>
+<li><a class="cur" href="19_model_ops_000.html">AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></li>
+<li><a href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></li>
+<li><a href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警</a></li>
+<li><a href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></li>
+<li><a href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估</a></li>
+<li><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></li>
+<li><a href="19_model_ops_006.html">06 · 选择能力：怎么知道&quot;我会不会选模型</a></li>
+<li><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著</a></li>
+<li><a href="19_model_ops_008.html">08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></li>
+<li><a href="19_model_ops_009.html">09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></li>
+<li><a href="19_model_ops_010.html">10 · 模板与清单：直接抄</a></li>
+<li><a href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法</a></li>
+<li><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天</a></li>
+<li><a href="19_model_ops_013.html">13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据</a></li>
+</ul></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">19 · 模型运维　·　第 1/14 篇　·　专题文库：ai_model_ops/00_README_索引与总纲.md</div><h1>AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</h1>
+<blockquote>
+<p>一句话：<strong>实盘里你永远看不到"模型能力"本身，你看到的只是「能力 × 环境 × 执行 × 运气」的混合物。</strong><br />
+这套文档做的事，就是用<strong>影子账本 + 四层监控 + 预注册决策</strong>，把这个混合物拆成可以分别判断的部件。</p>
+</blockquote>
+<p>适用对象：用 <code>ai_invest</code> 里的策略/模型做自营或小资金实盘，被"一亏就停、一停就好、一换就乱"困扰的人。</p>
+<blockquote>
+<p>不构成投资建议。文中带「示例」的收益数字是为讲清口径而构造的，不是本仓库回测结论；<br />
+引用本仓库真实数字时会注明来源模块。</p>
+</blockquote>
+<hr />
+<h2>0. 你问的四个问题，四个答案</h2>
+<table>
+<thead>
+<tr>
+<th>你的困惑</th>
+<th>短答案</th>
+<th>展开</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>实盘亏了，怎么知道是<strong>模型真坏了</strong>，还是<strong>环境暂时不适合</strong>？</td>
+<td>看<strong>领先指标</strong>（信号层）而不是看盈亏；盈亏是滞后指标，三个月根本不够统计显著</td>
+<td><a href="19_model_ops_001.html">01</a> · <a href="19_model_ops_002.html">02</a></td>
+</tr>
+<tr>
+<td>停下之后它又"行了"，是不是说明不该停？</td>
+<td>大概率是<strong>停在大跌之后的算术反弹</strong> + <strong>选择性观察</strong>；要在停用期用影子账本验证，而不是用重启后的实盘验证</td>
+<td><a href="19_model_ops_001.html">01</a> · <a href="19_model_ops_004.html">04</a></td>
+</tr>
+<tr>
+<td>策略停着，怎么"完整评估"它？</td>
+<td>评估分三层：<strong>不用钱就能评的</strong>（预测力/稳定性/结构假设）、<strong>纸面能评的</strong>（组合/成本）、<strong>必须小资金才能评的</strong>（冲击/容量/借券）。停用期只损失第三层</td>
+<td><a href="19_model_ops_004.html">04</a> · <a href="19_model_ops_007.html">07</a></td>
+</tr>
+<tr>
+<td>换了模型变好，怎么知道是<strong>模型能力</strong>还是<strong>换的运气/我会选</strong>？</td>
+<td>把切换收益拆成 <code>模型差 + 时机差 + 执行差 + 选择偏差 + 噪音</code>；只有<strong>同期并行影子</strong>能干净地估出"模型差"</td>
+<td><a href="19_model_ops_005.html">05</a> · <a href="19_model_ops_006.html">06</a></td>
+</tr>
+<tr>
+<td>模型训完了，<strong>什么时候加新数据重训</strong>？能不能一直用？</td>
+<td>重训是"换发动机"不是"做保养"：先分清漂移/结构断裂/拥挤，再决定重校准、重拟合还是退役；模型没有到期日，只有<strong>半衰期 + 健康证</strong></td>
+<td><a href="19_model_ops_013.html">13</a> · <a href="19_model_ops_002.html">02</a> · <a href="19_model_ops_008.html">08</a></td>
+</tr>
+</tbody>
+</table>
+<p>一句话总结四个答案：</p>
+<pre><code class="language-text">不要用「钱」判断模型，用「证据」判断模型；
+不要用「重启后的表现」验证停用决定，用「停用期的影子」；
+不要「二选一」，用「权重」；
+不要「事后讲故事」，用「事前写规则」；
+不要「定期重训求安心」，用「半衰期 + 触发条件」。
+</code></pre>
+<hr />
+<h2>1. 一条主线：模型的一生有五个证据关</h2>
+<pre><code class="language-text">想法
+ │  ① 研究关：这段历史里是不是真的？（PIT / 成本 / 多重检验 DSR / PBO）
+ ▼
+候选
+ │  ② 纸上关：没有我的钱，它还能不能赚？（paper_forward / shadow）
+ ▼
+小资金
+ │  ③ 实盘关：扣掉真实摩擦还剩多少？（TCA / 对账 / 容量）
+ ▼
+正式预算
+ │  ④ 运维关：它什么时候开始变坏？坏了怎么停？（四层监控 / 归因 / 状态机）
+ ▼
+暂停 / 退役
+ │  ⑤ 复活关：停着的这段时间，它证明自己了吗？（影子账本 / 预注册 / 再认证）
+ └──────────────► 回到 ①（带着&quot;尸体报告&quot;）
+</code></pre>
+<p>每一关都可能"看起来过了，其实是运气"。本套文档的重点在 <strong>④⑤</strong>——也就是几乎所有量化教材都讲得很少的那一段：<br />
+<strong>模型上线之后，怎么活着，怎么死，怎么确认它真的死了，怎么允许它复活。</strong></p>
+<hr />
+<h2>2. 文件索引</h2>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>讲什么</th>
+<th>适合什么时候读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="19_model_ops_001.html">01_问题定义_模型坏了还是环境变了</a></td>
+<td>七种死因、三个统计错觉、四层证据、2×2 决策矩阵</td>
+<td>你现在正想停某个模型</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_002.html">02_监控体系_四层健康度与告警</a></td>
+<td>L0 数据/工程、L1 信号、L2 组合、L3 盈亏；指标、阈值、看板</td>
+<td>要搭日常监控</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_003.html">03_归因方法_把亏损拆开</a></td>
+<td>P&amp;L 桥、因子归因、信号归因、执行归因、状态归因、反事实归因</td>
+<td>亏了，要找原因</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_004.html">04_停机不停评_影子账本</a></td>
+<td>冻结影子、候选影子、反事实影子；停用期评估套餐；复活门槛</td>
+<td>已经停了，或准备停</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_005.html">05_切换实验_能力时机与运气</a></td>
+<td>切换收益分解、并行影子、交错分配、A-B-A、DiD、切换税</td>
+<td>想换模型</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_006.html">06_选择能力_决策质量度量</a></td>
+<td>决策日志、菜单基准、选择者 alpha、Brier、后悔值、误停率</td>
+<td>想评估"我会不会选"</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_007.html">07_统计工具箱_少样本判断</a></td>
+<td>可检测效应、回撤包络、SPRT/CUSUM、贝叶斯、DSR/PBO、变点检测</td>
+<td>需要"到底显不显著"</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_008.html">08_状态机与SOP</a></td>
+<td>9 个状态、迁移条件、角色、会议节奏、审计</td>
+<td>要把流程制度化</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_009.html">09_组合化替代切换</a></td>
+<td>用权重代替开关；核心-卫星；慢更新；相关性与拥挤</td>
+<td>不想再"二选一"</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_010.html">10_模板与清单</a></td>
+<td>模型卡、监控日报、停机单、复活单、切换实验单、决策日志</td>
+<td>直接抄</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_011.html">11_案例集</a></td>
+<td>7 个故事：真坏、假坏、假复活、假换人、切换税、组合救场、过拟合招聘</td>
+<td>想快速建立直觉</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_012.html">12_落地路线图</a></td>
+<td>30/60/90 天；最小可行系统；与现有代码对接；成熟度 L0–L4</td>
+<td>要开始动手</td>
+</tr>
+<tr>
+<td><a href="19_model_ops_013.html">13_重训练节奏_模型的保质期</a></td>
+<td>五种死法、三级重训阶梯、触发条件、半衰期、重训单</td>
+<td>模型该不该重训/能活多久</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 五分钟版：十二条原则</h2>
+<ol>
+<li><strong>盈亏是滞后指标，信号是领先指标。</strong> 等盈亏告诉你"坏了"，往往已经坏了半年。</li>
+<li><strong>三个月的亏损几乎不构成统计证据。</strong> 年化 Sharpe=1 的策略，要大约 4 年才能得到 t≈2。</li>
+<li><strong>停在大跌之后，接下来上涨是算术，不是模型复活。</strong> 这叫"在因变量上做选择"。</li>
+<li><strong>停止的是资金，不是观测。</strong> 模型停了，市场还在给它出考卷（影子账本）。</li>
+<li><strong>"停用"和"退役"是两件事。</strong> 大多数情况应该降权/暂停，只有结构性死亡才退役。</li>
+<li><strong>不要二选一，要调权重。</strong> 组合化能让"停/不停"从开关变成旋钮。</li>
+<li><strong>一次切换的收益，大部分不是模型差。</strong> 是时机、是空窗、是你从很多候选里挑了一个。</li>
+<li><strong>选模型的水平，要用"相对菜单"来量。</strong> 选中的比菜单平均高多少，才是你的选择 alpha。</li>
+<li><strong>所有阈值事前写。</strong> 事后调阈值，等于把噪音拟合成了故事。</li>
+<li><strong>同一段数据不能既用来决定停、又用来证明该复活。</strong> 决策窗和确认窗必须分开。</li>
+<li><strong>每个模型都要有"健康证"和有效期。</strong> 上线不是终身制，是持证上岗。</li>
+<li><strong>每年给"死掉的模型"做一次审计。</strong> 它们停用后的影子表现，是校准你停用流程的唯一证据。</li>
+</ol>
+<hr />
+<h2>4. 三个比喻，先建立直觉</h2>
+<h3>4.1 雨伞与防晒霜（环境错配）</h3>
+<p>雨天带伞，晴天涂防晒。某年大旱，雨伞销量归零——<strong>你能说"雨伞这个产品坏了"吗？</strong><br />
+不能。你只能说"这个季节不适合"。</p>
+<ul>
+<li>雨伞 = 趋势/动量类策略；防晒霜 = 均值回归/套利类策略；</li>
+<li><strong>天气</strong> = 市场状态（regime）：波动率、趋势强度、离散度、流动性；</li>
+<li><strong>天气预报</strong> = L1 信号层 + 宏观/状态指标；</li>
+<li><strong>停用</strong> = 把伞收进柜子，但继续看天气预报（影子账本）；</li>
+<li><strong>换模型</strong> = 不是把伞扔了买防晒霜，而是按天气预报调整背包里的<strong>配比</strong>。</li>
+</ul>
+<blockquote>
+<p>绝大多数"策略不行了"，其实是"这个季度没下雨"。<br />
+真正坏掉的雨伞，是<strong>伞骨断了</strong>——那才叫结构性死亡。</p>
+</blockquote>
+<h3>4.2 发烧与验血（归因）</h3>
+<p>发烧（亏损）只是一个症状。可能的病因：感冒（环境）、感染（信号失效）、药物过敏（执行/成本）、<br />
+体温计坏了（数据/对账）。</p>
+<p><strong>你不会因为发烧就截肢。</strong> 你会先验血（L1/L2 指标）、拍片（归因）、对比病历（同族/历史）。<br />
+本套文档的 03 就是那张"验血单"。</p>
+<h3>4.3 招聘与试用期（选择能力）</h3>
+<p>模型 = 候选人；实盘 = 试用期；回测 = 简历。</p>
+<ul>
+<li>只看简历招人（只看回测）→ 招进来发现不会干活（过拟合）；</li>
+<li>试用期第一周表现差就开除 → 你永远学不到"怎么招人"，只学到"怎么折腾"；</li>
+<li>正确做法：<strong>结构化面试（稳健性）→ 试用期指标（影子）→ 转正评审（预注册）→ 招聘复盘（选择者 alpha）</strong>。</li>
+</ul>
+<blockquote>
+<p>你真正要提升的，不是"找到永远不亏的模型"，而是<strong>"招聘命中率"</strong>。</p>
+</blockquote>
+<hr />
+<h2>5. 与本仓库现有系统的映射</h2>
+<p>这套文档不是空中楼阁，每一章都能落到已有代码/产物上：</p>
+<table>
+<thead>
+<tr>
+<th>文档概念</th>
+<th>仓库里的落点</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>真实样本外 / 一次性解锁</td>
+<td><code>ai_invest/ai_trading_ops/holdout.py</code>、<code>state/holdout.json</code></td>
+<td>防止"停用期偷看数据"变成过拟合</td>
+</tr>
+<tr>
+<td>试验登记 / 多重检验</td>
+<td><code>ai_trading_ops/trials.py</code>（<code>trials.jsonl</code>、PSR/DSR）</td>
+<td>记录"你到底试了多少个模型"</td>
+</tr>
+<tr>
+<td>执行与成本归因</td>
+<td><code>ai_trading_ops/tca.py</code>、<code>oms.py</code>、<code>reconcile.py</code></td>
+<td>把"模型问题"和"执行问题"分开</td>
+</tr>
+<tr>
+<td>能力 vs 运气统计电池</td>
+<td><code>ai_invest/ai_trading_alpha_vs_luck/infer.py</code></td>
+<td>HAC t、PSR/DSR、bootstrap、因子残差、regime</td>
+</tr>
+<tr>
+<td>全仓库 DSR / PBO / 真 OOS</td>
+<td><code>ai_invest/ai_trading_DSR_PBO/</code></td>
+<td>831 条试验、全局 N_eff=15.5、PBO、2016–2022 OOS</td>
+</tr>
+<tr>
+<td>收益/风险归因</td>
+<td><code>ai_invest/ai_trading_attribution/</code></td>
+<td>市场/行业/风格/特异分解</td>
+</tr>
+<tr>
+<td>引擎内归因</td>
+<td><code>ai_trading_sim/engine/attribution*.py</code>（Brinson/因子/组织/对账）</td>
+<td>组合/模型/员工多级归因、Shapley、残差对账</td>
+</tr>
+<tr>
+<td>模型注册与审批</td>
+<td><code>engine/model_registry.py</code>（<code>ModelArtifact</code>）、<code>model_card.py</code>（<code>ModelCard</code>）</td>
+<td>版本、状态、审批、模型卡</td>
+</tr>
+<tr>
+<td>模型护照/绑定</td>
+<td><code>engine/model_binding.py</code>（<code>ModelPassport</code>）</td>
+<td>模型 ↔ 策略 ↔ 组织绑定</td>
+</tr>
+<tr>
+<td>上线闸门</td>
+<td><code>engine/live_gate.py</code></td>
+<td>paper≥60 天、shadow≥20 天、11 项检查、30 天过期</td>
+</tr>
+<tr>
+<td>熔断/停机</td>
+<td><code>engine/kill_switch.py</code></td>
+<td><code>warn/deleverage/stop_buy/kill/freeze</code>，释放需双人</td>
+</tr>
+<tr>
+<td>统计/多重检验</td>
+<td><code>engine/statistics.py</code>、<code>multiple_testing.py</code></td>
+<td>PSR/DSR/CSCV PBO、BH/SPA/MCS</td>
+</tr>
+<tr>
+<td>影子与实时影子</td>
+<td><code>engine/shadow.py</code>、<code>engine/realtime.py</code></td>
+<td><code>run_shadow_session</code>、<code>shadow_live</code></td>
+</tr>
+<tr>
+<td>Regime</td>
+<td><code>ai_invest/ai_data_miner/miner/regime.py</code></td>
+<td><code>regime_frame</code>、风险预算</td>
+</tr>
+<tr>
+<td>四种运行模式</td>
+<td><code>ai_invest/ai_trading_sim</code>（historical / paper_forward / shadow_live / live）</td>
+<td>影子账本的天然容器</td>
+</tr>
+<tr>
+<td>纸面台账 / 执行偏差</td>
+<td><code>ai_trading/my_trading/predict/paper_trade_ledger.py</code></td>
+<td>"假设完全按清单执行"的对照曲线</td>
+</tr>
+<tr>
+<td>自营交易与监控</td>
+<td><code>ai_invest/ai_prop_desk/</code>（<code>monitor.py</code>、<code>tca.py</code>、<code>capacity.py</code>、<code>stress.py</code>）</td>
+<td>实盘健康检查、容量、压力</td>
+</tr>
+<tr>
+<td>基金后台与月报</td>
+<td><code>ai_invest/ai_fund_ops/</code>（<code>daily_close.py</code>、<code>monthly_report.py</code>）</td>
+<td>净值、费用、LP 月报口径</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>现状提醒：本仓库的模型准入文档（<code>ai_quant_fund_know/05_evaluation/03</code>）里，<br />
+A 级模型为 0、B 级 6 个、C 级 11 个。<strong>"A=0 不是失败，是纪律"</strong>——这套文档延续同样的诚实口径：<br />
+宁可承认"证据不足"，也不要用一段好看的净值骗自己。</p>
+</blockquote>
+<hr />
+<h2>6. 四种读法</h2>
+<table>
+<thead>
+<tr>
+<th>你现在的情况</th>
+<th>读法</th>
+<th>时间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>已经在实盘，正想停某个模型</strong></td>
+<td>01 → 03 → 04 → 10（停机单/复活单）</td>
+<td>1 小时</td>
+</tr>
+<tr>
+<td><strong>要搭一套长期系统</strong></td>
+<td>00 → 02 → 08 → 09 → 10 → 12</td>
+<td>半天</td>
+</tr>
+<tr>
+<td><strong>模型该不该重训/能活多久</strong></td>
+<td>13 → 02 → 03 → 04 → 08</td>
+<td>1 小时</td>
+</tr>
+<tr>
+<td><strong>想搞懂"能力 vs 运气"的统计</strong></td>
+<td>05 → 06 → 07 → 11</td>
+<td>半天</td>
+</tr>
+<tr>
+<td><strong>只想快速建立直觉</strong></td>
+<td>11 案例集 → 01 的 2×2 → 09 的组合化</td>
+<td>30 分钟</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. 这套文档的"最小可用"版本（如果你只做三件事）</h2>
+<ol>
+<li><strong>给每个在跑的模型建一张模型卡</strong>：写清它靠什么赚钱、在什么环境下会亏、什么条件下必须停（阈值事前写）。</li>
+<li><strong>停用的模型不许"消失"</strong>：冻结版本，继续每天生成信号，记影子净值；每月固定一天复核。</li>
+<li><strong>每次切换都留一张决策单</strong>：换之前写假设和成功标准，换之后用<strong>同期并行影子</strong>算"模型差"，而不是用总收益吹牛。</li>
+</ol>
+<blockquote>
+<p>三件事加起来，大约是一个人两周的工程量，但能把"凭感觉换模型"变成"有账可查的决策"。</p>
+</blockquote>
+<hr />
+<h2>8. 术语速查（看文档时随时回来）</h2>
+<table>
+<thead>
+<tr>
+<th>术语</th>
+<th>一句解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IC</strong></td>
+<td>模型分数与未来收益的横截面秩相关；衡量"排序准不准"</td>
+</tr>
+<tr>
+<td><strong>ICIR</strong></td>
+<td>IC 均值 / IC 标准差；衡量"准得稳不稳"</td>
+</tr>
+<tr>
+<td><strong>PSI</strong></td>
+<td>分布漂移指数；输入特征/分数相对训练分布变了多少</td>
+</tr>
+<tr>
+<td><strong>TCA</strong></td>
+<td>交易成本分析；把亏损拆成延迟/冲击/机会/费用</td>
+</tr>
+<tr>
+<td><strong>DSR</strong></td>
+<td>扣掉"你搜了 N 次"应得运气后的 Sharpe 显著性</td>
+</tr>
+<tr>
+<td><strong>PBO</strong></td>
+<td>回测过拟合概率；样本内最优在样本外掉到中位数以下的比例</td>
+</tr>
+<tr>
+<td><strong>影子账本</strong></td>
+<td>不占资金、但按真实规则逐日模拟的账户；用于重建反事实</td>
+</tr>
+<tr>
+<td><strong>预注册</strong></td>
+<td>看结果<strong>之前</strong>写下假设、阈值、窗口、动作</td>
+</tr>
+<tr>
+<td><strong>菜单基准</strong></td>
+<td>当期所有候选的平均表现；衡量"选得比闭眼买整个菜单好多少"</td>
+</tr>
+<tr>
+<td><strong>selection alpha</strong></td>
+<td>选中的收益 − 菜单平均收益；选择能力的核心指标</td>
+</tr>
+<tr>
+<td><strong>回撤包络</strong></td>
+<td>用 block bootstrap 模拟出的回撤分布；判断当前回撤是否罕见</td>
+</tr>
+<tr>
+<td><strong>健康证</strong></td>
+<td>有有效期的模型资格；到期需重新评估，不是终身制</td>
+</tr>
+<tr>
+<td><strong>半衰期</strong></td>
+<td>信号强度（IC/超额）衰减到初始一半所需时间；模型真正的"保质期"</td>
+</tr>
+<tr>
+<td><strong>重校准 / 重拟合 / 重训练</strong></td>
+<td>三级重训阶梯：只调分数 / 重估参数 / 改特征结构；成本与风险依次上升</td>
+</tr>
+<tr>
+<td><strong>误停率</strong></td>
+<td>停用后影子显著跑赢基准的比例；衡量"杀错了多少好模型"</td>
+</tr>
+<tr>
+<td><strong>误留率</strong></td>
+<td>保留后一段时间内退役的比例；衡量"留错了多少坏模型"</td>
+</tr>
+<tr>
+<td><strong>W / H / X</strong></td>
+<td>观察降权 / 暂停 / 退役；三种不同可逆性的动作</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>9. 边界与免责</h2>
+<ul>
+<li>本文档讨论的是<strong>决策与评估流程</strong>，不是收益承诺；</li>
+<li>所有统计方法都有前提假设（近似正态、弱相关、平稳性），金融数据经常不满足，所以<strong>方法要给区间，不要给结论</strong>；</li>
+<li>小资金实盘的最大价值不是赚钱，是<strong>用真钱买执行层的证据</strong>；不要用它去证明"模型能力"，样本量根本不够；</li>
+<li>任何"保证有效"的模型运维方案都是骗人的。能做的是：<strong>让错误的代价可控，让正确的经验可积累</strong>。</li>
+</ul>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span></span><span><a href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因 →</a></span></div></main>
+</div></body></html>

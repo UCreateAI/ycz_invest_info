@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>05 · 回测工程 Bug 与数据口径事故 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a class="cur" href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 19/21 篇　·　专题文库：ai_trading_fail_exp/doc/05_回测工程Bug与数据口径事故.md</div><h1>05 · 回测工程 Bug 与数据口径事故</h1>
+<blockquote>
+<p><strong>一句话</strong>：最离谱的假收益，通常不是模型太强，而是 <strong>代码太弱</strong>。<br />
+<strong>本仓库的纪录</strong>：一个双腿多空平仓现金流方向写反的 bug，造出 <strong>+2253%</strong>；一个缓存混版事故，造出 <strong>“一级真赢” +203.9%</strong>；一个 <code>×100</code> 单位错误，让风控 <strong>100% 失效</strong>。<br />
+<strong>核心纪律</strong>：<strong>新回测引擎必须先过 PnL reconciliation，再谈收益。</strong></p>
+</blockquote>
+<hr />
+<h2>1. Bug 事故等级</h2>
+<table>
+<thead>
+<tr>
+<th>等级</th>
+<th>类型</th>
+<th>影响</th>
+<th>典型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>S</strong></td>
+<td>收益凭空创造</td>
+<td>结论完全作废</td>
+<td>平仓现金流符号反</td>
+</tr>
+<tr>
+<td><strong>A</strong></td>
+<td>版本/单位错</td>
+<td>风控失效或结果混合</td>
+<td>缓存混版、成交额 ×100</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td>数据缺失/静默跳过</td>
+<td>买了不知道是什么</td>
+<td>缺失填 0 + TopK、<code>vol5_lookup</code> 漏传</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td>口径/统计错</td>
+<td>数字系统性偏差</td>
+<td>年化与累计不自洽、快照漂移</td>
+</tr>
+<tr>
+<td><strong>D</strong></td>
+<td>环境/工程</td>
+<td>结果不可复现</td>
+<td>GPU OOM 跳批、并行掉卡、编码错误</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. S 级：双腿多空平仓符号反（+2253% 假象）</h2>
+<h3>2.1 症状：三个“不可能”</h3>
+<p>初版 <code>pairs_coint_pit.py</code> 报 4 年累计 <strong>+2253%（年化 +121%，Sharpe 1.53）</strong>。</p>
+<table>
+<thead>
+<tr>
+<th>诊断实验</th>
+<th>若收益真实的预期</th>
+<th>实际</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>① 固定配对跨 4 窗（真样本外）</td>
+<td>协整年衰减 → 收益应缩水</td>
+<td><strong>+37,789%，Sharpe 26</strong></td>
+<td>反而更爆炸 → 必有 bug</td>
+</tr>
+<tr>
+<td>② 费率 15→50bps/腿/边</td>
+<td>费用 ×3.3 → 收益明显下降</td>
+<td>+219.5% → +218.6%（≈不变）</td>
+<td>收益对成本不敏感</td>
+</tr>
+<tr>
+<td>③ 敞口减半（12 对→24 对）</td>
+<td>名义减半 → 收益≈减半</td>
+<td>+219.5% → +225.5%（不减）</td>
+<td>收益对敞口不敏感</td>
+</tr>
+</tbody>
+</table>
+<p><strong>判断逻辑</strong>：</p>
+<blockquote>
+<p>真实交易收益必然对 <strong>费率</strong> 和 <strong>敞口</strong> 敏感；两者都不敏感 + Sharpe 26（日收益近乎单调上涨）= 收益不是来自交易，而是 <strong>会计在凭空创造净值</strong>。</p>
+</blockquote>
+<h3>2.2 根因：平仓现金流方向写反 + 单腿盈亏符号颠倒</h3>
+<pre><code class="language-python"># ❌ 错误：买回 A 应付现金却写收现金；卖出 B 应收现金却写付现金
+cash += pos[&quot;sh_a&quot;] * pa_ * (1 - fee)     # 买回 A —— 方向反！
+cash -= pos[&quot;sh_b&quot;] * pb_ * (1 + fee)     # 卖出 B —— 方向反！
+pnl  = sh_a * (entry_pa*(1-fee) - pa_*(1+fee)) \
+     + sh_b * (pb_*(1-fee) - entry_pb*(1+fee))   # ❌ B 是多头腿，盈亏符号反
+
+# ✓ 修复：空 A 多 B 平仓 = 买回 A 平空（付现金）+ 卖 B 平多（收现金）
+cash -= pos[&quot;sh_a&quot;] * pa_ * (1 + fee)
+cash += pos[&quot;sh_b&quot;] * pb_ * (1 - fee)
+pnl  = sh_a * (entry_pa*(1-fee) - pa_*(1+fee)) \
+     + sh_b * (pb_*(1-fee) - entry_pb*(1+fee))   # ✓ 多头腿 = 卖出 − 买入
+</code></pre>
+<h3>2.3 为什么是“印钱”</h3>
+<ol>
+<li>空 A 多 B 进场条件 z&gt;0（A 相对贵）→ 离场时若价差未收敛（占多数），空头 A 市值 &gt; 多头 B 市值；</li>
+<li>反向现金流使每次平仓净注入 ≈ <strong>2×(A 市值 − B 市值)</strong> 的凭空现金；</li>
+<li>现金留存账户 <strong>复利滚动</strong>，后续开仓名义 = 账户/配对数 → 账户越大开仓越大 → 指数膨胀；</li>
+<li>once 模式固定旧参数 4 年，价差长期偏离 → 反复“进场→平仓印钱” → W3 +924%、W4 +1595%、Sharpe 26 的永动机。</li>
+</ol>
+<h3>2.4 为什么开仓与盯市没兜住</h3>
+<ul>
+<li>开仓现金流、逐日 NAV 盯市（long_mv/short_mv）方向都是对的；</li>
+<li>错误只发生在 <strong>平仓瞬间的一次性现金流</strong>；</li>
+<li>日终 NAV 恰好“守恒”（平仓后持仓清零，错误现金被当作真实现金计入），<strong>不复查逐笔现金流就发现不了</strong>。</li>
+</ul>
+<h3>2.5 修复后的真实成绩</h3>
+<table>
+<thead>
+<tr>
+<th>版本</th>
+<th style="text-align: right;">累计</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">回撤</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bug 版 · 每窗重选</td>
+<td style="text-align: right;">+2252.9%</td>
+<td style="text-align: right;">+121.1%</td>
+<td style="text-align: right;">1.53</td>
+<td style="text-align: right;">57.4%</td>
+</tr>
+<tr>
+<td><strong>修复版 · 每窗重选</strong></td>
+<td style="text-align: right;"><strong>+8.2%</strong></td>
+<td style="text-align: right;"><strong>+2.0%</strong></td>
+<td style="text-align: right;">0.06</td>
+<td style="text-align: right;">64.2%</td>
+</tr>
+<tr>
+<td><strong>修复版 · 固定对跨 4 窗</strong></td>
+<td style="text-align: right;"><strong>+48.4%</strong></td>
+<td style="text-align: right;"><strong>+10.4%</strong></td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">28.4%</td>
+</tr>
+</tbody>
+</table>
+<h3>2.6 验收范本：4 组手算现金流单元测试</h3>
+<p>构造 4 日迷你窗口（零费率便于手算），对多/空两个方向 × 价格涨跌四种组合，断言最终 NAV 与逐笔 pnl 等于手算值：</p>
+<table>
+<thead>
+<tr>
+<th>场景</th>
+<th>方向</th>
+<th>价格路径</th>
+<th style="text-align: right;">期望 NAV</th>
+<th style="text-align: right;">期望 pnl</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>多 A 空 B</td>
+<td>A 10.5→11 涨，B 5.1→5.2 涨</td>
+<td style="text-align: right;">100,840.34</td>
+<td style="text-align: right;">+840.34</td>
+</tr>
+<tr>
+<td>2</td>
+<td>空 A 多 B</td>
+<td>同上</td>
+<td style="text-align: right;">99,159.66</td>
+<td style="text-align: right;">−840.34</td>
+</tr>
+<tr>
+<td>3</td>
+<td>空 A 多 B</td>
+<td>A 跌回 10.3 + B 涨 5.2（双腿赢）</td>
+<td style="text-align: right;">105,826.33</td>
+<td style="text-align: right;">+5,826.33</td>
+</tr>
+<tr>
+<td>4</td>
+<td>多 A 空 B</td>
+<td>A 回落收敛 + B 涨（价差收敛=亏）</td>
+<td style="text-align: right;">94,173.67</td>
+<td style="text-align: right;">−5,826.33</td>
+</tr>
+</tbody>
+</table>
+<p><strong>要点</strong>：<br />
+- <strong>多/空两方向都要测</strong>——场景 2 正是抓不住“只测多头”的盲区；<br />
+- 场景 4 校验“价差收敛对价差多头是亏损”这一方向语义。</p>
+<hr />
+<h2>3. A 级：缓存混版（“一级真赢”+203.9%）</h2>
+<h3>3.1 症状</h3>
+<p>GNN 守门员实验中期出现 <code>+203.9%</code>，被判定为“一级真赢”。干净复跑后回落到 <strong>+90.3%</strong>。</p>
+<h3>3.2 根因</h3>
+<p><code>mi.score_cache_path("gnn", ...)</code> <strong>不含架构 tag</strong>，同名缓存被后续运行覆盖。首轮实验四窗缓存实为三代混血：</p>
+<table>
+<thead>
+<tr>
+<th>窗口</th>
+<th>首轮缓存来源</th>
+<th style="text-align: right;">首轮 veto20</th>
+<th style="text-align: right;">干净复跑（v2 统一）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W1</td>
+<td>v2 代码 e30s4</td>
+<td style="text-align: right;">−11.3%（+3.9pp）</td>
+<td style="text-align: right;">−11.3%（+3.9pp）</td>
+</tr>
+<tr>
+<td>W2</td>
+<td><strong>v1 代码 e30s4</strong></td>
+<td style="text-align: right;">+39.6%（+12.9pp）</td>
+<td style="text-align: right;"><strong>−3.8%（−30.5pp）</strong></td>
+</tr>
+<tr>
+<td>W3</td>
+<td><strong>v1 代码 e30s4</strong></td>
+<td style="text-align: right;">+76.6%（+8.1pp）</td>
+<td style="text-align: right;"><strong>+48.3%（−20.1pp）</strong></td>
+</tr>
+<tr>
+<td>W4</td>
+<td><strong>v2 代码 e3s1 smoke</strong></td>
+<td style="text-align: right;">+36.6%（+12.0pp）</td>
+<td style="text-align: right;">+48.6%（+23.9pp）</td>
+</tr>
+<tr>
+<td><strong>4 年累计</strong></td>
+<td>—</td>
+<td style="text-align: right;"><strong>+203.9%（一级真赢）</strong></td>
+<td style="text-align: right;"><strong>+90.3%（不算赢）</strong></td>
+</tr>
+</tbody>
+</table>
+<p>旧版 GNN 恰好在 W2/W3 有头部判别力，掩盖了新版 GNN 的失效。</p>
+<h3>3.3 修复</h3>
+<ul>
+<li>四窗缓存统一重刷为 v2 e30s4（<code>--tag-suffix _v2run</code>）；</li>
+<li><code>_gate_check.py</code> 新增 <strong>“⓪ 缓存来源核查”</strong>（缓存 mtime 与 bundle mtime ±120s 自动比对），四窗全部 ✓；</li>
+<li>旧缓存备份为 <code>*.bak</code>；</li>
+<li>建议：<code>save_score_cache</code> 的 model 名带 <strong>架构指纹</strong>（如 <code>gnn_d64h4L2_..._e30s4</code>），或 <code>load_or_train_scores</code> 传入 tag 化 model 名。</li>
+</ul>
+<h3>3.4 通用规则</h3>
+<blockquote>
+<p><strong>落盘产物必须绑定：数据快照版本 + 代码版本 + 特征版本 + 模型架构版本。</strong><br />
+任何“重跑只训缺失部分”的优化，都必须先证明缓存来源一致。否则你是在混合不同宇宙的数据。</p>
+</blockquote>
+<h3>3.5 附带的第二个教训：代码改动导致单擎回退</h3>
+<table>
+<thead>
+<tr>
+<th>窗口</th>
+<th style="text-align: right;">GNN v1（官方）</th>
+<th style="text-align: right;">GNN v2（复跑）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W1（熊市）</td>
+<td style="text-align: right;">+20.7%</td>
+<td style="text-align: right;">+7.3%</td>
+</tr>
+<tr>
+<td>W2（震荡）</td>
+<td style="text-align: right;">+11.3%</td>
+<td style="text-align: right;">+14.9%</td>
+</tr>
+<tr>
+<td>W3（牛市）</td>
+<td style="text-align: right;">−6.3%</td>
+<td style="text-align: right;">−12.5%</td>
+</tr>
+<tr>
+<td>W4（回调）</td>
+<td style="text-align: right;">+16.1%</td>
+<td style="text-align: right;">−11.6%</td>
+</tr>
+<tr>
+<td><strong>4 年累计</strong></td>
+<td style="text-align: right;"><strong>+46.7%</strong></td>
+<td style="text-align: right;"><strong>−5.6%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>教训</strong>：<br />
+- <strong>全截面排序质量 ≠ Top5 头部挑选质量</strong>（W1/W2 RankIC 尚可 0.0245/0.0354，但头部选择崩了）；<br />
+- v2 定稿前不要覆盖 v1 官方结果文件；<br />
+- 架构改动必须按窗口 A/B 定位回退源。</p>
+<hr />
+<h2>4. A 级：成交额单位 ×100（风控全部失效）</h2>
+<h3>4.1 Bug</h3>
+<p>转债日线来自新浪 <code>bond_zh_hs_cov_daily</code>，返回 <code>volume</code> 但 <strong>没有</strong> <code>amount</code>。数据层用下式合成：</p>
+<pre><code class="language-python"># 旧（错误）
+amount = close * volume * 100.0
+
+# 新（正确）
+amount = close * volume
+</code></pre>
+<p><code>volume</code> 单位是 <strong>张</strong>（面值 100 元/张），<code>close</code> 也是每张报价，因此 <code>close × volume</code> 已经是元。多乘的 100 让整个样本成交额虚高 <strong>100 倍</strong>。</p>
+<h3>4.2 影响面</h3>
+<table>
+<thead>
+<tr>
+<th>功能</th>
+<th>旧口径后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>回测 <code>volume_cap</code>（单日买入 ≤ 前一日成交额 × 5%）</td>
+<td><strong>完全失效</strong>（cap 被放大 100 倍）</td>
+</tr>
+<tr>
+<td><code>--min-amount 5e6</code> 最小成交额过滤</td>
+<td><strong>形同虚设</strong>（所有券都过）</td>
+</tr>
+<tr>
+<td>容量分析</td>
+<td>100 亿本金也不衰减，结论无意义</td>
+</tr>
+<tr>
+<td>特征 <code>turnover_proxy</code></td>
+<td>数值虚高 100 倍，但横截面排序不变</td>
+</tr>
+</tbody>
+</table>
+<h3>4.3 修复后</h3>
+<table>
+<thead>
+<tr>
+<th>版本</th>
+<th style="text-align: right;">累计</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th style="text-align: right;">PF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>修复前（×100）</td>
+<td style="text-align: right;">61.39%</td>
+<td style="text-align: right;">13.20%</td>
+<td style="text-align: right;">1.66</td>
+<td style="text-align: right;">−4.56%</td>
+<td style="text-align: right;">1.70</td>
+</tr>
+<tr>
+<td>修复后</td>
+<td style="text-align: right;"><strong>55.29%</strong></td>
+<td style="text-align: right;"><strong>12.07%</strong></td>
+<td style="text-align: right;">1.59</td>
+<td style="text-align: right;">−4.94%</td>
+<td style="text-align: right;">1.63</td>
+</tr>
+</tbody>
+</table>
+<p>差异来自：<strong>最小成交额过滤真正生效</strong> + 少量交易被买入上限截断。绝对收益下调约 <strong>6pp</strong>，这才是可信数字。</p>
+<h3>4.4 防线</h3>
+<pre><code class="language-python">def test_cb_turnover_unit_is_yuan_not_hundred_yuan():
+    assert (amount / (close * volume)).round(6) == 1
+</code></pre>
+<blockquote>
+<p><strong>任何“合成字段”都必须有单位断言。</strong> 张/股/元/万元/亿元，写错一个量级，风控就形同虚设。</p>
+</blockquote>
+<hr />
+<h2>5. B 级：静默跳过与漏传参数</h2>
+<h3>5.1 <code>vol5_lookup</code> 漏传 → 成交量约束永不触发</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>三次跑 0 削减，看起来“约束没影响”</td>
+</tr>
+<tr>
+<td>根因</td>
+<td>首版 <code>_bt_common</code> 参数字典漏传 <code>vol5_lookup</code> → 约束永不触发</td>
+</tr>
+<tr>
+<td>修复</td>
+<td><code>ohlcv_lookup</code>/<code>prev_close_lookup</code> 之后补 <code>vol5_lookup=vol5_lookup or None</code></td>
+</tr>
+<tr>
+<td>验证</td>
+<td>修复后 5 亿压力测试如期触发（8 次削减、6.31 亿元）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>教训</strong>：</p>
+<blockquote>
+<p><strong>“功能没生效”与“功能生效但没触发”看起来一模一样。</strong><br />
+每个风控开关都必须有 <strong>“强制触发”测试</strong>（构造低流动性样本，断言 <code>volume_capped &gt; 0</code>）。</p>
+</blockquote>
+<h3>5.2 softmin <code>G = 0</code> 静默跳过</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>softmin 与基线几乎一样，无法归因</td>
+</tr>
+<tr>
+<td>根因</td>
+<td><code>batch_days=8 &lt; sm_window=20</code>，<code>G = 8 // 20 = 0</code> → softmin 项被 <strong>静默跳过</strong></td>
+</tr>
+<tr>
+<td>附加</td>
+<td>基线还是旧代码产物，不能归因于 softmin</td>
+</tr>
+<tr>
+<td>修复</td>
+<td><code>softmin_accum=1</code> 跨 micro-batch 拼 20 日窗口（截断 BPTT）</td>
+</tr>
+<tr>
+<td>结果</td>
+<td>正式 4 窗：softmin −46.4% vs 基线 −42.1%，判负</td>
+</tr>
+</tbody>
+</table>
+<p><strong>教训</strong>：</p>
+<blockquote>
+<p><strong>参数组合导致的“空操作”必须显式报错，不能静默降级。</strong><br />
+训练脚本应打印：实际生效的窗口长度、跳过的 batch 数、被 mask 的样本比例。</p>
+</blockquote>
+<h3>5.3 <code>--no-gate</code> 只改 tag 不改行为</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>以为关了门控，结果行为没变</td>
+</tr>
+<tr>
+<td>根因</td>
+<td><code>--no-gate</code> 此前只改 tag，不改行为</td>
+</tr>
+<tr>
+<td>修复</td>
+<td>真正生效，并在缓存元数据里记录</td>
+</tr>
+</tbody>
+</table>
+<p><strong>通用规则</strong>：</p>
+<blockquote>
+<p><strong>每个“开关”都必须有行为级测试</strong>：开/关两次运行，断言输出<strong>确实不同</strong>（或确实相同，如果预期相同）。</p>
+</blockquote>
+<h3>5.4 OOM 跳批导致 <code>tr_loss</code> 为空</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td><code>f"{None:.4f}"</code> 抛 <code>TypeError</code></td>
+</tr>
+<tr>
+<td>根因</td>
+<td><code>batch_days=24</code> + <code>mem_frac=0.75</code> 连续 OOM；OOM 跳批导致 <code>tr_loss</code> 为空</td>
+</tr>
+<tr>
+<td>修复</td>
+<td>低显存版：<code>batch_days=8</code>、<code>vsn_chunk=5</code>、<code>grad_ckpt=1</code>、<code>mem_frac=0.70</code>、<code>gc_every=5</code>、<code>workers=1</code></td>
+</tr>
+<tr>
+<td>附加</td>
+<td>OOM 自动降 <code>batch_days</code>（折半），到下限才报错；不再 None 格式化崩溃</td>
+</tr>
+</tbody>
+</table>
+<p><strong>教训</strong>：</p>
+<blockquote>
+<p><strong>训练失败必须“响亮地失败”，不能跳过后继续。</strong> 静默跳批会让结果不可复现，也会掩盖真实显存需求。</p>
+</blockquote>
+<h3>5.5 GPU 并行与掉卡</h3>
+<table>
+<thead>
+<tr>
+<th>坑</th>
+<th>规避</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3~4 个 CUDA 进程并行</td>
+<td>曾导致 GPU 掉卡需重启 → <strong>≤2 个并行</strong></td>
+</tr>
+<tr>
+<td>24GB 显卡 <code>batch_days=24</code></td>
+<td>激活峰值 &gt;18GB → 降 <code>batch_days</code> + 梯度检查点</td>
+</tr>
+<tr>
+<td>Windows GBK 控制台</td>
+<td>禁止打印 <code>−</code>(U+2212) 等非 GBK 字符；输出加 <code>2&gt;$null</code> 滤 FutureWarning</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>6. B 级：数据缺失与“静默买入”</h2>
+<h3>6.1 缺失值填 0 + TopK</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>北向数据 2024-08 后全 0；回测仍稳定赚钱</td>
+</tr>
+<tr>
+<td>根因</td>
+<td>缺失填 0 后参与排序 → TopK 静默选中代码表前 5 只</td>
+</tr>
+<tr>
+<td>后果</td>
+<td>原模型 <code>+84%</code> 有两层水分；严格 PIT 后 <code>+13.21%</code></td>
+</tr>
+<tr>
+<td>教训</td>
+<td><strong>缺失值 0 + TopK = 静默买入代码表前 5 只。回测会赚钱，但你根本不知道自己在买什么。</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>6.2 退市股缺失</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td><code>all.txt</code> 里 2022–2025 退市股票一只都没有</td>
+</tr>
+<tr>
+<td>真相</td>
+<td>本地已有 265 只退市回填；窗口内新增 132 只</td>
+</tr>
+<tr>
+<td>退市前表现</td>
+<td>最后 60 日平均 −34.9%、中位数 −41.2%、跌超 20% 占 62%</td>
+</tr>
+<tr>
+<td>修复后</td>
+<td>全 A 等权 +28.01% → +24.51%（−0.77pp/年）；信号策略排名变化更大</td>
+</tr>
+<tr>
+<td>教训</td>
+<td><strong>退市不是“慢慢消失”，是摘牌前连续跌停。</strong> 漏掉它们 = 系统性删除负收益。</td>
+</tr>
+</tbody>
+</table>
+<h3>6.3 分类 Bug：深证指数被当成股票</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td><code>is_stock_code()</code> 把 <code>SZ399001</code>（深证成指）等 <strong>104 个深证指数</strong> 判成股票</td>
+</tr>
+<tr>
+<td>根因</td>
+<td><code>num[0] == '3'</code> 命中 <code>399xxx</code></td>
+</tr>
+<tr>
+<td>修复</td>
+<td>加 <code>not num.startswith("399")</code></td>
+</tr>
+<tr>
+<td>影响</td>
+<td><code>all.txt</code> 本身不含 <code>SZ399*</code>，历史数字未受影响；但 <code>--scan</code> 路径会把 104 个指数写进股票池</td>
+</tr>
+</tbody>
+</table>
+<h3>6.4 数据快照漂移</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td><code>H2b_w60</code> 的 W4 在不同快照下 <strong>+5.4% vs +43.2%（−37.8pp）</strong></td>
+</tr>
+<tr>
+<td>根因</td>
+<td>qfq 复权修订累积</td>
+</tr>
+<tr>
+<td>教训</td>
+<td><strong>集中持仓（Top5）对个股复权因子修订极度敏感</strong>：一只重仓股的除权处理变化，就能改变整条止损/止盈路径</td>
+</tr>
+<tr>
+<td>规则</td>
+<td>跨快照比较绝对收益无意义，只比同快照内的相对结论</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. C 级：口径与统计错误</h2>
+<h3>7.1 “年化”与累计不自洽</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td><code>LGBM TP10/SL5 cd5</code> 标称年化 +54.8%，但累计 +279.3% / 3.98 年</td>
+</tr>
+<tr>
+<td>修复</td>
+<td>按 CAGR 重算 ≈ <strong>+39.8%</strong></td>
+</tr>
+<tr>
+<td>规则</td>
+<td><strong>年化必须由累计和年数链式重算</strong>，不能直接拍一个数</td>
+</tr>
+</tbody>
+</table>
+<h3>7.2 旧值更正的记录</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align: right;">旧值</th>
+<th style="text-align: right;">新值</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SOTA DRL 桥接</td>
+<td style="text-align: right;">+153.69% / Sharpe 1.56</td>
+<td style="text-align: right;"><strong>+68.69% / 年化 +14.04% / Sharpe 0.87</strong></td>
+<td><code>env.step()</code> 后才读候选，构成一日前视</td>
+</tr>
+<tr>
+<td>LGBM TP10/SL5 cd5 年化</td>
+<td style="text-align: right;">+54.8%</td>
+<td style="text-align: right;"><strong>≈+39.8%</strong></td>
+<td>与累计不自洽，按 CAGR 重算</td>
+</tr>
+<tr>
+<td>panel master</td>
+<td style="text-align: right;">未进入 04 排名</td>
+<td style="text-align: right;"><strong>−10.47% / Sharpe −0.36 / MDD 54.5%</strong></td>
+<td>提取脚本漏收，补入</td>
+</tr>
+</tbody>
+</table>
+<p><strong>教训</strong>：</p>
+<blockquote>
+<p><strong>读旧文档时必须先看“数据更正记录”。</strong> 一个前视 bug 修复后，旧的 +153.69% 不能再用。</p>
+</blockquote>
+<hr />
+<h2>8. 运行时不变式（建议直接写成断言）</h2>
+<h3>8.1 PnL 对账</h3>
+<pre><code class="language-text">(1) 开仓现金流量 ≈ 0（多空名义匹配）
+(2) 平仓后 cash 变化 = −pnl
+(3) Σ逐笔 pnl ≈ 期末NAV − 期初NAV − 期间外部现金流
+(4) 任意时刻 cash &gt;= 0（无负现金）
+(5) 持仓市值 + cash = NAV
+</code></pre>
+<blockquote>
+<p>第 (3) 条是最强的全局对账：<strong>如果逐笔 pnl 加总对不上 NAV 变化，一定有会计 bug。</strong></p>
+</blockquote>
+<h3>8.2 成本/敞口敏感性冒烟</h3>
+<pre><code class="language-text">(1) 费率 ×3 → 收益应明显下降（否则先查 bug）
+(2) 敞口减半 → 收益应近似减半（否则先查 bug）
+(3) 换相邻参数 → 结论应大致保持（否则参数尖峰）
+</code></pre>
+<h3>8.3 缓存/版本指纹</h3>
+<pre><code class="language-text">cache_key = hash(model_arch + feature_set + data_snapshot + label_def + code_version)
+</code></pre>
+<ul>
+<li>缓存 mtime 与 bundle mtime 必须一致（±120s）；</li>
+<li>训练前打印：数据起止、池版本、特征数、标签定义、模型参数量、随机种子；</li>
+<li>结果 JSON 必须写入 <code>config.json</code> / <code>trades_meta.json</code> 的完整指纹。</li>
+</ul>
+<h3>8.4 单位断言</h3>
+<pre><code class="language-python">assert amount_unit == &quot;yuan&quot;
+assert volume_unit == &quot;zhang&quot;   # 转债
+assert lot_size == 100          # A 股
+</code></pre>
+<h3>8.5 数据完整性</h3>
+<pre><code class="language-text">- 有效候选数 / 总池数
+- 缺失值比例（按字段、按日）
+- 填值比例（禁止 &gt;0 参与排序）
+- 数据断供天数
+- 涨跌停/停牌拦截次数
+- volume_capped 次数与金额
+</code></pre>
+<blockquote>
+<p>这些指标应出现在 <strong>每份回测报告</strong> 里，而不是只存在于日志。</p>
+</blockquote>
+<hr />
+<h2>9. 事故响应协议</h2>
+<h3>第 1 步：冻结结论</h3>
+<ul>
+<li>立即停止使用该结果做决策；</li>
+<li>标记所有下游产物（文档、排名、模型卡）为 <code>suspect</code>；</li>
+<li>备份当前代码、缓存、数据快照。</li>
+</ul>
+<h3>第 2 步：定位“不可能”</h3>
+<p>问三个问题：</p>
+<ol>
+<li>这个收益对 <strong>费率</strong> 敏感吗？</li>
+<li>对 <strong>敞口/规模</strong> 敏感吗？</li>
+<li>对 <strong>相邻参数</strong> 敏感吗？</li>
+</ol>
+<p><strong>三者都不敏感 = 先查会计/缓存/数据，不要查模型。</strong></p>
+<h3>第 3 步：最小复现</h3>
+<ul>
+<li>构造 4 日/4 笔的迷你案例；</li>
+<li>手算 NAV 与 pnl；</li>
+<li>写成单元测试（覆盖多/空、涨/跌、盈/亏）。</li>
+</ul>
+<h3>第 4 步：量化影响</h3>
+<ul>
+<li>修复前 vs 修复后：累计、年化、Sharpe、MDD、费用；</li>
+<li>受影响的下游结论清单；</li>
+<li>是否需要作废历史排名。</li>
+</ul>
+<h3>第 5 步：加防线</h3>
+<ul>
+<li>运行时断言；</li>
+<li>强制触发测试；</li>
+<li>缓存指纹；</li>
+<li>报告字段；</li>
+<li>代码评审清单。</li>
+</ul>
+<h3>第 6 步：写复盘</h3>
+<p>按 <a href="20_trading_lab_019.html"><code>06_失败复盘模板与准入清单.md</code></a> 的模板，写清：</p>
+<ul>
+<li>症状 → 根因 → 量化影响 → 防线 → 反例价值。</li>
+</ul>
+<hr />
+<h2>10. 工程 Bug 检查清单</h2>
+<h3>10.1 回测引擎</h3>
+<ul>
+<li>[ ] 开仓/平仓现金流方向是否正确？（多/空两方向都测）</li>
+<li>[ ] 费用归属是否正确？（买入/卖出、多头/空头腿）</li>
+<li>[ ] 逐笔 pnl 加总是否等于 NAV 变化？</li>
+<li>[ ] 是否有负现金检查？</li>
+<li>[ ] 滑点/冲击是否按成交额扣，而不是按收益率拍？</li>
+<li>[ ] 涨跌停/停牌/一字板是否真的拦截？</li>
+<li>[ ] <code>volume_cap</code> 是否真的传入并触发？</li>
+<li>[ ] 整手/最低佣金是否生效？</li>
+<li>[ ] 年化是否由累计链式重算？</li>
+<li>[ ] 多窗口是“链式复利”还是“独立相加”？（口径必须写清）</li>
+</ul>
+<h3>10.2 缓存/版本</h3>
+<ul>
+<li>[ ] 缓存 key 是否包含架构/特征/数据/标签/代码版本？</li>
+<li>[ ] 缓存 mtime 与 bundle 是否一致？</li>
+<li>[ ] 是否存在“同名缓存被覆盖”的风险？</li>
+<li>[ ] 结果 JSON 是否记录完整 config？</li>
+<li>[ ] 旧结果是否备份，而不是覆盖？</li>
+</ul>
+<h3>10.3 数据</h3>
+<ul>
+<li>[ ] 合成字段有单位断言？</li>
+<li>[ ] 缺失值不参与排序？</li>
+<li>[ ] 退市/停牌/ST 在池内？</li>
+<li>[ ] 分类函数不会把指数当股票？</li>
+<li>[ ] 数据断供会触发空仓/告警？</li>
+<li>[ ] 快照版本是否写入结果？</li>
+</ul>
+<h3>10.4 训练</h3>
+<ul>
+<li>[ ] 参数无效/空操作会报错，不静默跳过？</li>
+<li>[ ] OOM 会响亮失败，不静默跳批？</li>
+<li>[ ] <code>--no-*</code> 开关有行为级测试？</li>
+<li>[ ] 随机种子、并行度、显存峰值是否记录？</li>
+<li>[ ] 训练/验证/测试是否有 purge？</li>
+</ul>
+<hr />
+<h2>11. 证据索引</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>原始文档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>配对会计 bug +2253%</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-10_统计模型系列_01配对交易bug复盘.md</code></td>
+</tr>
+<tr>
+<td>R9 缓存混版 +203.9%</td>
+<td><code>ai_invest/ai_trading/doc/backtest/02_LGBM定名单_GNN守门员_实验报告.md</code></td>
+</tr>
+<tr>
+<td>成交额 ×100</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-20_ai_trade_types_可转债T0_成交额口径修复.md</code></td>
+</tr>
+<tr>
+<td>北向缺失填 0</td>
+<td><code>ai_invest/ai_trading/doc/backtest/14_北向资金模型改造_4年回测_2026-11-16.md</code></td>
+</tr>
+<tr>
+<td>退市股缺失与分类 bug</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_市场宽度_15_口径修复_退市股补齐.md</code></td>
+</tr>
+<tr>
+<td>成交量约束漏传 <code>vol5_lookup</code></td>
+<td><code>ai_invest/doc/todo/P0-2_成交量约束撮合_对比报告.md</code></td>
+</tr>
+<tr>
+<td>softmin 静默跳过、OOM、GPU 并行</td>
+<td><code>ai_invest/doc/trading_models/2026-11-13_models_improve四项实验.md</code>、<code>ai_invest/ai_trading/doc/summary/AFT/04_tools_and_reproduction.md</code></td>
+</tr>
+<tr>
+<td>年化与累计不自洽、DRL 一日前视</td>
+<td><code>ai_invest/ai_trading/doc/models_eval/08_模型排名总榜.md</code> 第八节</td>
+</tr>
+<tr>
+<td>快照漂移 −37.8pp</td>
+<td><code>ai_invest/doc/research/trading/01_Top5权重模式消融_诚实负结果.md</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_017.html">← 04 · 模型运气与多重检验</a></span><span><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单 →</a></span></div></main>
+</div></body></html>

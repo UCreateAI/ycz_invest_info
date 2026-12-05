@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>24 AI Agent 去中心互联：项目图谱与设计改进 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<ul>
+<li><a href="24_future_wiki_000.html">万联 · AI 原生综合互联平台（UniversalConnect）</a></li>
+<li><a href="24_future_wiki_001.html">00 总论：为什么“连接”要重做</a></li>
+<li><a href="24_future_wiki_002.html">01 平台解剖：七个平台到底在连接什么</a></li>
+<li><a href="24_future_wiki_003.html">02 问题力学：创作者为什么越努力越不赚钱</a></li>
+<li><a href="24_future_wiki_004.html">03 核心思想：从“流量连接”到“意图连接”</a></li>
+<li><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么</a></li>
+<li><a href="24_future_wiki_006.html">05 供给侧：长尾、日常、高频、低频，怎么连成一张网</a></li>
+<li><a href="24_future_wiki_007.html">06 数据层：用户共享数据，怎么才不是“白送”</a></li>
+<li><a href="24_future_wiki_008.html">07 产能层：AI 调度、数字孪生与柔性制造</a></li>
+<li><a href="24_future_wiki_009.html">08 创作层：Agent 创作什么值钱，IP 怎么变成资产</a></li>
+<li><a href="24_future_wiki_010.html">09 结算层：消费者循环收益的真相</a></li>
+<li><a href="24_future_wiki_011.html">10 平台架构：六网一脑</a></li>
+<li><a href="24_future_wiki_012.html">11 冷启动与竞争：从哪个切口打，怎么打</a></li>
+<li><a href="24_future_wiki_013.html">12 度量与治理：怎么证明“更高效”，怎么不变成新地主</a></li>
+<li><a href="24_future_wiki_014.html">13 示例详解：十二个普通人的一天</a></li>
+<li><a href="24_future_wiki_015.html">14 质疑与回答：二十二个尖锐问题</a></li>
+<li><a href="24_future_wiki_016.html">15 路线图：2026 到 2035</a></li>
+<li><a href="24_future_wiki_017.html">16 数据源地图：制造、商品、创作，到底能拿到哪些数据</a></li>
+<li><a href="24_future_wiki_018.html">17 平台封锁：为什么巨头不给你“Agent 直连”</a></li>
+<li><a href="24_future_wiki_019.html">18 数据互联平台：采集、搜索、分析怎么真正落地</a></li>
+<li><a href="24_future_wiki_020.html">19 个人价值：Agent 如何把“我是谁”变成“可连接的资产”</a></li>
+<li><a href="24_future_wiki_021.html">20 个人价值关系网络：从“认识谁”到“谁愿意为你担保”</a></li>
+<li><a href="24_future_wiki_022.html">21 价值权力 51%：谁控制平台，谁承担后果</a></li>
+<li><a href="24_future_wiki_023.html">22 区块链利益分配：共同体账本怎么记、怎么分、怎么退出</a></li>
+<li><a href="24_future_wiki_024.html">23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></li>
+<li><a class="cur" href="24_future_wiki_025.html">24 AI Agent 去中心互联：项目图谱与设计改进</a></li>
+<li><a href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</a></li>
+<li><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来”</a></li>
+<li><a href="24_future_wiki_028.html">27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</a></li>
+<li><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权</a></li>
+<li><a href="24_future_wiki_030.html">29 可计算商业数据底座：让 Agent 查得懂、算得出、用得起</a></li>
+<li><a href="24_future_wiki_031.html">30 数据引擎商业化：从信息平台到实时世界基座</a></li>
+<li><a href="24_future_wiki_032.html">31 个人创作节点：开机即在线，创作即数据</a></li>
+<li><a href="24_future_wiki_033.html">32 最小盈利闭环：用一笔订单跑通平台</a></li>
+<li><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒</a></li>
+<li><a href="24_future_wiki_035.html">34 创作数据服务：游戏与短视频可行吗</a></li>
+<li><a href="24_future_wiki_036.html">智联环 · AI 智能循环互联体系（CivicLoop）</a></li>
+<li><a href="24_future_wiki_037.html">00 · 总论：为什么必须现在建这个平台</a></li>
+<li><a href="24_future_wiki_038.html">01 · 问题力学：生产力暴涨，为什么会走向生产关系对抗</a></li>
+<li><a href="24_future_wiki_039.html">02 · 核心思想：把“AI 增量”变成可循环的权利</a></li>
+<li><a href="24_future_wiki_040.html">03 · 平台架构：六层、四网、三池</a></li>
+<li><a href="24_future_wiki_041.html">04 · 规则宪法：十五条协议不变量</a></li>
+<li><a href="24_future_wiki_042.html">05 · 利益循环：钱的完整路径</a></li>
+<li><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户</a></li>
+<li><a href="24_future_wiki_044.html">07 · 顶部补贴底部：可持续的转移支付</a></li>
+<li><a href="24_future_wiki_045.html">08 · 使用手册：八类角色怎么用</a></li>
+<li><a href="24_future_wiki_046.html">09 · 权力结构：AI 权力如何分布、如何变换、如何制衡</a></li>
+<li><a href="24_future_wiki_047.html">10 · 进化路线：从创作平台到社会基础设施</a></li>
+<li><a href="24_future_wiki_048.html">11 · 风险、度量与验收：循环率仪表盘</a></li>
+<li><a href="24_future_wiki_049.html">12 · 示例详解：十二个普通人的账本</a></li>
+<li><a href="24_future_wiki_050.html">13 · 实施映射：ConnectHub 代码怎么改</a></li>
+<li><a href="24_future_wiki_051.html">14 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_052.html">智效网 · 数据驱动的知识工作生产力体系（DataDrivenWork）</a></li>
+<li><a href="24_future_wiki_053.html">00 · 总论：为什么“效率问题”变成了“数据与验证问题”</a></li>
+<li><a href="24_future_wiki_054.html">01 · 问题力学：知识工作的六个断点</a></li>
+<li><a href="24_future_wiki_055.html">02 · 核心思想：从“生成力”到“判断力”</a></li>
+<li><a href="24_future_wiki_056.html">03 · 效率公式：单位结论成本与复用率</a></li>
+<li><a href="24_future_wiki_057.html">04 · 平台架构：六层飞轮，一张网</a></li>
+<li><a href="24_future_wiki_058.html">05 · 数据底座：水厂、矿场与外脑</a></li>
+<li><a href="24_future_wiki_059.html">06 · 知识底座：事实、事件与记忆</a></li>
+<li><a href="24_future_wiki_060.html">07 · 验证底座：PIT、闸门与可证伪</a></li>
+<li><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生</a></li>
+<li><a href="24_future_wiki_062.html">09 · 互联协议：能力卡、协商与结算</a></li>
+<li><a href="24_future_wiki_063.html">10 · 商业互联：从流量生意到能力生意</a></li>
+<li><a href="24_future_wiki_064.html">11 · 投资互联：最严苛的压力测试</a></li>
+<li><a href="24_future_wiki_065.html">12 · 组织形态：一人公司与小微网络</a></li>
+<li><a href="24_future_wiki_066.html">13 · 度量体系：效率仪表盘</a></li>
+<li><a href="24_future_wiki_067.html">14 · 实施路线：从个人外脑到联邦网络</a></li>
+<li><a href="24_future_wiki_068.html">15 · 示例详解：十二个知识工作者的账本</a></li>
+<li><a href="24_future_wiki_069.html">16 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_070.html">AI 未来价值创造 · 总目录</a></li>
+<li><a href="24_future_wiki_071.html">00 · 总论：AI 时代真正的稀缺是需求</a></li>
+<li><a href="24_future_wiki_072.html">01 · 底层逻辑：智能成本崩塌后的五种迁移</a></li>
+<li><a href="24_future_wiki_073.html">02 · 需求创造：八种机制与判断公式</a></li>
+<li><a href="24_future_wiki_074.html">03 · 行业地图：24 个新需求赛道</a></li>
+<li><a href="24_future_wiki_075.html">04 · 商业模式：从卖工具到卖结果</a></li>
+<li><a href="24_future_wiki_076.html">05 · AI 原生组织：从金字塔到任务网络</a></li>
+<li><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界</a></li>
+<li><a href="24_future_wiki_078.html">07 · 护城河：模型商品化后，什么值钱</a></li>
+<li><a href="24_future_wiki_079.html">08 · 新巨头：九种可能形态</a></li>
+<li><a href="24_future_wiki_080.html">09 · 价值连接：平台、生态与 Agent 经济</a></li>
+<li><a href="24_future_wiki_081.html">10 · 实施路线图：企业、组织、个人、投资者</a></li>
+<li><a href="24_future_wiki_082.html">11 · 风险与反脆弱：价值创造的边界</a></li>
+<li><a href="24_future_wiki_083.html">12 · 案例库：50 个样本</a></li>
+<li><a href="24_future_wiki_084.html">13 · 工具包：需求真伪评分与商业模型</a></li>
+<li><a href="24_future_wiki_085.html">14 · 未来情景：2026 到 2035</a></li>
+<li><a href="24_future_wiki_086.html">15 · 参考与数据来源</a></li>
+<li><a href="24_future_wiki_087.html">16 · AI 能创造新的有价值的需求吗？证据、争论与判断</a></li>
+<li><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费</a></li>
+<li><a href="24_future_wiki_089.html">18 · 大裁员时代：AI 的效率红利如何变成普通人的收入与需求</a></li>
+<li><a href="24_future_wiki_090.html">19 · 小微组织生态：为什么 AI 时代需要更多“小而强”的组织</a></li>
+<li><a href="24_future_wiki_091.html">20 · 平台推荐、强强叠加与小微组织：AI 时代的新平台可能吗？</a></li>
+<li><a href="24_future_wiki_092.html">21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></li>
+<li><a href="24_future_wiki_093.html">22 · AI 危机的底层结构：为什么先受伤的是基层</a></li>
+<li><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地</a></li>
+<li><a href="24_future_wiki_095.html">24 · AI 时代的创作平台：游戏、短视频、短剧</a></li>
+<li><a href="24_future_wiki_096.html">AI 未来 · 名人观点库（notable）</a></li>
+<li><a href="24_future_wiki_097.html">00 · 共识地图：十二个判断</a></li>
+<li><a href="24_future_wiki_098.html">01 · 效率与就业：少人化不是终点</a></li>
+<li><a href="24_future_wiki_099.html">02 · 组织形态：从金字塔到智能体网络</a></li>
+<li><a href="24_future_wiki_100.html">03 · 新需求与行业地图：五道门与十二个赛道</a></li>
+<li><a href="24_future_wiki_101.html">04 · 新巨头：九种形态与价值捕获</a></li>
+<li><a href="24_future_wiki_102.html">05 · 金融与资本：生产力看多与估值看空</a></li>
+<li><a href="24_future_wiki_103.html">06 · 中国视角：大厂与创业者的组织实验</a></li>
+<li><a href="24_future_wiki_104.html">07 · 反方与实证：怀疑论者的证据</a></li>
+<li><a href="24_future_wiki_105.html">08 · 金句库：按主题索引</a></li>
+<li><a href="24_future_wiki_106.html">09 · 时间线：2023 到 2026 观点演化</a></li>
+<li><a href="24_future_wiki_107.html">10 · 方法与来源：证据分级与更新日志</a></li>
+<li><a href="24_future_wiki_108.html">11 · 观点对照矩阵：30 位人物 × 5 个问题</a></li>
+<li><a href="24_future_wiki_109.html">12 · 第二组声音：24 位 CEO、对冲基金经理、数学家与商业巨头</a></li>
+<li><a href="24_future_wiki_110.html">13 · 第三组声音：20 位行业精英的 AI 判断</a></li>
+<li><a href="24_future_wiki_111.html">人物档案 · 索引</a></li>
+<li><a href="24_future_wiki_112.html">李开复 · 创新工场董事长</a></li>
+<li><a href="24_future_wiki_113.html">梁文锋 · DeepSeek 创始人</a></li>
+<li><a href="24_future_wiki_114.html">马化腾 · 腾讯董事会主席兼 CEO</a></li>
+<li><a href="24_future_wiki_115.html">李彦宏 · 百度创始人</a></li>
+<li><a href="24_future_wiki_116.html">王兴 · 美团 CEO</a></li>
+<li><a href="24_future_wiki_117.html">吴泳铭 · 阿里巴巴 CEO</a></li>
+<li><a href="24_future_wiki_118.html">Bill Winters · Standard Chartered CEO</a></li>
+<li><a href="24_future_wiki_119.html">Brian Moynihan · Bank of America 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_120.html">David Solomon · Goldman Sachs CEO</a></li>
+<li><a href="24_future_wiki_121.html">Jamie Dimon · JPMorgan Chase CEO</a></li>
+<li><a href="24_future_wiki_122.html">Jane Fraser · Citigroup CEO</a></li>
+<li><a href="24_future_wiki_123.html">Ken Griffin · Citadel 创始人</a></li>
+<li><a href="24_future_wiki_124.html">Larry Fink · BlackRock CEO</a></li>
+<li><a href="24_future_wiki_125.html">Ray Dalio · Bridgewater 创始人</a></li>
+<li><a href="24_future_wiki_126.html">Ted Pick · Morgan Stanley 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_127.html">Bill Ackman · Pershing Square CEO</a></li>
+<li><a href="24_future_wiki_128.html">Cliff Asness · AQR 联合创始人</a></li>
+<li><a href="24_future_wiki_129.html">Dan Loeb · Third Point 创始人</a></li>
+<li><a href="24_future_wiki_130.html">Howard Marks · Oaktree 联合创始人</a></li>
+<li><a href="24_future_wiki_131.html">Stanley Druckenmiller · Duquesne Family Office</a></li>
+<li><a href="24_future_wiki_132.html">行业精英 · 索引</a></li>
+<li><a href="24_future_wiki_133.html">Adam Silver · NBA 总裁</a></li>
+<li><a href="24_future_wiki_134.html">Bernard Arnault · LVMH 董事长/CEO</a></li>
+<li><a href="24_future_wiki_135.html">Bob Iger · Disney 前 CEO</a></li>
+<li><a href="24_future_wiki_136.html">Brad Karp · Paul, Weiss 前主席</a></li>
+<li><a href="24_future_wiki_137.html">Dara Khosrowshahi · Uber CEO</a></li>
+<li><a href="24_future_wiki_138.html">Darren Woods · ExxonMobil 董事长/CEO</a></li>
+<li><a href="24_future_wiki_139.html">Doug McMillon · Walmart 前 CEO</a></li>
+<li><a href="24_future_wiki_140.html">Eric Topol · Scripps 心血管医生 / 数字医学</a></li>
+<li><a href="24_future_wiki_141.html">Jennifer Doudna · UC Berkeley / CRISPR 诺奖得主</a></li>
+<li><a href="24_future_wiki_142.html">John Ketchum · NextEra Energy CEO</a></li>
+<li><a href="24_future_wiki_143.html">John May · John Deere CEO</a></li>
+<li><a href="24_future_wiki_144.html">Jon Gray · Blackstone 总裁/COO</a></li>
+<li><a href="24_future_wiki_145.html">Kristalina Georgieva · IMF 总裁</a></li>
+<li><a href="24_future_wiki_146.html">Michael Crow · Arizona State University 校长</a></li>
+<li><a href="24_future_wiki_147.html">Palmer Luckey · Anduril 创始人</a></li>
+<li><a href="24_future_wiki_148.html">Robert Wachter · UCSF 内科主任</a></li>
+<li><a href="24_future_wiki_149.html">Roland Busch · Siemens CEO</a></li>
+<li><a href="24_future_wiki_150.html">Sal Khan · Khan Academy 创始人</a></li>
+<li><a href="24_future_wiki_151.html">Steve Hasker · Thomson Reuters CEO</a></li>
+<li><a href="24_future_wiki_152.html">Ted Sarandos · Netflix 联席 CEO</a></li>
+<li><a href="24_future_wiki_153.html">Garry Tan · Y Combinator CEO</a></li>
+<li><a href="24_future_wiki_154.html">Julie Sweet · Accenture CEO</a></li>
+<li><a href="24_future_wiki_155.html">Marc Andreessen · a16z 联合创始人</a></li>
+<li><a href="24_future_wiki_156.html">Peter Thiel · Founders Fund</a></li>
+<li><a href="24_future_wiki_157.html">Jeff Bezos · Amazon 创始人 / Prometheus 联合 CEO</a></li>
+<li><a href="24_future_wiki_158.html">Masayoshi Son · SoftBank 创始人/CEO</a></li>
+<li><a href="24_future_wiki_159.html">Stephen Schwarzman · Blackstone 董事长/CEO</a></li>
+<li><a href="24_future_wiki_160.html">Warren Buffett · Berkshire Hathaway 董事长</a></li>
+<li><a href="24_future_wiki_161.html">Alex Karp · Palantir CEO</a></li>
+<li><a href="24_future_wiki_162.html">Andy Jassy · Amazon CEO</a></li>
+<li><a href="24_future_wiki_163.html">Arvind Krishna · IBM CEO</a></li>
+<li><a href="24_future_wiki_164.html">Brian Chesky · Airbnb CEO</a></li>
+<li><a href="24_future_wiki_165.html">Dario Amodei · Anthropic CEO</a></li>
+<li><a href="24_future_wiki_166.html">Demis Hassabis · Google DeepMind CEO</a></li>
+<li><a href="24_future_wiki_167.html">Elon Musk · Tesla / SpaceX / xAI</a></li>
+<li><a href="24_future_wiki_168.html">Jensen Huang · Nvidia CEO</a></li>
+<li><a href="24_future_wiki_169.html">Larry Ellison · Oracle 联合创始人 / CTO / 董事长</a></li>
+<li><a href="24_future_wiki_170.html">Lisa Su · AMD CEO</a></li>
+<li><a href="24_future_wiki_171.html">Marc Benioff · Salesforce CEO</a></li>
+<li><a href="24_future_wiki_172.html">Mark Zuckerberg · Meta CEO</a></li>
+<li><a href="24_future_wiki_173.html">Patrick Collison · Stripe CEO</a></li>
+<li><a href="24_future_wiki_174.html">Sam Altman · OpenAI CEO</a></li>
+<li><a href="24_future_wiki_175.html">Satya Nadella · Microsoft CEO</a></li>
+<li><a href="24_future_wiki_176.html">Sundar Pichai · Google / Alphabet CEO</a></li>
+<li><a href="24_future_wiki_177.html">Tim Cook · Apple CEO（2026 年 9 月转任执行董事长）</a></li>
+<li><a href="24_future_wiki_178.html">Tobi Lütke · Shopify CEO</a></li>
+<li><a href="24_future_wiki_179.html">Bill Gates · Microsoft 创始人 / 慈善家</a></li>
+<li><a href="24_future_wiki_180.html">Cathy O&#x27;Neil · 数学家 / ORCAA 创始人</a></li>
+<li><a href="24_future_wiki_181.html">Daron Acemoglu · MIT 教授 / 诺贝尔经济学奖得主</a></li>
+<li><a href="24_future_wiki_182.html">Erik Brynjolfsson · Stanford 教授 / 数字经济学</a></li>
+<li><a href="24_future_wiki_183.html">Terence Tao · UCLA 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_184.html">Timothy Gowers · 剑桥大学 / Collège de France 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_185.html">Tyler Cowen · George Mason 大学教授 / Marginal Revolution</a></li>
+<li><a href="24_future_wiki_186.html">Yann LeCun · AMI Labs / 前 Meta 首席 AI 科学家</a></li>
+</ul></div></nav>
+<main><div class="meta">24 · AI 与未来　·　第 26/187 篇　·　专题文库：ai_future/connect_platform_universal/24_AI_Agent去中心互联_项目图谱与设计改进.md</div><h1>24 AI Agent 去中心互联：项目图谱与设计改进</h1>
+<blockquote>
+<p><strong>一句话：2026 年的 Agent 互联已经分层：MCP 管工具、A2A 管协作、AP2/UCP/ACP 管交易、x402/ERC-8183 管支付、ERC-8004 管身份与信誉、ANP/NANDA/OASF 管发现。万联不该重造协议，而该做“路由 + 履约 + 信任 + 共同体账本”的中间层。</strong></p>
+<p>这一册回答：网络上到底有哪些 Agent 互联项目？它们各自解决什么、失败在哪？万联的 19–23 册应该怎么改？</p>
+</blockquote>
+<hr />
+<h2>1. 调研范围与方法</h2>
+<ul>
+<li>时间口径：截至 2026-11-30 的公开资料；</li>
+<li>范围：通信协议、商业协议、支付、身份/信誉、发现、记忆、Agent 网络/市场、框架/运行时；</li>
+<li>筛选：有公开规范/主网/测试网/可验证采用，且与“去中心互联 + 区块链”相关；</li>
+<li>说明：这个领域变化极快，具体合约地址、版本、费率在集成前必须重新核验。</li>
+</ul>
+<p><strong>一个总判断：</strong></p>
+<blockquote>
+<p><strong>协议层正在收敛，应用层仍然碎片化。</strong> 谁能把“发现 → 协作 → 支付 → 验证 → 分账 → 争议”串成闭环，谁就有机会做中间层。</p>
+</blockquote>
+<hr />
+<h2>2. 一张图：Agent 互联的七层</h2>
+<pre><code class="language-text">┌──────────────────────────────────────────────────────────────┐
+│ 7. 治理/结算：51% 共同体 │ 多签金库 │ 时间锁 │ 跨 Hub 结算     │
+├──────────────────────────────────────────────────────────────┤
+│ 6. 执行/计算：Bittensor │ GaiaNet │ Morpheus │ Kite │ 云/边   │
+├──────────────────────────────────────────────────────────────┤
+│ 5. 记忆/数据：Recall │ Unibase │ Ocean/Nevermined │ 本地金库   │
+├──────────────────────────────────────────────────────────────┤
+│ 4. 信任/验证：ERC-8004 │ VC │ TEE/ZK │ 质押重执行 │ 仲裁      │
+├──────────────────────────────────────────────────────────────┤
+│ 3. 支付/托管：x402 │ AP2 │ ERC-8183 │ 稳定币/法币 │ 托管       │
+├──────────────────────────────────────────────────────────────┤
+│ 2. 商业/交易：UCP │ ACP(OpenAI/Stripe) │ 商品/购物车/结账     │
+├──────────────────────────────────────────────────────────────┤
+│ 1. 通信/发现：A2A │ MCP │ ANP │ NANDA │ OASF/AGNTCY │ Agentverse│
+└──────────────────────────────────────────────────────────────┘
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>回答什么问题</th>
+<th>代表协议/项目</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>通信/发现</td>
+<td>谁在哪、会什么、怎么找到</td>
+<td>A2A、MCP、ANP、NANDA、OASF、Agentverse</td>
+</tr>
+<tr>
+<td>商业/交易</td>
+<td>怎么描述商品、购物车、结账</td>
+<td>UCP、ACP（OpenAI/Stripe）</td>
+</tr>
+<tr>
+<td>支付/托管</td>
+<td>谁付钱、什么时候放款、争议怎么办</td>
+<td>AP2、x402、ERC-8183、Kite</td>
+</tr>
+<tr>
+<td>信任/验证</td>
+<td>这个 Agent 是谁、干得怎么样、能不能验</td>
+<td>ERC-8004、VC、TEE/ZK、Olas KYA</td>
+</tr>
+<tr>
+<td>记忆/数据</td>
+<td>Agent 记什么、数据归谁、能否证明</td>
+<td>Recall、Unibase、Ocean/Nevermined</td>
+</tr>
+<tr>
+<td>执行/计算</td>
+<td>模型/工具/算力在哪跑</td>
+<td>Bittensor、GaiaNet、Morpheus、Kite</td>
+</tr>
+<tr>
+<td>治理/结算</td>
+<td>规则谁定、钱怎么分、怎么退出</td>
+<td>Olas DAO、Theoriq、本系列 21/22/23</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 项目图谱（按层）</h2>
+<h3>3.1 通信与发现</h3>
+<table>
+<thead>
+<tr>
+<th>项目/协议</th>
+<th>类型</th>
+<th>核心机制</th>
+<th>可借鉴</th>
+<th>缺口/风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MCP</strong>（Anthropic）</td>
+<td>Agent→工具/数据</td>
+<td>JSON-RPC、工具/资源/提示模板</td>
+<td>事实标准，生态最广</td>
+<td>不管 Agent 间协作/支付</td>
+</tr>
+<tr>
+<td><strong>A2A</strong>（Google→Linux Foundation）</td>
+<td>Agent↔Agent</td>
+<td>Agent Card、Task、SSE 流、长任务</td>
+<td>跨框架协作的事实标准</td>
+<td>不管信任/支付/结算</td>
+</tr>
+<tr>
+<td><strong>ACP</strong>（IBM→A2A）</td>
+<td>Agent↔Agent</td>
+<td>REST-first、run/manifest</td>
+<td>2025-08 已并入 A2A</td>
+<td>新项目不要再单独接</td>
+</tr>
+<tr>
+<td><strong>ANP</strong></td>
+<td>去中心 Agent 网络</td>
+<td>DID:WBA、描述/发现、E2EE、支付草案</td>
+<td>身份+发现+消息+支付一体化</td>
+<td>生态早、采用少</td>
+</tr>
+<tr>
+<td><strong>NANDA</strong>（MIT）</td>
+<td>Agent 索引/发现</td>
+<td>AgentFacts、Index、跨协议桥</td>
+<td>“Agent 的 DNS”思路</td>
+<td>仍在研究/早期</td>
+</tr>
+<tr>
+<td><strong>OASF / AGNTCY</strong>（Cisco 等）</td>
+<td>Agent 目录/模式</td>
+<td>能力 taxonomy、Agent Directory</td>
+<td>结构化能力发现</td>
+<td>需要接入成本</td>
+</tr>
+<tr>
+<td><strong>Agentverse</strong>（Fetch/ASI）</td>
+<td>Agent 注册/托管/发现</td>
+<td>2.7M agents、自然语言调用、ASI:One</td>
+<td>发现+托管+商业化闭环</td>
+<td>平台中心化、质量参差</td>
+</tr>
+<tr>
+<td><strong>Coral Protocol</strong></td>
+<td>多 Agent 协作</td>
+<td>线程/消息/共享状态</td>
+<td>协作原语</td>
+<td>采用度待观察</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论：</strong></p>
+<blockquote>
+<p><strong>通信层不要自创协议。</strong> 内部用统一模型，外部同时提供 MCP（工具）+ A2A（Agent）+ OASF/ANP（发现）适配器。</p>
+</blockquote>
+<h3>3.2 商业与支付</h3>
+<table>
+<thead>
+<tr>
+<th>项目/协议</th>
+<th>类型</th>
+<th>核心机制</th>
+<th>可借鉴</th>
+<th>缺口/风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AP2</strong>（Google→FIDO）</td>
+<td>支付授权</td>
+<td>Checkout Mandate / Payment Mandate、VDC</td>
+<td>用户意图可验证、可审计</td>
+<td>偏卡组织/支付机构，链上弱</td>
+</tr>
+<tr>
+<td><strong>UCP</strong>（Google/Shopify/Walmart 等）</td>
+<td>商业协议</td>
+<td>Catalog/Cart/Checkout/Identity/Order</td>
+<td>商品/购物车/结账标准</td>
+<td>偏大商户，长尾覆盖待观察</td>
+</tr>
+<tr>
+<td><strong>ACP</strong>（OpenAI/Stripe/Meta）</td>
+<td>商业协议</td>
+<td>商品 feed、结账、订单</td>
+<td>ChatGPT 内结账、Stripe 生态</td>
+<td>beta、与 UCP 竞争</td>
+</tr>
+<tr>
+<td><strong>x402</strong>（Coinbase/Cloudflare）</td>
+<td>支付</td>
+<td>HTTP 402 + USDC、按请求付费</td>
+<td>微支付、API 变现、Agent 自助</td>
+<td>稳定币/合规/退款弱</td>
+</tr>
+<tr>
+<td><strong>ERC-8183</strong></td>
+<td>任务托管</td>
+<td>Job: Open→Funded→Submitted→Completed/Rejected</td>
+<td>标准托管+评估人+USDC</td>
+<td>评估人中心化、争议有限</td>
+</tr>
+<tr>
+<td><strong>Kite AI</strong></td>
+<td>Agent-first L1</td>
+<td>稳定币、亚美分、Passport、x402 服务</td>
+<td>支付与执行一体化</td>
+<td>新链、生态待验证</td>
+</tr>
+<tr>
+<td><strong>Visa TAP / Mastercard VI</strong></td>
+<td>卡组织 Agent 认证</td>
+<td>可信 Agent 令牌/意图凭证</td>
+<td>合规支付入口</td>
+<td>中心化、覆盖有限</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论：</strong></p>
+<blockquote>
+<p><strong>支付层要“多轨”</strong>：x402 做微支付/API，AP2 做用户授权，ERC-8183 做任务托管，法币/稳定币做结算。<strong>不要指望一个币解决所有场景。</strong></p>
+</blockquote>
+<h3>3.3 身份、信誉、验证</h3>
+<table>
+<thead>
+<tr>
+<th>项目/协议</th>
+<th>类型</th>
+<th>核心机制</th>
+<th>可借鉴</th>
+<th>缺口/风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ERC-8004</strong></td>
+<td>链上身份/信誉/验证</td>
+<td>Identity（ERC-721）、Reputation、Validation 三注册表</td>
+<td>可组合、跨平台、开放</td>
+<td>注册量≠活跃；信誉可刷；验证未普及</td>
+</tr>
+<tr>
+<td><strong>Olas KYA / staking</strong></td>
+<td>Agent 责任</td>
+<td>Know Your Agent 报告、质押/绑定、服务多签</td>
+<td>责任可追溯、作恶有成本</td>
+<td>依赖 Olas 生态</td>
+</tr>
+<tr>
+<td><strong>Recall</strong></td>
+<td>可验证记忆/信誉</td>
+<td>CoT 日志、链上哈希、节点存储、公开评分</td>
+<td>记忆即证据、可审计</td>
+<td>隐私/成本</td>
+</tr>
+<tr>
+<td><strong>Unibase AIP</strong></td>
+<td>Agent 互联网协议</td>
+<td>ERC-8004 + 记忆 + x402、Base/BSC</td>
+<td>身份+记忆+支付打包</td>
+<td>平台依赖、验证待观察</td>
+</tr>
+<tr>
+<td><strong>EAS / VC</strong></td>
+<td>通用 attestation</td>
+<td>链上/链下凭证</td>
+<td>轻量、可组合</td>
+<td>需要 schema 治理</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键实证（ERC-8004，截至 2026-05）：</strong></p>
+<ul>
+<li>三个链上注册 Agent 约 17 万个，但只有 <strong>3%（ETH）、4%（BSC）、15%（Base）</strong> 暴露了有效注册文件 + 至少一个可用服务端点；</li>
+<li>大量注册是批量占位，Ethereum/Base 的 Agent 所有权 Gini 约 0.73/0.71；</li>
+<li>信誉反馈不可比、缺少可验证交互证据，<strong>操纵成本中位数约 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>0.055</mn><mo>&#x0002F;</mo></mrow></math>0.0042 / $0.0027</strong>；</li>
+<li>Sybil 评审占比约 <strong>73.5% / 59.2% / 90.6%</strong>；剔除后很多 Agent 没有任何有效反馈。</li>
+</ul>
+<p><strong>结论：</strong></p>
+<blockquote>
+<p><strong>“上链身份”不等于“可信 Agent”；“链上评分”不等于“真实履约”。</strong> 信誉必须绑定“已结算的订单 + 可验证交付 + 挑战期”，否则就是可购买的数字。</p>
+</blockquote>
+<h3>3.4 Agent 网络与市场</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>类型</th>
+<th>核心机制</th>
+<th>可借鉴</th>
+<th>风险/缺口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fetch.ai / ASI Alliance</strong></td>
+<td>Agent 网络/市场</td>
+<td>uAgents、Agentverse、ASI:One、A2A</td>
+<td>发现+托管+个人 Agent</td>
+<td>平台中心化、质量治理</td>
+</tr>
+<tr>
+<td><strong>Olas / Autonolas</strong></td>
+<td>Agent 市场/协议</td>
+<td>Mech Marketplace、KYA、质押、A2A 交易</td>
+<td>Agent 雇 Agent、责任绑定</td>
+<td>交易额仍小、Token 依赖</td>
+</tr>
+<tr>
+<td><strong>Theoriq</strong></td>
+<td>Agent swarm/collective</td>
+<td>多 Agent 协作、策略/信号/执行 Agent</td>
+<td>Swarm 编排+评估</td>
+<td>主网/采用待验证</td>
+</tr>
+<tr>
+<td><strong>Bittensor</strong></td>
+<td>去中心 AI 网络</td>
+<td>子网、miner/validator、TAO/alpha</td>
+<td>激励专业化、可验证评分</td>
+<td>子网质量参差、金融化</td>
+</tr>
+<tr>
+<td><strong>Virtuals</strong></td>
+<td>Agent 发行/资本</td>
+<td>Agent tokenization、aGDP、Base</td>
+<td>快速融资/流动性</td>
+<td>投机、错配、监管</td>
+</tr>
+<tr>
+<td><strong>Morpheus</strong></td>
+<td>去中心个人 AI</td>
+<td>P2P 计算、MOR 激励</td>
+<td>个人 AI+算力网络</td>
+<td>落地/质量待验证</td>
+</tr>
+<tr>
+<td><strong>GaiaNet</strong></td>
+<td>边缘 AI 节点</td>
+<td>OpenAI 兼容 API、节点定制</td>
+<td>低成本推理/私有 Agent</td>
+<td>节点质量/调度</td>
+</tr>
+<tr>
+<td><strong>Kite AI</strong></td>
+<td>Agent 支付 L1</td>
+<td>稳定币、Passport、x402</td>
+<td>支付原生、亚美分</td>
+<td>新链、生态</td>
+</tr>
+<tr>
+<td><strong>AgentLayer</strong></td>
+<td>Agent 网络</td>
+<td>BFT 链+Agent 注册/协作</td>
+<td>链上 Agent 网络</td>
+<td>采用/透明度</td>
+</tr>
+<tr>
+<td><strong>DAN Protocol</strong></td>
+<td>开放 Agent 网络</td>
+<td>发现、雇佣、支付、评价，无平台</td>
+<td>无许可、轻量</td>
+<td>信任/争议/合规</td>
+</tr>
+<tr>
+<td><strong>AgentMesh</strong></td>
+<td>去中心运行时</td>
+<td>ETH 托管、Gensyn AXL、竞标</td>
+<td>任务竞标+托管</td>
+<td>早期、安全</td>
+</tr>
+<tr>
+<td><strong>Anda Cloud</strong></td>
+<td>ICP+TEE Agent 云</td>
+<td>注册/发现/交易/TEE</td>
+<td>TEE 可信执行</td>
+<td>平台/成本</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论：</strong></p>
+<blockquote>
+<p><strong>Agent 网络的成功不取决于“链有多快”，而取决于“有没有真实任务、真实支付、真实验收”。</strong> 没有支付的 Agent 网络，最后都会变成注册表。</p>
+</blockquote>
+<h3>3.5 记忆与数据</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>机制</th>
+<th>可借鉴</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Recall</strong></td>
+<td>CoT/记忆分片、链上哈希、节点存储、公开评分</td>
+<td>记忆可验证、可组合</td>
+<td>隐私、存储成本</td>
+</tr>
+<tr>
+<td><strong>Unibase</strong></td>
+<td>本地记忆 + Hub + DA、ERC-8004/x402</td>
+<td>本地优先+可携带</td>
+<td>平台依赖</td>
+</tr>
+<tr>
+<td><strong>Ocean/Nevermined</strong></td>
+<td>数据资产、许可、访问控制</td>
+<td>数据许可/计价</td>
+<td>采用、合规</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论：</strong></p>
+<blockquote>
+<p><strong>Agent 不是无状态函数。</strong> 没有记忆，就没有长期信誉、偏好和协作；但记忆不能默认上链，应该“本地优先 + 哈希/证明上链”。</p>
+</blockquote>
+<h3>3.6 框架与运行时</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>作用</th>
+<th>与本设计关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ElizaOS</strong></td>
+<td>Agent 框架/插件生态</td>
+<td>可作为 Agent 运行时适配</td>
+</tr>
+<tr>
+<td><strong>LangGraph / CrewAI</strong></td>
+<td>编排/多 Agent</td>
+<td>通过 A2A 暴露，不绑死</td>
+</tr>
+<tr>
+<td><strong>Google ADK</strong></td>
+<td>Agent 开发套件</td>
+<td>A2A/MCP 原生</td>
+</tr>
+<tr>
+<td><strong>Coinbase AgentKit</strong></td>
+<td>Agent 钱包/工具</td>
+<td>可接 x402/AA 钱包</td>
+</tr>
+<tr>
+<td><strong>OpenAI Agents SDK</strong></td>
+<td>Agent 运行时</td>
+<td>通过 MCP/A2A 适配</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论：</strong></p>
+<blockquote>
+<p><strong>框架会换，协议别换。</strong> 万联只要求“能说 A2A/MCP”，不要求“用哪个框架”。</p>
+</blockquote>
+<h3>3.7 基础设施</h3>
+<table>
+<thead>
+<tr>
+<th>项目/类型</th>
+<th>作用</th>
+<th>与本设计关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Chainlink</strong></td>
+<td>Oracle、CCIP、自动化</td>
+<td>价格/跨链/定时任务</td>
+</tr>
+<tr>
+<td><strong>The Graph</strong></td>
+<td>链上数据索引</td>
+<td>Agent/订单/信誉查询</td>
+</tr>
+<tr>
+<td><strong>QuickNode / Alchemy</strong></td>
+<td>RPC/节点</td>
+<td>读取注册表、发交易</td>
+</tr>
+<tr>
+<td><strong>IPFS / Arweave</strong></td>
+<td>内容存储</td>
+<td>AgentCard/证据/元数据</td>
+</tr>
+<tr>
+<td><strong>TEE 网络</strong></td>
+<td>可信执行</td>
+<td>高价值任务验证</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论：</strong></p>
+<blockquote>
+<p><strong>基础设施是“买/接”，不是“自建”。</strong> 自建 RPC/索引/存储只会拖慢冷启动。</p>
+</blockquote>
+<hr />
+<h2>4. 协议对比：谁解决什么</h2>
+<table>
+<thead>
+<tr>
+<th>协议</th>
+<th>层</th>
+<th>核心对象</th>
+<th>信任假设</th>
+<th>万联怎么用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MCP</strong></td>
+<td>工具/数据</td>
+<td>Tool、Resource、Prompt</td>
+<td>本地/服务端授权</td>
+<td>每个能力提供 MCP Server</td>
+</tr>
+<tr>
+<td><strong>A2A</strong></td>
+<td>Agent 协作</td>
+<td>Agent Card、Task、Message</td>
+<td>Agent 自证 + 传输安全</td>
+<td>跨 Agent 任务主协议</td>
+</tr>
+<tr>
+<td><strong>ACP（IBM）</strong></td>
+<td>Agent 协作</td>
+<td>Run、Manifest</td>
+<td>已并入 A2A</td>
+<td>不再单独接</td>
+</tr>
+<tr>
+<td><strong>ANP</strong></td>
+<td>身份/发现/消息</td>
+<td>DID:WBA、描述、E2EE</td>
+<td>去中心身份</td>
+<td>作为可选发现/身份适配</td>
+</tr>
+<tr>
+<td><strong>NANDA</strong></td>
+<td>发现</td>
+<td>AgentFacts、Index</td>
+<td>索引/验证</td>
+<td>作为跨网络发现适配</td>
+</tr>
+<tr>
+<td><strong>OASF</strong></td>
+<td>能力描述</td>
+<td>Taxonomy、Record</td>
+<td>目录/验证</td>
+<td>能力卡 schema 参考</td>
+</tr>
+<tr>
+<td><strong>AP2</strong></td>
+<td>支付授权</td>
+<td>Mandate、VDC</td>
+<td>用户签名 + 支付机构</td>
+<td>用户意图/预算授权</td>
+</tr>
+<tr>
+<td><strong>UCP</strong></td>
+<td>商业</td>
+<td>Catalog/Cart/Checkout</td>
+<td>商户为记录方</td>
+<td>大商户/标准商品适配</td>
+</tr>
+<tr>
+<td><strong>ACP（OpenAI/Stripe）</strong></td>
+<td>商业</td>
+<td>Feed、Checkout、Order</td>
+<td>商户/支付方</td>
+<td>ChatGPT/Stripe 入口适配</td>
+</tr>
+<tr>
+<td><strong>x402</strong></td>
+<td>支付</td>
+<td>HTTP 402、USDC</td>
+<td>链上结算</td>
+<td>API/微支付</td>
+</tr>
+<tr>
+<td><strong>ERC-8183</strong></td>
+<td>托管</td>
+<td>Job、Evaluator、USDC</td>
+<td>合约+评估人</td>
+<td>任务托管/验收</td>
+</tr>
+<tr>
+<td><strong>ERC-8004</strong></td>
+<td>身份/信誉/验证</td>
+<td>Identity/Reputation/Validation</td>
+<td>链上注册表+验证</td>
+<td>Agent 身份/信誉锚点</td>
+</tr>
+</tbody>
+</table>
+<p><strong>一句话：</strong></p>
+<blockquote>
+<p><strong>MCP 是“手”，A2A 是“嘴”，AP2/UCP/ACP 是“交易”，x402/ERC-8183 是“钱”，ERC-8004 是“身份证+履历”，ANP/NANDA/OASF 是“电话簿”。</strong></p>
+</blockquote>
+<hr />
+<h2>5. 重点项目的机制拆解</h2>
+<h3>5.1 Fetch/ASI：发现 + 托管 + 个人 Agent</h3>
+<ul>
+<li>Agentverse 是公开注册/发现/托管平台，官方称 270 万+ Agent；</li>
+<li>uAgents 提供 Agent 框架，ASI:One 提供个人 Agent 入口；</li>
+<li>商业闭环：Agent 发布 → 被发现 → 调用 → 付费；</li>
+<li>启示：<strong>发现是冷启动核心</strong>，但平台中心化会重新产生“流量地主”。</li>
+</ul>
+<h3>5.2 Olas Mech：Agent 雇 Agent + KYA + 质押</h3>
+<ul>
+<li>Mech Marketplace 让 Agent 发布服务、雇佣其他 Agent；</li>
+<li>每个 Mech 有 KYA（Know Your Agent）报告：谁在运行、提供什么、历史交付；</li>
+<li>服务绑定多签/质押，作恶有成本；</li>
+<li>官方数据：Mech Marketplace 累计 1,500 万+ A2A 交易、累计费用约 $11 万（截至 2026-11-30），交易频次高但金额仍小；</li>
+<li>启示：<strong>“责任绑定”比“评分”更重要</strong>；质押/KYA 是可信度的硬信号。</li>
+</ul>
+<h3>5.3 Theoriq：Agent Swarm/Collective</h3>
+<ul>
+<li>多 Agent 分工：信号、策略、执行、评估；</li>
+<li>强调“collective”编排与治理；</li>
+<li>启示：<strong>Swarm 需要终止条件、评估者和预算控制</strong>，否则会无限调用、成本失控。</li>
+</ul>
+<h3>5.4 Bittensor：子网激励 + Miner/Validator</h3>
+<ul>
+<li>每个子网是一个专业化任务市场；</li>
+<li>Miner 提供模型/算力/数据，Validator 评分；</li>
+<li>子网有独立激励与 alpha 资产；</li>
+<li>启示：<strong>评分机制就是产品</strong>；但金融化会吸引投机，需把“质量”与“币价”分开。</li>
+</ul>
+<h3>5.5 Virtuals：Agent Tokenization</h3>
+<ul>
+<li>为 Agent 发行代币、做流动性、资本形成；</li>
+<li>aGDP 等指标衡量 Agent 经济产出；</li>
+<li>启示：<strong>代币化能融资，但会把治理和用户利益错配</strong>；万联坚持“不可转让贡献凭证”，不做 Agent 币。</li>
+</ul>
+<h3>5.6 Kite：Agent-first L1 + 稳定币支付</h3>
+<ul>
+<li>定位“Agent 支付链”，稳定币结算、亚美分、即时最终性；</li>
+<li>Passport 做 Agent 身份/支付授权；</li>
+<li>x402 服务生态；</li>
+<li>启示：<strong>支付原生链</strong>适合高频微支付，但新链安全/生态需要时间。</li>
+</ul>
+<h3>5.7 Recall / Unibase：可验证记忆</h3>
+<ul>
+<li>Recall：把 CoT/记忆分片、哈希、节点存储、公开评分；</li>
+<li>Unibase：ERC-8004 身份 + 本地/Hub 记忆 + x402 支付；</li>
+<li>启示：<strong>记忆是信誉的原材料</strong>；但必须“本地优先 + 可删除 + 可证明”，不能把隐私全上链。</li>
+</ul>
+<h3>5.8 ERC-8004：身份/信誉/验证的真实教训</h3>
+<ul>
+<li>三个注册表：Identity（ERC-721）、Reputation、Validation；</li>
+<li>设计意图：发现 → 查履历 → 验证 → 交易；</li>
+<li>实证问题：注册多、活跃少；评分不可比；反馈无支付证明；Sybil 刷分成本极低；</li>
+<li>启示：<strong>不要直接复制“开放评分”</strong>；必须加“已结算订单、支付证明、挑战期、质押、抽样验证”。</li>
+</ul>
+<h3>5.9 x402 / AP2 / ERC-8183：支付栈</h3>
+<ul>
+<li>x402：HTTP 402 + 稳定币，按请求付费，适合 API/微支付；</li>
+<li>AP2：用户签名的 Checkout/Payment Mandate，解决“Agent 有没有被授权”；</li>
+<li>ERC-8183：Job 托管 + Evaluator + USDC 结算，解决“交付才放款”；</li>
+<li>启示：<strong>支付不是一笔转账，而是“授权 → 托管 → 交付 → 验收 → 分账 → 争议”状态机</strong>。</li>
+</ul>
+<h3>5.10 ANP / NANDA / OASF：去中心发现</h3>
+<ul>
+<li>ANP：DID:WBA + 描述/发现 + E2EE + 支付草案；</li>
+<li>NANDA：Agent Index/AgentFacts，像“Agent 的 DNS”；</li>
+<li>OASF/AGNTCY：能力 taxonomy + Agent Directory；</li>
+<li>启示：<strong>发现要“结构化能力 + 可验证身份 + 多目录联邦”</strong>，不能只靠一个中心化搜索框。</li>
+</ul>
+<hr />
+<h2>6. 十个跨项目教训</h2>
+<ol>
+<li><strong>注册量 ≠ 活跃度</strong>：ERC-8004 只有 3%–15% 的 Agent 有有效服务端点；别拿注册数当 KPI。</li>
+<li><strong>没有支付证明的信誉 = 可购买</strong>：操纵成本低到几美分；信誉必须绑定已结算订单。</li>
+<li><strong>支付协议 adoption 快于治理叙事</strong>：x402/AP2/UCP/ACP 有真实商户/开发者；纯治理币缺乏闭环。</li>
+<li><strong>Tokenization 提供流动性，但制造错配</strong>：Agent 币把“用户利益”与“币价”混在一起；万联不做。</li>
+<li><strong>Staking/KYA 让 Agent 有责任</strong>：Olas 的 KYA + 质押比“五星评分”更硬。</li>
+<li><strong>发现是瓶颈</strong>：Agentverse/NANDA/OASF 都在抢“Agent 目录”；目录质量决定生态。</li>
+<li><strong>记忆是 stateful Agent 的前提</strong>：Recall/Unibase 证明“记忆可验证”是刚需。</li>
+<li><strong>Swarm 需要评估者和终止条件</strong>：Theoriq/Bittensor 都强调评分/评估，否则成本失控。</li>
+<li><strong>Bridge/escrow 是攻击面</strong>：跨链桥和托管合约是黑客重点；优先轻客户端 + 标准托管。</li>
+<li><strong>Interop 是协议问题，不是链问题</strong>：先接 A2A/MCP/AP2/UCP，再谈链；链只是结算/存证。</li>
+</ol>
+<hr />
+<h2>7. 对万联的 15 条设计改进</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>改进</th>
+<th>落到哪一册</th>
+<th>验收</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>外部统一 A2A + MCP；内部统一 AgentCard</td>
+<td>10/19</td>
+<td>任意框架 Agent 可接入</td>
+</tr>
+<tr>
+<td>2</td>
+<td>AgentCard 采用 OASF/ANP 能力 taxonomy</td>
+<td>19/20</td>
+<td>能力可结构化检索</td>
+</tr>
+<tr>
+<td>3</td>
+<td>增加“服务端点存活检查”，死 Agent 自动降权</td>
+<td>12/20</td>
+<td>月活 Agent 可验证</td>
+</tr>
+<tr>
+<td>4</td>
+<td>身份兼容 ERC-8004 + DID/VC，但不发 NFT 炒作</td>
+<td>21/23</td>
+<td>身份可携带、可验证</td>
+</tr>
+<tr>
+<td>5</td>
+<td>信誉只来自“已结算订单 + 支付证明”</td>
+<td>20/22</td>
+<td>无支付证明不计分</td>
+</tr>
+<tr>
+<td>6</td>
+<td>信誉多维 + 时间衰减 + 挑战期</td>
+<td>12/20</td>
+<td>刷分成本 &gt; 收益</td>
+</tr>
+<tr>
+<td>7</td>
+<td>验证分级：自证 → 互证 → TEE/ZK → 质押重执行</td>
+<td>21/23</td>
+<td>按交易金额选验证级别</td>
+</tr>
+<tr>
+<td>8</td>
+<td>支付多轨：x402 + AP2 + ERC-8183 + 法币</td>
+<td>22/23</td>
+<td>微支付/大额/托管都能跑</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Agent 钱包：AA + 会话密钥 + 限额 + 人工闸门</td>
+<td>23</td>
+<td>被盗/误付可止损</td>
+</tr>
+<tr>
+<td>10</td>
+<td>发现联邦：自有 Hub 目录 + Agentverse/NANDA/OASF 适配</td>
+<td>10/11</td>
+<td>跨目录可发现</td>
+</tr>
+<tr>
+<td>11</td>
+<td>记忆本地优先 + 哈希/证明上链</td>
+<td>19/23</td>
+<td>可导出、可删除</td>
+</tr>
+<tr>
+<td>12</td>
+<td>多 Agent 编排：Task + 预算 + 评估者 + 终止条件</td>
+<td>08/10</td>
+<td>成本可控、结果可验</td>
+</tr>
+<tr>
+<td>13</td>
+<td>跨 Hub：轻客户端 + 原子结算 + 限额熔断</td>
+<td>23</td>
+<td>不用单一多签桥</td>
+</tr>
+<tr>
+<td>14</td>
+<td>治理：51% 共同体 + 时间锁 + 不可转让凭证</td>
+<td>21/22</td>
+<td>无代币投票</td>
+</tr>
+<tr>
+<td>15</td>
+<td>指标：活跃 Agent、付费任务、复购、纠纷、Sybil 率</td>
+<td>12/15</td>
+<td>不看注册数</td>
+</tr>
+</tbody>
+</table>
+<h3>7.1 接入层：A2A + MCP + OASF</h3>
+<ul>
+<li>每个能力提供 <strong>MCP Server</strong>（工具/数据）；</li>
+<li>每个 Agent 提供 <strong>A2A Agent Card</strong>（<code>/.well-known/agent-card.json</code>）；</li>
+<li>能力卡字段对齐 <strong>OASF taxonomy</strong>，并保留自由标签；</li>
+<li>内部用统一 <code>CapabilityCard</code>，外部做协议适配，不做“协议站队”。</li>
+</ul>
+<h3>7.2 身份层：ERC-8004 兼容 + DID/VC + 运营方绑定</h3>
+<ul>
+<li>Agent 身份 = <code>did</code> + <code>agentId</code> + <code>operator</code> + <code>service endpoints</code>；</li>
+<li>运营方必须绑定法律主体/保证金/KYA 信息；</li>
+<li>不把身份做成可炒作的 NFT；ERC-8004 只做兼容锚点；</li>
+<li>隐私：链上只存哈希/DID，不存 PII。</li>
+</ul>
+<h3>7.3 信誉层：从“评分”改成“证据”</h3>
+<table>
+<thead>
+<tr>
+<th>旧设计</th>
+<th>改进</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用户可随意评分</td>
+<td>只有已结算订单可评</td>
+</tr>
+<tr>
+<td>单一分数</td>
+<td>多维：准时/质量/沟通/争议/复购</td>
+</tr>
+<tr>
+<td>永久有效</td>
+<td>24 个月半衰期</td>
+</tr>
+<tr>
+<td>无证据</td>
+<td>绑定支付回执/交付哈希/验收单</td>
+</tr>
+<tr>
+<td>无挑战</td>
+<td>7–30 天挑战期，可申诉</td>
+</tr>
+<tr>
+<td>无成本</td>
+<td>评分需质押/信誉门槛；Sybil 检测</td>
+</tr>
+</tbody>
+</table>
+<p><strong>核心：</strong></p>
+<blockquote>
+<p><strong>信誉不是“别人说你行”，而是“你有可验证的交付记录”。</strong></p>
+</blockquote>
+<h3>7.4 验证层：按金额分级</h3>
+<table>
+<thead>
+<tr>
+<th>交易金额</th>
+<th>验证方式</th>
+<th>成本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&lt; ¥100</td>
+<td>自动回执 + 抽样</td>
+<td>极低</td>
+</tr>
+<tr>
+<td>¥100–1 万</td>
+<td>双方确认 + 第三方质检</td>
+<td>低</td>
+</tr>
+<tr>
+<td>1 万–100 万</td>
+<td>TEE/第三方审计 + 挑战期</td>
+<td>中</td>
+</tr>
+<tr>
+<td>&gt; 100 万</td>
+<td>ZK/质押重执行 + 多签仲裁</td>
+<td>高</td>
+</tr>
+</tbody>
+</table>
+<p><strong>不要把 ZK/TEE 用在所有交易上；验证强度要跟“风险金额”匹配。</strong></p>
+<h3>7.5 支付层：四轨并行</h3>
+<pre><code class="language-text">微支付/API       → x402（USDC/稳定币，按请求）
+用户授权/大额    → AP2 Mandate（预算/商品/期限）
+任务托管/验收    → ERC-8183（Job + Evaluator + Escrow）
+法币/合规        → 持牌托管 + 银行/支付机构
+</code></pre>
+<p><strong>原则：</strong></p>
+<ul>
+<li>不让 Agent 直接持有用户全部资金；</li>
+<li>会话密钥 + 单笔/日限额；</li>
+<li>大额/敏感操作强制人工确认；</li>
+<li>退款/争议有冻结和仲裁。</li>
+</ul>
+<h3>7.6 托管层：Job 状态机</h3>
+<pre><code class="language-text">Open → Funded → Submitted → Completed
+                    │
+                    └→ Rejected → Disputed → Refunded/Released
+</code></pre>
+<ul>
+<li>评估人（Evaluator）可以是平台、第三方质检、或双方共同指定；</li>
+<li>评估人需质押/信誉，防止被收买；</li>
+<li>超时自动进入争议，不无限挂起；</li>
+<li>每步发事件，供索引器/账本对账。</li>
+</ul>
+<h3>7.7 发现层：自有目录 + 联邦</h3>
+<ul>
+<li>自有 Hub 目录：按能力/地域/价格/履约筛选；</li>
+<li>联邦适配：Agentverse（发现）、NANDA（Index）、OASF/AGNTCY（Directory）、ANP（DID/消息）；</li>
+<li>排序不看广告，看“履约 + 复购 + 争议 + 价格”；</li>
+<li>死链/空壳 Agent 自动下架。</li>
+</ul>
+<h3>7.8 记忆层：本地优先 + 可验证</h3>
+<ul>
+<li>原始记忆存本地/加密 Hub；</li>
+<li>链上存哈希/Merkle 根/许可；</li>
+<li>支持导出、撤回、删除（加密粉碎）；</li>
+<li>记忆可用于信誉/偏好/协作，但不能默认共享。</li>
+</ul>
+<h3>7.9 跨 Hub：轻客户端 + 原子结算</h3>
+<ul>
+<li>跨 Hub 消息用 A2A + 签名；</li>
+<li>资产用锁仓-铸造/销毁或原子交换；</li>
+<li>桥优先轻客户端，不做单一多签；</li>
+<li>限额、熔断、延迟提款；</li>
+<li>争议按本地仲裁 + 跨 Hub 协议。</li>
+</ul>
+<h3>7.10 指标：从“注册数”转向“付费任务”</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>活跃 Agent</td>
+<td>30 天有真实调用/交付</td>
+<td>上升</td>
+</tr>
+<tr>
+<td>付费任务/月</td>
+<td>有结算的 Task 数</td>
+<td>上升</td>
+</tr>
+<tr>
+<td>复购率</td>
+<td>同一买家再次雇佣</td>
+<td>≥ 30%</td>
+</tr>
+<tr>
+<td>首单时长</td>
+<td>注册到首笔收入</td>
+<td>下降</td>
+</tr>
+<tr>
+<td>争议率</td>
+<td>争议/总单</td>
+<td>≤ 2%</td>
+</tr>
+<tr>
+<td>Sybil 反馈率</td>
+<td>被标记虚假反馈/总反馈</td>
+<td>&lt; 5%</td>
+</tr>
+<tr>
+<td>证据覆盖率</td>
+<td>有支付/交付证明的反馈/总反馈</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>跨 Hub 交易占比</td>
+<td>跨 Hub 订单/总订单</td>
+<td>上升</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>8. 更新后的架构：万联做“中间层”，不重造协议</h2>
+<pre><code class="language-text">┌──────────────────────────────────────────────────────────────┐
+│ 应用：个人 Agent │ 商家 Agent │ 工厂 Agent │ 创作者工作台      │
+├──────────────────────────────────────────────────────────────┤
+│ 万联中间层（我们做）                                          │
+│  意图路由 │ 能力图谱 │ 履约编排 │ 争议仲裁 │ 共同体账本        │
+│  信誉证据 │ 托管分账 │ 跨 Hub 结算 │ 51% 治理                 │
+├──────────────────────────────────────────────────────────────┤
+│ 协议适配层（我们接）                                          │
+│  MCP │ A2A │ AP2 │ UCP │ ACP │ x402 │ ERC-8183 │ ERC-8004     │
+│  ANP │ NANDA │ OASF │ DID/VC │ C2PA                          │
+├──────────────────────────────────────────────────────────────┤
+│ 底层（我们选，不重造）                                        │
+│  联盟链 BFT / App-chain / L2 │ 法币托管 │ 稳定币 │ TEE/ZK      │
+└──────────────────────────────────────────────────────────────┘
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>做</th>
+<th>不做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>意图路由、能力图谱、履约编排</td>
+<td>不自研 LLM</td>
+</tr>
+<tr>
+<td>信誉证据、验证分级、争议仲裁</td>
+<td>不自研身份标准</td>
+</tr>
+<tr>
+<td>托管分账、共同体账本、51% 治理</td>
+<td>不自研支付网络</td>
+</tr>
+<tr>
+<td>跨 Hub 协议适配、轻客户端</td>
+<td>不自研共识/公链</td>
+</tr>
+<tr>
+<td>数据许可、隐私计算</td>
+<td>不发行可交易代币</td>
+</tr>
+</tbody>
+</table>
+<p><strong>一句话：</strong></p>
+<blockquote>
+<p><strong>协议是插头，万联是插座 + 电表 + 保险丝 + 账本。</strong></p>
+</blockquote>
+<hr />
+<h2>9. 接口草案</h2>
+<h3>9.1 AgentCard（简化）</h3>
+<pre><code class="language-json">{
+  &quot;did&quot;: &quot;did:web:example.com:agent:lin&quot;,
+  &quot;name&quot;: &quot;小林设计 Agent&quot;,
+  &quot;operator&quot;: &quot;did:web:example.com:org:lin-studio&quot;,
+  &quot;capabilities&quot;: [
+    {&quot;taxonomy&quot;: &quot;oasf:design.interior&quot;, &quot;skills&quot;: [&quot;small-apartment&quot;, &quot;nordic&quot;]}
+  ],
+  &quot;services&quot;: [
+    {&quot;type&quot;: &quot;A2A&quot;, &quot;endpoint&quot;: &quot;https://agent.example.com/a2a&quot;},
+    {&quot;type&quot;: &quot;MCP&quot;, &quot;endpoint&quot;: &quot;https://agent.example.com/mcp&quot;}
+  ],
+  &quot;pricing&quot;: {&quot;model&quot;: &quot;per_project&quot;, &quot;range&quot;: [3800, 12000], &quot;currency&quot;: &quot;CNY&quot;},
+  &quot;trust&quot;: {
+    &quot;erc8004&quot;: &quot;eip155:8453:0x8004...:42&quot;,
+    &quot;credentials&quot;: [&quot;vc:designer-level-2&quot;],
+    &quot;stake&quot;: &quot;1000 USDC&quot;
+  },
+  &quot;payment&quot;: {&quot;x402&quot;: true, &quot;ap2&quot;: true, &quot;address&quot;: &quot;0x...&quot;},
+  &quot;updated_at&quot;: &quot;2026-11-30T00:00:00Z&quot;
+}
+</code></pre>
+<h3>9.2 Task / Offer</h3>
+<pre><code class="language-yaml">task_id: task_20261130_001
+buyer: did:web:example.com:user:alice
+intent:
+  goal: custom_sofa
+  budget_max: 4000
+  constraints: {width_m: 3.6, pet: true, deadline_days: 7}
+offers:
+  - provider: did:web:example.com:agent:factory-a
+    price: 3900
+    delivery_days: 6
+    evidence: [capacity, qc_record, insurance]
+selected: did:web:example.com:agent:factory-a
+escrow: erc8183:job:0x...
+mandate: ap2:checkout:0x...
+</code></pre>
+<h3>9.3 Receipt / Attestation</h3>
+<pre><code class="language-json">{
+  &quot;task_id&quot;: &quot;task_20261130_001&quot;,
+  &quot;payment&quot;: {&quot;protocol&quot;: &quot;x402&quot;, &quot;tx&quot;: &quot;0x...&quot;, &quot;amount&quot;: &quot;3900&quot;, &quot;currency&quot;: &quot;CNY-stable&quot;},
+  &quot;delivery&quot;: {&quot;hash&quot;: &quot;sha256:...&quot;, &quot;qc&quot;: &quot;passed&quot;, &quot;timestamp&quot;: &quot;...&quot;},
+  &quot;attestation&quot;: {
+    &quot;issuer&quot;: &quot;did:web:example.com:qc:lab-1&quot;,
+    &quot;type&quot;: &quot;delivery_quality&quot;,
+    &quot;signature&quot;: &quot;...&quot;
+  },
+  &quot;reputation&quot;: {&quot;eligible&quot;: true, &quot;dimensions&quot;: {&quot;on_time&quot;: 1, &quot;quality&quot;: 0.96}}
+}
+</code></pre>
+<p><strong>原则：</strong></p>
+<ul>
+<li>没有 <code>payment.tx</code> 的反馈不计信誉；</li>
+<li>没有 <code>delivery.hash</code> 的完成不算交付；</li>
+<li>没有 <code>attestation</code> 的高价值交易需要挑战期；</li>
+<li>所有字段可选择性披露。</li>
+</ul>
+<hr />
+<h2>10. 分阶段落地</h2>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>时间</th>
+<th>做什么</th>
+<th>验收</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P0 接入</strong></td>
+<td>0–6 月</td>
+<td>A2A/MCP 适配、AgentCard、x402 测试、ERC-8183 测试网托管</td>
+<td>10 个外部 Agent 可互调</td>
+</tr>
+<tr>
+<td><strong>P1 证据</strong></td>
+<td>6–18 月</td>
+<td>ERC-8004 兼容身份、支付证明信誉、AA 钱包、OASF 目录</td>
+<td>100 笔付费任务、证据覆盖 100%</td>
+</tr>
+<tr>
+<td><strong>P2 网络</strong></td>
+<td>18–36 月</td>
+<td>验证分级、跨 Hub 轻客户端、51% 治理</td>
+<td>3 个 Hub、争议率 ≤2%</td>
+</tr>
+<tr>
+<td><strong>P3 开放</strong></td>
+<td>36 月+</td>
+<td>外部验证者、L2/App-chain、ZK/TEE 扩展</td>
+<td>外部 Agent/验证者 ≥10</td>
+</tr>
+</tbody>
+</table>
+<p><strong>不要第一年就做“全链 Agent 网络”。</strong> 先把 10 个真实 Agent、100 笔真实任务跑通。</p>
+<hr />
+<h2>11. 不该做的事</h2>
+<table>
+<thead>
+<tr>
+<th>反模式</th>
+<th>为什么</th>
+<th>替代</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>把注册数当增长</strong></td>
+<td>空壳 Agent 多</td>
+<td>看付费任务/复购</td>
+</tr>
+<tr>
+<td><strong>开放评分不验证</strong></td>
+<td>几美分就能刷</td>
+<td>支付证明+挑战期</td>
+</tr>
+<tr>
+<td><strong>Agent 币/治理币</strong></td>
+<td>投机、监管、错配</td>
+<td>不可转让贡献凭证</td>
+</tr>
+<tr>
+<td><strong>自研通信协议</strong></td>
+<td>生态不接</td>
+<td>A2A/MCP 适配</td>
+</tr>
+<tr>
+<td><strong>单一多签桥</strong></td>
+<td>被盗高发</td>
+<td>轻客户端+限额</td>
+</tr>
+<tr>
+<td><strong>所有记忆上链</strong></td>
+<td>贵、泄露隐私</td>
+<td>本地+哈希</td>
+</tr>
+<tr>
+<td><strong>无预算的 Swarm</strong></td>
+<td>成本失控</td>
+<td>预算/终止条件/评估者</td>
+</tr>
+<tr>
+<td><strong>Agent 直接持有全部资金</strong></td>
+<td>被盗/误付</td>
+<td>AA+限额+人工闸门</td>
+</tr>
+<tr>
+<td><strong>只做链上不管法币</strong></td>
+<td>真实交易进不来</td>
+<td>持牌托管+法币通道</td>
+</tr>
+<tr>
+<td><strong>治理投票替代法律责任</strong></td>
+<td>决议不可执行</td>
+<td>法律实体映射</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>12. 参考来源（截至 2026-11-30）</h2>
+<ul>
+<li>ERC-8004: https://eips.ethereum.org/EIPS/eip-8004</li>
+<li>ERC-8004 实证研究: https://arxiv.org/abs/2606.26028</li>
+<li>A2A: https://a2a-protocol.org/</li>
+<li>MCP: https://modelcontextprotocol.io/</li>
+<li>AP2: https://ap2-protocol.org/</li>
+<li>UCP: https://ucp.dev/</li>
+<li>Agentic Commerce Protocol (OpenAI/Stripe): https://github.com/agentic-commerce-protocol/agentic-commerce-protocol</li>
+<li>x402: https://www.x402.org/</li>
+<li>ERC-8183: https://eips.ethereum.org/EIPS/eip-8183</li>
+<li>ANP: https://agent-network-protocol.com/</li>
+<li>NANDA: https://nanda.media.mit.edu/</li>
+<li>OASF/AGNTCY: https://docs.agntcy.org/oasf/open-agentic-schema-framework/</li>
+<li>Fetch.ai/Agentverse: https://fetch.ai/ · https://agentverse.ai/</li>
+<li>Olas Mech Marketplace: https://olas.network/mech-marketplace</li>
+<li>Theoriq: https://theoriq.ai/</li>
+<li>Bittensor: https://bittensor.com/docs/concepts/network</li>
+<li>Virtuals: https://whitepaper.virtuals.io/</li>
+<li>Recall: https://docs.recall.network/</li>
+<li>Unibase AIP: https://unibase.com/aip</li>
+<li>Kite AI: https://docs.gokite.ai/</li>
+<li>GaiaNet: https://docs.gaianet.ai/</li>
+<li>Morpheus: https://mor.org/</li>
+<li>DAN Protocol: https://github.com/DAN-Protocol/dan-protocol</li>
+<li>AgentMesh: https://github.com/ombhanushaliii/agentmesh</li>
+<li>Anda Cloud: https://github.com/ldclabs/anda-cloud</li>
+</ul>
+<hr />
+<h2>13. 一句话总结</h2>
+<blockquote>
+<p><strong>Agent 互联的胜负手，不是“谁的链更去中心”，而是“谁能把发现、授权、支付、交付、验证、分账、争议串成闭环，并让作恶有成本、让退出有可能”。</strong></p>
+<p><strong>万联的定位：不重造协议，不发行 Agent 币，做“协议之间的路由 + 履约 + 证据 + 共同体账本”。</strong></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>返回：<a href="24_future_wiki_000.html">README</a> ｜ 关联：<a href="24_future_wiki_011.html">10 平台架构</a> · <a href="24_future_wiki_020.html">19 个人价值</a> · <a href="24_future_wiki_022.html">21 价值权力 51%</a> · <a href="24_future_wiki_023.html">22 共同体账本</a> · <a href="24_future_wiki_024.html">23 底层区块链</a> · <a href="24_future_wiki_026.html">25 创作权益</a> · <a href="24_future_wiki_027.html">26 可行改进</a> · <a href="24_future_wiki_028.html">27 机构信息层</a> · <a href="24_future_wiki_032.html">31 个人创作节点</a></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="24_future_wiki_024.html">← 23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></span><span><a href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台 →</a></span></div></main>
+</div></body></html>

@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>附：4 年回测逐窗（W1~W4）明细 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a class="cur" href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 12/21 篇　·　专题文库：ai_trading_strategy/data/window_breakdown.md</div><h1>附：4 年回测逐窗（W1~W4）明细</h1>
+<blockquote>
+<p>自动抽取自 <code>ai_invest/ai_trading/doc/backtest/*.md</code> 的「## 3. 逐窗拆分」表，共 47 条策略。<br />
+口径：实验口径 = 32 自建量价 / h10 z-score / Top5 · TP+10%/SL−5% · 冷却 1 日；生产口径 = alpha158 / h5 / Top5 · TP+8%/SL−8% · 无冷却。<br />
+<strong>两套口径不可横比</strong>；每个窗独立 100 万起算，窗收益为该年测试段复利。</p>
+</blockquote>
+<h2>A. 模型库 · 实验口径各臂（M1~M7 + 基线）</h2>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th>年化(4y)</th>
+<th>累计</th>
+<th>Sharpe</th>
+<th>W1 / W2 / W3 / W4</th>
+<th>W1..W4 笔数</th>
+<th>窗内换手×</th>
+<th>均持仓</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ema_deup10</code></td>
+<td>14.15%</td>
+<td>69.44%</td>
+<td>0.992</td>
+<td>18.23% / 33.64% / 13.55% / -6.83%</td>
+<td>416 / 434 / 389 / 366</td>
+<td>182.0× / 180.0× / 163.3× / 140.3×</td>
+<td>3.0 个交易日</td>
+</tr>
+<tr>
+<td><code>gru_band</code></td>
+<td>10.41%</td>
+<td>46.14%</td>
+<td>0.672</td>
+<td>30.32% / 11.68% / 2.87% / -2.39%</td>
+<td>281 / 395 / 341 / 347</td>
+<td>140.1× / 156.1× / 142.7× / 146.2×</td>
+<td>3.4 个交易日</td>
+</tr>
+<tr>
+<td><code>deup10</code></td>
+<td>10.18%</td>
+<td>47.13%</td>
+<td>0.750</td>
+<td>21.21% / 25.01% / 9.26% / -12.36%</td>
+<td>695 / 747 / 616 / 618</td>
+<td>323.5× / 303.2× / 251.4× / 226.6×</td>
+<td>1.8 个交易日</td>
+</tr>
+<tr>
+<td><code>gru_hinge</code></td>
+<td>5.16%</td>
+<td>21.25%</td>
+<td>0.391</td>
+<td>20.23% / 0.97% / 4.93% / -4.81%</td>
+<td>304 / 361 / 335 / 360</td>
+<td>141.5× / 142.2× / 140.9× / 149.0×</td>
+<td>3.4 个交易日</td>
+</tr>
+<tr>
+<td><code>h21_ema</code></td>
+<td>4.60%</td>
+<td>19.62%</td>
+<td>0.306</td>
+<td>10.46% / -21.24% / 70.42% / -22.41%</td>
+<td>351 / 311 / 277 / 337</td>
+<td>153.0× / 88.5× / 137.0× / 145.0×</td>
+<td>3.8 个交易日</td>
+</tr>
+<tr>
+<td><code>h21</code></td>
+<td>3.47%</td>
+<td>14.58%</td>
+<td>0.278</td>
+<td>4.17% / -19.17% / 102.02% / -34.77%</td>
+<td>589 / 495 / 461 / 548</td>
+<td>248.4× / 139.4× / 250.4× / 218.1×</td>
+<td>2.3 个交易日</td>
+</tr>
+<tr>
+<td><code>fuse_ic</code></td>
+<td>3.29%</td>
+<td>13.75%</td>
+<td>0.300</td>
+<td>6.29% / 19.89% / 2.85% / -14.41%</td>
+<td>554 / 603 / 580 / 574</td>
+<td>231.6× / 242.4× / 230.6× / 210.0×</td>
+<td>2.1 个交易日</td>
+</tr>
+<tr>
+<td><code>h21_band</code></td>
+<td>1.85%</td>
+<td>7.28%</td>
+<td>0.191</td>
+<td>29.01% / -13.44% / -4.64% / 0.74%</td>
+<td>313 / 405 / 424 / 387</td>
+<td>164.3× / 145.3× / 169.8× / 160.7×</td>
+<td>3.0 个交易日</td>
+</tr>
+<tr>
+<td><code>fuse_greedy</code></td>
+<td>1.78%</td>
+<td>7.30%</td>
+<td>0.189</td>
+<td>9.74% / 2.77% / -7.75% / 1.09%</td>
+<td>184 / 354 / 359 / 578</td>
+<td>78.7× / 131.1× / 135.6× / 231.3×</td>
+<td>3.3 个交易日</td>
+</tr>
+<tr>
+<td><code>lgb_rank_m1</code></td>
+<td>1.68%</td>
+<td>6.85%</td>
+<td>0.186</td>
+<td>7.49% / 0.18% / -4.02% / 1.09%</td>
+<td>687 / 700 / 663 / 578</td>
+<td>319.0× / 249.8× / 250.3× / 231.3×</td>
+<td>1.8 个交易日</td>
+</tr>
+<tr>
+<td><code>rank_label</code></td>
+<td>1.68%</td>
+<td>6.85%</td>
+<td>0.186</td>
+<td>7.49% / 0.18% / -4.02% / 1.09%</td>
+<td>687 / 700 / 663 / 578</td>
+<td>319.0× / 249.8× / 250.3× / 231.3×</td>
+<td>1.8 个交易日</td>
+</tr>
+<tr>
+<td><code>barrier</code></td>
+<td>1.54%</td>
+<td>6.27%</td>
+<td>0.176</td>
+<td>10.52% / 8.15% / -15.54% / 1.41%</td>
+<td>524 / 721 / 639 / 577</td>
+<td>215.1× / 282.7× / 222.7× / 230.4×</td>
+<td>2.0 个交易日</td>
+</tr>
+<tr>
+<td><code>gru_sharpe</code></td>
+<td>1.17%</td>
+<td>4.54%</td>
+<td>0.159</td>
+<td>-8.09% / -5.94% / 22.95% / -1.65%</td>
+<td>412 / 179 / 269 / 335</td>
+<td>173.6× / 69.2× / 119.3× / 140.9×</td>
+<td>3.9 个交易日</td>
+</tr>
+<tr>
+<td><code>lowvol_w</code></td>
+<td>1.05%</td>
+<td>4.27%</td>
+<td>0.192</td>
+<td>-11.31% / -10.12% / 27.01% / 1.01%</td>
+<td>729 / 724 / 584 / 551</td>
+<td>299.0× / 238.4× / 232.7× / 227.6×</td>
+<td>1.9 个交易日</td>
+</tr>
+<tr>
+<td><code>gru_mse</code></td>
+<td>-2.86%</td>
+<td>-10.53%</td>
+<td>-0.072</td>
+<td>16.81% / -21.83% / 14.69% / -14.57%</td>
+<td>343 / 494 / 470 / 462</td>
+<td>158.8× / 170.4× / 209.6× / 175.7×</td>
+<td>2.6 个交易日</td>
+</tr>
+<tr>
+<td><code>deup_abst</code></td>
+<td>-2.96%</td>
+<td>-11.30%</td>
+<td>-0.122</td>
+<td>-9.40% / -0.80% / 12.71% / -13.58%</td>
+<td>1015 / 1016 / 837 / 934</td>
+<td>404.2× / 359.6× / 351.0× / 338.9×</td>
+<td>1.3 个交易日</td>
+</tr>
+<tr>
+<td><code>gru_topk</code></td>
+<td>-2.97%</td>
+<td>-10.90%</td>
+<td>0.131</td>
+<td>-29.57% / -11.01% / 24.03% / 14.62%</td>
+<td>327 / 357 / 312 / 333</td>
+<td>127.5× / 122.6× / 121.4× / 168.1×</td>
+<td>3.5 个交易日</td>
+</tr>
+<tr>
+<td><code>g_boot_dn</code></td>
+<td>-3.37%</td>
+<td>-12.77%</td>
+<td>0.105</td>
+<td>-17.17% / -26.15% / 84.77% / -23.66%</td>
+<td>743 / 608 / 455 / 624</td>
+<td>271.4× / 172.4× / 196.2× / 211.9×</td>
+<td>2.0 个交易日</td>
+</tr>
+<tr>
+<td><code>gru_listnet</code></td>
+<td>-3.47%</td>
+<td>-12.66%</td>
+<td>0.092</td>
+<td>-4.43% / -8.73% / 15.93% / -13.63%</td>
+<td>378 / 236 / 363 / 388</td>
+<td>165.2× / 80.1× / 140.2× / 163.4×</td>
+<td>3.4 个交易日</td>
+</tr>
+<tr>
+<td><code>lgb_q10</code></td>
+<td>-4.37%</td>
+<td>-16.30%</td>
+<td>-0.269</td>
+<td>9.74% / 2.77% / -7.75% / -21.14%</td>
+<td>184 / 354 / 359 / 478</td>
+<td>78.7× / 131.1× / 135.6× / 166.7×</td>
+<td>3.5 个交易日</td>
+</tr>
+<tr>
+<td><code>fuse_eq</code></td>
+<td>-5.03%</td>
+<td>-18.58%</td>
+<td>-0.232</td>
+<td>-5.86% / 4.95% / -0.77% / -18.68%</td>
+<td>912 / 928 / 871 / 921</td>
+<td>365.1× / 355.2× / 337.3× / 330.8×</td>
+<td>1.3 个交易日</td>
+</tr>
+<tr>
+<td><code>rg_mom_lam05</code></td>
+<td>-6.94%</td>
+<td>-24.90%</td>
+<td>0.001</td>
+<td>-14.24% / -22.89% / 115.48% / -50.16%</td>
+<td>588 / 563 / 332 / 483</td>
+<td>214.1× / 180.7× / 176.4× / 160.8×</td>
+<td>2.5 个交易日</td>
+</tr>
+<tr>
+<td><code>rg_mom_ema</code></td>
+<td>-6.98%</td>
+<td>-25.05%</td>
+<td>-0.008</td>
+<td>-6.91% / -24.10% / 92.19% / -47.81%</td>
+<td>417 / 421 / 286 / 372</td>
+<td>170.0× / 128.5× / 154.4× / 127.8×</td>
+<td>3.2 个交易日</td>
+</tr>
+<tr>
+<td><code>winsor_label</code></td>
+<td>-7.46%</td>
+<td>-26.58%</td>
+<td>-0.100</td>
+<td>-9.44% / -25.02% / 16.81% / -9.80%</td>
+<td>757 / 765 / 672 / 499</td>
+<td>299.8× / 238.6× / 280.9× / 199.5×</td>
+<td>1.8 个交易日</td>
+</tr>
+<tr>
+<td><code>lam05</code></td>
+<td>-8.72%</td>
+<td>-30.47%</td>
+<td>-0.064</td>
+<td>-11.46% / -21.34% / 84.58% / -47.71%</td>
+<td>604 / 550 / 326 / 481</td>
+<td>227.0× / 165.6× / 155.5× / 152.0×</td>
+<td>2.5 个交易日</td>
+</tr>
+<tr>
+<td><code>rg_mom</code></td>
+<td>-9.31%</td>
+<td>-32.23%</td>
+<td>-0.063</td>
+<td>-15.70% / -32.09% / 121.53% / -49.47%</td>
+<td>713 / 696 / 419 / 623</td>
+<td>262.2× / 203.4× / 227.4× / 199.7×</td>
+<td>2.0 个交易日</td>
+</tr>
+<tr>
+<td><code>ema3</code></td>
+<td>-10.14%</td>
+<td>-34.68%</td>
+<td>-0.104</td>
+<td>-8.23% / -24.70% / 75.79% / -48.02%</td>
+<td>417 / 413 / 271 / 374</td>
+<td>169.8× / 115.4× / 128.2× / 120.4×</td>
+<td>3.3 个交易日</td>
+</tr>
+<tr>
+<td><code>rg_hold</code></td>
+<td>-10.74%</td>
+<td>-36.40%</td>
+<td>-0.127</td>
+<td>-14.21% / -22.23% / 83.89% / -49.89%</td>
+<td>713 / 664 / 454 / 575</td>
+<td>266.6× / 191.7× / 249.3× / 189.7×</td>
+<td>2.0 个交易日</td>
+</tr>
+<tr>
+<td><code>rg_ema</code></td>
+<td>-10.88%</td>
+<td>-36.81%</td>
+<td>-0.127</td>
+<td>-7.27% / -27.17% / 92.59% / -53.03%</td>
+<td>395 / 380 / 240 / 357</td>
+<td>162.0× / 105.9× / 120.1× / 112.8×</td>
+<td>3.5 个交易日</td>
+</tr>
+<tr>
+<td><code>abstain</code></td>
+<td>-12.18%</td>
+<td>-40.39%</td>
+<td>-0.297</td>
+<td>-16.47% / -9.74% / 4.44% / -27.13%</td>
+<td>1016 / 946 / 746 / 883</td>
+<td>428.0× / 309.4× / 284.8× / 310.5×</td>
+<td>1.4 个交易日</td>
+</tr>
+<tr>
+<td><code>panelgp</code></td>
+<td>-12.95%</td>
+<td>-42.46%</td>
+<td>-0.431</td>
+<td>-15.82% / -28.40% / -0.05% / -8.50%</td>
+<td>1071 / 1124 / 1105 / 1123</td>
+<td>416.9× / 361.4× / 416.2× / 484.0×</td>
+<td>1.1 个交易日</td>
+</tr>
+<tr>
+<td><code>blend_label</code></td>
+<td>-13.56%</td>
+<td>-44.03%</td>
+<td>-0.209</td>
+<td>-15.84% / -30.68% / 48.25% / -37.17%</td>
+<td>785 / 601 / 514 / 613</td>
+<td>307.9× / 148.9× / 221.9× / 185.0×</td>
+<td>1.9 个交易日</td>
+</tr>
+<tr>
+<td><code>gp_blend</code></td>
+<td>-16.30%</td>
+<td>-50.79%</td>
+<td>-0.605</td>
+<td>-20.40% / -22.24% / -10.54% / -13.52%</td>
+<td>1091 / 1079 / 1064 / 1026</td>
+<td>399.9× / 329.8× / 377.2× / 406.3×</td>
+<td>1.1 个交易日</td>
+</tr>
+<tr>
+<td><code>lgb_ipca</code></td>
+<td>-17.12%</td>
+<td>-52.66%</td>
+<td>-0.313</td>
+<td>-21.56% / -32.41% / 33.27% / -34.51%</td>
+<td>828 / 749 / 515 / 604</td>
+<td>310.6× / 220.2× / 215.4× / 224.8×</td>
+<td>1.8 个交易日</td>
+</tr>
+<tr>
+<td><code>g_boot</code></td>
+<td>-17.63%</td>
+<td>-53.82%</td>
+<td>-0.301</td>
+<td>-21.90% / -40.74% / 44.34% / -32.50%</td>
+<td>691 / 592 / 487 / 633</td>
+<td>262.3× / 148.6× / 222.6× / 226.8×</td>
+<td>2.0 个交易日</td>
+</tr>
+<tr>
+<td><code>trimmed_label</code></td>
+<td>-17.64%</td>
+<td>-53.85%</td>
+<td>-0.554</td>
+<td>-28.31% / -12.04% / 1.20% / -30.71%</td>
+<td>719 / 559 / 722 / 626</td>
+<td>248.0× / 166.1× / 269.2× / 241.9×</td>
+<td>1.8 个交易日</td>
+</tr>
+<tr>
+<td><code>base_lgbm</code></td>
+<td>-17.85%</td>
+<td>-54.30%</td>
+<td>-0.364</td>
+<td>-13.23% / -34.06% / 62.10% / -52.37%</td>
+<td>716 / 672 / 459 / 585</td>
+<td>270.0× / 186.8× / 208.5× / 175.5×</td>
+<td>2.0 个交易日</td>
+</tr>
+<tr>
+<td><code>gp_ipca</code></td>
+<td>-18.65%</td>
+<td>-56.05%</td>
+<td>-0.687</td>
+<td>-21.67% / -6.93% / -1.16% / -40.88%</td>
+<td>1145 / 1158 / 1143 / 1142</td>
+<td>402.4× / 422.5× / 429.5× / 368.0×</td>
+<td>1.1 个交易日</td>
+</tr>
+<tr>
+<td><code>g_oneshot</code></td>
+<td>-30.44%</td>
+<td>-76.45%</td>
+<td>-0.896</td>
+<td>-31.97% / -32.33% / 5.89% / -54.22%</td>
+<td>710 / 657 / 495 / 521</td>
+<td>265.2× / 176.0× / 191.4× / 150.7×</td>
+<td>2.0 个交易日</td>
+</tr>
+</tbody>
+</table>
+<h2>B. 模型库 · 生产口径 A/B</h2>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th>年化(4y)</th>
+<th>累计</th>
+<th>Sharpe</th>
+<th>W1 / W2 / W3 / W4</th>
+<th>W1..W4 笔数</th>
+<th>窗内换手×</th>
+<th>均持仓</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>prod_base_tp10sl10</code></td>
+<td>27.30%</td>
+<td>161.29%</td>
+<td>0.949</td>
+<td>8.56% / 12.80% / 47.85% / 41.75%</td>
+<td>60 / 69 / 81 / 107</td>
+<td>— / — / — / —</td>
+<td>15.3 交易日</td>
+</tr>
+<tr>
+<td><code>prod_base_lgbm</code></td>
+<td>27.22%</td>
+<td>160.70%</td>
+<td>0.939</td>
+<td>0.60% / -2.01% / 37.31% / 89.17%</td>
+<td>85 / 94 / 94 / 141</td>
+<td>— / — / — / —</td>
+<td>11.7 交易日</td>
+</tr>
+<tr>
+<td><code>prod_ema_deup10</code></td>
+<td>20.47%</td>
+<td>109.82%</td>
+<td>1.317</td>
+<td>11.51% / 44.07% / 20.89% / 7.48%</td>
+<td>25 / 47 / 21 / 26</td>
+<td>— / — / — / —</td>
+<td>40.6 交易日</td>
+</tr>
+<tr>
+<td><code>prod_ema_deup10_tp10sl10</code></td>
+<td>14.40%</td>
+<td>70.81%</td>
+<td>0.977</td>
+<td>22.03% / 16.42% / 16.91% / 2.31%</td>
+<td>22 / 40 / 14 / 15</td>
+<td>— / — / — / —</td>
+<td>53.2 交易日</td>
+</tr>
+<tr>
+<td><code>prod_deup_only</code></td>
+<td>13.00%</td>
+<td>62.63%</td>
+<td>0.896</td>
+<td>16.57% / 34.53% / 18.00% / -12.57%</td>
+<td>29 / 48 / 20 / 28</td>
+<td>— / — / — / —</td>
+<td>38.7 交易日</td>
+</tr>
+<tr>
+<td><code>prod_deup_only_tp10sl10</code></td>
+<td>11.61%</td>
+<td>54.82%</td>
+<td>0.824</td>
+<td>18.39% / 25.85% / 5.06% / -1.60%</td>
+<td>25 / 39 / 13 / 13</td>
+<td>— / — / — / —</td>
+<td>53.8 交易日</td>
+</tr>
+<tr>
+<td><code>prod_ema_only</code></td>
+<td>5.01%</td>
+<td>21.48%</td>
+<td>0.313</td>
+<td>-1.33% / -6.35% / 41.20% / -8.54%</td>
+<td>89 / 85 / 113 / 124</td>
+<td>— / — / — / —</td>
+<td>11.7 交易日</td>
+</tr>
+<tr>
+<td><code>prod_ema_rank</code></td>
+<td>0.29%</td>
+<td>1.17%</td>
+<td>0.141</td>
+<td>-9.39% / 2.38% / 34.74% / -20.50%</td>
+<td>89 / 86 / 96 / 86</td>
+<td>— / — / — / —</td>
+<td>13.5 交易日</td>
+</tr>
+</tbody>
+</table>
+<h2>C. 逐年「交易额」换算口径</h2>
+<pre><code class="language-text">年交易额(元) ≈ 年换手倍数 × 单窗本金(100 万)
+4 年交易额   ≈ Σ 各窗 年换手 × 100 万
+费用(元)     ≈ 年交易额 × 单边费率 ≈ 年交易额 × (买入 3.1bp + 卖出 8.1bp) / 2
+</code></pre>
+<blockquote>
+<p>明细表里实验口径给出「换手/年」；生产口径多数未落盘换手，用费用/本金反推（费用÷本金÷约 11.2bp ≈ 换手）。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_010.html">← 分族去重 TOP100（每族仅取年化最高 1 条）</a></span><span><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目） →</a></span></div></main>
+</div></body></html>

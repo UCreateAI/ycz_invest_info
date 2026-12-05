@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数据字典总览 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="14_data_index.html">14 · 数据字典</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<ul>
+<li><a class="cur" href="14_data_00.html">数据字典总览</a></li>
+<li><a href="14_data_01.html">数据源清单</a></li>
+<li><a href="14_data_02.html">指标定义与口径</a></li>
+<li><a href="14_data_03.html">数据质量与陷阱</a></li>
+<li><a href="14_data_04.html">公司与行业数据字典</a></li>
+</ul></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">14 · 数据字典　·　第 1/5 篇</div><h1>数据字典总览</h1>
+<h2>1. 五个数据库</h2>
+<table>
+<thead>
+<tr>
+<th>库</th>
+<th>内容</th>
+<th>规模</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>eco_miner.db</code></td>
+<td>全球宏观、利率、商品、持仓、行情</td>
+<td>28.3 万条序列 / 91 万行行情</td>
+</tr>
+<tr>
+<td><code>a_share_base.db</code></td>
+<td>A 股主数据、因子、估值、财务</td>
+<td>6,110 只证券 / 37 万条因子</td>
+</tr>
+<tr>
+<td><code>company_intel.db</code></td>
+<td>全球公司估值与评分</td>
+<td>5,690 家公司</td>
+</tr>
+<tr>
+<td><code>nonconsensus.db</code></td>
+<td>A 股市场日频情绪面板</td>
+<td>1,576 个交易日</td>
+</tr>
+<tr>
+<td><code>negative.db</code></td>
+<td>公告负面事件与事件收益</td>
+<td>52 万条公告</td>
+</tr>
+</tbody>
+</table>
+<h2>2. 表规模</h2>
+<p><img alt="数据库表规模：行情与基本面事实表是主体" src="charts/14_data/table_inventory.png" /></p>
+<p><em>图 1　数据库表规模：行情与基本面事实表是主体。各主要表的行数（对数轴）；仅列本项目使用的表。</em></p>
+<h2>3. <code>eco_miner.db</code> 的核心表</h2>
+<table>
+<thead>
+<tr>
+<th>表</th>
+<th>主键</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dim_series</code></td>
+<td>series_id</td>
+<td>序列元数据（名称、单位、频率、区间）</td>
+</tr>
+<tr>
+<td><code>obs_series</code></td>
+<td>(series_id, date)</td>
+<td>观测值长表</td>
+</tr>
+<tr>
+<td><code>dim_instrument</code></td>
+<td>instrument_id</td>
+<td>标的元数据</td>
+</tr>
+<tr>
+<td><code>obs_price</code></td>
+<td>(instrument_id, date)</td>
+<td>日行情（OHLCV）</td>
+</tr>
+<tr>
+<td><code>dim_country</code></td>
+<td>iso3</td>
+<td>国家维度</td>
+</tr>
+<tr>
+<td><code>obs_trade</code></td>
+<td>复合</td>
+<td>贸易矩阵</td>
+</tr>
+<tr>
+<td><code>meta_quality</code></td>
+<td>series_id</td>
+<td>数据体检</td>
+</tr>
+</tbody>
+</table>
+<h2>4. <code>a_share_base.db</code> 的核心表</h2>
+<table>
+<thead>
+<tr>
+<th>表</th>
+<th>行数</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dim_security</code></td>
+<td>6,110</td>
+<td>证券主数据（含退市）</td>
+</tr>
+<tr>
+<td><code>fact_valuation_monthly</code></td>
+<td>110,728</td>
+<td>月频估值（PE/PB/PS/FCF）</td>
+</tr>
+<tr>
+<td><code>fact_factor_monthly</code></td>
+<td>370,825</td>
+<td>月频因子（60+ 字段）</td>
+</tr>
+<tr>
+<td><code>fact_financial_indicator</code></td>
+<td>26,554</td>
+<td>财务指标（ROE/毛利率等）</td>
+</tr>
+<tr>
+<td><code>fact_score_monthly</code></td>
+<td>220,985</td>
+<td>六维评分</td>
+</tr>
+<tr>
+<td><code>fact_monthly_features</code></td>
+<td>385,264</td>
+<td>月频技术特征</td>
+</tr>
+<tr>
+<td><code>fact_industry_daily</code></td>
+<td>106,700</td>
+<td>行业日频动量</td>
+</tr>
+<tr>
+<td><code>dim_delisting</code></td>
+<td>374</td>
+<td>退市样本</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 本项目注册的数据集</h2>
+<table>
+<thead>
+<tr>
+<th>键</th>
+<th>名称</th>
+<th>单位</th>
+<th>频率</th>
+<th>行数</th>
+<th>起始</th>
+<th>截止</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>agri</td>
+<td>农产品价格</td>
+<td>美元/吨</td>
+<td>M</td>
+<td>153</td>
+<td>2014-01-01</td>
+<td>2026-09-01</td>
+</tr>
+<tr>
+<td>asset_mix</td>
+<td>大类资产代表（ETF / 指数）</td>
+<td>美元</td>
+<td>D</td>
+<td>3,237</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>bis_credit_gdp</td>
+<td>私人非金融部门信贷/GDP</td>
+<td>% of GDP</td>
+<td>Q</td>
+<td>49</td>
+<td>2014-03-31</td>
+<td>2026-03-31</td>
+</tr>
+<tr>
+<td>bis_dsr</td>
+<td>私人部门偿债比率（DSR）</td>
+<td>%</td>
+<td>Q</td>
+<td>49</td>
+<td>2014-03-31</td>
+<td>2026-03-31</td>
+</tr>
+<tr>
+<td>bis_house_price</td>
+<td>实际房价指数同比</td>
+<td>% YoY</td>
+<td>Q</td>
+<td>50</td>
+<td>2014-03-31</td>
+<td>2026-06-30</td>
+</tr>
+<tr>
+<td>bond_etf</td>
+<td>债券 ETF 价格（未复权）</td>
+<td>美元/元</td>
+<td>D</td>
+<td>3,343</td>
+<td>2014-01-02</td>
+<td>2026-11-17</td>
+</tr>
+<tr>
+<td>cn_confidence</td>
+<td>中国消费者信心与菜篮子价格</td>
+<td>指数</td>
+<td>M/D</td>
+<td>3,889</td>
+<td>2014-01-01</td>
+<td>2026-11-17</td>
+</tr>
+<tr>
+<td>cn_dividend</td>
+<td>A 股分红与股息率（年度聚合）</td>
+<td>% / 元</td>
+<td>A</td>
+<td>13</td>
+<td>2014-12-31</td>
+<td>2026-12-31</td>
+</tr>
+<tr>
+<td>cn_etf</td>
+<td>中国 ETF（未复权）</td>
+<td>元</td>
+<td>D</td>
+<td>3,129</td>
+<td>2014-01-02</td>
+<td>2026-11-17</td>
+</tr>
+<tr>
+<td>cn_factors</td>
+<td>A 股月频因子面板（原始）</td>
+<td>混合</td>
+<td>M</td>
+<td>329,604</td>
+<td>2021-06-30</td>
+<td>2026-10-31</td>
+</tr>
+<tr>
+<td>cn_financials</td>
+<td>A 股财务指标（季度样本）</td>
+<td>% / 元</td>
+<td>Q</td>
+<td>26,554</td>
+<td>2015-03-30</td>
+<td>2026-09-30</td>
+</tr>
+<tr>
+<td>cn_futures</td>
+<td>中国商品期货连续合约</td>
+<td>元</td>
+<td>D</td>
+<td>3,135</td>
+<td>2014-01-01</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>cn_growth</td>
+<td>中国增长：GDP、社零、固投与工业增加值</td>
+<td>%</td>
+<td>M/Q</td>
+<td>256</td>
+<td>2008-01-31</td>
+<td>2026-10-31</td>
+</tr>
+<tr>
+<td>cn_housing</td>
+<td>中国 70 城房价同比</td>
+<td>指数同比</td>
+<td>M</td>
+<td>154</td>
+<td>2014-01-01</td>
+<td>2026-10-01</td>
+</tr>
+<tr>
+<td>cn_index</td>
+<td>中国 A 股主要指数</td>
+<td>点</td>
+<td>D</td>
+<td>3,128</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>cn_industry_daily</td>
+<td>A 股行业日频动量</td>
+<td>%</td>
+<td>D</td>
+<td>106,700</td>
+<td>2018-01-02</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>cn_industry_leaders</td>
+<td>A 股行业领头羊（最新截面）</td>
+<td>亿元 / 倍 / 分</td>
+<td>M</td>
+<td>226</td>
+<td>SH600006</td>
+<td>SZ302132</td>
+</tr>
+<tr>
+<td>cn_industry_summary</td>
+<td>A 股行业基本面与估值汇总（最新）</td>
+<td>亿元 / 倍 / % / 分</td>
+<td>M</td>
+<td>131</td>
+<td>IT服务Ⅱ</td>
+<td>黄金</td>
+</tr>
+<tr>
+<td>cn_inflation</td>
+<td>中国通胀：CPI 与 PPI</td>
+<td>%</td>
+<td>M</td>
+<td>302</td>
+<td>2005-01-01</td>
+<td>2026-10-31</td>
+</tr>
+<tr>
+<td>cn_leader_fundamentals</td>
+<td>A 股龙头年度基本面（近 6 年）</td>
+<td>亿元 / %</td>
+<td>A</td>
+<td>36</td>
+<td>2020-12-30</td>
+<td>2025-12-30</td>
+</tr>
+<tr>
+<td>cn_leader_price</td>
+<td>A 股龙头月度股价（归一化）</td>
+<td>2021-06=100</td>
+<td>M</td>
+<td>61</td>
+<td>2021-10-31</td>
+<td>2026-10-31</td>
+</tr>
+<tr>
+<td>cn_money</td>
+<td>中国货币与信用</td>
+<td>% / 亿元</td>
+<td>M</td>
+<td>727</td>
+<td>1979-01-01</td>
+<td>2026-10-31</td>
+</tr>
+<tr>
+<td>cn_pmi</td>
+<td>中国 PMI：制造业与非制造业</td>
+<td>指数</td>
+<td>M</td>
+<td>71</td>
+<td>2020-12-31</td>
+<td>2026-10-31</td>
+</tr>
+<tr>
+<td>cn_policy</td>
+<td>中国政策利率：LPR 与存准率</td>
+<td>%</td>
+<td>M</td>
+<td>1,588</td>
+<td>2007-01-15</td>
+<td>2026-10-20</td>
+</tr>
+<tr>
+<td>cn_scores</td>
+<td>A 股六维评分（月频聚合）</td>
+<td>分</td>
+<td>M</td>
+<td>95</td>
+<td>2019-01-31</td>
+<td>2026-11-30</td>
+</tr>
+<tr>
+<td>cn_shibor</td>
+<td>中国 Shibor 各期限利率</td>
+<td>%</td>
+<td>D</td>
+<td>2,405</td>
+<td>2015-05-08</td>
+<td>2026-11-13</td>
+</tr>
+<tr>
+<td>cn_trade</td>
+<td>中国进出口</td>
+<td>% / 亿美元</td>
+<td>M</td>
+<td>275</td>
+<td>2005-01-01</td>
+<td>2025-08-07</td>
+</tr>
+<tr>
+<td>cn_valuation</td>
+<td>全 A 估值与盈利（月频聚合）</td>
+<td>倍 / %</td>
+<td>M</td>
+<td>95</td>
+<td>2019-01-31</td>
+<td>2026-11-30</td>
+</tr>
+<tr>
+<td>cn_yield_aaa</td>
+<td>中国 AAA 中短期票据与银行普通债收益率</td>
+<td>%</td>
+<td>D</td>
+<td>2,967</td>
+<td>2015-01-04</td>
+<td>2026-11-17</td>
+</tr>
+<tr>
+<td>cn_yield_curve</td>
+<td>中国国债收益率曲线</td>
+<td>%</td>
+<td>D</td>
+<td>2,967</td>
+<td>2015-01-04</td>
+<td>2026-11-17</td>
+</tr>
+<tr>
+<td>cofer</td>
+<td>全球外汇储备货币构成</td>
+<td>%</td>
+<td>Q</td>
+<td>45</td>
+<td>2014-03-31</td>
+<td>2025-03-31</td>
+</tr>
+<tr>
+<td>company_valuation</td>
+<td>全球公司月频估值（中位数）</td>
+<td>倍</td>
+<td>M</td>
+<td>96</td>
+<td>2019-01-01</td>
+<td>2026-12-01</td>
+</tr>
+<tr>
+<td>crb_bdi</td>
+<td>商品指数与干散货运价</td>
+<td>指数 / 点</td>
+<td>D</td>
+<td>3,311</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>credit_spreads</td>
+<td>美国信用利差（OAS）</td>
+<td>%</td>
+<td>D</td>
+<td>784</td>
+<td>2023-11-17</td>
+<td>2026-11-13</td>
+</tr>
+<tr>
+<td>crypto</td>
+<td>加密资产（USDT 计价）</td>
+<td>USDT</td>
+<td>D</td>
+<td>3,380</td>
+<td>2017-08-17</td>
+<td>2026-11-17</td>
+</tr>
+<tr>
+<td>dxy</td>
+<td>美元指数（广义与新兴市场）</td>
+<td>指数</td>
+<td>D</td>
+<td>3,205</td>
+<td>2014-01-02</td>
+<td>2026-11-13</td>
+</tr>
+<tr>
+<td>em_fx</td>
+<td>新兴市场与主要货币兑美元</td>
+<td>汇率</td>
+<td>D</td>
+<td>3,216</td>
+<td>2014-01-02</td>
+<td>2026-11-13</td>
+</tr>
+<tr>
+<td>fed_funds</td>
+<td>联邦基金利率与目标区间</td>
+<td>%</td>
+<td>D</td>
+<td>4,703</td>
+<td>2014-01-01</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>ff25</td>
+<td>Fama-French 25 个规模/账面市值比组合</td>
+<td>%</td>
+<td>D</td>
+<td>3,205</td>
+<td>2014-01-02</td>
+<td>2026-09-30</td>
+</tr>
+<tr>
+<td>ff_factors</td>
+<td>Fama-French 五因子与动量</td>
+<td>%</td>
+<td>D</td>
+<td>3,205</td>
+<td>2014-01-02</td>
+<td>2026-09-30</td>
+</tr>
+<tr>
+<td>ff_industries</td>
+<td>Fama-French 49 行业组合</td>
+<td>%</td>
+<td>D</td>
+<td>3,205</td>
+<td>2014-01-02</td>
+<td>2026-09-30</td>
+</tr>
+<tr>
+<td>futures_cn_basis</td>
+<td>中国商品期货基差率</td>
+<td>%</td>
+<td>D</td>
+<td>3,114</td>
+<td>2014-01-02</td>
+<td>2026-10-30</td>
+</tr>
+<tr>
+<td>global_index</td>
+<td>全球主要股指（收盘）</td>
+<td>点</td>
+<td>D</td>
+<td>3,365</td>
+<td>2014-01-01</td>
+<td>2026-11-17</td>
+</tr>
+<tr>
+<td>global_policy_rates</td>
+<td>主要经济体政策利率</td>
+<td>%</td>
+<td>M</td>
+<td>154</td>
+<td>2014-01-31</td>
+<td>2026-10-31</td>
+</tr>
+<tr>
+<td>gold_cny</td>
+<td>黄金：国际金价与上海金</td>
+<td>美元/盎司 · 元/克</td>
+<td>D</td>
+<td>3,315</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>gpr_epu</td>
+<td>地缘政治风险与政策不确定性</td>
+<td>指数</td>
+<td>M/D</td>
+<td>4,702</td>
+<td>2014-01-01</td>
+<td>2026-11-15</td>
+</tr>
+<tr>
+<td>market_panel</td>
+<td>A 股市场日频面板</td>
+<td>混合</td>
+<td>D</td>
+<td>1,576</td>
+<td>2020-06-01</td>
+<td>2026-11-27</td>
+</tr>
+<tr>
+<td>metals</td>
+<td>工业金属与铁矿石</td>
+<td>美元/吨</td>
+<td>M</td>
+<td>153</td>
+<td>2014-01-01</td>
+<td>2026-09-01</td>
+</tr>
+<tr>
+<td>neg_events</td>
+<td>A 股负面事件与事件后收益</td>
+<td>%</td>
+<td>事件</td>
+<td>33,238</td>
+<td>2023-03-01</td>
+<td>2026-10-15</td>
+</tr>
+<tr>
+<td>neg_events_daily</td>
+<td>负面事件累计异常收益（按事件日对齐）</td>
+<td>%</td>
+<td>事件</td>
+<td>33,238</td>
+<td>2023-03-01</td>
+<td>2026-10-15</td>
+</tr>
+<tr>
+<td>oil</td>
+<td>原油价格</td>
+<td>美元/桶</td>
+<td>D</td>
+<td>3,301</td>
+<td>2014-01-02</td>
+<td>2026-11-11</td>
+</tr>
+<tr>
+<td>tic</td>
+<td>外国持有美国国债（TIC）</td>
+<td>十亿美元</td>
+<td>M</td>
+<td>144</td>
+<td>2014-01-31</td>
+<td>2025-12-31</td>
+</tr>
+<tr>
+<td>us_cpi</td>
+<td>美国 CPI 与 PCE 物价指数</td>
+<td>指数</td>
+<td>M</td>
+<td>154</td>
+<td>2014-01-01</td>
+<td>2026-10-01</td>
+</tr>
+<tr>
+<td>us_cpi_parts</td>
+<td>美国 CPI 主要分项</td>
+<td>指数</td>
+<td>M</td>
+<td>153</td>
+<td>2014-01-01</td>
+<td>2026-10-01</td>
+</tr>
+<tr>
+<td>us_credit</td>
+<td>美国消费信贷与银行信贷标准</td>
+<td>百万美元 / %</td>
+<td>M/Q</td>
+<td>154</td>
+<td>2014-01-01</td>
+<td>2026-10-01</td>
+</tr>
+<tr>
+<td>us_fiscal</td>
+<td>美国财政：联邦债务与赤字</td>
+<td>十亿美元</td>
+<td>D/A</td>
+<td>3,257</td>
+<td>2014-01-01</td>
+<td>2026-11-13</td>
+</tr>
+<tr>
+<td>us_gdp</td>
+<td>美国 GDP（实际与名义）</td>
+<td>十亿美元</td>
+<td>Q</td>
+<td>51</td>
+<td>2014-01-01</td>
+<td>2026-07-01</td>
+</tr>
+<tr>
+<td>us_housing</td>
+<td>美国房地产：开工、许可、房价与按揭利率</td>
+<td>千套 / 指数 / %</td>
+<td>M/W</td>
+<td>807</td>
+<td>2014-01-01</td>
+<td>2026-11-12</td>
+</tr>
+<tr>
+<td>us_indpro</td>
+<td>美国工业生产与产能利用率</td>
+<td>指数 / %</td>
+<td>M</td>
+<td>153</td>
+<td>2014-01-01</td>
+<td>2026-09-01</td>
+</tr>
+<tr>
+<td>us_jolts</td>
+<td>美国劳动力需求：职位空缺与初请失业金</td>
+<td>千人 / 人</td>
+<td>M/W</td>
+<td>802</td>
+<td>2014-01-01</td>
+<td>2026-11-07</td>
+</tr>
+<tr>
+<td>us_labor</td>
+<td>美国就业：非农、失业率与参与率</td>
+<td>千人 / %</td>
+<td>M</td>
+<td>154</td>
+<td>2014-01-01</td>
+<td>2026-10-01</td>
+</tr>
+<tr>
+<td>us_mega_leaders</td>
+<td>美股科技与平台龙头（最新截面）</td>
+<td>十亿美元 / 倍 / 分</td>
+<td>M</td>
+<td>17</td>
+<td>AMZN</td>
+<td>TMUS</td>
+</tr>
+<tr>
+<td>us_mega_price</td>
+<td>美股龙头月度股价（归一化）</td>
+<td>2021-01=100</td>
+<td>M</td>
+<td>71</td>
+<td>2021-01-01</td>
+<td>2026-11-01</td>
+</tr>
+<tr>
+<td>us_money</td>
+<td>美国货币供应与美联储资产负债表</td>
+<td>十亿美元</td>
+<td>M/W</td>
+<td>3,272</td>
+<td>2014-01-01</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>us_orders</td>
+<td>美国制造业订单与零售</td>
+<td>百万美元</td>
+<td>M</td>
+<td>153</td>
+<td>2014-01-01</td>
+<td>2026-09-01</td>
+</tr>
+<tr>
+<td>us_sector</td>
+<td>美股行业 ETF</td>
+<td>美元</td>
+<td>D</td>
+<td>3,237</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>us_sentiment</td>
+<td>美国消费者信心与通胀预期</td>
+<td>指数 / %</td>
+<td>M</td>
+<td>153</td>
+<td>2014-01-01</td>
+<td>2026-09-01</td>
+</tr>
+<tr>
+<td>us_stress</td>
+<td>美国金融压力指数与政策不确定性</td>
+<td>指数</td>
+<td>W/D</td>
+<td>4,702</td>
+<td>2014-01-01</td>
+<td>2026-11-15</td>
+</tr>
+<tr>
+<td>us_style</td>
+<td>美股风格指数（ETF）</td>
+<td>美元</td>
+<td>D</td>
+<td>3,238</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>us_trade</td>
+<td>美国贸易收支</td>
+<td>百万美元</td>
+<td>M/Q</td>
+<td>153</td>
+<td>2014-01-01</td>
+<td>2026-09-01</td>
+</tr>
+<tr>
+<td>us_wage</td>
+<td>美国工资与工时</td>
+<td>美元 / 小时</td>
+<td>M</td>
+<td>154</td>
+<td>2014-01-01</td>
+<td>2026-10-01</td>
+</tr>
+<tr>
+<td>ust_auctions</td>
+<td>美债拍卖投标倍数与得标利率</td>
+<td>倍 / %</td>
+<td>次</td>
+<td>344</td>
+<td>2014-01-23</td>
+<td>2026-09-22</td>
+</tr>
+<tr>
+<td>ust_breakeven</td>
+<td>美债盈亏平衡通胀率</td>
+<td>%</td>
+<td>D</td>
+<td>3,219</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>ust_real</td>
+<td>美债实际收益率（TIPS）</td>
+<td>%</td>
+<td>D</td>
+<td>3,219</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>ust_spread</td>
+<td>美债期限利差</td>
+<td>百分点</td>
+<td>D</td>
+<td>3,219</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>ust_yields</td>
+<td>美债关键期限收益率</td>
+<td>%</td>
+<td>D</td>
+<td>3,219</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>vix</td>
+<td>波动率指数</td>
+<td>指数</td>
+<td>D</td>
+<td>3,271</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>vix_assets</td>
+<td>各资产隐含波动率</td>
+<td>指数</td>
+<td>D</td>
+<td>3,273</td>
+<td>2014-01-02</td>
+<td>2026-11-16</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　数据集清单（本项目注册的全部指标）。行数、区间与单位；用于核对可复现性。　<a href="data/dataset_inventory.csv">下载 CSV</a></em></p>
+<h2>6. 字段命名约定</h2>
+<table>
+<thead>
+<tr>
+<th>约定</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>*_yoy</code></td>
+<td>同比（%）</td>
+</tr>
+<tr>
+<td><code>*_mom</code></td>
+<td>环比（%）</td>
+</tr>
+<tr>
+<td><code>*_ttm</code></td>
+<td>滚动十二个月</td>
+</tr>
+<tr>
+<td><code>*_pct</code></td>
+<td>历史分位（%）</td>
+</tr>
+<tr>
+<td><code>*_chg</code></td>
+<td>变化量</td>
+</tr>
+<tr>
+<td><code>d*</code> / <code>f*</code></td>
+<td><code>dim_</code> / <code>fact_</code> 前缀</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 我用的是哪张表？主键是什么？</li>
+<li>[ ] 字段单位是什么？</li>
+<li>[ ] 是否包含退市/停牌样本？</li>
+<li>[ ] 时间口径（报告期 vs 披露日）？</li>
+<li>[ ] 数据截止日是哪天？</li>
+</ul>
+<hr />
+<p><strong>下一篇</strong>：<a href="14_data_01.html">数据源清单</a></p><div class="pager"><span></span><span><a href="14_data_01.html">数据源清单 →</a></span></div></main>
+</div></body></html>

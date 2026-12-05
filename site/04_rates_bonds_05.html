@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>债券组合实务 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<ul>
+<li><a href="04_rates_bonds_00.html">债券基础</a></li>
+<li><a href="04_rates_bonds_01.html">收益率曲线</a></li>
+<li><a href="04_rates_bonds_02.html">久期凸性与利率风险</a></li>
+<li><a href="04_rates_bonds_03.html">信用利差与评级</a></li>
+<li><a href="04_rates_bonds_04.html">中国债券市场</a></li>
+<li><a class="cur" href="04_rates_bonds_05.html">债券组合实务</a></li>
+<li><a href="04_rates_bonds_06.html">全球利率联动</a></li>
+</ul></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">04 · 利率与债券　·　第 6/7 篇</div><h1>债券组合实务</h1>
+<h2>1. 三种组合结构</h2>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th>结构</th>
+<th>适用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>子弹型</td>
+<td>集中在中久期</td>
+<td>预期曲线中段下行</td>
+</tr>
+<tr>
+<td>哑铃型</td>
+<td>短端 + 长端，避开中段</td>
+<td>预期曲线变陡</td>
+</tr>
+<tr>
+<td>阶梯型</td>
+<td>均匀分布各期限</td>
+<td>不确定环境、现金流匹配</td>
+</tr>
+</tbody>
+</table>
+<p>判断依据：<strong>曲线的凸性</strong>。中段收益率明显高于两端连线时，子弹型更优；反之用哑铃型。</p>
+<h2>2. 久期匹配</h2>
+<p>组合久期 = 各债券久期的加权平均。</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>组合&#x000A0;DV01</mtext><mo>&#x0003D;</mo><mo>&#x02211;</mo><msub><mi>w</mi><mi>i</mi></msub><mo>&#x000B7;</mo><mi>D</mi><mi>V</mi><msub><mn>01</mn><mi>i</mi></msub></mrow></math></div></p>
+<p>用途：</p>
+<ul>
+<li><strong>负债驱动投资（LDI）</strong>：让资产久期 = 负债久期；</li>
+<li><strong>战术调整</strong>：预期利率下行 → 拉长久期；预期上行 → 缩短久期。</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>品种</th>
+<th>年化收益(%)</th>
+<th>年化波动(%)</th>
+<th>最大回撤(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中国10年国债ETF(511260)</td>
+<td>3.43</td>
+<td>2.71</td>
+<td>-4.62</td>
+</tr>
+<tr>
+<td>中国国债ETF(511010)</td>
+<td>3.04</td>
+<td>2.40</td>
+<td>-4.92</td>
+</tr>
+<tr>
+<td>1-3Y 美国国债</td>
+<td>-0.43</td>
+<td>1.78</td>
+<td>-7.25</td>
+</tr>
+<tr>
+<td>美国投资级公司债</td>
+<td>-0.83</td>
+<td>8.10</td>
+<td>-29.37</td>
+</tr>
+<tr>
+<td>美国综合债</td>
+<td>-0.87</td>
+<td>5.09</td>
+<td>-23.37</td>
+</tr>
+<tr>
+<td>美国高收益债</td>
+<td>-1.49</td>
+<td>8.01</td>
+<td>-28.05</td>
+</tr>
+<tr>
+<td>7-10Y 美国国债</td>
+<td>-1.82</td>
+<td>6.79</td>
+<td>-27.74</td>
+</tr>
+<tr>
+<td>20Y+ 美国国债</td>
+<td>-4.40</td>
+<td>14.66</td>
+<td>-55.06</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　债券 ETF 绩效对比。价格指数口径，未含票息；久期越长，利率敏感度越高。　<a href="data/bond_performance.csv">下载 CSV</a></em></p>
+<h2>3. 信用下沉 vs 拉长久期</h2>
+<p>提高收益的两条路径：</p>
+<table>
+<thead>
+<tr>
+<th>路径</th>
+<th>收益来源</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>拉长久期</td>
+<td>期限溢价</td>
+<td>利率上行</td>
+</tr>
+<tr>
+<td>信用下沉</td>
+<td>信用溢价</td>
+<td>违约、流动性</td>
+</tr>
+</tbody>
+</table>
+<p>选择依据：<strong>哪个风险补偿更充分</strong>。</p>
+<ul>
+<li>曲线陡峭、经济下行 → 拉长久期更优；</li>
+<li>利差高位、经济企稳 → 信用下沉更优。</li>
+</ul>
+<h2>4. ETF：低成本实现久期</h2>
+<p><img alt="债券的「总回报」差异巨大：长债在加息周期回撤最深" src="charts/04_rates_bonds/bond_total_return.png" /></p>
+<p><em>图 1　债券的「总回报」差异巨大：长债在加息周期回撤最深。ETF 价格指数化（未含票息），用于比较久期风险。</em></p>
+<p>债券 ETF 的优势：</p>
+<ul>
+<li>分散信用风险（持有一篮子）；</li>
+<li>流动性好（交易所交易）；</li>
+<li>费率低（0.1%–0.3%）。</li>
+</ul>
+<p>劣势：</p>
+<ul>
+<li>无法精确匹配负债久期；</li>
+<li>折溢价（尤其跨境 ETF）；</li>
+<li>无法获得个券的骑乘收益。</li>
+</ul>
+<h2>5. 流动性管理</h2>
+<p>债券组合必须保留"流动性缓冲"：</p>
+<ul>
+<li>短债/货币基金：T+0/T+1 可用；</li>
+<li>利率债：质押融资能力强；</li>
+<li>信用债：危机时可能"有价无市"。</li>
+</ul>
+<p>经验：<strong>至少 10%–20% 的资产配置在高流动性工具上</strong>，避免被迫在低点卖出。</p>
+<h2>6. 一个简单的配置框架</h2>
+<table>
+<thead>
+<tr>
+<th>目标</th>
+<th>久期</th>
+<th>信用</th>
+<th>工具</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>现金管理</td>
+<td>&lt;0.5 年</td>
+<td>利率债/存单</td>
+<td>货基、短债 ETF</td>
+</tr>
+<tr>
+<td>稳健收益</td>
+<td>2–3 年</td>
+<td>AA+ 以上</td>
+<td>中短债基金</td>
+</tr>
+<tr>
+<td>长久期对冲</td>
+<td>7–10 年</td>
+<td>国债</td>
+<td>10 年国债 ETF</td>
+</tr>
+<tr>
+<td>收益增强</td>
+<td>3–5 年</td>
+<td>下沉至 AA</td>
+<td>信用债基金</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 组合久期是多少？与负债匹配吗？</li>
+<li>[ ] 信用下沉的利差是否覆盖预期损失？</li>
+<li>[ ] 流动性缓冲够不够？</li>
+<li>[ ] 是否集中持有某一发行人/区域？</li>
+<li>[ ] 杠杆使用是否可控？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="04_rates_bonds_04.html">中国债券市场</a> · <strong>下一篇</strong>：<a href="04_rates_bonds_06.html">全球利率联动</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="04_rates_bonds_04.html">← 中国债券市场</a></span><span><a href="04_rates_bonds_06.html">全球利率联动 →</a></span></div></main>
+</div></body></html>

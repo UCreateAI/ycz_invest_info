@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06-01 · 七层架构与接口契约 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<ul>
+<li><a href="17_quant_wiki_000.html">AI 量化对冲基金知识库</a></li>
+<li><a href="17_quant_wiki_001.html">00 · 学习地图与能力模型</a></li>
+<li><a href="17_quant_wiki_002.html">01-00 · 量化对冲基金到底是什么</a></li>
+<li><a href="17_quant_wiki_003.html">01-01 · 全球资产 × 策略家族一张图</a></li>
+<li><a href="17_quant_wiki_004.html">01-02 · 模型家族地图：从线性回归到 LLM Agent</a></li>
+<li><a href="17_quant_wiki_005.html">01-03 · 从想法到实盘的十二道闸门</a></li>
+<li><a href="17_quant_wiki_006.html">01-04 · 知识图谱与术语表</a></li>
+<li><a href="17_quant_wiki_007.html">02-00 · 全球宏观四象限：增长、通胀、利率、流动性</a></li>
+<li><a href="17_quant_wiki_008.html">02-01 · 国家、地缘政治、行业轮动与产业链</a></li>
+<li><a href="17_quant_wiki_009.html">02-02 · 九类资产适用手册</a></li>
+<li><a href="17_quant_wiki_010.html">02-03 · 跨资产相关性、Regime 与危机传导</a></li>
+<li><a href="17_quant_wiki_011.html">02-04 · 全球数据地图与宏观案例复盘</a></li>
+<li><a href="17_quant_wiki_012.html">03-00 · 策略选择决策树 + 多因子选股</a></li>
+<li><a href="17_quant_wiki_013.html">03-01 · 趋势跟踪、时序动量与 CTA</a></li>
+<li><a href="17_quant_wiki_014.html">03-02 · 统计套利：配对、协整、OU 与 PCA</a></li>
+<li><a href="17_quant_wiki_015.html">03-03 · 事件驱动、文本信号、期权波动率与尾部</a></li>
+<li><a href="17_quant_wiki_016.html">03-04 · 做市、高频与订单簿</a></li>
+<li><a href="17_quant_wiki_017.html">03-05 · 机器学习、深度学习、强化学习与 LLM Agent</a></li>
+<li><a href="17_quant_wiki_018.html">03-06 · 策略适用性矩阵与负结果博物馆</a></li>
+<li><a href="17_quant_wiki_019.html">04-00 · 资产配置第一性原理、仓位与凯利</a></li>
+<li><a href="17_quant_wiki_020.html">04-01 · 组合优化 20 法：从均值方差到 HRP</a></li>
+<li><a href="17_quant_wiki_021.html">04-02 · 17 种风险度量、回撤控制与熔断</a></li>
+<li><a href="17_quant_wiki_022.html">04-03 · 压力测试、尾部风险、交易成本与容量</a></li>
+<li><a href="17_quant_wiki_023.html">04-04 · 组合层真实案例复盘</a></li>
+<li><a href="17_quant_wiki_024.html">05-00 · 评估总纲与收益/风险指标</a></li>
+<li><a href="17_quant_wiki_025.html">05-01 · 回测偏差、PIT 与前视审计</a></li>
+<li><a href="17_quant_wiki_026.html">05-02 · DSR、PBO 与多重检验：怎么判断“不是运气”</a></li>
+<li><a href="17_quant_wiki_027.html">05-03 · 稳健性三件套、准入评级、晋级与归因</a></li>
+<li><a href="17_quant_wiki_028.html">05-04 · 负结果的价值、模型葬礼与退役流程</a></li>
+<li><a href="17_quant_wiki_029.html">06-00 · AI 原生基金：组织、五闭环、权限与自治</a></li>
+<li><a class="cur" href="17_quant_wiki_030.html">06-01 · 七层架构与接口契约</a></li>
+<li><a href="17_quant_wiki_031.html">06-02 · Agent 角色手册与多智能体协作模式</a></li>
+<li><a href="17_quant_wiki_032.html">06-03 · Prompt、记忆、工具、评测与重放</a></li>
+<li><a href="17_quant_wiki_033.html">06-04 · 数据工程、特征商店、因子工厂、模型工厂</a></li>
+<li><a href="17_quant_wiki_034.html">06-05 · 执行 OMS、监控运维、合规审计</a></li>
+<li><a href="17_quant_wiki_035.html">06-06 · AI Worker 时代的人机分工与 90 天落地路线</a></li>
+<li><a href="17_quant_wiki_036.html">07-00 · 四周模拟营：用 1000 万虚拟资金跑一遍基金全流程</a></li>
+<li><a href="17_quant_wiki_037.html">07-01 · 第 1 周：看懂一个策略</a></li>
+<li><a href="17_quant_wiki_038.html">07-02 · 第 2 周：跑通一次可复现回测</a></li>
+<li><a href="17_quant_wiki_039.html">07-03 · 第 3 周：组合构建与风控</a></li>
+<li><a href="17_quant_wiki_040.html">07-04 · 第 4 周：投委会答辩</a></li>
+<li><a href="17_quant_wiki_041.html">07-05 · 基金一日运行 + 危机周演习</a></li>
+<li><a href="17_quant_wiki_042.html">07-06 · 能力自评表与下一步</a></li>
+<li><a href="17_quant_wiki_043.html">08-00 · 项目全景：每个目录在基金里的位置</a></li>
+<li><a href="17_quant_wiki_044.html">08-01 · 数据、模型、策略资产清单</a></li>
+<li><a href="17_quant_wiki_045.html">08-02 · 关键回测结果索引（真实数字）</a></li>
+<li><a href="17_quant_wiki_046.html">08-03 · 运行手册、复现路径与已知坑</a></li>
+<li><a href="17_quant_wiki_047.html">09-00 · 文献地图与 30 篇必读</a></li>
+<li><a href="17_quant_wiki_048.html">09-01 · arXiv 检索、下载与精读模板</a></li>
+<li><a href="17_quant_wiki_049.html">09-02 · 经典书单、课程、数据源与工具</a></li>
+<li><a href="17_quant_wiki_050.html">10-00 · 公式与指标速查</a></li>
+<li><a href="17_quant_wiki_051.html">10-01 · 检查清单合集（可打印）</a></li>
+<li><a href="17_quant_wiki_052.html">10-02 · 面试题、模板与演练</a></li>
+<li><a href="17_quant_wiki_053.html">11-00 · 自上而下总框架：从全球宏观到基金组合</a></li>
+<li><a href="17_quant_wiki_054.html">11-01 · 全球增长与通胀：nowcast、surprise 与 regime 打分</a></li>
+<li><a href="17_quant_wiki_055.html">11-02 · 利率、收益率曲线与流动性：资产的“重力”</a></li>
+<li><a href="17_quant_wiki_056.html">11-03 · 汇率、资本流动与全球美元周期</a></li>
+<li><a href="17_quant_wiki_057.html">11-04 · 国家筛选：六张表、打分卡与可交易性</a></li>
+<li><a href="17_quant_wiki_058.html">11-05 · 行业轮动与产业链：从景气到瓶颈</a></li>
+<li><a href="17_quant_wiki_059.html">11-06 · 地缘政治事件图谱：从新闻到仓位</a></li>
+<li><a href="17_quant_wiki_060.html">11-07 · 战略配置 SAA 与战术偏离 TAA：从观点到权重</a></li>
+<li><a href="17_quant_wiki_061.html">11-08 · Regime 与策略匹配：什么市场用什么策略</a></li>
+<li><a href="17_quant_wiki_062.html">11-09 · 自上而下组合案例：从 2026 全球判断到 1000 万组合</a></li>
+<li><a href="17_quant_wiki_063.html">11-10 · 自上而下检查清单、数据字典与决策日志</a></li>
+<li><a href="17_quant_wiki_064.html">12-00 · 自下而上总框架：从数据/代码到基金</a></li>
+<li><a href="17_quant_wiki_065.html">12-01 · 数据管线实战：market.db、PIT 与数据证书</a></li>
+<li><a href="17_quant_wiki_066.html">12-02 · 因子研究实战：从表达式到 IC 报告</a></li>
+<li><a href="17_quant_wiki_067.html">12-03 · 模型训练实战：LightGBM、标签、走前验证与模型注册</a></li>
+<li><a href="17_quant_wiki_068.html">12-04 · 回测引擎实战：撮合、费用、T+1 与对账</a></li>
+<li><a href="17_quant_wiki_069.html">12-05 · 组合优化实战：从信号到权重与约束</a></li>
+<li><a href="17_quant_wiki_070.html">12-06 · 风险引擎实战：限额、预检、熔断与压力测试</a></li>
+<li><a href="17_quant_wiki_071.html">12-07 · 执行 OMS 实战：订单生命周期、切片与对账</a></li>
+<li><a href="17_quant_wiki_072.html">12-08 · Agent 编排实战：FundCycle、DAG、调度器与工具权限</a></li>
+<li><a href="17_quant_wiki_073.html">12-09 · 基金模拟实战：组织、多模型、资本分配与赛季</a></li>
+<li><a href="17_quant_wiki_074.html">12-10 · 从模型到基金：一个模型的“成人礼”</a></li>
+<li><a href="17_quant_wiki_075.html">12-11 · 自下而上检查清单：代码、复现、测试与发布</a></li>
+<li><a href="17_quant_wiki_076.html">13-00 · 盈利策略与模型实战榜（先读这页）</a></li>
+<li><a href="17_quant_wiki_077.html">13-01 · 资产实战手册：每类资产到底怎么赚钱</a></li>
+<li><a href="17_quant_wiki_078.html">13-02 · 策略卡：18 个值得先研究的盈利策略</a></li>
+<li><a href="17_quant_wiki_079.html">13-03 · 模型卡：从线性回归到 LLM Agent，哪些模型真的能赚钱</a></li>
+<li><a href="17_quant_wiki_080.html">13-04 · 组合配方：为什么“拼起来”比“选最强”更赚钱</a></li>
+<li><a href="17_quant_wiki_081.html">13-05 · 风险与失败手册：先想清楚怎么亏，再想怎么赚</a></li>
+<li><a href="17_quant_wiki_082.html">13-06 · 运行手册：从回测到模拟盘，怎么跑、怎么复现</a></li>
+<li><a href="17_quant_wiki_083.html">13-07 · 数字审计：同一策略为什么会有三个收益？</a></li>
+<li><a href="17_quant_wiki_084.html">14 · 自有资金量化闭环</a></li>
+<li><a href="17_quant_wiki_085.html">14-00 · 自有资金闭环：定义、六环与七个常见错误</a></li>
+<li><a href="17_quant_wiki_086.html">14-01 · 资金分层、生存线与回撤承受力</a></li>
+<li><a href="17_quant_wiki_087.html">14-02 · 账户、券商与权限：自有资金的基础设施</a></li>
+<li><a href="17_quant_wiki_088.html">14-03 · 现金、流动性与资金效率</a></li>
+<li><a href="17_quant_wiki_089.html">14-04 · 杠杆、融资与资金成本</a></li>
+<li><a href="17_quant_wiki_090.html">14-05 · 税务、成本基准与盈亏台账</a></li>
+<li><a href="17_quant_wiki_091.html">14-06 · 绩效衡量：TWR、MWR 与机会成本</a></li>
+<li><a href="17_quant_wiki_092.html">14-07 · 个人风控与心理：人是最脆弱的环节</a></li>
+<li><a href="17_quant_wiki_093.html">14-08 · 小资金执行：成本、时点与故障处理</a></li>
+<li><a href="17_quant_wiki_094.html">14-09 · 法律边界：自有资金 vs 代客理财</a></li>
+<li><a href="17_quant_wiki_095.html">14-10 · 日常运行手册与复盘节奏</a></li>
+<li><a href="17_quant_wiki_096.html">14-11 · 从自有资金到家族办公室 / 私募基金</a></li>
+<li><a href="17_quant_wiki_097.html">14-12 · 知识缺口清单与补齐路线</a></li>
+<li><a href="17_quant_wiki_098.html">14-13 · 一页纸速查（打印版）</a></li>
+<li><a href="17_quant_wiki_099.html">14 · 模板使用说明</a></li>
+<li><a href="17_quant_wiki_100.html">月度报告模板（YYYY-MM）</a></li>
+</ul></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">17 · 量化基金知识库　·　第 31/101 篇　·　专题文库：ai_quant_fund_know/06_ai_org/01_seven_layers_contracts.md</div><h1>06-01 · 七层架构与接口契约</h1>
+<blockquote>
+<p>一句话：<strong>模块之间只通过契约通信，不互相偷数据、不互相改状态。</strong><br />
+这一章给一张七层图、八条铁律、核心 dataclass 契约、一次日频决策的时序、失败模式矩阵。</p>
+</blockquote>
+<hr />
+<h2>1. 七层总图</h2>
+<pre><code class="language-text">┌──────────────────────────────────────────────────────────────────┐
+│ L7 治理/记忆  Strategy Registry · Decision Log · Lessons · Replay │
+├──────────────────────────────────────────────────────────────────┤
+│ L6 风控       Hard Rules · Risk Budget · Circuit Breaker · Audit  │
+├──────────────────────────────────────────────────────────────────┤
+│ L5 执行       Order Builder · Slicer · Broker Adapter · Recon    │
+├──────────────────────────────────────────────────────────────────┤
+│ L4 组合       Allocator · Constraints · No-Trade Zone · Collision│
+├──────────────────────────────────────────────────────────────────┤
+│ L3 信号/Agent Signals · Evidence · Thesis · Debate · Regime      │
+├──────────────────────────────────────────────────────────────────┤
+│ L2 模型       LGBM · MASTER · StockMixer · Kronos · Meta-Learn   │
+├──────────────────────────────────────────────────────────────────┤
+│ L1 特征/因子  Alpha158 · 380 factors · Event factors · Text      │
+├──────────────────────────────────────────────────────────────────┤
+│ L0 数据       PIT Store · Events · Prices · Fundamentals · Macro │
+└──────────────────────────────────────────────────────────────────┘
+</code></pre>
+<hr />
+<h2>2. 八条铁律</h2>
+<ol>
+<li><strong>L0 只由数据服务写入</strong>；其他层只读。</li>
+<li><strong>L1 只消费 L0 的 PIT 视图</strong>；不允许各模块自己拉全市场数据。</li>
+<li><strong>L2 只输出分数/概率</strong>，不输出订单。</li>
+<li><strong>L3 的 LLM 只输出结构化证据/论点/建议权重</strong>；不输出股数。</li>
+<li><strong>L4 的输出是“目标权重”</strong>，不是订单。</li>
+<li><strong>L5 的输出是“订单意图”</strong>，必须过 L6。</li>
+<li><strong>L6 是唯一可以“一票否决”的层</strong>；LLM 不可修改。</li>
+<li><strong>L7 记录一切</strong>；任何层出问题都能重放。</li>
+</ol>
+<blockquote>
+<p><strong>跨层直接读写 = 事故的种子。</strong></p>
+</blockquote>
+<hr />
+<h2>3. 一次日频决策的时序</h2>
+<pre><code class="language-text">盘前 08:00
+  L0 数据服务：增量同步、PIT 校验、质量报告
+  L1 特征：生成当日特征/事件因子
+  L3 Agent：新闻/财报/宏观分析师产出 Evidence
+       │
+盘前 08:30
+  L2 模型：打分/排名
+  L3 PM Agent：合成 Thesis + 目标权重建议
+       │
+盘前 09:00
+  L4 组合：约束、no-trade zone、collision、目标权重
+  L6 风控：硬规则预检（仓位/行业/现金/止损）
+       │
+开盘 09:30
+  L5 执行：订单构造、切片、下单、成交回报
+       │
+盘中
+  L6：熔断监控（纯代码，每 30 分钟）
+       │
+收盘 15:00
+  L5：对账（订单/成交/持仓/现金）
+       │
+盘后 20:00
+  L7：归因、评分、记忆更新、日报
+</code></pre>
+<p><strong>关键</strong>：LLM 在 08:00–09:00 工作，<strong>开盘后不再参与下单</strong>；盘中只有确定性代码。</p>
+<hr />
+<h2>4. 核心契约</h2>
+<h3>4.1 MarketSnapshot（L0 → L1）</h3>
+<pre><code class="language-python">@dataclass(frozen=True)
+class MarketSnapshot:
+    as_of: datetime
+    trade_date: date
+    universe: list[str]
+    prices: dict[str, Bar]
+    features: dict[str, dict[str, float]]
+    events: list[Event]
+    regime: RegimeState
+    data_quality: DataQuality
+</code></pre>
+<h3>4.2 Evidence（L3 分析师 → PM）</h3>
+<pre><code class="language-python">@dataclass(frozen=True)
+class Evidence:
+    evidence_id: str
+    as_of: datetime
+    source_type: str       # news/announcement/fundamental/technical/macro
+    subject: str
+    claim: str
+    direction: int         # +1/-1/0
+    strength: float        # 0..1
+    confidence: float      # 0..1
+    horizon_days: int
+    evidence_span: str     # 原文片段，必须可追溯
+    source_url: str
+    available_at: datetime
+    extractor: str         # rule/llm/model
+    version: str
+</code></pre>
+<p><strong>校验</strong>：<br />
+- <code>evidence_span</code> 必须出现在源文本；<br />
+- <code>available_at &lt;= as_of</code>；<br />
+- <code>subject</code> 在 universe/行业表；<br />
+- 失败 → 丢弃该条，不阻断整份报告。</p>
+<h3>4.3 Thesis（PM → 组合）</h3>
+<pre><code class="language-python">@dataclass(frozen=True)
+class Thesis:
+    thesis_id: str
+    as_of: datetime
+    code: str
+    action: str            # buy/hold/sell/avoid
+    target_weight: float   # 0..cap
+    conviction: float      # 0..1
+    horizon_days: int
+    bull_case: str
+    bear_case: str         # 反方论点，必须写
+    invalidation: str      # 什么情况下论点失效
+    evidence_ids: list[str]
+    model_score: float
+    risk_notes: list[str]
+</code></pre>
+<p><strong>校验</strong>：<br />
+- <code>target_weight &lt;= 单票上限</code>；<br />
+- <code>bear_case</code> 非空；<br />
+- <code>invalidation</code> 非空；<br />
+- <code>evidence_ids</code> 至少 1 条（纯量化可例外）。</p>
+<h3>4.4 TargetPosition（组合 → 执行）</h3>
+<pre><code class="language-python">@dataclass(frozen=True)
+class TargetPosition:
+    as_of: datetime
+    weights: dict[str, float]
+    cash_weight: float
+    constraints: dict
+    expected_turnover: float
+    reason: str
+</code></pre>
+<h3>4.5 OrderIntent（执行 → 风控）</h3>
+<pre><code class="language-python">@dataclass(frozen=True)
+class OrderIntent:
+    order_id: str
+    as_of: datetime
+    code: str
+    side: str              # buy/sell
+    quantity: int
+    order_type: str        # market/limit
+    limit_price: float | None
+    target_weight: float
+    stop_loss: float | None
+    take_profit: float | None
+    reason: str
+    parent_decision_id: str
+</code></pre>
+<p><strong>校验</strong>：<br />
+- 买入必须有 <code>stop_loss</code>（股票多头）；<br />
+- <code>quantity</code> 符合最小单位（100/200 股）；<br />
+- 价格在涨跌停范围内；<br />
+- <code>parent_decision_id</code> 可追溯。</p>
+<h3>4.6 RiskVerdict（风控 → 执行）</h3>
+<pre><code class="language-python">@dataclass(frozen=True)
+class RiskVerdict:
+    order_id: str
+    verdict: str           # approve/reject/modify/scale
+    approved_quantity: int
+    reasons: list[str]
+    rule_ids: list[str]
+    checked_at: datetime
+</code></pre>
+<p><strong>规则</strong>：<br />
+- <code>reject</code> → 不下单；<br />
+- <code>modify/scale</code> → 只能减，不能加；<br />
+- 风控超时/异常 → <strong>reject</strong>（fail-closed）。</p>
+<h3>4.7 Fill / Attribution / Lesson</h3>
+<pre><code class="language-python">@dataclass(frozen=True)
+class Fill:
+    order_id: str
+    code: str
+    side: str
+    quantity: int
+    price: float
+    fee: float
+    slippage_bps: float
+    filled_at: datetime
+
+@dataclass(frozen=True)
+class Attribution:
+    date: date
+    portfolio_return: float
+    market: float
+    industry: float
+    style: float
+    selection: float
+    execution: float
+    residual: float
+
+@dataclass(frozen=True)
+class Lesson:
+    lesson_id: str
+    scope: str
+    trigger: str
+    root_cause: str
+    evidence: str
+    action: str
+    created_at: datetime
+    expires_at: datetime | None
+</code></pre>
+<hr />
+<h2>5. Agent 运行时</h2>
+<h3>5.1 角色</h3>
+<table>
+<thead>
+<tr>
+<th>角色</th>
+<th>层</th>
+<th>输入</th>
+<th>输出</th>
+<th>能否下单</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data Steward</td>
+<td>L0</td>
+<td>源/质量</td>
+<td>质量报告、阻断建议</td>
+<td>否</td>
+</tr>
+<tr>
+<td>News Analyst</td>
+<td>L3</td>
+<td>新闻/公告</td>
+<td><code>Evidence[]</code></td>
+<td>否</td>
+</tr>
+<tr>
+<td>Earnings Analyst</td>
+<td>L3</td>
+<td>财报</td>
+<td><code>Evidence[]</code></td>
+<td>否</td>
+</tr>
+<tr>
+<td>Macro Analyst</td>
+<td>L3</td>
+<td>宏观序列</td>
+<td><code>RegimeState</code> + 叙事</td>
+<td>否</td>
+</tr>
+<tr>
+<td>Technical Analyst</td>
+<td>L3</td>
+<td>量价</td>
+<td><code>Evidence[]</code> + 评级</td>
+<td>否</td>
+</tr>
+<tr>
+<td>Factor Librarian</td>
+<td>L1/L7</td>
+<td>因子库/记忆</td>
+<td>因子候选/退役建议</td>
+<td>否</td>
+</tr>
+<tr>
+<td>PM Agent</td>
+<td>L3</td>
+<td><code>Evidence[]</code> + 模型分数</td>
+<td><code>Thesis[]</code></td>
+<td>否</td>
+</tr>
+<tr>
+<td>Risk Manager</td>
+<td>L6</td>
+<td><code>OrderIntent</code></td>
+<td><code>RiskVerdict</code></td>
+<td>否（只否决）</td>
+</tr>
+<tr>
+<td>Position Reviewer</td>
+<td>L6</td>
+<td>持仓/论点</td>
+<td>HOLD/REDUCE/SELL</td>
+<td>否</td>
+</tr>
+<tr>
+<td>Execution Analyst</td>
+<td>L5/L7</td>
+<td>成交/滑点</td>
+<td>执行报告</td>
+<td>否</td>
+</tr>
+<tr>
+<td>Evening Analyst</td>
+<td>L7</td>
+<td>结果</td>
+<td><code>Lesson[]</code></td>
+<td>否</td>
+</tr>
+<tr>
+<td>Meta Reflector</td>
+<td>L7</td>
+<td>季度记录</td>
+<td>提案（门控后）</td>
+<td>否</td>
+</tr>
+</tbody>
+</table>
+<h3>5.2 一次调用的标准流程</h3>
+<pre><code class="language-text">1. 组装输入：只给该角色需要的字段
+2. 调用 LLM：结构化输出（JSON schema）
+3. 校验：schema + 业务规则（权重上限、证据可追溯）
+4. 失败：重试 N 次 → 降级（规则/丢弃）→ 记录
+5. 落库：输入快照 + 模型版本 + prompt 版本 + 输出 + 耗时 + token
+6. 下游：只读落库结果，不读 LLM 自由文本
+</code></pre>
+<h3>5.3 失败策略（fail-closed）</h3>
+<table>
+<thead>
+<tr>
+<th>失败</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>News agent 失败</td>
+<td>当日事件因子缺失 → 只用量化信号；标记 degraded</td>
+</tr>
+<tr>
+<td>Earnings agent 失败</td>
+<td>不交易该股票的事件信号</td>
+</tr>
+<tr>
+<td>Macro agent 失败</td>
+<td>regime 用规则版</td>
+</tr>
+<tr>
+<td>PM agent 失败</td>
+<td>当日不新增仓位；只执行卖出/止损</td>
+</tr>
+<tr>
+<td>Risk Manager 失败</td>
+<td>所有订单 reject</td>
+</tr>
+<tr>
+<td>Position Reviewer 失败</td>
+<td>不主动卖；券商止损仍有效</td>
+</tr>
+<tr>
+<td>数据质量失败</td>
+<td>停止新开仓；只允许减仓</td>
+</tr>
+</tbody>
+</table>
+<p><strong>原则</strong>：失败只移除动作，从不增加动作。</p>
+<hr />
+<h2>6. 工具注册表</h2>
+<table>
+<thead>
+<tr>
+<th>工具</th>
+<th>层</th>
+<th>权限</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>get_market_snapshot</code></td>
+<td>L0</td>
+<td>只读</td>
+<td>PIT 行情/特征</td>
+</tr>
+<tr>
+<td><code>get_events</code></td>
+<td>L0</td>
+<td>只读</td>
+<td>事件（含 available_at）</td>
+</tr>
+<tr>
+<td><code>get_fundamentals</code></td>
+<td>L0</td>
+<td>只读</td>
+<td>最新可见财报</td>
+</tr>
+<tr>
+<td><code>get_macro</code></td>
+<td>L0</td>
+<td>只读</td>
+<td>宏观序列</td>
+</tr>
+<tr>
+<td><code>score_universe</code></td>
+<td>L2</td>
+<td>只读</td>
+<td>模型打分</td>
+</tr>
+<tr>
+<td><code>get_portfolio</code></td>
+<td>L4</td>
+<td>只读</td>
+<td>持仓/权重</td>
+</tr>
+<tr>
+<td><code>risk_check</code></td>
+<td>L6</td>
+<td>只读</td>
+<td>预检订单</td>
+</tr>
+<tr>
+<td><code>submit_order</code></td>
+<td>L5</td>
+<td><strong>写</strong></td>
+<td>只允许执行器调用</td>
+</tr>
+<tr>
+<td><code>write_memory</code></td>
+<td>L7</td>
+<td>写</td>
+<td>只允许 Afternoon/Evening</td>
+</tr>
+<tr>
+<td><code>replay_decision</code></td>
+<td>L7</td>
+<td>只读</td>
+<td>重放历史</td>
+</tr>
+</tbody>
+</table>
+<p><strong>安全规则</strong>：<br />
+- LLM 只能调用 <code>read_only</code> 工具；<br />
+- <code>submit_order</code> 不在 LLM tool list（物理隔离）；<br />
+- 所有工具调用记录 <code>actor/args/result/hash</code>。</p>
+<hr />
+<h2>7. 失败模式矩阵</h2>
+<table>
+<thead>
+<tr>
+<th>故障</th>
+<th>影响</th>
+<th>检测</th>
+<th>自动动作</th>
+<th>人工动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据源断供</td>
+<td>信号缺失</td>
+<td>质量/新鲜度</td>
+<td>停止新开仓</td>
+<td>切换源/修</td>
+</tr>
+<tr>
+<td>PIT 校验失败</td>
+<td>回测/实盘不一致</td>
+<td>哨兵测试</td>
+<td>停发布</td>
+<td>修数据</td>
+</tr>
+<tr>
+<td>模型服务挂</td>
+<td>无分数</td>
+<td>心跳</td>
+<td>用上一版/规则</td>
+<td>重启</td>
+</tr>
+<tr>
+<td>LLM API 超时</td>
+<td>无事件/论点</td>
+<td>超时/重试</td>
+<td>降级规则</td>
+<td>检查配额</td>
+</tr>
+<tr>
+<td>LLM schema 失败</td>
+<td>该条无效</td>
+<td>校验</td>
+<td>重试/丢弃</td>
+<td>调 prompt</td>
+</tr>
+<tr>
+<td>风控服务挂</td>
+<td>无法下单</td>
+<td>心跳</td>
+<td><strong>拒绝所有订单</strong></td>
+<td>修复</td>
+</tr>
+<tr>
+<td>券商 API 挂</td>
+<td>无法成交</td>
+<td>回报缺失</td>
+<td>停止新单；保留止损</td>
+<td>手动</td>
+</tr>
+<tr>
+<td>订单价格越界</td>
+<td>拒单</td>
+<td>预检</td>
+<td>修正/放弃</td>
+<td>检查</td>
+</tr>
+<tr>
+<td>当日亏损超限</td>
+<td>风险</td>
+<td>熔断</td>
+<td>清仓/停买</td>
+<td>复盘</td>
+</tr>
+<tr>
+<td>决策日志写失败</td>
+<td>无法审计</td>
+<td>写入异常</td>
+<td>停止交易</td>
+<td>修复</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>8. 部署拓扑与延迟预算</h2>
+<pre><code class="language-text">单机/工作站
+├─ 调度器（cron/APScheduler）
+├─ 数据服务（SQLite/Parquet/qlib bin）
+├─ 模型服务（本地 Python）
+├─ LLM 网关（API/本地推理）
+├─ 组合/风控（纯 Python）
+├─ 执行适配器（券商/模拟）
+└─ GUI（live_trading_app）
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>预算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据同步</td>
+<td>10–30 分钟</td>
+</tr>
+<tr>
+<td>特征/因子</td>
+<td>5–15 分钟</td>
+</tr>
+<tr>
+<td>模型打分</td>
+<td>1–5 分钟</td>
+</tr>
+<tr>
+<td>LLM 投研</td>
+<td>10–30 分钟（盘前）</td>
+</tr>
+<tr>
+<td>组合/风控</td>
+<td>&lt;1 分钟</td>
+</tr>
+<tr>
+<td>订单构造/下单</td>
+<td>&lt;1 分钟</td>
+</tr>
+<tr>
+<td>盘后归因</td>
+<td>5–15 分钟</td>
+</tr>
+</tbody>
+</table>
+<p><strong>盘中</strong>：只有熔断监控，延迟 &lt;1 分钟；LLM 不参与。</p>
+<hr />
+<h2>9. 验收清单</h2>
+<ul>
+<li>[ ] 七层之间有明确契约，不跨层读写？</li>
+<li>[ ] LLM 的 tool list 不含 <code>submit_order</code>？</li>
+<li>[ ] 风控是唯一否决层，且 fail-closed？</li>
+<li>[ ] 每个决策有 <code>decision_id</code> 和输入快照？</li>
+<li>[ ] 每个 LLM 输出有 schema 校验与降级？</li>
+<li>[ ] 数据/特征/模型/prompt/策略/规则都有版本？</li>
+<li>[ ] 有影子模式与回放？</li>
+<li>[ ] 有失败模式矩阵与告警？</li>
+<li>[ ] 有延迟预算与盘中/盘后隔离？</li>
+<li>[ ] 能追溯“为什么买/为什么没买”？</li>
+</ul>
+<hr />
+<h2>10. 下一步</h2>
+<ul>
+<li>想看 Agent 角色：去 <a href="17_quant_wiki_031.html">06_ai_org/02_agent_roles_multiagent.md</a></li>
+<li>想看 Prompt/记忆/工具：去 <a href="17_quant_wiki_032.html">06_ai_org/03_prompt_memory_tools_eval.md</a></li>
+<li>想看执行/监控：去 <a href="17_quant_wiki_034.html">06_ai_org/05_execution_monitoring_compliance.md</a></li>
+<li>想看项目设计：去 <code>ai_invest/ai_trading_agents/design/07_架构_七层系统与接口契约.md</code></li>
+</ul>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="17_quant_wiki_029.html">← 06-00 · AI 原生基金：组织、五闭环、权限与自治</a></span><span><a href="17_quant_wiki_031.html">06-02 · Agent 角色手册与多智能体协作模式 →</a></span></div></main>
+</div></body></html>

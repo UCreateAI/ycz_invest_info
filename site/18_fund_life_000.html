@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 量化对冲基金 · 全生命周期操作手册 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<ul>
+<li><a class="cur" href="18_fund_life_000.html">AI 量化对冲基金 · 全生命周期操作手册</a></li>
+<li><a href="18_fund_life_001.html">00 · 总览：一只量化对冲基金的一生</a></li>
+<li><a href="18_fund_life_002.html">01 · 创立：从 0 到第一只产品</a></li>
+<li><a href="18_fund_life_003.html">02 · 团队与分工：谁干什么</a></li>
+<li><a href="18_fund_life_004.html">03 · 研究：从想法到因子到模型</a></li>
+<li><a href="18_fund_life_005.html">04 · 回测：从可信回测到样本外</a></li>
+<li><a href="18_fund_life_006.html">05 · 策略上线：从模拟到实盘</a></li>
+<li><a href="18_fund_life_007.html">06 · 募资：从自有资金到 LP</a></li>
+<li><a href="18_fund_life_008.html">07 · 交易执行：从信号到成交</a></li>
+<li><a href="18_fund_life_009.html">08 · 风险管理：中台怎么管</a></li>
+<li><a href="18_fund_life_010.html">09 · 资金管理：现金与流动性</a></li>
+<li><a href="18_fund_life_011.html">10 · 仓位管理：从单笔到组合</a></li>
+<li><a href="18_fund_life_012.html">11 · 盈利模式：钱到底从哪来</a></li>
+<li><a href="18_fund_life_013.html">12 · 规模化：从 1 亿到 10 亿的坎</a></li>
+<li><a href="18_fund_life_014.html">13 · 基金运营：后台与合规</a></li>
+<li><a href="18_fund_life_015.html">14 · 闭环：一年四季的运营节奏</a></li>
+<li><a href="18_fund_life_016.html">15 · 案例：星火量化三年账本</a></li>
+<li><a href="18_fund_life_017.html">16 · 失败与红线：怎么死掉的</a></li>
+<li><a href="18_fund_life_018.html">17 · 指标与仪表盘：每天看什么</a></li>
+<li><a href="18_fund_life_019.html">18 · 落地清单：90 天与 365 天</a></li>
+<li><a href="18_fund_life_020.html">19 · 与 aiinvest 系统的映射</a></li>
+<li><a href="18_fund_life_021.html">20 · AI 驱动：人机分工与 Agent 体系</a></li>
+<li><a href="18_fund_life_022.html">附录 A · 术语表</a></li>
+</ul></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">18 · 量化基金的一生　·　第 1/23 篇　·　专题文库：ai_quant_fund_lifetime/README.md</div><h1>AI 量化对冲基金 · 全生命周期操作手册</h1>
+<blockquote>
+<p><strong>一句话</strong>：把"成立并经营一家 AI 驱动的算法模型交易量化对冲基金"拆成 <strong>6 个阶段、5 个闭环、21 篇可执行手册</strong>，用一家虚拟基金「星火量化」的三年账本串起来讲清楚——<strong>怎么建、怎么研究、怎么回测、怎么实盘、怎么募资、怎么赚钱、怎么放大、怎么不死</strong>。</p>
+</blockquote>
+<ul>
+<li>版本：v1.0</li>
+<li>日期：2026-11-21</li>
+<li>定位：<strong>教材 + 操作手册 + 检查清单</strong>，不是论文综述</li>
+<li>读者：想成立/经营量化基金的人；已在基金里但只负责一块的人；做 AI 量化系统的人</li>
+<li>风格：每一步都回答四个问题——<strong>做什么、为什么、谁来做、做到什么程度算合格</strong></li>
+</ul>
+<blockquote>
+<p>本文所有收益数字均为<strong>教学示例</strong>，来自虚构基金「星火量化」或本仓库历史回测，<strong>不构成投资建议或收益承诺</strong>。真实基金受市场、合规、流动性、心理多重约束。</p>
+</blockquote>
+<hr />
+<h2>0. 先读这一页（5 分钟）</h2>
+<p>如果你只有 5 分钟，记住这 10 句话：</p>
+<ol>
+<li><strong>量化基金卖的不是"预测明天"，而是"可重复的、扣费后仍为正的统计优势"。</strong></li>
+<li><strong>先活下去，再做大</strong>：第一年的目标不是收益，是"证明流程可复现、风控拦得住、账算得平"。</li>
+<li><strong>收益 = 暴露 × 时机 × 选股 × 执行 − 成本 − 费用</strong>。任何一环为负，整体就可能为负。</li>
+<li><strong>回测高收益的第一嫌疑人是偏差，不是能力</strong>：前视、幸存者、成本漏算、多重检验。</li>
+<li><strong>中台风控是"给风险定价"，不是"踩刹车"</strong>；独立、预算化、全流程、可归因。</li>
+<li><strong>规模是 alpha 的敌人</strong>：容量决定你最多能管多少钱，不是越大越好。</li>
+<li><strong>募资是信任生意</strong>：track record + 合规 + 透明度，缺一不可。</li>
+<li><strong>AI 可以做研究、写代码、评审、监控，但不能直接下单、改限额、改账本。</strong></li>
+<li><strong>一个策略从想法到实盘要过 12 道闸门</strong>；死掉的策略和活下来的一样有价值。</li>
+<li><strong>基金最常见的死法不是"策略不赚钱"，而是运营、合规、杠杆和赎回。</strong></li>
+</ol>
+<hr />
+<h2>1. 全景图：一只基金的一生</h2>
+<pre><code class="language-text">                         ┌─────────────────────────────────────────────┐
+                         │            资本与信任（外部）                 │
+                         │   自有 → 亲友 → 种子 LP → 机构 → FOF         │
+                         └──────────────────┬──────────────────────────┘
+                                            │ 出资 / 赎回 / 披露
+        ┌───────────────────────────────────▼───────────────────────────────────┐
+        │                         基金经营主体（内部）                            │
+        │                                                                       │
+        │  ┌────────┐   ┌────────┐   ┌────────┐   ┌────────┐   ┌────────┐      │
+        │  │ ①创立  │──▶│ ②研究  │──▶│ ③回测  │──▶│ ④实盘  │──▶│ ⑤规模化│      │
+        │  │ 主体/钱 │   │ 因子/模 │   │ 可信/  │   │ 模拟→  │   │ 容量/  │      │
+        │  │ 团队/产品│   │ 型/信号 │   │ 样本外 │   │ 小钱→大 │   │ 多策略 │      │
+        │  └───┬────┘   └───┬────┘   └───┬────┘   └───┬────┘   └───┬────┘      │
+        │      │            │            │            │            │           │
+        │      └────────────┴─────┬──────┴────────────┴────────────┘           │
+        │                         ▼                                             │
+        │              ┌──────────────────────┐                                 │
+        │              │  ⑤ 运营与治理（底座） │                                 │
+        │              │ 会计/份额/合规/风控/  │                                 │
+        │              │ 对账/披露/审计/灾备   │                                 │
+        │              └──────────┬───────────┘                                 │
+        │                         │                                             │
+        │                         ▼                                             │
+        │              ┌──────────────────────┐                                 │
+        │              │  ⑥ 复盘与进化（闭环） │                                 │
+        │              │ 归因→改进→退役→再研究 │                                 │
+        │              └──────────────────────┘                                 │
+        └───────────────────────────────────────────────────────────────────────┘
+</code></pre>
+<p><strong>五个闭环</strong>（贯穿全书）：</p>
+<table>
+<thead>
+<tr>
+<th>闭环</th>
+<th>转一圈是什么</th>
+<th>产出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究闭环</td>
+<td>假设 → 数据 → 因子 → 模型 → 回测 → 评估 → 采纳/淘汰</td>
+<td>新策略、负结果</td>
+</tr>
+<tr>
+<td>交易闭环</td>
+<td>信号 → 目标组合 → 订单 → 成交 → 对账 → TCA</td>
+<td>持仓、成本报告</td>
+</tr>
+<tr>
+<td>风险闭环</td>
+<td>预算 → 限额 → 监控 → 预警 → 降级 → 归因</td>
+<td>风险报告、熔断记录</td>
+</tr>
+<tr>
+<td>运营闭环</td>
+<td>估值 → 份额 → 对账 → 披露 → 审计</td>
+<td>净值、报表、留痕</td>
+</tr>
+<tr>
+<td>资本闭环</td>
+<td>业绩 → 募资 → 配资 → 扩容/封盘 → 分红</td>
+<td>AUM、LP 关系</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. 目录索引</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>文档</th>
+<th>回答什么问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td><a href="18_fund_life_001.html">00_总览_一只量化对冲基金的一生.md</a></td>
+<td>全生命周期一张图、每个阶段的输入/动作/产出/门禁</td>
+</tr>
+<tr>
+<td>01</td>
+<td><a href="18_fund_life_002.html">01_创立_从0到第一只产品.md</a></td>
+<td>主体、牌照、团队、初始资金、第一只产品怎么设计</td>
+</tr>
+<tr>
+<td>02</td>
+<td><a href="18_fund_life_003.html">02_团队与分工_谁干什么.md</a></td>
+<td>最小团队、RACI、薪酬与 carry、AI 与人的分工</td>
+</tr>
+<tr>
+<td>03</td>
+<td><a href="18_fund_life_004.html">03_研究_从想法到因子到模型.md</a></td>
+<td>假设从哪来、因子怎么评、模型怎么选、怎么防过拟合</td>
+</tr>
+<tr>
+<td>04</td>
+<td><a href="18_fund_life_005.html">04_回测_从可信回测到样本外.md</a></td>
+<td>8 个可信要素、偏差清单、评级准入、holdout 制度</td>
+</tr>
+<tr>
+<td>05</td>
+<td><a href="18_fund_life_006.html">05_策略上线_从模拟到实盘.md</a></td>
+<td>研究→模拟→小资金→正式的四级上线与检查清单</td>
+</tr>
+<tr>
+<td>06</td>
+<td><a href="18_fund_life_007.html">06_募资_从自有资金到LP.md</a></td>
+<td>资金来源、路演、费率、锁定期、合规红线</td>
+</tr>
+<tr>
+<td>07</td>
+<td><a href="18_fund_life_008.html">07_交易执行_从信号到成交.md</a></td>
+<td>目标组合→订单→切片→算法单→TCA→券商接入</td>
+</tr>
+<tr>
+<td>08</td>
+<td><a href="18_fund_life_009.html">08_风险管理_中台怎么管.md</a></td>
+<td>限额、风险预算、暴露、压力测试、三级预警</td>
+</tr>
+<tr>
+<td>09</td>
+<td><a href="18_fund_life_010.html">09_资金管理_现金与流动性.md</a></td>
+<td>现金分层、保证金、融资、赎回准备金、流动性覆盖</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="18_fund_life_011.html">10_仓位管理_从单笔到组合.md</a></td>
+<td>单笔 sizing、组合权重、动态降仓、杠杆</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="18_fund_life_012.html">11_盈利模式_钱到底从哪来.md</a></td>
+<td>收益分解、四种钱、费用与净收益、盈亏平衡点</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="18_fund_life_013.html">12_规模化_从1亿到10亿的坎.md</a></td>
+<td>容量、五个瓶颈、平台化、封盘决策</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="18_fund_life_014.html">13_基金运营_后台与合规.md</a></td>
+<td>估值/份额/对账/披露 + 适当性/AML/投资限制</td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="18_fund_life_015.html">14_闭环_一年四季的运营节奏.md</a></td>
+<td>日/周/月/季/年节奏、五会体系、留痕</td>
+</tr>
+<tr>
+<td>15</td>
+<td><a href="18_fund_life_016.html">15_案例_星火量化三年账本.md</a></td>
+<td>一家虚拟基金从 500 万到 8 亿的完整账本与关键决策</td>
+</tr>
+<tr>
+<td>16</td>
+<td><a href="18_fund_life_017.html">16_失败与红线_怎么死掉的.md</a></td>
+<td>10 种死法、红线清单、危机预案、复盘模板</td>
+</tr>
+<tr>
+<td>17</td>
+<td><a href="18_fund_life_018.html">17_指标与仪表盘_每天看什么.md</a></td>
+<td>分层指标字典、日报/周报/月报模板、预警阈值</td>
+</tr>
+<tr>
+<td>18</td>
+<td><a href="18_fund_life_019.html">18_落地清单_90天与365天.md</a></td>
+<td>90 天 / 365 天 / 3 年路线图与验收标准</td>
+</tr>
+<tr>
+<td>19</td>
+<td><a href="18_fund_life_020.html">19_与ai_invest系统的映射.md</a></td>
+<td>每个动作对应仓库哪个模块、还缺什么</td>
+</tr>
+<tr>
+<td>20</td>
+<td><a href="18_fund_life_021.html">20_AI驱动_人机分工与Agent体系.md</a></td>
+<td>AI 在基金里做什么、不能做什么、怎么评测与治理</td>
+</tr>
+<tr>
+<td>附录</td>
+<td><a href="18_fund_life_022.html">附录A_术语表.md</a></td>
+<td>一张表看懂所有黑话</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 四条阅读路径</h2>
+<table>
+<thead>
+<tr>
+<th>你的角色</th>
+<th>推荐顺序</th>
+<th>时间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>想从 0 成立基金</strong></td>
+<td><code>00 → 01 → 02 → 06 → 13 → 14 → 18</code></td>
+<td>1 周</td>
+</tr>
+<tr>
+<td><strong>研究员/策略负责人</strong></td>
+<td><code>00 → 03 → 04 → 05 → 08 → 10 → 17</code></td>
+<td>1 周</td>
+</tr>
+<tr>
+<td><strong>工程/AI 系统负责人</strong></td>
+<td><code>00 → 03 → 04 → 07 → 08 → 13 → 19</code></td>
+<td>1 周</td>
+</tr>
+<tr>
+<td><strong>想先看"一家基金怎么活下来"</strong></td>
+<td><code>15 → 16 → 11 → 12</code></td>
+<td>半天</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>4. 贯穿案例：星火量化（虚构）</h2>
+<blockquote>
+<p>全书用同一家基金做例子，保证前后数字能对上。所有数字都是教学假设。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th style="text-align: right;">AUM</th>
+<th style="text-align: right;">人数</th>
+<th>关键事件</th>
+<th style="text-align: right;">费后收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026</td>
+<td style="text-align: right;">500 万（自有）</td>
+<td style="text-align: right;">3</td>
+<td>成立、跑通流程、第一次实盘</td>
+<td style="text-align: right;">+15.2%</td>
+</tr>
+<tr>
+<td>2027</td>
+<td style="text-align: right;">3,000 万（自有 1,000 + LP 2,000）</td>
+<td style="text-align: right;">6</td>
+<td>第一只产品、第一次募资</td>
+<td style="text-align: right;">+11.8%</td>
+</tr>
+<tr>
+<td>2028</td>
+<td style="text-align: right;">3 亿</td>
+<td style="text-align: right;">12</td>
+<td>多策略、机构 LP、中台风控上线</td>
+<td style="text-align: right;">+9.6%</td>
+</tr>
+<tr>
+<td>2029</td>
+<td style="text-align: right;">8 亿</td>
+<td style="text-align: right;">18</td>
+<td>遇到容量瓶颈、主动封盘</td>
+<td style="text-align: right;">+7.1%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>策略主线</strong>：A 股中证 500 指数增强 + 股指期货对冲（市场中性），后期加入 CTA、ETF 套利、可转债。</p>
+<hr />
+<h2>5. 和仓库其它文档的关系</h2>
+<table>
+<thead>
+<tr>
+<th>你想深入</th>
+<th>去哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基金知识体系（宏观/策略/组合/评估）</td>
+<td><code>ai_invest/ai_quant_fund_know/</code></td>
+</tr>
+<tr>
+<td>PIT 数据、撮合、模拟盘、418 个引擎测试</td>
+<td><code>ai_invest/ai_trading_sim/</code></td>
+</tr>
+<tr>
+<td>回测、因子、模型、42 策略</td>
+<td><code>ai_invest/ai_trading_quant/</code>、<code>ai_invest/ai_trading/ai_factors/</code></td>
+</tr>
+<tr>
+<td>薄弱点诊断与 P0 改进</td>
+<td><code>ai_invest/ai_trading_doc/11_薄弱点诊断与改进路线图.md</code></td>
+</tr>
+<tr>
+<td>OMS/TCA/对账/holdout</td>
+<td><code>ai_invest/ai_trading_ops/</code></td>
+</tr>
+<tr>
+<td>AI 量化组织（员工/赛季/淘汰）</td>
+<td><code>ai_invest/ai_trading_sim/design/ai_quant_org/</code></td>
+</tr>
+<tr>
+<td>募资与 IR 平台设计</td>
+<td><code>ai_invest/ai_trading_projects/design/</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>6. 阅读约定</h2>
+<ul>
+<li><strong>【例子】</strong>：虚构场景，只解释机制。</li>
+<li><strong>【实测】</strong>：来自本仓库回测报告，标注区间与口径。</li>
+<li><strong>【检查清单】</strong>：可直接拿去用，不依赖上下文。</li>
+<li><strong>【红线】</strong>：违反就可能出局，不可商量。</li>
+<li>所有收益默认<strong>扣费、T+1、含交易约束</strong>；特殊口径会单独注明。</li>
+</ul>
+<hr />
+<h2>7. 免责声明</h2>
+<p>本手册是研究与工程学习材料，<strong>不构成任何投资建议、收益承诺或产品推介</strong>。<br />
+量化交易有高风险；历史回测会过拟合；实盘会遇到滑点、流动性、政策与心理约束。<br />
+任何实盘决策请自行完成合规、适当性、风控与法律审查。</p>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span></span><span><a href="18_fund_life_001.html">00 · 总览：一只量化对冲基金的一生 →</a></span></div></main>
+</div></body></html>

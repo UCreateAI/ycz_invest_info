@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>05 · AI 原生组织：从金字塔到任务网络 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<ul>
+<li><a href="24_future_wiki_000.html">万联 · AI 原生综合互联平台（UniversalConnect）</a></li>
+<li><a href="24_future_wiki_001.html">00 总论：为什么“连接”要重做</a></li>
+<li><a href="24_future_wiki_002.html">01 平台解剖：七个平台到底在连接什么</a></li>
+<li><a href="24_future_wiki_003.html">02 问题力学：创作者为什么越努力越不赚钱</a></li>
+<li><a href="24_future_wiki_004.html">03 核心思想：从“流量连接”到“意图连接”</a></li>
+<li><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么</a></li>
+<li><a href="24_future_wiki_006.html">05 供给侧：长尾、日常、高频、低频，怎么连成一张网</a></li>
+<li><a href="24_future_wiki_007.html">06 数据层：用户共享数据，怎么才不是“白送”</a></li>
+<li><a href="24_future_wiki_008.html">07 产能层：AI 调度、数字孪生与柔性制造</a></li>
+<li><a href="24_future_wiki_009.html">08 创作层：Agent 创作什么值钱，IP 怎么变成资产</a></li>
+<li><a href="24_future_wiki_010.html">09 结算层：消费者循环收益的真相</a></li>
+<li><a href="24_future_wiki_011.html">10 平台架构：六网一脑</a></li>
+<li><a href="24_future_wiki_012.html">11 冷启动与竞争：从哪个切口打，怎么打</a></li>
+<li><a href="24_future_wiki_013.html">12 度量与治理：怎么证明“更高效”，怎么不变成新地主</a></li>
+<li><a href="24_future_wiki_014.html">13 示例详解：十二个普通人的一天</a></li>
+<li><a href="24_future_wiki_015.html">14 质疑与回答：二十二个尖锐问题</a></li>
+<li><a href="24_future_wiki_016.html">15 路线图：2026 到 2035</a></li>
+<li><a href="24_future_wiki_017.html">16 数据源地图：制造、商品、创作，到底能拿到哪些数据</a></li>
+<li><a href="24_future_wiki_018.html">17 平台封锁：为什么巨头不给你“Agent 直连”</a></li>
+<li><a href="24_future_wiki_019.html">18 数据互联平台：采集、搜索、分析怎么真正落地</a></li>
+<li><a href="24_future_wiki_020.html">19 个人价值：Agent 如何把“我是谁”变成“可连接的资产”</a></li>
+<li><a href="24_future_wiki_021.html">20 个人价值关系网络：从“认识谁”到“谁愿意为你担保”</a></li>
+<li><a href="24_future_wiki_022.html">21 价值权力 51%：谁控制平台，谁承担后果</a></li>
+<li><a href="24_future_wiki_023.html">22 区块链利益分配：共同体账本怎么记、怎么分、怎么退出</a></li>
+<li><a href="24_future_wiki_024.html">23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></li>
+<li><a href="24_future_wiki_025.html">24 AI Agent 去中心互联：项目图谱与设计改进</a></li>
+<li><a href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</a></li>
+<li><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来”</a></li>
+<li><a href="24_future_wiki_028.html">27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</a></li>
+<li><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权</a></li>
+<li><a href="24_future_wiki_030.html">29 可计算商业数据底座：让 Agent 查得懂、算得出、用得起</a></li>
+<li><a href="24_future_wiki_031.html">30 数据引擎商业化：从信息平台到实时世界基座</a></li>
+<li><a href="24_future_wiki_032.html">31 个人创作节点：开机即在线，创作即数据</a></li>
+<li><a href="24_future_wiki_033.html">32 最小盈利闭环：用一笔订单跑通平台</a></li>
+<li><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒</a></li>
+<li><a href="24_future_wiki_035.html">34 创作数据服务：游戏与短视频可行吗</a></li>
+<li><a href="24_future_wiki_036.html">智联环 · AI 智能循环互联体系（CivicLoop）</a></li>
+<li><a href="24_future_wiki_037.html">00 · 总论：为什么必须现在建这个平台</a></li>
+<li><a href="24_future_wiki_038.html">01 · 问题力学：生产力暴涨，为什么会走向生产关系对抗</a></li>
+<li><a href="24_future_wiki_039.html">02 · 核心思想：把“AI 增量”变成可循环的权利</a></li>
+<li><a href="24_future_wiki_040.html">03 · 平台架构：六层、四网、三池</a></li>
+<li><a href="24_future_wiki_041.html">04 · 规则宪法：十五条协议不变量</a></li>
+<li><a href="24_future_wiki_042.html">05 · 利益循环：钱的完整路径</a></li>
+<li><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户</a></li>
+<li><a href="24_future_wiki_044.html">07 · 顶部补贴底部：可持续的转移支付</a></li>
+<li><a href="24_future_wiki_045.html">08 · 使用手册：八类角色怎么用</a></li>
+<li><a href="24_future_wiki_046.html">09 · 权力结构：AI 权力如何分布、如何变换、如何制衡</a></li>
+<li><a href="24_future_wiki_047.html">10 · 进化路线：从创作平台到社会基础设施</a></li>
+<li><a href="24_future_wiki_048.html">11 · 风险、度量与验收：循环率仪表盘</a></li>
+<li><a href="24_future_wiki_049.html">12 · 示例详解：十二个普通人的账本</a></li>
+<li><a href="24_future_wiki_050.html">13 · 实施映射：ConnectHub 代码怎么改</a></li>
+<li><a href="24_future_wiki_051.html">14 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_052.html">智效网 · 数据驱动的知识工作生产力体系（DataDrivenWork）</a></li>
+<li><a href="24_future_wiki_053.html">00 · 总论：为什么“效率问题”变成了“数据与验证问题”</a></li>
+<li><a href="24_future_wiki_054.html">01 · 问题力学：知识工作的六个断点</a></li>
+<li><a href="24_future_wiki_055.html">02 · 核心思想：从“生成力”到“判断力”</a></li>
+<li><a href="24_future_wiki_056.html">03 · 效率公式：单位结论成本与复用率</a></li>
+<li><a href="24_future_wiki_057.html">04 · 平台架构：六层飞轮，一张网</a></li>
+<li><a href="24_future_wiki_058.html">05 · 数据底座：水厂、矿场与外脑</a></li>
+<li><a href="24_future_wiki_059.html">06 · 知识底座：事实、事件与记忆</a></li>
+<li><a href="24_future_wiki_060.html">07 · 验证底座：PIT、闸门与可证伪</a></li>
+<li><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生</a></li>
+<li><a href="24_future_wiki_062.html">09 · 互联协议：能力卡、协商与结算</a></li>
+<li><a href="24_future_wiki_063.html">10 · 商业互联：从流量生意到能力生意</a></li>
+<li><a href="24_future_wiki_064.html">11 · 投资互联：最严苛的压力测试</a></li>
+<li><a href="24_future_wiki_065.html">12 · 组织形态：一人公司与小微网络</a></li>
+<li><a href="24_future_wiki_066.html">13 · 度量体系：效率仪表盘</a></li>
+<li><a href="24_future_wiki_067.html">14 · 实施路线：从个人外脑到联邦网络</a></li>
+<li><a href="24_future_wiki_068.html">15 · 示例详解：十二个知识工作者的账本</a></li>
+<li><a href="24_future_wiki_069.html">16 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_070.html">AI 未来价值创造 · 总目录</a></li>
+<li><a href="24_future_wiki_071.html">00 · 总论：AI 时代真正的稀缺是需求</a></li>
+<li><a href="24_future_wiki_072.html">01 · 底层逻辑：智能成本崩塌后的五种迁移</a></li>
+<li><a href="24_future_wiki_073.html">02 · 需求创造：八种机制与判断公式</a></li>
+<li><a href="24_future_wiki_074.html">03 · 行业地图：24 个新需求赛道</a></li>
+<li><a href="24_future_wiki_075.html">04 · 商业模式：从卖工具到卖结果</a></li>
+<li><a class="cur" href="24_future_wiki_076.html">05 · AI 原生组织：从金字塔到任务网络</a></li>
+<li><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界</a></li>
+<li><a href="24_future_wiki_078.html">07 · 护城河：模型商品化后，什么值钱</a></li>
+<li><a href="24_future_wiki_079.html">08 · 新巨头：九种可能形态</a></li>
+<li><a href="24_future_wiki_080.html">09 · 价值连接：平台、生态与 Agent 经济</a></li>
+<li><a href="24_future_wiki_081.html">10 · 实施路线图：企业、组织、个人、投资者</a></li>
+<li><a href="24_future_wiki_082.html">11 · 风险与反脆弱：价值创造的边界</a></li>
+<li><a href="24_future_wiki_083.html">12 · 案例库：50 个样本</a></li>
+<li><a href="24_future_wiki_084.html">13 · 工具包：需求真伪评分与商业模型</a></li>
+<li><a href="24_future_wiki_085.html">14 · 未来情景：2026 到 2035</a></li>
+<li><a href="24_future_wiki_086.html">15 · 参考与数据来源</a></li>
+<li><a href="24_future_wiki_087.html">16 · AI 能创造新的有价值的需求吗？证据、争论与判断</a></li>
+<li><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费</a></li>
+<li><a href="24_future_wiki_089.html">18 · 大裁员时代：AI 的效率红利如何变成普通人的收入与需求</a></li>
+<li><a href="24_future_wiki_090.html">19 · 小微组织生态：为什么 AI 时代需要更多“小而强”的组织</a></li>
+<li><a href="24_future_wiki_091.html">20 · 平台推荐、强强叠加与小微组织：AI 时代的新平台可能吗？</a></li>
+<li><a href="24_future_wiki_092.html">21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></li>
+<li><a href="24_future_wiki_093.html">22 · AI 危机的底层结构：为什么先受伤的是基层</a></li>
+<li><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地</a></li>
+<li><a href="24_future_wiki_095.html">24 · AI 时代的创作平台：游戏、短视频、短剧</a></li>
+<li><a href="24_future_wiki_096.html">AI 未来 · 名人观点库（notable）</a></li>
+<li><a href="24_future_wiki_097.html">00 · 共识地图：十二个判断</a></li>
+<li><a href="24_future_wiki_098.html">01 · 效率与就业：少人化不是终点</a></li>
+<li><a href="24_future_wiki_099.html">02 · 组织形态：从金字塔到智能体网络</a></li>
+<li><a href="24_future_wiki_100.html">03 · 新需求与行业地图：五道门与十二个赛道</a></li>
+<li><a href="24_future_wiki_101.html">04 · 新巨头：九种形态与价值捕获</a></li>
+<li><a href="24_future_wiki_102.html">05 · 金融与资本：生产力看多与估值看空</a></li>
+<li><a href="24_future_wiki_103.html">06 · 中国视角：大厂与创业者的组织实验</a></li>
+<li><a href="24_future_wiki_104.html">07 · 反方与实证：怀疑论者的证据</a></li>
+<li><a href="24_future_wiki_105.html">08 · 金句库：按主题索引</a></li>
+<li><a href="24_future_wiki_106.html">09 · 时间线：2023 到 2026 观点演化</a></li>
+<li><a href="24_future_wiki_107.html">10 · 方法与来源：证据分级与更新日志</a></li>
+<li><a href="24_future_wiki_108.html">11 · 观点对照矩阵：30 位人物 × 5 个问题</a></li>
+<li><a href="24_future_wiki_109.html">12 · 第二组声音：24 位 CEO、对冲基金经理、数学家与商业巨头</a></li>
+<li><a href="24_future_wiki_110.html">13 · 第三组声音：20 位行业精英的 AI 判断</a></li>
+<li><a href="24_future_wiki_111.html">人物档案 · 索引</a></li>
+<li><a href="24_future_wiki_112.html">李开复 · 创新工场董事长</a></li>
+<li><a href="24_future_wiki_113.html">梁文锋 · DeepSeek 创始人</a></li>
+<li><a href="24_future_wiki_114.html">马化腾 · 腾讯董事会主席兼 CEO</a></li>
+<li><a href="24_future_wiki_115.html">李彦宏 · 百度创始人</a></li>
+<li><a href="24_future_wiki_116.html">王兴 · 美团 CEO</a></li>
+<li><a href="24_future_wiki_117.html">吴泳铭 · 阿里巴巴 CEO</a></li>
+<li><a href="24_future_wiki_118.html">Bill Winters · Standard Chartered CEO</a></li>
+<li><a href="24_future_wiki_119.html">Brian Moynihan · Bank of America 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_120.html">David Solomon · Goldman Sachs CEO</a></li>
+<li><a href="24_future_wiki_121.html">Jamie Dimon · JPMorgan Chase CEO</a></li>
+<li><a href="24_future_wiki_122.html">Jane Fraser · Citigroup CEO</a></li>
+<li><a href="24_future_wiki_123.html">Ken Griffin · Citadel 创始人</a></li>
+<li><a href="24_future_wiki_124.html">Larry Fink · BlackRock CEO</a></li>
+<li><a href="24_future_wiki_125.html">Ray Dalio · Bridgewater 创始人</a></li>
+<li><a href="24_future_wiki_126.html">Ted Pick · Morgan Stanley 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_127.html">Bill Ackman · Pershing Square CEO</a></li>
+<li><a href="24_future_wiki_128.html">Cliff Asness · AQR 联合创始人</a></li>
+<li><a href="24_future_wiki_129.html">Dan Loeb · Third Point 创始人</a></li>
+<li><a href="24_future_wiki_130.html">Howard Marks · Oaktree 联合创始人</a></li>
+<li><a href="24_future_wiki_131.html">Stanley Druckenmiller · Duquesne Family Office</a></li>
+<li><a href="24_future_wiki_132.html">行业精英 · 索引</a></li>
+<li><a href="24_future_wiki_133.html">Adam Silver · NBA 总裁</a></li>
+<li><a href="24_future_wiki_134.html">Bernard Arnault · LVMH 董事长/CEO</a></li>
+<li><a href="24_future_wiki_135.html">Bob Iger · Disney 前 CEO</a></li>
+<li><a href="24_future_wiki_136.html">Brad Karp · Paul, Weiss 前主席</a></li>
+<li><a href="24_future_wiki_137.html">Dara Khosrowshahi · Uber CEO</a></li>
+<li><a href="24_future_wiki_138.html">Darren Woods · ExxonMobil 董事长/CEO</a></li>
+<li><a href="24_future_wiki_139.html">Doug McMillon · Walmart 前 CEO</a></li>
+<li><a href="24_future_wiki_140.html">Eric Topol · Scripps 心血管医生 / 数字医学</a></li>
+<li><a href="24_future_wiki_141.html">Jennifer Doudna · UC Berkeley / CRISPR 诺奖得主</a></li>
+<li><a href="24_future_wiki_142.html">John Ketchum · NextEra Energy CEO</a></li>
+<li><a href="24_future_wiki_143.html">John May · John Deere CEO</a></li>
+<li><a href="24_future_wiki_144.html">Jon Gray · Blackstone 总裁/COO</a></li>
+<li><a href="24_future_wiki_145.html">Kristalina Georgieva · IMF 总裁</a></li>
+<li><a href="24_future_wiki_146.html">Michael Crow · Arizona State University 校长</a></li>
+<li><a href="24_future_wiki_147.html">Palmer Luckey · Anduril 创始人</a></li>
+<li><a href="24_future_wiki_148.html">Robert Wachter · UCSF 内科主任</a></li>
+<li><a href="24_future_wiki_149.html">Roland Busch · Siemens CEO</a></li>
+<li><a href="24_future_wiki_150.html">Sal Khan · Khan Academy 创始人</a></li>
+<li><a href="24_future_wiki_151.html">Steve Hasker · Thomson Reuters CEO</a></li>
+<li><a href="24_future_wiki_152.html">Ted Sarandos · Netflix 联席 CEO</a></li>
+<li><a href="24_future_wiki_153.html">Garry Tan · Y Combinator CEO</a></li>
+<li><a href="24_future_wiki_154.html">Julie Sweet · Accenture CEO</a></li>
+<li><a href="24_future_wiki_155.html">Marc Andreessen · a16z 联合创始人</a></li>
+<li><a href="24_future_wiki_156.html">Peter Thiel · Founders Fund</a></li>
+<li><a href="24_future_wiki_157.html">Jeff Bezos · Amazon 创始人 / Prometheus 联合 CEO</a></li>
+<li><a href="24_future_wiki_158.html">Masayoshi Son · SoftBank 创始人/CEO</a></li>
+<li><a href="24_future_wiki_159.html">Stephen Schwarzman · Blackstone 董事长/CEO</a></li>
+<li><a href="24_future_wiki_160.html">Warren Buffett · Berkshire Hathaway 董事长</a></li>
+<li><a href="24_future_wiki_161.html">Alex Karp · Palantir CEO</a></li>
+<li><a href="24_future_wiki_162.html">Andy Jassy · Amazon CEO</a></li>
+<li><a href="24_future_wiki_163.html">Arvind Krishna · IBM CEO</a></li>
+<li><a href="24_future_wiki_164.html">Brian Chesky · Airbnb CEO</a></li>
+<li><a href="24_future_wiki_165.html">Dario Amodei · Anthropic CEO</a></li>
+<li><a href="24_future_wiki_166.html">Demis Hassabis · Google DeepMind CEO</a></li>
+<li><a href="24_future_wiki_167.html">Elon Musk · Tesla / SpaceX / xAI</a></li>
+<li><a href="24_future_wiki_168.html">Jensen Huang · Nvidia CEO</a></li>
+<li><a href="24_future_wiki_169.html">Larry Ellison · Oracle 联合创始人 / CTO / 董事长</a></li>
+<li><a href="24_future_wiki_170.html">Lisa Su · AMD CEO</a></li>
+<li><a href="24_future_wiki_171.html">Marc Benioff · Salesforce CEO</a></li>
+<li><a href="24_future_wiki_172.html">Mark Zuckerberg · Meta CEO</a></li>
+<li><a href="24_future_wiki_173.html">Patrick Collison · Stripe CEO</a></li>
+<li><a href="24_future_wiki_174.html">Sam Altman · OpenAI CEO</a></li>
+<li><a href="24_future_wiki_175.html">Satya Nadella · Microsoft CEO</a></li>
+<li><a href="24_future_wiki_176.html">Sundar Pichai · Google / Alphabet CEO</a></li>
+<li><a href="24_future_wiki_177.html">Tim Cook · Apple CEO（2026 年 9 月转任执行董事长）</a></li>
+<li><a href="24_future_wiki_178.html">Tobi Lütke · Shopify CEO</a></li>
+<li><a href="24_future_wiki_179.html">Bill Gates · Microsoft 创始人 / 慈善家</a></li>
+<li><a href="24_future_wiki_180.html">Cathy O&#x27;Neil · 数学家 / ORCAA 创始人</a></li>
+<li><a href="24_future_wiki_181.html">Daron Acemoglu · MIT 教授 / 诺贝尔经济学奖得主</a></li>
+<li><a href="24_future_wiki_182.html">Erik Brynjolfsson · Stanford 教授 / 数字经济学</a></li>
+<li><a href="24_future_wiki_183.html">Terence Tao · UCLA 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_184.html">Timothy Gowers · 剑桥大学 / Collège de France 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_185.html">Tyler Cowen · George Mason 大学教授 / Marginal Revolution</a></li>
+<li><a href="24_future_wiki_186.html">Yann LeCun · AMI Labs / 前 Meta 首席 AI 科学家</a></li>
+</ul></div></nav>
+<main><div class="meta">24 · AI 与未来　·　第 77/187 篇　·　专题文库：ai_future/value_create/05_AI原生组织_从金字塔到任务网络.md</div><h1>05 · AI 原生组织：从金字塔到任务网络</h1>
+<blockquote>
+<p><strong>一句话：AI 原生组织不是“给每个部门配一个 Copilot”，而是把公司从“用层级协调人”改成“用上下文协调人 + Agent”，让组织围绕结果而不是职能运转。</strong></p>
+<p>这一章讲：为什么 AI 让组织变小、变平；AI 原生组织长什么样；需要哪些新角色、新系统、新治理；以及大多数公司转型失败在哪里。</p>
+</blockquote>
+<hr />
+<h2>1. 先看三个真实样本</h2>
+<h3>1.1 商汤绝影：600 人 → 200 人，产出不降</h3>
+<p>公开案例显示，商汤绝影在一年内把员工从 600 余人精简到 200 余人，业务产出不降反升：</p>
+<ul>
+<li>约 90% 代码由 AI 生成；</li>
+<li>各岗位效率提升 3～7 倍；</li>
+<li>新业务直接以“少量 AI 原生能力员工”组成小团队起步；</li>
+<li>转型瓶颈不在工具，而在<strong>中层管理者</strong>；</li>
+<li>解法不是简单裁掉中层，而是把高潜个体与中层一起放进“超级个体”培养池；</li>
+<li>HR 自身先用 AI 重做：5 人团队减到 3 人，服务能力反而扩展。</li>
+</ul>
+<p><strong>启示：</strong></p>
+<ul>
+<li>AI 提效不会自动变成组织能力；</li>
+<li>中层是最大阻力，也是最需要重新定义的角色；</li>
+<li>先改造一个职能（如 HR），再向业务推广，是可行路径。</li>
+</ul>
+<h3>1.2 MooxAI：十来个人，两天发一版</h3>
+<p>公开报道显示，MooxAI 团队十来个人：</p>
+<ul>
+<li>只有技术 Team 和售前/CSM Team 两个大块；</li>
+<li>几乎没有中层；</li>
+<li>售前自己用 Vibe Coding 给客户搭 Demo；</li>
+<li>研发中 AI Coding 占比超过 90%；</li>
+<li>基本两天发一版；</li>
+<li>关键判断仍然留给人。</li>
+</ul>
+<p><strong>启示：</strong></p>
+<ul>
+<li>小团队的前提是“每个人都能主动同步信息、推进任务、对结果负责”；</li>
+<li>没有中层，不等于没有管理；管理变成了“上下文透明 + 结果负责”；</li>
+<li>售前、产品、交付的边界模糊，岗位从“职能”变成“能力组合”。</li>
+</ul>
+<h3>1.3 Harper：11 个工程师撑起一家 AI 保险经纪公司</h3>
+<p>公开案例显示，Harper 用约 11 个工程师构建了：</p>
+<ul>
+<li>AI 原生 CRM；</li>
+<li>客服系统；</li>
+<li>交易平台；</li>
+<li>语音/呼叫中心 Agent；</li>
+<li>2000 家承运商匹配引擎；</li>
+<li>长周期编程 Agent。</li>
+</ul>
+<p>它的做法不是“招很多人”，而是：</p>
+<ul>
+<li>一个集成的操作系统；</li>
+<li>默认共享上下文和数据；</li>
+<li>人只处理约 10% 需要判断的工作；</li>
+<li>内部标注团队持续给 Agent 反馈；</li>
+<li>短反馈闭环。</li>
+</ul>
+<p><strong>启示：</strong></p>
+<ul>
+<li>AI 原生公司的核心资产不是“人”，而是“<strong>上下文基础设施 + 反馈闭环</strong>”；</li>
+<li>小团队能做大公司的事，是因为组织被“吸收进软件”了。</li>
+</ul>
+<hr />
+<h2>2. 为什么组织会变小、变平</h2>
+<h3>2.1 三个约束被改变</h3>
+<p>McKinsey 2026 年的一篇组织文章指出，agentic AI 改变了现代组织的三个基本约束：</p>
+<ol>
+<li><strong>人的容量</strong>：一个人可以借助 Agent 管理更多工作；</li>
+<li><strong>专业能力</strong>：AI 把部分专家知识变成可调用能力；</li>
+<li><strong>协调成本</strong>：AI 可以承担信息传递、跟踪、汇总、提醒。</li>
+</ol>
+<p>过去组织设计的很多岗位，本质上是在解决“协调”：</p>
+<ul>
+<li>中层管理：传递目标、分配任务、跟踪进度；</li>
+<li>项目经理：排期、协调、汇报；</li>
+<li>分析师：收集、整理、汇报；</li>
+<li>助理：安排、提醒、记录。</li>
+</ul>
+<p>当 AI 能承担这些协调工作，组织的“中间层”会被压缩。</p>
+<h3>2.2 数据：AI 原生公司确实更小、更平</h3>
+<p>INSEAD / HBS 2026 年的研究（基于 YC 和 PitchBook 样本）发现：</p>
+<ul>
+<li>AI 原生创业公司比同行业非 AI 公司<strong>小约 25%</strong>；</li>
+<li>工程师占比<strong>高约 5 个百分点</strong>（相对高约 13%）；</li>
+<li>入门级员工占比<strong>低约 15%</strong>（相对）；</li>
+<li>管理者占比<strong>低约 15%</strong>（相对）；</li>
+<li>层级<strong>平了约半级</strong>；</li>
+<li>但估值相当，说明<strong>人均创造的价值更高</strong>。</li>
+</ul>
+<p>Carta 2026 年的数据也显示：</p>
+<ul>
+<li>种子轮公司中位人数约 5 人；</li>
+<li>Series A 中位人数从 26 人降到 17 人；</li>
+<li>人均营收在 AI 原生公司中显著上升。</li>
+</ul>
+<h3>2.3 但“小”不是目的</h3>
+<p>小团队的优势：</p>
+<ul>
+<li>决策快；</li>
+<li>协调成本低；</li>
+<li>没有历史包袱；</li>
+<li>更容易围绕结果组织。</li>
+</ul>
+<p>小团队的劣势：</p>
+<ul>
+<li>信任不足；</li>
+<li>交付能力有限；</li>
+<li>合规/资金/渠道弱；</li>
+<li>没有第二个人踩刹车；</li>
+<li>关键人风险极高。</li>
+</ul>
+<p><strong>AI 原生组织不是“人越少越好”，而是“每个边界都有人对结果负责，且边界数量最少”。</strong></p>
+<hr />
+<h2>3. AI 原生组织的六个特征</h2>
+<h3>3.1 围绕结果，而不是职能</h3>
+<p>传统组织：</p>
+<pre><code class="language-text">市场部 → 销售部 → 产品部 → 研发部 → 客服部
+</code></pre>
+<p>每个部门有自己的 KPI，交接处最容易掉球。</p>
+<p>AI 原生组织：</p>
+<pre><code class="language-text">一个“结果小组”对“客户从线索到续费”全流程负责，
+内部包含产品、工程、销售、交付能力，
+外部按需调用专家/供应商。
+</code></pre>
+<p><strong>关键变化：</strong></p>
+<ul>
+<li>从“部门 KPI”转向“客户结果 KPI”；</li>
+<li>从“交接”转向“端到端”；</li>
+<li>从“岗位”转向“能力”。</li>
+</ul>
+<h3>3.2 小团队 + 大平台</h3>
+<ul>
+<li>前端：3～7 人的“结果小组”，直接面对客户/业务；</li>
+<li>中台：共享的上下文、数据、模型、工具、评测、合规；</li>
+<li>后台：财务、法务、HR 等标准化服务。</li>
+</ul>
+<p><strong>比喻：</strong></p>
+<ul>
+<li>前端是“特种小队”；</li>
+<li>中台是“武器库 + 情报系统”；</li>
+<li>后台是“后勤基地”。</li>
+</ul>
+<h3>3.3 上下文基础设施是核心资产</h3>
+<p>AI 原生组织最重要的系统，不是 OA，也不是 CRM，而是：</p>
+<blockquote>
+<p><strong>让 Agent 知道“这家公司怎么做事”的系统。</strong></p>
+</blockquote>
+<p>它包括：</p>
+<ul>
+<li>客户/项目/产品的完整历史；</li>
+<li>业务规则、审批流程、权限；</li>
+<li>历史决策与原因；</li>
+<li>文档、代码、数据；</li>
+<li>评测集、失败案例；</li>
+<li>谁在什么情况下可以做什么。</li>
+</ul>
+<p>没有上下文，Agent 只是一个“聪明的陌生人”；有了上下文，Agent 才是“数字员工”。</p>
+<h3>3.4 人机分工：人做判断，AI 做执行</h3>
+<p>一个实用的分工原则：</p>
+<table>
+<thead>
+<tr>
+<th>工作类型</th>
+<th>谁做</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高重复、低风险</td>
+<td>AI 独立做</td>
+<td>摘要、分类、初稿、数据录入</td>
+</tr>
+<tr>
+<td>高重复、中风险</td>
+<td>AI 做 + 人抽检</td>
+<td>客服回复、合同初审、代码生成</td>
+</tr>
+<tr>
+<td>低频、高风险</td>
+<td>人做 + AI 辅助</td>
+<td>战略决策、重大诉讼、重症诊断</td>
+</tr>
+<tr>
+<td>高情感、高关系</td>
+<td>人做</td>
+<td>客户关系、谈判、危机处理</td>
+</tr>
+<tr>
+<td>异常/长尾</td>
+<td>人做 + AI 记录</td>
+<td>投诉、事故、合规例外</td>
+</tr>
+</tbody>
+</table>
+<p><strong>原则：</strong></p>
+<blockquote>
+<p><strong>AI 负责“可标准化”，人负责“不可标准化”；AI 负责“速度”，人负责“责任”。</strong></p>
+</blockquote>
+<h3>3.5 反馈闭环：组织像一个学习系统</h3>
+<p>AI 原生组织必须能：</p>
+<ul>
+<li>感知：客户反馈、数据变化、异常；</li>
+<li>决策：谁来判断、依据什么；</li>
+<li>行动：Agent/人执行；</li>
+<li>衡量：结果如何、成本多少；</li>
+<li>调整：改提示词、改流程、改模型、改人。</li>
+</ul>
+<p>这五个环节要尽可能短。<strong>反馈周期从“季度”变成“天/小时”，是 AI 原生组织的核心竞争优势。</strong></p>
+<h3>3.6 可审计、可追责</h3>
+<p>AI 越深入业务，越需要：</p>
+<ul>
+<li>决策日志：谁、何时、基于什么、做了什么；</li>
+<li>权限模型：Agent 能访问什么、能做什么；</li>
+<li>版本管理：模型、提示词、知识库、流程；</li>
+<li>人工审批门：高风险动作必须人确认；</li>
+<li>事故复盘：错了怎么发现、怎么赔、怎么改。</li>
+</ul>
+<p><strong>没有治理的 AI 组织，不是“高效”，是“裸奔”。</strong></p>
+<hr />
+<h2>4. 新角色：AI 原生组织需要什么人</h2>
+<h3>4.1 超级个体（Super IC）</h3>
+<ul>
+<li>能独立完成过去一个小组的工作；</li>
+<li>懂业务、懂 AI、能动手；</li>
+<li>能定义问题、拆任务、编排 Agent、验收结果；</li>
+<li>是 AI 原生组织的基本单元。</li>
+</ul>
+<h3>4.2 AI 产品工程师（AI Product Engineer）</h3>
+<ul>
+<li>既懂产品，又能写代码/调模型；</li>
+<li>能用 AI 快速做原型；</li>
+<li>对结果负责，而不是只交付功能。</li>
+</ul>
+<h3>4.3 上下文工程师（Context Engineer）</h3>
+<ul>
+<li>设计知识库、数据管道、权限、记忆；</li>
+<li>让 Agent 在正确的时间拿到正确的信息；</li>
+<li>是 AI 原生组织的“情报官”。</li>
+</ul>
+<h3>4.4 Agent 编排者（Agent Orchestrator）</h3>
+<ul>
+<li>把复杂任务拆成 Agent 可执行的子任务；</li>
+<li>设计多 Agent 协作、审核、回滚；</li>
+<li>监控 Agent 的表现和成本。</li>
+</ul>
+<h3>4.5 评测/红队（Eval / Red Team）</h3>
+<ul>
+<li>建立评测集；</li>
+<li>发现幻觉、偏见、越权、安全漏洞；</li>
+<li>设计人工审核门；</li>
+<li>对高风险场景做压力测试。</li>
+</ul>
+<h3>4.6 前置部署工程师（FDE）</h3>
+<ul>
+<li>深入客户现场；</li>
+<li>把通用能力适配到客户流程；</li>
+<li>反馈产品需求；</li>
+<li>是企业级 AI 落地的“最后一公里”。</li>
+</ul>
+<h3>4.7 AI 运营/治理负责人</h3>
+<ul>
+<li>制定 AI 使用政策；</li>
+<li>管理模型/供应商；</li>
+<li>合规、审计、保险；</li>
+<li>评估 ROI。</li>
+</ul>
+<h3>4.8 中层管理者去哪了</h3>
+<p>中层不会完全消失，但角色会变：</p>
+<ul>
+<li>从“分配任务、跟踪进度” → “设计系统、处理例外、培养人”；</li>
+<li>从“信息中转站” → “判断与责任人”；</li>
+<li>从“管人头” → “管结果、管上下文、管风险”。</li>
+</ul>
+<p><strong>最危险的中层：只做信息传递、不碰业务、不做判断。</strong></p>
+<hr />
+<h2>5. 组织演进的四个阶段</h2>
+<h3>阶段一：工具化（Assist）</h3>
+<ul>
+<li>给员工配 AI 工具；</li>
+<li>提效 10%～30%；</li>
+<li>流程不变；</li>
+<li>风险：员工各自为战，数据泄露，ROI 难衡量。</li>
+</ul>
+<h3>阶段二：流程化（Automate）</h3>
+<ul>
+<li>把 AI 嵌入具体流程；</li>
+<li>做 Agent、自动化；</li>
+<li>提效 30%～100%；</li>
+<li>风险：局部优化，部门墙，集成难。</li>
+</ul>
+<h3>阶段三：组织化（Redesign）</h3>
+<ul>
+<li>重设岗位、团队、考核；</li>
+<li>小团队 + 平台；</li>
+<li>结果定价；</li>
+<li>提效 2～10 倍；</li>
+<li>风险：中层阻力、文化冲突、治理缺失。</li>
+</ul>
+<h3>阶段四：生态化（Ecosystem）</h3>
+<ul>
+<li>公司变成“平台 + 小团队 + 外部伙伴 + Agent”；</li>
+<li>边界模糊；</li>
+<li>可快速复制新业务；</li>
+<li>风险：治理复杂度、品牌/责任。</li>
+</ul>
+<p><strong>大多数公司停留在阶段一，少量进入阶段二，极少数进入阶段三。</strong></p>
+<h3>组织形态谱系：不止一种“AI 原生”</h3>
+<table>
+<thead>
+<tr>
+<th>形态</th>
+<th>长什么样</th>
+<th>适合</th>
+<th>协调方式</th>
+<th>主要风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>传统金字塔</strong></td>
+<td>多层部门、明确分工</td>
+<td>稳定、大规模、强监管</td>
+<td>层级/流程</td>
+<td>反应慢、协调成本高</td>
+</tr>
+<tr>
+<td><strong>平台 + 小前端</strong></td>
+<td>中台共享能力，前端小团队</td>
+<td>多业务、多区域</td>
+<td>平台/接口</td>
+<td>平台脱离业务</td>
+</tr>
+<tr>
+<td><strong>网络/生态型</strong></td>
+<td>核心公司 + 外部伙伴 + 开发者</td>
+<td>平台、供应链、内容</td>
+<td>契约/市场</td>
+<td>质量/责任难控</td>
+</tr>
+<tr>
+<td><strong>AI 原生任务网络</strong></td>
+<td>3～7 人结果小组 + Agent + 共享上下文</td>
+<td>创新、服务、软件</td>
+<td>上下文/结果</td>
+<td>治理/关键人风险</td>
+</tr>
+<tr>
+<td><strong>一人公司</strong></td>
+<td>1 人 + Agent + 外包</td>
+<td>细分产品/服务</td>
+<td>编排/外包</td>
+<td>信任/规模/合规</td>
+</tr>
+<tr>
+<td><strong>AI Roll-up</strong></td>
+<td>控股公司 + 收购的服务企业 + 共享 AI 层</td>
+<td>碎片化服务业</td>
+<td>资本/运营</td>
+<td>整合/文化/估值</td>
+</tr>
+<tr>
+<td><strong>联盟/合作社</strong></td>
+<td>多家小公司共享 AI/数据/品牌</td>
+<td>产业带、专业服务</td>
+<td>规则/分润</td>
+<td>治理/搭便车</td>
+</tr>
+</tbody>
+</table>
+<p><strong>选择原则：</strong></p>
+<ul>
+<li>稳定、强监管、重资产 → 金字塔/平台；</li>
+<li>创新、快变、服务 → 任务网络/小前端；</li>
+<li>碎片化、人力密集 → Roll-up/联盟；</li>
+<li>个人、细分、低合规 → 一人公司。</li>
+</ul>
+<p><strong>没有“最先进”的组织形态，只有“最适合当前业务”的形态。</strong></p>
+<hr />
+<h2>6. 一个 AI 原生组织的参考架构</h2>
+<pre><code class="language-text">┌─────────────────────────────────────────────┐
+│  治理层：战略、资本、合规、伦理、审计        │
+├─────────────────────────────────────────────┤
+│  结果层：多个 3～7 人结果小组（客户/产品/区域）│
+│    - 对 P&amp;L 或客户结果负责                   │
+│    - 内部含产品/工程/交付/销售能力           │
+├─────────────────────────────────────────────┤
+│  平台层：上下文 / 数据 / 模型 / 工具 / 评测   │
+│    - 共享记忆、知识库、权限、Agent 运行时     │
+│    - 评测集、红队、监控、成本                 │
+├─────────────────────────────────────────────┤
+│  基础设施：云、算力、安全、身份、支付         │
+└─────────────────────────────────────────────┘
+</code></pre>
+<p><strong>关键原则：</strong></p>
+<ul>
+<li>结果小组尽量小，但必须端到端；</li>
+<li>平台尽量共享，避免重复造轮子；</li>
+<li>治理尽量前置，不要等出事再补；</li>
+<li>数据/上下文尽量统一，避免“每个团队一个真相”。</li>
+</ul>
+<hr />
+<h2>7. 考核与激励怎么变</h2>
+<h3>7.1 从“工时/产出”到“结果/学习”</h3>
+<table>
+<thead>
+<tr>
+<th>旧指标</th>
+<th>新指标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>代码行数</td>
+<td>交付周期、缺陷率、客户价值</td>
+</tr>
+<tr>
+<td>客服通话时长</td>
+<td>问题解决率、满意度、成本/解决</td>
+</tr>
+<tr>
+<td>报告页数</td>
+<td>决策采纳率、预测准确率</td>
+</tr>
+<tr>
+<td>员工人数</td>
+<td>人均营收、人均毛利</td>
+</tr>
+<tr>
+<td>项目按时率</td>
+<td>客户结果达成率</td>
+</tr>
+<tr>
+<td>专利数</td>
+<td>产品收入/采用率</td>
+</tr>
+</tbody>
+</table>
+<h3>7.2 三个原则</h3>
+<ol>
+<li><strong>奖励结果，不奖励忙碌</strong>；</li>
+<li><strong>奖励复用，不奖励重复造轮子</strong>；</li>
+<li><strong>奖励早暴露问题，不惩罚犯错</strong>（但要区分“实验失败”和“责任事故”）。</li>
+</ol>
+<h3>7.3 一个难题：AI 让个人产出难衡量</h3>
+<ul>
+<li>一个人 + Agent 可能完成一个团队的工作；</li>
+<li>传统“工作量”指标失效；</li>
+<li>需要看“结果、质量、复用、协作、风险”。</li>
+</ul>
+<p><strong>建议：</strong></p>
+<ul>
+<li>用“结果指标 + 行为指标 + 风险指标”组合；</li>
+<li>对创新业务用“里程碑/学习速度”，而不是短期利润；</li>
+<li>对成熟业务用“单位经济/客户结果”。</li>
+</ul>
+<hr />
+<h2>8. 组织转型的五个失败模式</h2>
+<h3>失败一：只买工具，不改流程</h3>
+<ul>
+<li>员工用 AI 写邮件，但审批还是 5 层；</li>
+<li>效率提升被流程吃掉；</li>
+<li>最后得出“AI 没用”的结论。</li>
+</ul>
+<h3>失败二：只裁员，不重建</h3>
+<ul>
+<li>把 AI 当裁员工具；</li>
+<li>留下的人工作量更大、更焦虑；</li>
+<li>优秀的人先走；</li>
+<li>组织能力空心化。</li>
+</ul>
+<h3>失败三：中层被绕过，但不被激活</h3>
+<ul>
+<li>高层直接推 AI；</li>
+<li>中层不知道自己的新角色；</li>
+<li>表面配合，暗中抵制；</li>
+<li>转型停在试点。</li>
+</ul>
+<h3>失败四：没有上下文基础设施</h3>
+<ul>
+<li>每个团队自己建知识库；</li>
+<li>数据不一致；</li>
+<li>Agent 答非所问；</li>
+<li>无法规模化。</li>
+</ul>
+<h3>失败五：没有治理</h3>
+<ul>
+<li>Agent 越权；</li>
+<li>数据泄露；</li>
+<li>错误决策；</li>
+<li>一次事故导致全公司禁用 AI。</li>
+</ul>
+<hr />
+<h2>9. 一个 12 个月转型路线图</h2>
+<h3>第 1～3 月：诊断与试点</h3>
+<ul>
+<li>选 2～3 个高价值、低风险流程；</li>
+<li>建立基线（时间、成本、质量）；</li>
+<li>做小范围试点；</li>
+<li>同时建“上下文地图”：数据在哪、权限在哪、谁知道什么。</li>
+</ul>
+<h3>第 4～6 月：平台与能力</h3>
+<ul>
+<li>建共享的模型/Agent 平台；</li>
+<li>建评测集和红队；</li>
+<li>培训“超级个体”；</li>
+<li>选 1～2 个流程做端到端重构。</li>
+</ul>
+<h3>第 7～9 月：组织化</h3>
+<ul>
+<li>试点结果小组；</li>
+<li>调整考核；</li>
+<li>把 AI 使用纳入岗位职责；</li>
+<li>建 AI 治理委员会。</li>
+</ul>
+<h3>第 10～12 月：规模化</h3>
+<ul>
+<li>复制到更多业务；</li>
+<li>建 FDE/交付团队；</li>
+<li>对外产品化；</li>
+<li>评估新业务/新模式。</li>
+</ul>
+<p><strong>关键：不要一次全铺开；先证明“结果”，再复制“系统”。</strong></p>
+<hr />
+<h2>10. 本章小结</h2>
+<ul>
+<li>AI 原生组织不是“用 AI 的公司”，而是“围绕 AI 重设组织”的公司。</li>
+<li>组织会变小、变平，但前提是上下文、评测、治理到位。</li>
+<li>核心资产是“上下文基础设施 + 反馈闭环”，不是人头。</li>
+<li>中层要从“信息中转”转为“判断/例外/培养”。</li>
+<li>转型失败通常不是技术问题，而是流程、激励、治理问题。</li>
+<li>最小可行路径：先改造一个职能 → 建平台 → 试点结果小组 → 复制。</li>
+</ul>
+<blockquote>
+<p>下一章：<a href="24_future_wiki_077.html">06_超级个体</a>，讲个人如何成为“一个组织”。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="24_future_wiki_075.html">← 04 · 商业模式：从卖工具到卖结果</a></span><span><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界 →</a></span></div></main>
+</div></body></html>

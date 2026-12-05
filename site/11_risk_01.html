@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>风险度量 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="11_risk_index.html">11 · 风险管理</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<ul>
+<li><a href="11_risk_00.html">风险管理框架</a></li>
+<li><a class="cur" href="11_risk_01.html">风险度量</a></li>
+<li><a href="11_risk_02.html">回撤与路径依赖</a></li>
+<li><a href="11_risk_03.html">压力测试</a></li>
+<li><a href="11_risk_04.html">流动性与杠杆</a></li>
+<li><a href="11_risk_05.html">行为与治理风险</a></li>
+</ul></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">11 · 风险管理　·　第 2/6 篇</div><h1>风险度量</h1>
+<h2>1. 波动率：最基础但不够</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>&#x003C3;</mi><mo>&#x0003D;</mo><msqrt><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>N</mi><mo>&#x02212;</mo><mn>1</mn></mrow></mfrac><mo>&#x02211;</mo><mo stretchy="false">&#x00028;</mo><msub><mi>r</mi><mi>i</mi></msub><mo>&#x02212;</mo><mover><mrow><mi>r</mi></mrow><mo stretchy="true">&#x000AF;</mo></mover><msup><mo stretchy="false">&#x00029;</mo><mn>2</mn></msup></mrow></msqrt></mrow></math></div></p>
+<p>局限：</p>
+<ul>
+<li>对称：把上涨与下跌同等对待；</li>
+<li>滞后：用历史数据，反应慢；</li>
+<li>忽略尾部：极端值被平均掉。</li>
+</ul>
+<h2>2. VaR：最流行但最危险</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>V</mi><mi>a</mi><msub><mi>R</mi><mrow><mn>95</mn><mi>&#x00025;</mi></mrow></msub><mo>&#x0003D;</mo><mtext>损失分布的第&#x000A0;5&#x000A0;百分位</mtext></mrow></math></div></p>
+<p>含义："95% 的把握，单日损失不超过 VaR"。</p>
+<p>三个缺陷：</p>
+<ol>
+<li><strong>不告诉你超过之后有多惨</strong>；</li>
+<li><strong>不满足次可加性</strong>（两个组合的 VaR 可能大于各自之和）；</li>
+<li><strong>对分布假设敏感</strong>。</li>
+</ol>
+<p><img alt="VaR 与 ES：VaR 只划一条线，ES 才回答「破了以后有多惨」" src="charts/11_risk/var_es.png" /></p>
+<p><em>图 1　VaR 与 ES：VaR 只划一条线，ES 才回答「破了以后有多惨」。沪深300 日收益分布；95% VaR 与 ES 位置见标注。</em></p>
+<h2>3. ES（Expected Shortfall）：更好的尾部度量</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>E</mi><msub><mi>S</mi><mrow><mn>95</mn><mi>&#x00025;</mi></mrow></msub><mo>&#x0003D;</mo><mi>E</mi><mo stretchy="false">[</mo><mtext>损失</mtext><mo>&#x02223;</mo><mtext>损失</mtext><mo>&#x0003E;</mo><mi>V</mi><mi>a</mi><msub><mi>R</mi><mrow><mn>95</mn><mi>&#x00025;</mi></mrow></msub><mo stretchy="false">]</mo></mrow></math></div></p>
+<p>ES 满足次可加性，是巴塞尔协议推荐的口径。</p>
+<table>
+<thead>
+<tr>
+<th>资产</th>
+<th>VaR95(%)</th>
+<th>ES95(%)</th>
+<th>年化波动(%)</th>
+<th>最大回撤(%)</th>
+<th>样本天数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>沪深300</td>
+<td>-1.94</td>
+<td>-3.28</td>
+<td>21.29</td>
+<td>-46.70</td>
+<td>3,127</td>
+</tr>
+<tr>
+<td>标普500</td>
+<td>-1.62</td>
+<td>-2.62</td>
+<td>17.24</td>
+<td>-33.92</td>
+<td>3,238</td>
+</tr>
+<tr>
+<td>长期美债</td>
+<td>-1.48</td>
+<td>-2.04</td>
+<td>14.66</td>
+<td>-55.06</td>
+<td>2,713</td>
+</tr>
+<tr>
+<td>黄金</td>
+<td>-1.32</td>
+<td>-2.22</td>
+<td>15.28</td>
+<td>-34.04</td>
+<td>3,128</td>
+</tr>
+<tr>
+<td>比特币</td>
+<td>-5.26</td>
+<td>-8.04</td>
+<td>55.28</td>
+<td>-83.19</td>
+<td>3,379</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　各资产的风险度量（日频）。1 日 95% VaR 与 ES，以及年化波动与最大回撤。　<a href="data/var_es_table.csv">下载 CSV</a></em></p>
+<p>读法：以沪深300 为例，95% VaR 约 -1.94%，但 ES（超过 VaR 后的平均损失）约 -3.28%——<strong>尾部比 VaR 显示的更糟</strong>。</p>
+<h2>4. 尾部指数</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>P</mi><mo stretchy="false">&#x00028;</mo><mi>X</mi><mo>&#x0003E;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mi>&#x0007E;</mi><msup><mi>x</mi><mrow><mo>&#x02212;</mo><mi>&#x003B1;</mi></mrow></msup></mrow></math></div></p>
+<ul>
+<li>α 越小，尾部越厚；</li>
+<li>正态分布的 α 为无穷大（尾部指数衰减）；</li>
+<li>金融资产的 α 通常在 3–5。</li>
+</ul>
+<p>含义：极端事件的概率远高于正态分布假设。</p>
+<h2>5. 相关性不是常数</h2>
+<p><img alt="股债 63 日滚动相关：负相关不是常数，2022 年后转正" src="charts/11_risk/rolling_corr.png" /></p>
+<p><em>图 2　股债 63 日滚动相关：负相关不是常数，2022 年后转正。标普500 与长期美债日收益的 63 日滚动相关。</em></p>
+<p>股债相关性在 2022 年转正，说明：</p>
+<ul>
+<li>分散化在危机时可能失效；</li>
+<li>用长期平均相关性做配置，会低估极端情况的风险。</li>
+</ul>
+<p><strong>条件相关性</strong>（危机中的相关性）通常远高于无条件相关性。</p>
+<h2>6. Copula：刻画尾部相依</h2>
+<p>Copula 把"边际分布"与"相依结构"分开：</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>F</mi><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mn>1</mn></msub><mo>&#x0002C;</mo><mo>&#x02026;</mo><mo>&#x0002C;</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>C</mi><mo stretchy="false">&#x00028;</mo><msub><mi>F</mi><mn>1</mn></msub><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mn>1</mn></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mo>&#x02026;</mo><mo>&#x0002C;</mo><msub><mi>F</mi><mi>n</mi></msub><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mrow></math></div></p>
+<p>用途：</p>
+<ul>
+<li>估计"同时暴跌"的概率；</li>
+<li>定价多资产衍生品；</li>
+<li>压力测试。</li>
+</ul>
+<p>常用的尾部相依指标：<strong>下尾相依系数</strong>（lower tail dependence）。</p>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 用的是波动率、VaR 还是 ES？</li>
+<li>[ ] 分布假设是什么？是否考虑厚尾？</li>
+<li>[ ] 相关性是否在危机时上升？</li>
+<li>[ ] 尾部损失有多大？</li>
+<li>[ ] 度量的频率（日/周/月）是否匹配持有期？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="11_risk_00.html">风险管理框架</a> · <strong>下一篇</strong>：<a href="11_risk_02.html">回撤与路径依赖</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="11_risk_00.html">← 风险管理框架</a></span><span><a href="11_risk_02.html">回撤与路径依赖 →</a></span></div></main>
+</div></body></html>

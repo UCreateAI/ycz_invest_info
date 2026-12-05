@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>05 · 利益循环：钱的完整路径 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<ul>
+<li><a href="24_future_wiki_000.html">万联 · AI 原生综合互联平台（UniversalConnect）</a></li>
+<li><a href="24_future_wiki_001.html">00 总论：为什么“连接”要重做</a></li>
+<li><a href="24_future_wiki_002.html">01 平台解剖：七个平台到底在连接什么</a></li>
+<li><a href="24_future_wiki_003.html">02 问题力学：创作者为什么越努力越不赚钱</a></li>
+<li><a href="24_future_wiki_004.html">03 核心思想：从“流量连接”到“意图连接”</a></li>
+<li><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么</a></li>
+<li><a href="24_future_wiki_006.html">05 供给侧：长尾、日常、高频、低频，怎么连成一张网</a></li>
+<li><a href="24_future_wiki_007.html">06 数据层：用户共享数据，怎么才不是“白送”</a></li>
+<li><a href="24_future_wiki_008.html">07 产能层：AI 调度、数字孪生与柔性制造</a></li>
+<li><a href="24_future_wiki_009.html">08 创作层：Agent 创作什么值钱，IP 怎么变成资产</a></li>
+<li><a href="24_future_wiki_010.html">09 结算层：消费者循环收益的真相</a></li>
+<li><a href="24_future_wiki_011.html">10 平台架构：六网一脑</a></li>
+<li><a href="24_future_wiki_012.html">11 冷启动与竞争：从哪个切口打，怎么打</a></li>
+<li><a href="24_future_wiki_013.html">12 度量与治理：怎么证明“更高效”，怎么不变成新地主</a></li>
+<li><a href="24_future_wiki_014.html">13 示例详解：十二个普通人的一天</a></li>
+<li><a href="24_future_wiki_015.html">14 质疑与回答：二十二个尖锐问题</a></li>
+<li><a href="24_future_wiki_016.html">15 路线图：2026 到 2035</a></li>
+<li><a href="24_future_wiki_017.html">16 数据源地图：制造、商品、创作，到底能拿到哪些数据</a></li>
+<li><a href="24_future_wiki_018.html">17 平台封锁：为什么巨头不给你“Agent 直连”</a></li>
+<li><a href="24_future_wiki_019.html">18 数据互联平台：采集、搜索、分析怎么真正落地</a></li>
+<li><a href="24_future_wiki_020.html">19 个人价值：Agent 如何把“我是谁”变成“可连接的资产”</a></li>
+<li><a href="24_future_wiki_021.html">20 个人价值关系网络：从“认识谁”到“谁愿意为你担保”</a></li>
+<li><a href="24_future_wiki_022.html">21 价值权力 51%：谁控制平台，谁承担后果</a></li>
+<li><a href="24_future_wiki_023.html">22 区块链利益分配：共同体账本怎么记、怎么分、怎么退出</a></li>
+<li><a href="24_future_wiki_024.html">23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></li>
+<li><a href="24_future_wiki_025.html">24 AI Agent 去中心互联：项目图谱与设计改进</a></li>
+<li><a href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</a></li>
+<li><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来”</a></li>
+<li><a href="24_future_wiki_028.html">27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</a></li>
+<li><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权</a></li>
+<li><a href="24_future_wiki_030.html">29 可计算商业数据底座：让 Agent 查得懂、算得出、用得起</a></li>
+<li><a href="24_future_wiki_031.html">30 数据引擎商业化：从信息平台到实时世界基座</a></li>
+<li><a href="24_future_wiki_032.html">31 个人创作节点：开机即在线，创作即数据</a></li>
+<li><a href="24_future_wiki_033.html">32 最小盈利闭环：用一笔订单跑通平台</a></li>
+<li><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒</a></li>
+<li><a href="24_future_wiki_035.html">34 创作数据服务：游戏与短视频可行吗</a></li>
+<li><a href="24_future_wiki_036.html">智联环 · AI 智能循环互联体系（CivicLoop）</a></li>
+<li><a href="24_future_wiki_037.html">00 · 总论：为什么必须现在建这个平台</a></li>
+<li><a href="24_future_wiki_038.html">01 · 问题力学：生产力暴涨，为什么会走向生产关系对抗</a></li>
+<li><a href="24_future_wiki_039.html">02 · 核心思想：把“AI 增量”变成可循环的权利</a></li>
+<li><a href="24_future_wiki_040.html">03 · 平台架构：六层、四网、三池</a></li>
+<li><a href="24_future_wiki_041.html">04 · 规则宪法：十五条协议不变量</a></li>
+<li><a class="cur" href="24_future_wiki_042.html">05 · 利益循环：钱的完整路径</a></li>
+<li><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户</a></li>
+<li><a href="24_future_wiki_044.html">07 · 顶部补贴底部：可持续的转移支付</a></li>
+<li><a href="24_future_wiki_045.html">08 · 使用手册：八类角色怎么用</a></li>
+<li><a href="24_future_wiki_046.html">09 · 权力结构：AI 权力如何分布、如何变换、如何制衡</a></li>
+<li><a href="24_future_wiki_047.html">10 · 进化路线：从创作平台到社会基础设施</a></li>
+<li><a href="24_future_wiki_048.html">11 · 风险、度量与验收：循环率仪表盘</a></li>
+<li><a href="24_future_wiki_049.html">12 · 示例详解：十二个普通人的账本</a></li>
+<li><a href="24_future_wiki_050.html">13 · 实施映射：ConnectHub 代码怎么改</a></li>
+<li><a href="24_future_wiki_051.html">14 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_052.html">智效网 · 数据驱动的知识工作生产力体系（DataDrivenWork）</a></li>
+<li><a href="24_future_wiki_053.html">00 · 总论：为什么“效率问题”变成了“数据与验证问题”</a></li>
+<li><a href="24_future_wiki_054.html">01 · 问题力学：知识工作的六个断点</a></li>
+<li><a href="24_future_wiki_055.html">02 · 核心思想：从“生成力”到“判断力”</a></li>
+<li><a href="24_future_wiki_056.html">03 · 效率公式：单位结论成本与复用率</a></li>
+<li><a href="24_future_wiki_057.html">04 · 平台架构：六层飞轮，一张网</a></li>
+<li><a href="24_future_wiki_058.html">05 · 数据底座：水厂、矿场与外脑</a></li>
+<li><a href="24_future_wiki_059.html">06 · 知识底座：事实、事件与记忆</a></li>
+<li><a href="24_future_wiki_060.html">07 · 验证底座：PIT、闸门与可证伪</a></li>
+<li><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生</a></li>
+<li><a href="24_future_wiki_062.html">09 · 互联协议：能力卡、协商与结算</a></li>
+<li><a href="24_future_wiki_063.html">10 · 商业互联：从流量生意到能力生意</a></li>
+<li><a href="24_future_wiki_064.html">11 · 投资互联：最严苛的压力测试</a></li>
+<li><a href="24_future_wiki_065.html">12 · 组织形态：一人公司与小微网络</a></li>
+<li><a href="24_future_wiki_066.html">13 · 度量体系：效率仪表盘</a></li>
+<li><a href="24_future_wiki_067.html">14 · 实施路线：从个人外脑到联邦网络</a></li>
+<li><a href="24_future_wiki_068.html">15 · 示例详解：十二个知识工作者的账本</a></li>
+<li><a href="24_future_wiki_069.html">16 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_070.html">AI 未来价值创造 · 总目录</a></li>
+<li><a href="24_future_wiki_071.html">00 · 总论：AI 时代真正的稀缺是需求</a></li>
+<li><a href="24_future_wiki_072.html">01 · 底层逻辑：智能成本崩塌后的五种迁移</a></li>
+<li><a href="24_future_wiki_073.html">02 · 需求创造：八种机制与判断公式</a></li>
+<li><a href="24_future_wiki_074.html">03 · 行业地图：24 个新需求赛道</a></li>
+<li><a href="24_future_wiki_075.html">04 · 商业模式：从卖工具到卖结果</a></li>
+<li><a href="24_future_wiki_076.html">05 · AI 原生组织：从金字塔到任务网络</a></li>
+<li><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界</a></li>
+<li><a href="24_future_wiki_078.html">07 · 护城河：模型商品化后，什么值钱</a></li>
+<li><a href="24_future_wiki_079.html">08 · 新巨头：九种可能形态</a></li>
+<li><a href="24_future_wiki_080.html">09 · 价值连接：平台、生态与 Agent 经济</a></li>
+<li><a href="24_future_wiki_081.html">10 · 实施路线图：企业、组织、个人、投资者</a></li>
+<li><a href="24_future_wiki_082.html">11 · 风险与反脆弱：价值创造的边界</a></li>
+<li><a href="24_future_wiki_083.html">12 · 案例库：50 个样本</a></li>
+<li><a href="24_future_wiki_084.html">13 · 工具包：需求真伪评分与商业模型</a></li>
+<li><a href="24_future_wiki_085.html">14 · 未来情景：2026 到 2035</a></li>
+<li><a href="24_future_wiki_086.html">15 · 参考与数据来源</a></li>
+<li><a href="24_future_wiki_087.html">16 · AI 能创造新的有价值的需求吗？证据、争论与判断</a></li>
+<li><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费</a></li>
+<li><a href="24_future_wiki_089.html">18 · 大裁员时代：AI 的效率红利如何变成普通人的收入与需求</a></li>
+<li><a href="24_future_wiki_090.html">19 · 小微组织生态：为什么 AI 时代需要更多“小而强”的组织</a></li>
+<li><a href="24_future_wiki_091.html">20 · 平台推荐、强强叠加与小微组织：AI 时代的新平台可能吗？</a></li>
+<li><a href="24_future_wiki_092.html">21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></li>
+<li><a href="24_future_wiki_093.html">22 · AI 危机的底层结构：为什么先受伤的是基层</a></li>
+<li><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地</a></li>
+<li><a href="24_future_wiki_095.html">24 · AI 时代的创作平台：游戏、短视频、短剧</a></li>
+<li><a href="24_future_wiki_096.html">AI 未来 · 名人观点库（notable）</a></li>
+<li><a href="24_future_wiki_097.html">00 · 共识地图：十二个判断</a></li>
+<li><a href="24_future_wiki_098.html">01 · 效率与就业：少人化不是终点</a></li>
+<li><a href="24_future_wiki_099.html">02 · 组织形态：从金字塔到智能体网络</a></li>
+<li><a href="24_future_wiki_100.html">03 · 新需求与行业地图：五道门与十二个赛道</a></li>
+<li><a href="24_future_wiki_101.html">04 · 新巨头：九种形态与价值捕获</a></li>
+<li><a href="24_future_wiki_102.html">05 · 金融与资本：生产力看多与估值看空</a></li>
+<li><a href="24_future_wiki_103.html">06 · 中国视角：大厂与创业者的组织实验</a></li>
+<li><a href="24_future_wiki_104.html">07 · 反方与实证：怀疑论者的证据</a></li>
+<li><a href="24_future_wiki_105.html">08 · 金句库：按主题索引</a></li>
+<li><a href="24_future_wiki_106.html">09 · 时间线：2023 到 2026 观点演化</a></li>
+<li><a href="24_future_wiki_107.html">10 · 方法与来源：证据分级与更新日志</a></li>
+<li><a href="24_future_wiki_108.html">11 · 观点对照矩阵：30 位人物 × 5 个问题</a></li>
+<li><a href="24_future_wiki_109.html">12 · 第二组声音：24 位 CEO、对冲基金经理、数学家与商业巨头</a></li>
+<li><a href="24_future_wiki_110.html">13 · 第三组声音：20 位行业精英的 AI 判断</a></li>
+<li><a href="24_future_wiki_111.html">人物档案 · 索引</a></li>
+<li><a href="24_future_wiki_112.html">李开复 · 创新工场董事长</a></li>
+<li><a href="24_future_wiki_113.html">梁文锋 · DeepSeek 创始人</a></li>
+<li><a href="24_future_wiki_114.html">马化腾 · 腾讯董事会主席兼 CEO</a></li>
+<li><a href="24_future_wiki_115.html">李彦宏 · 百度创始人</a></li>
+<li><a href="24_future_wiki_116.html">王兴 · 美团 CEO</a></li>
+<li><a href="24_future_wiki_117.html">吴泳铭 · 阿里巴巴 CEO</a></li>
+<li><a href="24_future_wiki_118.html">Bill Winters · Standard Chartered CEO</a></li>
+<li><a href="24_future_wiki_119.html">Brian Moynihan · Bank of America 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_120.html">David Solomon · Goldman Sachs CEO</a></li>
+<li><a href="24_future_wiki_121.html">Jamie Dimon · JPMorgan Chase CEO</a></li>
+<li><a href="24_future_wiki_122.html">Jane Fraser · Citigroup CEO</a></li>
+<li><a href="24_future_wiki_123.html">Ken Griffin · Citadel 创始人</a></li>
+<li><a href="24_future_wiki_124.html">Larry Fink · BlackRock CEO</a></li>
+<li><a href="24_future_wiki_125.html">Ray Dalio · Bridgewater 创始人</a></li>
+<li><a href="24_future_wiki_126.html">Ted Pick · Morgan Stanley 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_127.html">Bill Ackman · Pershing Square CEO</a></li>
+<li><a href="24_future_wiki_128.html">Cliff Asness · AQR 联合创始人</a></li>
+<li><a href="24_future_wiki_129.html">Dan Loeb · Third Point 创始人</a></li>
+<li><a href="24_future_wiki_130.html">Howard Marks · Oaktree 联合创始人</a></li>
+<li><a href="24_future_wiki_131.html">Stanley Druckenmiller · Duquesne Family Office</a></li>
+<li><a href="24_future_wiki_132.html">行业精英 · 索引</a></li>
+<li><a href="24_future_wiki_133.html">Adam Silver · NBA 总裁</a></li>
+<li><a href="24_future_wiki_134.html">Bernard Arnault · LVMH 董事长/CEO</a></li>
+<li><a href="24_future_wiki_135.html">Bob Iger · Disney 前 CEO</a></li>
+<li><a href="24_future_wiki_136.html">Brad Karp · Paul, Weiss 前主席</a></li>
+<li><a href="24_future_wiki_137.html">Dara Khosrowshahi · Uber CEO</a></li>
+<li><a href="24_future_wiki_138.html">Darren Woods · ExxonMobil 董事长/CEO</a></li>
+<li><a href="24_future_wiki_139.html">Doug McMillon · Walmart 前 CEO</a></li>
+<li><a href="24_future_wiki_140.html">Eric Topol · Scripps 心血管医生 / 数字医学</a></li>
+<li><a href="24_future_wiki_141.html">Jennifer Doudna · UC Berkeley / CRISPR 诺奖得主</a></li>
+<li><a href="24_future_wiki_142.html">John Ketchum · NextEra Energy CEO</a></li>
+<li><a href="24_future_wiki_143.html">John May · John Deere CEO</a></li>
+<li><a href="24_future_wiki_144.html">Jon Gray · Blackstone 总裁/COO</a></li>
+<li><a href="24_future_wiki_145.html">Kristalina Georgieva · IMF 总裁</a></li>
+<li><a href="24_future_wiki_146.html">Michael Crow · Arizona State University 校长</a></li>
+<li><a href="24_future_wiki_147.html">Palmer Luckey · Anduril 创始人</a></li>
+<li><a href="24_future_wiki_148.html">Robert Wachter · UCSF 内科主任</a></li>
+<li><a href="24_future_wiki_149.html">Roland Busch · Siemens CEO</a></li>
+<li><a href="24_future_wiki_150.html">Sal Khan · Khan Academy 创始人</a></li>
+<li><a href="24_future_wiki_151.html">Steve Hasker · Thomson Reuters CEO</a></li>
+<li><a href="24_future_wiki_152.html">Ted Sarandos · Netflix 联席 CEO</a></li>
+<li><a href="24_future_wiki_153.html">Garry Tan · Y Combinator CEO</a></li>
+<li><a href="24_future_wiki_154.html">Julie Sweet · Accenture CEO</a></li>
+<li><a href="24_future_wiki_155.html">Marc Andreessen · a16z 联合创始人</a></li>
+<li><a href="24_future_wiki_156.html">Peter Thiel · Founders Fund</a></li>
+<li><a href="24_future_wiki_157.html">Jeff Bezos · Amazon 创始人 / Prometheus 联合 CEO</a></li>
+<li><a href="24_future_wiki_158.html">Masayoshi Son · SoftBank 创始人/CEO</a></li>
+<li><a href="24_future_wiki_159.html">Stephen Schwarzman · Blackstone 董事长/CEO</a></li>
+<li><a href="24_future_wiki_160.html">Warren Buffett · Berkshire Hathaway 董事长</a></li>
+<li><a href="24_future_wiki_161.html">Alex Karp · Palantir CEO</a></li>
+<li><a href="24_future_wiki_162.html">Andy Jassy · Amazon CEO</a></li>
+<li><a href="24_future_wiki_163.html">Arvind Krishna · IBM CEO</a></li>
+<li><a href="24_future_wiki_164.html">Brian Chesky · Airbnb CEO</a></li>
+<li><a href="24_future_wiki_165.html">Dario Amodei · Anthropic CEO</a></li>
+<li><a href="24_future_wiki_166.html">Demis Hassabis · Google DeepMind CEO</a></li>
+<li><a href="24_future_wiki_167.html">Elon Musk · Tesla / SpaceX / xAI</a></li>
+<li><a href="24_future_wiki_168.html">Jensen Huang · Nvidia CEO</a></li>
+<li><a href="24_future_wiki_169.html">Larry Ellison · Oracle 联合创始人 / CTO / 董事长</a></li>
+<li><a href="24_future_wiki_170.html">Lisa Su · AMD CEO</a></li>
+<li><a href="24_future_wiki_171.html">Marc Benioff · Salesforce CEO</a></li>
+<li><a href="24_future_wiki_172.html">Mark Zuckerberg · Meta CEO</a></li>
+<li><a href="24_future_wiki_173.html">Patrick Collison · Stripe CEO</a></li>
+<li><a href="24_future_wiki_174.html">Sam Altman · OpenAI CEO</a></li>
+<li><a href="24_future_wiki_175.html">Satya Nadella · Microsoft CEO</a></li>
+<li><a href="24_future_wiki_176.html">Sundar Pichai · Google / Alphabet CEO</a></li>
+<li><a href="24_future_wiki_177.html">Tim Cook · Apple CEO（2026 年 9 月转任执行董事长）</a></li>
+<li><a href="24_future_wiki_178.html">Tobi Lütke · Shopify CEO</a></li>
+<li><a href="24_future_wiki_179.html">Bill Gates · Microsoft 创始人 / 慈善家</a></li>
+<li><a href="24_future_wiki_180.html">Cathy O&#x27;Neil · 数学家 / ORCAA 创始人</a></li>
+<li><a href="24_future_wiki_181.html">Daron Acemoglu · MIT 教授 / 诺贝尔经济学奖得主</a></li>
+<li><a href="24_future_wiki_182.html">Erik Brynjolfsson · Stanford 教授 / 数字经济学</a></li>
+<li><a href="24_future_wiki_183.html">Terence Tao · UCLA 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_184.html">Timothy Gowers · 剑桥大学 / Collège de France 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_185.html">Tyler Cowen · George Mason 大学教授 / Marginal Revolution</a></li>
+<li><a href="24_future_wiki_186.html">Yann LeCun · AMI Labs / 前 Meta 首席 AI 科学家</a></li>
+</ul></div></nav>
+<main><div class="meta">24 · AI 与未来　·　第 43/187 篇　·　专题文库：ai_future/connect_platform_equal/05_利益循环_钱的完整路径.md</div><h1>05 · 利益循环：钱的完整路径</h1>
+<blockquote>
+<p><strong>一句话：钱不是“赚完再分”，是“每进来一笔，就同时决定了它去哪”。</strong></p>
+</blockquote>
+<hr />
+<h2>1. 先看全图</h2>
+<pre><code class="language-text">                     ┌──────────────┐
+   商家/买家付款 ───▶│   托管账户    │
+   公共采购付款 ───▶│  (Escrow)    │
+   订阅/服务费  ───▶└──────┬───────┘
+                           │ 验收
+                           ▼
+                  ┌─────────────────┐
+                  │  结算引擎        │
+                  │  扣除直接成本    │
+                  └────────┬────────┘
+                           │ 可分配价值 DV
+                           ▼
+        ┌──────────────────┴──────────────────┐
+        │            结算瀑布 Waterfall        │
+        └──┬────┬────┬────┬────┬────┬────┬────┘
+           │    │    │    │    │    │    │
+          40%  22%  13%   8%   7%   6%   4%
+           │    │    │    │    │    │    │
+        再投资  DP   FP   CP   IF   GF  资本
+                │    │    │    │
+                ▼    ▼    ▼    ▼
+              全民  任务  算力  保险
+              红利  补差  券    赔付
+</code></pre>
+<p><strong>外加三条“旁路”直接到人：</strong></p>
+<pre><code class="language-text">数据/训练许可 ──50%──▶ 数据贡献者
+广告/赞助支出 ──25%──▶ 受众（按有效注意力）
+派生/二创版税 ──按血缘──▶ 原作者与协作者
+</code></pre>
+<hr />
+<h2>2. 钱从哪来：六类收入</h2>
+<p>以 <a href="24_future_wiki_036.html">参考经济体</a> 为例（年）：</p>
+<table>
+<thead>
+<tr>
+<th>收入</th>
+<th>金额</th>
+<th>说明</th>
+<th>稳定性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交易佣金</td>
+<td>¥4,200 万</td>
+<td>GMV ¥12 亿 × 3.5%</td>
+<td>中（随 GMV 波动）</td>
+</tr>
+<tr>
+<td>订阅（AI 后台/SaaS）</td>
+<td>¥1,500 万</td>
+<td>3 万生产者 × 平均 ¥500/年</td>
+<td>高（预收）</td>
+</tr>
+<tr>
+<td>支付/金融返佣</td>
+<td>¥900 万</td>
+<td>支付通道分成、账期服务</td>
+<td>高</td>
+</tr>
+<tr>
+<td>认证/保险佣金</td>
+<td>¥500 万</td>
+<td>商家认证、履约险</td>
+<td>中</td>
+</tr>
+<tr>
+<td>公共采购服务费</td>
+<td>¥700 万</td>
+<td>政府/国企采购的平台服务</td>
+<td>高（合同制）</td>
+</tr>
+<tr>
+<td>算力/模型转售毛利</td>
+<td>¥400 万</td>
+<td>公共池批发、零售差价</td>
+<td>中</td>
+</tr>
+<tr>
+<td><strong>合计净收入</strong></td>
+<td><strong>¥8,200 万</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>2.1 直接成本（35%）</h3>
+<table>
+<thead>
+<tr>
+<th>成本</th>
+<th>金额</th>
+<th>占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>推理/算力</td>
+<td>¥1,476 万</td>
+<td>18%</td>
+</tr>
+<tr>
+<td>支付通道</td>
+<td>¥246 万</td>
+<td>3%</td>
+</tr>
+<tr>
+<td>交付/客服/审核</td>
+<td>¥738 万</td>
+<td>9%</td>
+</tr>
+<tr>
+<td>风控/合规/安全</td>
+<td>¥410 万</td>
+<td>5%</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td><strong>¥2,870 万</strong></td>
+<td><strong>35%</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>2.2 可分配价值</h3>
+<pre><code class="language-text">DV = 8,200 − 2,870 = ¥5,330 万
+</code></pre>
+<p><strong>注意：DV 不是利润。</strong> 它还要覆盖研发、获客、管理，以及分给池子和资本。<br />
+把 DV 全分掉，平台第二年就会死。所以下面有“再投资 40%”。</p>
+<hr />
+<h2>3. 结算瀑布：DV 怎么切</h2>
+<h3>3.1 顺序（不可颠倒，对应 I7）</h3>
+<pre><code class="language-text">① 保底/工资（已含在成本里，先于一切）
+② 供应商/创作者（已含在成本/GMV 里）
+③ 平台运营与再投资（40%）
+④ 三池两基金（22+13+8+7+6 = 56%）
+⑤ 资本回报（4%，有上限）
+</code></pre>
+<blockquote>
+<p>顺序的意义：危机时先砍资本回报，再砍池子，最后才砍再投资；<br />
+<strong>绝不砍已承诺的保底与工资。</strong></p>
+</blockquote>
+<h3>3.2 比例表</h3>
+<table>
+<thead>
+<tr>
+<th>去向</th>
+<th>比例</th>
+<th>年金额</th>
+<th>用途</th>
+<th>可否临时下调</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>再投资</td>
+<td>40%</td>
+<td>¥2,132 万</td>
+<td>研发、算力、安全、冷启动</td>
+<td>可（下限 30%）</td>
+</tr>
+<tr>
+<td>红利池 DP</td>
+<td>22%</td>
+<td>¥1,173 万</td>
+<td>全民现金红利</td>
+<td>可（下限 19%）</td>
+</tr>
+<tr>
+<td>保底池 FP</td>
+<td>13%</td>
+<td>¥693 万</td>
+<td>任务时薪补差</td>
+<td>可（下限 10%）</td>
+</tr>
+<tr>
+<td>能力池 CP</td>
+<td>8%</td>
+<td>¥426 万</td>
+<td>算力券</td>
+<td>可（下限 6%）</td>
+</tr>
+<tr>
+<td>互助基金 IF</td>
+<td>7%</td>
+<td>¥373 万</td>
+<td>收入保险/互助</td>
+<td>可（下限 5%）</td>
+</tr>
+<tr>
+<td>治理基金 GF</td>
+<td>6%</td>
+<td>¥320 万</td>
+<td>审计/仲裁/研究</td>
+<td>可（下限 4%）</td>
+</tr>
+<tr>
+<td>资本回报</td>
+<td>4%</td>
+<td>¥213 万</td>
+<td>DV 4%，且 ≤ 实缴资本 8%；超出归池</td>
+<td>可（危机时先让渡）</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td><strong>100%</strong></td>
+<td><strong>¥5,330 万</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>3.3 一个公式</h3>
+<pre><code class="language-text">pool_i = DV × ratio_i × adjust_i
+
+其中 adjust_i ∈ [0.5, 1.0] 是“水位调节系数”：
+  · 池子余额 ≥ 2 个季度承诺额 → 1.0
+  · 1–2 个季度 → 0.9
+  · &lt; 1 个季度 → 0.7，并公示
+  · &lt; 0.5 个季度 → 0.5 + 启动募资/压缩承诺
+</code></pre>
+<p><strong>关键：调节的是“发放系数”，不是“承诺本身”。</strong><br />
+承诺写进章程，系数随水位浮动，两者都公开。</p>
+<hr />
+<h2>4. 池子的第二水源：外部增量</h2>
+<p>只靠平台毛利，池子太小。所以要接三类“外部增量”：</p>
+<h3>4.1 生产率贡献金（进 FP）</h3>
+<pre><code class="language-text">PD = α × max(0, L_base − L_actual) × β
+
+α：基础费率 6%（累进 3%–10%）
+L_base：替代前的人力成本（按岗位中位数工资 × 人数）
+L_actual：替代后的总成本（含 AI 订阅/算力/运维）
+β：就业保护系数（承诺 12 个月内不裁员 → 0.7；否则 1.0）
+</code></pre>
+<p><strong>例：</strong> 一家客服中心用 AI 替代 100 人，年省 ¥800 万，α=6%，β=0.7：</p>
+<pre><code class="language-text">PD = 6% × 800 万 × 0.7 = ¥33.6 万 → 保底池
+</code></pre>
+<p><strong>豁免：</strong> 年节省 &lt; ¥100 万的小微免收；用于员工再培训的部分可抵扣（最高 50%）。</p>
+<h3>4.2 集中度调节费（进 FP）</h3>
+<pre><code class="language-text">CF = GMV_head × max(0, HHI − 2500) / 10000 × 0.5%
+</code></pre>
+<p><strong>例：</strong> 某类目 HHI = 3,200，头部 GMV ¥3 亿：</p>
+<pre><code class="language-text">CF = 3 亿 × (700/10000) × 0.5% = ¥10.5 万
+</code></pre>
+<p>数额不大，但<strong>信号很强</strong>：越集中，越要为“生态多样性”付费。</p>
+<h3>4.3 数据与训练许可（进 DP + 直接到人）</h3>
+<pre><code class="language-text">许可收入分配：
+  50% → 数据/内容贡献者（按使用量/质量加权）
+  30% → 红利池
+  20% → 平台运营（标注、清洗、合规）
+</code></pre>
+<h3>4.4 注意力分红（直接到人）</h3>
+<pre><code class="language-text">广告/赞助支出分配：
+  55% → 内容/创作者
+  25% → 受众（按有效注意力，需回执）
+  12% → 平台
+  8%  → 红利池
+</code></pre>
+<p><strong>“有效注意力”定义：</strong> 可见 ≥ 50% 面积、停留 ≥ 3 秒、非静音、非机器人。<strong>没有回执，不计费。</strong></p>
+<h3>4.5 公共采购溢价（进 FP）</h3>
+<p>政府/国企通过平台采购，合同金额的 2% 作为“生态建设费”进保底池。<br />
+<strong>理由：</strong> 公共采购本来就有“支持中小企业/弱势群体”的政策目标，平台只是把这件事<strong>自动化、可审计</strong>。</p>
+<h3>4.6 公共信托收益（进 DP）</h3>
+<p>平台 15%–20% 收益权放入公共信托，年度分红进红利池。<br />
+<strong>作用：</strong> 即使平台被收购，这部分收益权也不能被买走。</p>
+<hr />
+<h2>5. 一笔 ¥100 的完整旅程</h2>
+<p>假设一个买家在平台花 ¥100 买了一个创作者的服务。</p>
+<p><strong>第一步：先按直觉分一次。</strong></p>
+<pre><code class="language-text">GMV                     100.00
+创作者 + 协作者          85.00   （85%）
+素材/版税                2.00   （2%）
+支付通道                0.60   （0.6%）
+平台剩余                12.40   （12.4%）
+</code></pre>
+<p><strong>12.4% 不合规。</strong> 按 I2，租金率（平台综合收费 ÷ 小微毛利）必须 ≤ 15%。<br />
+假设创作者毛利 40%，12.4% 的 GMV 费率对应租金率 31%，<strong>远超上限</strong>。</p>
+<p><strong>第二步：从上限反推费率。</strong></p>
+<pre><code class="language-text">GMV 费率上限 = 租金率上限 × 毛利率 = 15% × 40% = 6.0%
+</code></pre>
+<p>所以平台综合费率必须 ≤ 6%。取 5.4%，留一点空间给履约服务：</p>
+<pre><code class="language-text">GMV                     100.00
+创作者 + 协作者          92.00   （92%）
+素材/版税                2.00   （2%）
+支付通道                0.60   （0.6%）
+平台佣金                5.40   （5.4%）
+</code></pre>
+<p>5.4% 的 GMV 费率，在毛利 40% 时租金率 = 13.5%，合规。</p>
+<p><strong>第三步：平台这 5.4 元怎么分。</strong></p>
+<pre><code class="language-text">直接成本分摊（推理/审核/客服）  2.00
+可分配价值 DV                  3.40
+  ├ 再投资 40%                 1.36
+  ├ 红利池 22%                 0.75
+  ├ 保底池 13%                 0.44
+  ├ 能力池 8%                  0.27
+  ├ 互助 7%                    0.24
+  ├ 治理 6%                    0.20
+  └ 资本 4%                    0.14
+</code></pre>
+<p><strong>结论：一笔 ¥100 的交易，约 ¥1.90 回流到池子（0.75+0.44+0.27+0.24+0.20）。</strong><br />
+看起来少，但这是<strong>每一笔</strong>都发生，且平台不需要额外审批。</p>
+<blockquote>
+<p>循环不是靠“一次性大额补贴”，是靠“每笔小额、自动、持续”。</p>
+</blockquote>
+<hr />
+<h2>6. 月度瀑布：完整算例</h2>
+<p>按参考经济体，假设某月 DV = ¥444 万（全年 5,330 万 ÷ 12）：</p>
+<table>
+<thead>
+<tr>
+<th>池</th>
+<th>比例</th>
+<th>本月应入</th>
+<th>上月余额</th>
+<th>水位系数</th>
+<th>本月实入</th>
+<th>本月发放</th>
+<th>月末余额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DP</td>
+<td>22%</td>
+<td>97.7 万</td>
+<td>210 万</td>
+<td>1.0</td>
+<td>97.7 万</td>
+<td>95.0 万</td>
+<td>212.7 万</td>
+</tr>
+<tr>
+<td>FP</td>
+<td>13%</td>
+<td>57.7 万</td>
+<td>120 万</td>
+<td>1.0</td>
+<td>57.7 万</td>
+<td>52.0 万</td>
+<td>125.7 万</td>
+</tr>
+<tr>
+<td>CP</td>
+<td>8%</td>
+<td>35.5 万</td>
+<td>60 万</td>
+<td>1.0</td>
+<td>35.5 万</td>
+<td>34.0 万</td>
+<td>61.5 万</td>
+</tr>
+<tr>
+<td>IF</td>
+<td>7%</td>
+<td>31.1 万</td>
+<td>80 万</td>
+<td>1.0</td>
+<td>31.1 万</td>
+<td>18.0 万</td>
+<td>93.1 万</td>
+</tr>
+<tr>
+<td>GF</td>
+<td>6%</td>
+<td>26.6 万</td>
+<td>40 万</td>
+<td>1.0</td>
+<td>26.6 万</td>
+<td>20.0 万</td>
+<td>46.6 万</td>
+</tr>
+</tbody>
+</table>
+<p><strong>水位判断：</strong></p>
+<pre><code class="language-text">DP 安全垫 = 下季度承诺 285 万 × 1 = 285 万
+当前余额 212.7 万 &lt; 285 万 → 下月系数降为 0.9，并公示
+</code></pre>
+<p><strong>这就是“不搞铸币式承诺”的具体样子：</strong> 余额不够，就降系数、说明原因，而不是借新还旧。</p>
+<hr />
+<h2>7. 到账路径与时间</h2>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>时点</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交付验收</td>
+<td>T+0</td>
+<td>自动/人工</td>
+</tr>
+<tr>
+<td>结算计算</td>
+<td>T+0</td>
+<td>瀑布分账</td>
+</tr>
+<tr>
+<td>创作者可提现</td>
+<td>T+1</td>
+<td>银行卡/钱包</td>
+</tr>
+<tr>
+<td>池子入账</td>
+<td>T+1</td>
+<td>内部账本</td>
+</tr>
+<tr>
+<td>红利计算</td>
+<td>每月 1 日</td>
+<td>按上月活跃/资格</td>
+</tr>
+<tr>
+<td>红利到账</td>
+<td>每月 7 日前</td>
+<td>可提现/抵扣</td>
+</tr>
+<tr>
+<td>保险理赔</td>
+<td>申请后 7 天内</td>
+<td>需凭证</td>
+</tr>
+<tr>
+<td>争议退款</td>
+<td>裁决后 3 天内</td>
+<td>从托管释放</td>
+</tr>
+</tbody>
+</table>
+<p><strong>为什么是 T+1 而不是实时？</strong><br />
+因为要留出“反欺诈/争议/对账”的窗口。实时到账听起来爽，但一旦出错，追回成本极高。</p>
+<hr />
+<h2>8. 账本长什么样</h2>
+<p>每一笔资金流动，至少包含：</p>
+<pre><code class="language-json">{
+  &quot;entry_id&quot;: &quot;led_202611_000123&quot;,
+  &quot;ts&quot;: &quot;2026-11-28T10:12:03Z&quot;,
+  &quot;kind&quot;: &quot;pool.in&quot;,
+  &quot;pool&quot;: &quot;DP&quot;,
+  &quot;amount&quot;: 7500,
+  &quot;currency&quot;: &quot;CNY&quot;,
+  &quot;source&quot;: {
+    &quot;type&quot;: &quot;settlement&quot;,
+    &quot;settlement_id&quot;: &quot;stl_8891&quot;,
+    &quot;order_id&quot;: &quot;ord_5521&quot;,
+    &quot;gmv&quot;: 100000,
+    &quot;dv&quot;: 34000
+  },
+  &quot;rule&quot;: { &quot;name&quot;: &quot;waterfall.dp&quot;, &quot;version&quot;: &quot;v1.3&quot;, &quot;ratio&quot;: 0.22 },
+  &quot;prev_hash&quot;: &quot;sha256:...&quot;,
+  &quot;hash&quot;: &quot;sha256:...&quot;,
+  &quot;audit&quot;: { &quot;status&quot;: &quot;ok&quot;, &quot;checked_at&quot;: &quot;2026-11-29T02:00:00Z&quot; }
+}
+</code></pre>
+<p><strong>字段解释：</strong></p>
+<ul>
+<li><code>source</code>：钱从哪来，必须能追到订单；</li>
+<li><code>rule</code>：按哪条规则、哪个版本算的；</li>
+<li><code>prev_hash/hash</code>：哈希链，防篡改；</li>
+<li><code>audit</code>：是否被审计过。</li>
+</ul>
+<p>用户端看到的版本（人话）：</p>
+<blockquote>
+<p>11 月 28 日，你的一笔 ¥1,000 订单完成结算。平台收了 ¥54 服务费，其中 ¥19 进入了公共池（红利 ¥7.5、保底 ¥4.4、算力 ¥2.7、互助 ¥2.4、治理 ¥2.0）。你可以在“我的账本”里查看这笔钱的完整路径。</p>
+</blockquote>
+<hr />
+<h2>9. 哪些钱<strong>不能</strong>进池子</h2>
+<p>这是合规红线，也是信任红线：</p>
+<table>
+<thead>
+<tr>
+<th>不能进</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用户本金/押金/预付款</td>
+<td>挪用，违法（I1）</td>
+</tr>
+<tr>
+<td>未验收的托管资金</td>
+<td>还不是平台收入</td>
+</tr>
+<tr>
+<td>商家保证金</td>
+<td>属于商家，除非合同约定罚款</td>
+</tr>
+<tr>
+<td>政府专项补贴（有指定用途）</td>
+<td>专款专用</td>
+</tr>
+<tr>
+<td>借贷资金/融资款</td>
+<td>不是经营所得</td>
+</tr>
+<tr>
+<td>罚款收入（除合同约定）</td>
+<td>容易变成“以罚代管”</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>10. 赤字怎么办：四种工具，按顺序用</h2>
+<pre><code class="language-text">① 降系数（0.9 → 0.7 → 0.5）        不违约，只是少发
+② 压缩再投资（40% → 30%）           短期可行，长期伤竞争力
+③ 调用安全垫（≥1 季度）             一次性
+④ 启动补充募资/公共专项              需要治理批准
+</code></pre>
+<p><strong>绝对不允许：</strong></p>
+<ul>
+<li>借新还旧；</li>
+<li>挪用其他池子（除非治理紧急决议 + 6 个月内归还）；</li>
+<li>虚假承诺“下月补发”；</li>
+<li>把亏损包装成“战略投入”。</li>
+</ul>
+<hr />
+<h2>11. 与现有代码的接口</h2>
+<table>
+<thead>
+<tr>
+<th>现有</th>
+<th>新增接口</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cp_settle</code></td>
+<td><code>treasury_waterfall</code></td>
+<td>结算后触发分池</td>
+</tr>
+<tr>
+<td><code>exchange_accept</code></td>
+<td><code>settle.done</code> 事件</td>
+<td>瀑布输入</td>
+</tr>
+<tr>
+<td><code>content_license_set</code></td>
+<td><code>dividend_data</code></td>
+<td>数据分红</td>
+</tr>
+<tr>
+<td><code>cp_track_event</code></td>
+<td><code>dividend_attention</code></td>
+<td>注意力分红</td>
+</tr>
+<tr>
+<td><code>gov_proposal_create</code></td>
+<td><code>treasury_param</code></td>
+<td>参数调整提案</td>
+</tr>
+<tr>
+<td><code>rights_export</code></td>
+<td><code>treasury_export</code></td>
+<td>账本导出</td>
+</tr>
+</tbody>
+</table>
+<p><strong>幂等要求：</strong> 同一 <code>settlement_id</code> 重复触发，只能入账一次（唯一索引 + 事件去重）。</p>
+<hr />
+<h2>12. 本篇结论</h2>
+<blockquote>
+<p>钱的路径越短，信任越强；路径越透明，争议越少。</p>
+<p>瀑布不是财务技巧，是<strong>把政治问题变成工程问题</strong>：<br />
+不用每年吵“该不该多发点”，只需要看水位、调系数、公示原因。</p>
+<p><strong>能自动执行的分配，才是可持续的分配。</strong></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>下一篇：<a href="24_future_wiki_043.html">06_保底收益</a></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="24_future_wiki_041.html">← 04 · 规则宪法：十五条协议不变量</a></span><span><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户 →</a></span></div></main>
+</div></body></html>

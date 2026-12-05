@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>态势感知 Situational Awareness · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<ul>
+<li><a href="21_org_wiki_000.html">全球金融机构 Wiki · 投资 / 量化 / 对冲 / 做市 / AI 金融</a></li>
+<li><a href="21_org_wiki_001.html">00 · 全球金融版图与榜单</a></li>
+<li><a href="21_org_wiki_002.html">01 · 十种盈利模式：金融机构到底怎么赚钱</a></li>
+<li><a href="21_org_wiki_003.html">02 · AI 盈利地图：AI 在金融里到底怎么赚钱</a></li>
+<li><a href="21_org_wiki_004.html">03 · 策略、模型与算法总谱</a></li>
+<li><a href="21_org_wiki_005.html">04 · 风险管理：金融机构的“第二利润表”</a></li>
+<li><a href="21_org_wiki_006.html">05 · 机构尽调清单：怎么判断一家金融机构靠不靠谱</a></li>
+<li><a href="21_org_wiki_007.html">06 · 中国金融机构地图（投行/公募/量化/金融科技）</a></li>
+<li><a href="21_org_wiki_008.html">07 · 金融术语速查（通俗版）</a></li>
+<li><a href="21_org_wiki_009.html">08 · AI 金融案例库：10 个“AI 怎么变成钱”的拆解</a></li>
+<li><a href="21_org_wiki_010.html">09 · 中国金融机构榜单与速览（投行/公募/量化/保险资管/PE/金融科技）</a></li>
+<li><a href="21_org_wiki_011.html">10 · 65 家核心机构横向对比矩阵</a></li>
+<li><a href="21_org_wiki_012.html">11 · 金融机构财报阅读指南：从报表到商业模式</a></li>
+<li><a href="21_org_wiki_013.html">12 · 数据附录：上市机构 2024 财年关键指标</a></li>
+<li><a href="21_org_wiki_014.html">13 · 2020–2024 趋势：七家上市机构五年复盘</a></li>
+<li><a href="21_org_wiki_015.html">14 · 机构组合：怎么把 95 家机构放进一个投资组合</a></li>
+<li><a href="21_org_wiki_016.html">旗舰机构深度拆解 · 写作模板</a></li>
+<li><a href="21_org_wiki_017.html">机构事实包（写作参考）</a></li>
+<li><a href="21_org_wiki_018.html">{中文名} {English Name}</a></li>
+<li><a href="21_org_wiki_019.html">写作指南 · 金融机构 Wiki</a></li>
+<li><a href="21_org_wiki_020.html">金融科技/AI 金融平台 AI Fintech</a></li>
+<li><a href="21_org_wiki_021.html">蚂蚁集团 Ant Group</a></li>
+<li><a href="21_org_wiki_022.html">蚂蚁集团 深度拆解：从支付入口到金融货架，再到 AI 重估</a></li>
+<li><a href="21_org_wiki_023.html">顶点软件 Apex Software</a></li>
+<li><a href="21_org_wiki_024.html">度小满 Du Xiaoman</a></li>
+<li><a href="21_org_wiki_025.html">恒生电子 Hundsun Technologies</a></li>
+<li><a href="21_org_wiki_026.html">京东科技 JD Technology</a></li>
+<li><a href="21_org_wiki_027.html">奇富科技 Qifu Technology</a></li>
+<li><a href="21_org_wiki_028.html">腾讯金融科技 Tencent Fintech</a></li>
+<li><a href="21_org_wiki_029.html">微众银行 WeBank</a></li>
+<li><a href="21_org_wiki_030.html">易鑫集团 Yixin Group</a></li>
+<li><a href="21_org_wiki_031.html">AI 原生金融 AI-Native Finance</a></li>
+<li><a href="21_org_wiki_032.html">阿尔法感知 AlphaSense</a></li>
+<li><a href="21_org_wiki_033.html">高盈量化 Going Quant</a></li>
+<li><a class="cur" href="21_org_wiki_034.html">态势感知 Situational Awareness</a></li>
+<li><a href="21_org_wiki_035.html">上启 Upstart</a></li>
+<li><a href="21_org_wiki_036.html">另类资管 Alternatives</a></li>
+<li><a href="21_org_wiki_037.html">安宏资本 Advent International</a></li>
+<li><a href="21_org_wiki_038.html">阿波罗 Apollo Global Management</a></li>
+<li><a href="21_org_wiki_039.html">Ares Management</a></li>
+<li><a href="21_org_wiki_040.html">贝恩资本 Bain Capital</a></li>
+<li><a href="21_org_wiki_041.html">BC 合伙人 BC Partners</a></li>
+<li><a href="21_org_wiki_042.html">黑石 Blackstone</a></li>
+<li><a href="21_org_wiki_043.html">黑石 深度拆解：把&quot;项目制&quot;做成&quot;类年金&quot;的四十年</a></li>
+<li><a href="21_org_wiki_044.html">凯雷 Carlyle</a></li>
+<li><a href="21_org_wiki_045.html">CVC 资本 CVC Capital Partners</a></li>
+<li><a href="21_org_wiki_046.html">殷拓集团 EQT AB</a></li>
+<li><a href="21_org_wiki_047.html">高瓴 Hillhouse Investment</a></li>
+<li><a href="21_org_wiki_048.html">KKR KKR &amp; Co.</a></li>
+<li><a href="21_org_wiki_049.html">太盟投资集团 PAG</a></li>
+<li><a href="21_org_wiki_050.html">璞米 Permira</a></li>
+<li><a href="21_org_wiki_051.html">TPG</a></li>
+<li><a href="21_org_wiki_052.html">华平投资 Warburg Pincus</a></li>
+<li><a href="21_org_wiki_053.html">资产管理 Asset Management</a></li>
+<li><a href="21_org_wiki_054.html">东方汇理资产管理 Amundi</a></li>
+<li><a href="21_org_wiki_055.html">贝莱德 BlackRock</a></li>
+<li><a href="21_org_wiki_056.html">贝莱德 BlackRock 深度拆解：把风控系统做成第二门生意</a></li>
+<li><a href="21_org_wiki_057.html">纽约梅隆投资 BNY Investments</a></li>
+<li><a href="21_org_wiki_058.html">资本集团 Capital Group</a></li>
+<li><a href="21_org_wiki_059.html">华夏基金 ChinaAMC</a></li>
+<li><a href="21_org_wiki_060.html">易方达基金 E Fund Management</a></li>
+<li><a href="21_org_wiki_061.html">富达投资 Fidelity Investments</a></li>
+<li><a href="21_org_wiki_062.html">广发基金 GF Fund Management</a></li>
+<li><a href="21_org_wiki_063.html">高盛资产管理 Goldman Sachs Asset Management（GSAM）</a></li>
+<li><a href="21_org_wiki_064.html">摩根大通资产管理 J.P. Morgan Asset Management</a></li>
+<li><a href="21_org_wiki_065.html">品浩 PIMCO</a></li>
+<li><a href="21_org_wiki_066.html">南方基金 China Southern Asset Management</a></li>
+<li><a href="21_org_wiki_067.html">道富集团 State Street</a></li>
+<li><a href="21_org_wiki_068.html">先锋领航 Vanguard</a></li>
+<li><a href="21_org_wiki_069.html">数据目录 · orgmetrics2024.csv</a></li>
+<li><a href="21_org_wiki_070.html">金融数据/终端 Fintech Data &amp; Terminals</a></li>
+<li><a href="21_org_wiki_071.html">彭博 Bloomberg</a></li>
+<li><a href="21_org_wiki_072.html">伦敦证券交易所集团 LSEG</a></li>
+<li><a href="21_org_wiki_073.html">明晟 MSCI</a></li>
+<li><a href="21_org_wiki_074.html">标普全球 S&amp;P Global</a></li>
+<li><a href="21_org_wiki_075.html">对冲基金 Hedge Funds</a></li>
+<li><a href="21_org_wiki_076.html">AQR 资本管理 AQR Capital Management</a></li>
+<li><a href="21_org_wiki_077.html">巴尔亚斯尼 Balyasny Asset Management</a></li>
+<li><a href="21_org_wiki_078.html">桥水 Bridgewater Associates</a></li>
+<li><a href="21_org_wiki_079.html">城堡 Citadel LLC</a></li>
+<li><a href="21_org_wiki_080.html">城堡 Citadel LLC 深度拆解：把“交易”做成一家工业公司</a></li>
+<li><a href="21_org_wiki_081.html">德劭 D.E. Shaw</a></li>
+<li><a href="21_org_wiki_082.html">埃利奥特 Elliott Investment Management</a></li>
+<li><a href="21_org_wiki_083.html">英仕曼 Man Group</a></li>
+<li><a href="21_org_wiki_084.html">千禧 Millennium Management</a></li>
+<li><a href="21_org_wiki_085.html">Point72 资产管理 Point72 Asset Management</a></li>
+<li><a href="21_org_wiki_086.html">文艺复兴科技 Renaissance Technologies</a></li>
+<li><a href="21_org_wiki_087.html">双西格玛 Two Sigma Investments</a></li>
+<li><a href="21_org_wiki_088.html">保险资管 Insurance Asset Management</a></li>
+<li><a href="21_org_wiki_089.html">中国人寿资产管理 China Life Asset Management</a></li>
+<li><a href="21_org_wiki_090.html">太平洋资产管理 Pacific Asset Management</a></li>
+<li><a href="21_org_wiki_091.html">平安资产管理 Ping An Asset Management</a></li>
+<li><a href="21_org_wiki_092.html">泰康资产管理 Taikang Asset Management</a></li>
+<li><a href="21_org_wiki_093.html">保险控股/综合投资 Insurance Holding</a></li>
+<li><a href="21_org_wiki_094.html">伯克希尔·哈撒韦 Berkshire Hathaway</a></li>
+<li><a href="21_org_wiki_095.html">伯克希尔·哈撒韦 深度拆解：用保险浮存金滚了六十年的复利机器</a></li>
+<li><a href="21_org_wiki_096.html">投资银行/券商 Investment Banks &amp; Brokerages</a></li>
+<li><a href="21_org_wiki_097.html">美银证券 BofA Securities</a></li>
+<li><a href="21_org_wiki_098.html">招商证券 China Merchants Securities</a></li>
+<li><a href="21_org_wiki_099.html">中金公司 CICC</a></li>
+<li><a href="21_org_wiki_100.html">中信证券 CITIC Securities</a></li>
+<li><a href="21_org_wiki_101.html">花旗集团 Citigroup</a></li>
+<li><a href="21_org_wiki_102.html">中信建投 CSC Financial</a></li>
+<li><a href="21_org_wiki_103.html">广发证券 GF Securities</a></li>
+<li><a href="21_org_wiki_104.html">高盛 Goldman Sachs</a></li>
+<li><a href="21_org_wiki_105.html">高盛 Goldman Sachs 深度拆解：从合伙制顾问到资产负债表机器</a></li>
+<li><a href="21_org_wiki_106.html">国泰海通 Guotai Haitong Securities</a></li>
+<li><a href="21_org_wiki_107.html">华泰证券 Huatai Securities</a></li>
+<li><a href="21_org_wiki_108.html">摩根大通企业与投资银行 J.P. Morgan CIB</a></li>
+<li><a href="21_org_wiki_109.html">摩根士丹利 Morgan Stanley</a></li>
+<li><a href="21_org_wiki_110.html">东方证券 Orient Securities</a></li>
+<li><a href="21_org_wiki_111.html">瑞银集团 UBS</a></li>
+<li><a href="21_org_wiki_112.html">做市商/自营交易 Market Makers &amp; Prop Trading</a></li>
+<li><a href="21_org_wiki_113.html">城堡证券 Citadel Securities</a></li>
+<li><a href="21_org_wiki_114.html">哈德逊河交易 Hudson River Trading (HRT)</a></li>
+<li><a href="21_org_wiki_115.html">简街 Jane Street</a></li>
+<li><a href="21_org_wiki_116.html">简街 Jane Street 深度拆解：把“报价”写成一套可验证的软件</a></li>
+<li><a href="21_org_wiki_117.html">跳跃交易 Jump Trading</a></li>
+<li><a href="21_org_wiki_118.html">澳普达 Optiver</a></li>
+<li><a href="21_org_wiki_119.html">海纳国际 Susquehanna International Group (SIG)</a></li>
+<li><a href="21_org_wiki_120.html">维图 Virtu Financial</a></li>
+<li><a href="21_org_wiki_121.html">XTX Markets</a></li>
+<li><a href="21_org_wiki_122.html">中国量化私募 China Quant Private Funds</a></li>
+<li><a href="21_org_wiki_123.html">世纪前沿 Century Frontier</a></li>
+<li><a href="21_org_wiki_124.html">诚奇资产 Chengqi Asset</a></li>
+<li><a href="21_org_wiki_125.html">幻方量化 High-Flyer</a></li>
+<li><a href="21_org_wiki_126.html">幻方量化 深度拆解：把算力变成超额，再把算力变成故事</a></li>
+<li><a href="21_org_wiki_127.html">灵均投资 Lingjun Investment</a></li>
+<li><a href="21_org_wiki_128.html">龙旗科技 Longqi Technology</a></li>
+<li><a href="21_org_wiki_129.html">明汯投资 Minghong Investment</a></li>
+<li><a href="21_org_wiki_130.html">鸣石基金 Mingshi Fund</a></li>
+<li><a href="21_org_wiki_131.html">宽德投资 Quantstar</a></li>
+<li><a href="21_org_wiki_132.html">九坤投资 Ubiquant</a></li>
+<li><a href="21_org_wiki_133.html">顽岩资产 Wanyan Asset</a></li>
+<li><a href="21_org_wiki_134.html">衍复投资 Yanfu Investment</a></li>
+</ul></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">21 · 金融机构图谱　·　第 35/135 篇　·　专题文库：financial_org/ai_native/situational-awareness/README.md</div><h1>态势感知 Situational Awareness</h1>
+<blockquote>
+<p><strong>一句话定位</strong>：替机构与超高净值个人<strong>集中押注 AI 基础设施与 AGI 产业链</strong> → 卖一只高集中度主题基金 → 收“管理费 + 业绩报酬” → 利润来自<strong>对 AI 资本开支周期的判断力</strong>，而不是交易算法。</p>
+<p><strong>档案卡</strong></p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>机构类型</td>
+<td>ai_native（主题型对冲基金）</td>
+</tr>
+<tr>
+<td>成立时间</td>
+<td>2025 年（公开报道）</td>
+</tr>
+<tr>
+<td>总部</td>
+<td>美国旧金山（公开报道）</td>
+</tr>
+<tr>
+<td>创始人/关键人物</td>
+<td>前 OpenAI 研究者 Leopold Aschenbrenner（公开报道）</td>
+</tr>
+<tr>
+<td>股权结构</td>
+<td>私有，未上市</td>
+</tr>
+<tr>
+<td>管理规模</td>
+<td>约 15 亿美元（公开报道量级，非审计数）</td>
+</tr>
+<tr>
+<td>员工人数</td>
+<td>小团队，十余人量级（估算）</td>
+</tr>
+<tr>
+<td>监管/牌照</td>
+<td>美国 SEC 注册投资顾问（以披露为准）</td>
+</tr>
+<tr>
+<td>一句话记住它</td>
+<td>用一级市场的产业判断，做二级市场的集中押注</td>
+</tr>
+</tbody>
+</table>
+</blockquote>
+<p><a href="21_org_wiki_031.html">← 返回 AI 原生金融索引</a> · <a href="21_org_wiki_003.html">AI 盈利地图</a></p>
+<hr />
+<h2>1. 3 分钟看懂</h2>
+<p>它只做一件事：<strong>判断 AI 产业链上“谁最缺、谁最赚”，然后把钱集中压上去</strong>。持仓方向集中在算力、电力、半导体、数据中心、网络设备等“卖铲子”环节，而不是分散买一篮子科技股。</p>
+<blockquote>
+<p>把它想成一个“只押一条赛道”的赌徒，但赌的不是运气，而是<strong>对产业链瓶颈的研究</strong>：别人看财报，它看变电站、看机柜功率密度、看交付周期。</p>
+<p><strong>不做什么</strong>：不做市场中性，不做高频，不追求低波动，不用“AI 选股”讲故事。它的产品就是<strong>判断 + 集中</strong>。</p>
+</blockquote>
+<hr />
+<h2>2. 业务地图</h2>
+<table>
+<thead>
+<tr>
+<th>业务线</th>
+<th>客户</th>
+<th>产品/服务</th>
+<th style="text-align: right;">收费方式</th>
+<th style="text-align: right;">收入占比（估算）</th>
+<th>资本占用</th>
+<th>竞争壁垒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>旗舰主题基金</td>
+<td>机构、家办、超高净值</td>
+<td>集中型 AI 产业链多头</td>
+<td style="text-align: right;">管理费 + 业绩报酬</td>
+<td style="text-align: right;">90%</td>
+<td>低</td>
+<td>研究深度、品牌</td>
+</tr>
+<tr>
+<td>专户/共同投资</td>
+<td>少数大客户</td>
+<td>定制敞口</td>
+<td style="text-align: right;">管理费 + 业绩报酬</td>
+<td style="text-align: right;">10%</td>
+<td>低</td>
+<td>客户关系</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：单一产品、单一主题、单一决策链。收入几乎完全取决于<strong>一次判断对不对</strong>，这是它最大的特点和最大的风险。</p>
+<pre><code class="language-text">出资人 → 基金 → 二级市场（算力/电力/半导体/数据中心） → 净值 → 赎回/分红
+</code></pre>
+<p>投资人承担全部市场风险；基金公司只承担经营风险（团队、合规、研究成本）。<strong>没有客户资金托管以外的杠杆承诺，风险直接穿透到净值。</strong></p>
+<hr />
+<h2>3. 盈利模式拆解（核心）</h2>
+<h3>3.1 收入公式与结构</h3>
+<pre><code class="language-text">收入 = AUM × 管理费率（常见 2%）
+     + max(0, 当期收益 − 高水位线) × 业绩报酬率（常见 20%）
+     − 渠道/介绍人分成
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>收入项</th>
+<th>驱动因素</th>
+<th>稳定性</th>
+<th style="text-align: right;">毛利率</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>管理费</td>
+<td>AUM × 2%</td>
+<td>高</td>
+<td style="text-align: right;">高</td>
+<td>覆盖研究与合规成本</td>
+</tr>
+<tr>
+<td>业绩报酬</td>
+<td>组合收益 × 20%</td>
+<td>极低</td>
+<td style="text-align: right;">极高</td>
+<td>高集中度 → 高波动</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：管理费是“活下去的钱”，业绩报酬是“全部想象力”。<strong>它的收入曲线不是斜率，是台阶</strong>——大赚一年，可能顶三年管理费。</p>
+<h3>3.2 单位经济算例（示意）</h3>
+<blockquote>
+<p><strong>假设</strong>：AUM 15 亿美元，管理费 2%，业绩报酬 20%，高水位线，渠道分成 10%。</p>
+<p><strong>情形 A：当年 +30%</strong><br />
+- 管理费 = 15 × 2% = <strong>0.30 亿美元</strong><br />
+- 收益 = 4.5 亿；业绩报酬 = 4.5 × 20% = <strong>0.90 亿美元</strong><br />
+- 扣渠道 10% 后净收入 ≈ <strong>1.08 亿美元</strong></p>
+<p><strong>情形 B：当年 −40%</strong><br />
+- 管理费仍为 0.30 亿；业绩报酬 = <strong>0</strong><br />
+- 净值从 1.00 跌到 0.60，<strong>要涨 67% 才回到高水位线</strong><br />
+- 意味着接下来一年即使 +30%，也拿不到一分业绩报酬</p>
+<p><strong>结论</strong>：这类基金最怕的不是“亏钱”，而是“<strong>亏到高水位线下面，把未来几年的奖金一次性赔掉</strong>”。</p>
+</blockquote>
+<h3>3.3 成本结构与经营杠杆</h3>
+<table>
+<thead>
+<tr>
+<th>成本项</th>
+<th style="text-align: right;">占比（估算）</th>
+<th>性质</th>
+<th>规模上去后怎么变</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人力（研究/交易/运营）</td>
+<td style="text-align: right;">50%</td>
+<td>半固定</td>
+<td>团队小，扩张慢</td>
+</tr>
+<tr>
+<td>数据/研究/专家网络</td>
+<td style="text-align: right;">20%</td>
+<td>变动</td>
+<td>随研究强度上升</td>
+</tr>
+<tr>
+<td>合规/法律/审计</td>
+<td style="text-align: right;">15%</td>
+<td>半固定</td>
+<td>摊薄但不可省</td>
+</tr>
+<tr>
+<td>分销/渠道</td>
+<td style="text-align: right;">15%</td>
+<td>变动</td>
+<td>按收入分成</td>
+</tr>
+</tbody>
+</table>
+<p><strong>经营杠杆</strong>：成本盘子小（几千万美元级），收入弹性极大。<strong>AUM 翻倍，成本可能只涨 30%</strong>；但净值一旦回撤，收入可能直接归零。</p>
+<h3>3.4 利润的可持续性</h3>
+<ul>
+<li><strong>能持续</strong>：对产业链瓶颈的研究能力、创始人品牌、机构募资渠道。</li>
+<li><strong>不能持续</strong>：某一轮 AI 资本开支周期的 beta、单一年份的主题行情。</li>
+<li><strong>最怕</strong>：主题退潮、关键人离开、监管对集中度的问询、大额赎回。</li>
+</ul>
+<hr />
+<h2>4. 投资策略、模型与算法</h2>
+<table>
+<thead>
+<tr>
+<th>策略/产品</th>
+<th>赚什么钱</th>
+<th>典型持仓</th>
+<th>核心方法</th>
+<th>主要风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>产业链瓶颈多头</td>
+<td>主题 beta + 选股 alpha</td>
+<td>算力、电力、半导体、数据中心</td>
+<td>产业研究、供应链图谱</td>
+<td>集中度、估值泡沫</td>
+</tr>
+<tr>
+<td>事件/催化交易</td>
+<td>订单、扩产、政策催化</td>
+<td>相关设备与材料</td>
+<td>事件跟踪、专家访谈</td>
+<td>时机错判</td>
+</tr>
+<tr>
+<td>期权表达（若有）</td>
+<td>凸性收益</td>
+<td>长期看涨期权</td>
+<td>波动率定价</td>
+<td>时间价值损耗</td>
+</tr>
+</tbody>
+</table>
+<p><strong>代表策略解剖：产业链瓶颈多头</strong></p>
+<ul>
+<li><strong>收益来源</strong>：AI 资本开支上行 → 瓶颈环节量价齐升 → 盈利上修 → 估值与盈利双升。</li>
+<li><strong>信号</strong>：云厂商资本开支指引、电力接入排队、机柜功率密度、交付周期、二手设备价格。</li>
+<li><strong>组合</strong>：10–20 个核心持仓，前五大占比可能很高；不做行业中性。</li>
+<li><strong>执行</strong>：以现货为主，少量期权放大凸性；换手率低于典型对冲基金。</li>
+<li><strong>风控</strong>：靠“研究深度 + 仓位上限 + 现金缓冲”，而不是靠对冲。</li>
+<li><strong>数字例子（示意）</strong>：15 亿美元、12 个持仓，前五大占 55%；若前五大平均涨 60%、其余持平，组合约 +33%。<strong>业绩归因</strong>：收益 ≈ 主题 beta（AI 资本开支周期）+ 环节选择 alpha + 个股选择 − 机会成本，主要赚“选对环节”的钱。</li>
+</ul>
+<hr />
+<h2>5. AI 怎么用、怎么赚钱</h2>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>AI 应用</th>
+<th>改善的经济性</th>
+<th>变现方式</th>
+<th>成熟度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>产业研究</td>
+<td>论文/财报/电话会抽取，构建供应链图谱</td>
+<td>研究覆盖从几十家到几百家</td>
+<td>基金业绩</td>
+<td>中</td>
+</tr>
+<tr>
+<td>数据跟踪</td>
+<td>电力接入、土地审批、设备交期等另类数据</td>
+<td>更早发现拐点</td>
+<td>基金业绩</td>
+<td>中</td>
+</tr>
+<tr>
+<td>组合监控</td>
+<td>集中度、相关性、流动性实时预警</td>
+<td>降低尾部损失</td>
+<td>控损</td>
+<td>中高</td>
+</tr>
+<tr>
+<td>投后沟通</td>
+<td>自动生成客户材料与归因</td>
+<td>降低运营人力</td>
+<td>降本</td>
+<td>高</td>
+</tr>
+<tr>
+<td>交易执行</td>
+<td>大宗交易/期权执行算法</td>
+<td>降低冲击成本</td>
+<td>交易节约</td>
+<td>中</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键区分</strong>：它是“<strong>投资 AI</strong>”的基金，不是“<strong>用 AI 投资</strong>”的基金。AI 在这里是研究工具，不是策略本身；这也是它和量化基金最本质的区别。</p>
+<pre><code class="language-text">产业数据/论文/财报 → 知识库 → 瓶颈判断 → 集中建仓 → 催化验证 → 加仓/退出
+</code></pre>
+<p>飞轮在<strong>认知差</strong>：同样的公开信息，它能把“电力接入排队”翻译成“某环节 18 个月后缺货”。这种翻译能力来自团队背景，不来自模型。</p>
+<blockquote>
+<p><strong>AI 算例（示意）</strong>：3 名分析师，原本覆盖 60 家公司；用 LLM 抽取财报/电话会并自动更新供应链图谱后覆盖 200 家。<br />
+- 若因此提前一个季度发现某个瓶颈环节，假设多赚 3% 的组合收益<br />
+- 15 亿美元 × 3% = <strong>4,500 万美元</strong></p>
+<p><strong>结论</strong>：对这类基金，AI 的价值不在“省几个人”，而在<strong>扩大研究半径、提前看到拐点</strong>。</p>
+</blockquote>
+<p><strong>AI 的边界</strong>：① 幻觉会编造不存在的产能与订单；② 另类数据（电力、土地）覆盖不全，容易以偏概全；③ 集中持仓下，一次判断错误没有对冲兜底；④ 主题过热时，AI 只会帮你更自信地犯错。</p>
+<hr />
+<h2>6. 风险管理</h2>
+<table>
+<thead>
+<tr>
+<th>风险类型</th>
+<th>来源</th>
+<th>计量</th>
+<th>限额/对冲</th>
+<th>案例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>集中度风险</td>
+<td>少数持仓占大头</td>
+<td>前五大占比、单一标的权重</td>
+<td>单标的上限、分批建仓</td>
+<td>集中型基金常见</td>
+</tr>
+<tr>
+<td>主题回撤</td>
+<td>AI 资本开支预期下修</td>
+<td>组合回撤、估值分位</td>
+<td>现金缓冲、期权保护</td>
+<td>2022 年科技股回撤</td>
+</tr>
+<tr>
+<td>流动性风险</td>
+<td>中小盘/衍生品难平仓</td>
+<td>平仓天数、买卖价差</td>
+<td>只选高流动性标的</td>
+<td>2020-03 流动性危机</td>
+</tr>
+<tr>
+<td>杠杆/衍生品风险</td>
+<td>期权、融资</td>
+<td>名义敞口、保证金</td>
+<td>敞口上限、保证金缓冲</td>
+<td>波动率 spike</td>
+</tr>
+<tr>
+<td>关键人 + 监管风险</td>
+<td>依赖创始人、集中度披露</td>
+<td>决策集中度、合规检查</td>
+<td>团队化、文档化、法务前置</td>
+<td>多家单人基金</td>
+</tr>
+</tbody>
+</table>
+<p><strong>传导链</strong>：主题预期下修 → 高估值持仓先跌 → 集中组合放大回撤 → 客户赎回 → 被迫卖出流动性最好的资产 → 剩余持仓更集中 → 再跌。</p>
+<p><strong>限额与治理</strong>：单一标的不超过组合的固定比例（如 20%）、前五大合计上限、单一环节敞口上限；设置组合级回撤线（如 −25% 强制降仓）；月度流动性压力测试；投资决策留痕，避免“一人拍板、无人复核”。</p>
+<hr />
+<h2>7. 竞争格局与护城河</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本机构</th>
+<th>主要对手</th>
+<th>优势/劣势</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>规模</td>
+<td>约 15 亿美元</td>
+<td>千亿级多策略平台</td>
+<td>小，进出灵活</td>
+</tr>
+<tr>
+<td>费率</td>
+<td>约 2/20</td>
+<td>平台型 2/20 或更低</td>
+<td>中性</td>
+</tr>
+<tr>
+<td>产品</td>
+<td>单一 AI 主题</td>
+<td>全谱系</td>
+<td>锐利但脆弱</td>
+</tr>
+<tr>
+<td>研究</td>
+<td>产业深度、创始人背景</td>
+<td>大行研究部</td>
+<td>认知差是核心</td>
+</tr>
+<tr>
+<td>分销</td>
+<td>创始人品牌募资</td>
+<td>全球销售网络</td>
+<td>依赖个人影响力</td>
+</tr>
+</tbody>
+</table>
+<p><strong>护城河</strong>：认知差 + 品牌 + 募资能力。<strong>最易被颠覆</strong>：主题退潮、关键人离职、规模变大后被迫分散（“集中”的优势自然消失）。</p>
+<hr />
+<h2>8. 常见误解 / 关键术语</h2>
+<table>
+<thead>
+<tr>
+<th>常见误解</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>投 AI 的基金一定跑赢 AI 指数</td>
+<td>集中押注放大波动，选错环节会大幅跑输</td>
+</tr>
+<tr>
+<td>前 OpenAI 背景 = 会做模型</td>
+<td>它卖的是产业判断，不是模型能力</td>
+</tr>
+<tr>
+<td>集中 = 高收益</td>
+<td>集中同时放大正确与错误</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键术语</strong>：高水位线、集中度（concentration）、主题 beta、凸性（convexity）、资本开支周期（capex cycle）、回撤线、锁定期（lock-up）。</p>
+<hr />
+<h2>9. 一页纸总结</h2>
+<ul>
+<li><strong>类型/客户</strong>：AI 主题集中型对冲基金；客户为机构、家办、超高净值。</li>
+<li><strong>收入公式</strong>：AUM × 2% + 超额收益 × 20%。</li>
+<li><strong>利润来源</strong>：对 AI 产业链瓶颈的判断，被集中持仓放大。</li>
+<li><strong>AI 一句话</strong>：它“投资 AI”，AI 只是扩大研究半径的工具。</li>
+<li><strong>最大风险</strong>：集中度 + 主题回撤 + 高水位线锁死未来奖金。</li>
+<li><strong>最值得学</strong>：<strong>研究半径决定认知差，认知差决定集中押注的胜率</strong>。</li>
+</ul>
+<hr />
+<h2>10. 数据说明</h2>
+<ul>
+<li>规模约 15 亿美元、成立时间、总部、创始人均来自公开报道，非公司披露；具体以监管文件为准。</li>
+<li>持仓方向仅描述公开报道提到的产业链环节，不代表真实持仓。</li>
+<li>费率、成本、算例均为<strong>示意</strong>，用于说明商业逻辑。</li>
+</ul>
+<hr />
+<blockquote>
+<p><strong>数据说明</strong>：本文数字来自公开资料、公司披露与行业榜单，部分为量级估算或示意算例；口径不同不可直接比较。本文只用于理解商业模式，不构成投资建议。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="21_org_wiki_033.html">← 高盈量化 Going Quant</a></span><span><a href="21_org_wiki_035.html">上启 Upstart →</a></span></div></main>
+</div></body></html>

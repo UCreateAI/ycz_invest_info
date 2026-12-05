@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分族去重 TOP100（每族仅取年化最高 1 条） · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a class="cur" href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 11/21 篇　·　专题文库：ai_trading_strategy/data/top100_family_diverse.md</div><h1>分族去重 TOP100（每族仅取年化最高 1 条）</h1>
+<blockquote>
+<p>生成：2026-12-01　｜　数据池：全部已落盘 4 年回测产物（只读，不重跑）<br />
+快照：2026-12-01 11:48（不含 12:04 之后新增的 <code>lgbm11_20261201</code>）。<br />
+族总数 279；本表取前 100 个族冠军。候选级 TOP1000 见 <code>top1000_4y.csv</code>。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>族</th>
+<th>冠军策略</th>
+<th>年化</th>
+<th>累计</th>
+<th>Sharpe</th>
+<th>Calmar</th>
+<th>MDD</th>
+<th>笔数</th>
+<th>盈/亏</th>
+<th>胜率</th>
+<th>PF</th>
+<th>均持仓</th>
+<th>年换手×</th>
+<th>费用/本金</th>
+<th>可信</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>信息优势V4_止损分红杠杆</td>
+<td>L2</td>
+<td>+63.00%</td>
+<td>+554.56%</td>
+<td>1.75</td>
+<td>3.47</td>
+<td>-18.16%</td>
+<td>113</td>
+<td>80/33</td>
+<td>+70.8%</td>
+<td>3.47</td>
+<td>55.3</td>
+<td>—</td>
+<td>+88.99%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>2</td>
+<td>美元挂钩资产 · 算力美元</td>
+<td>截面动量 Top40%</td>
+<td>+59.85%</td>
+<td>+551.24%</td>
+<td>1.31</td>
+<td>1.35</td>
+<td>-44.41%</td>
+<td>112</td>
+<td>58/54</td>
+<td>+51.8%</td>
+<td>1.99</td>
+<td>37.7</td>
+<td>77.3</td>
+<td>+18.52%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>3</td>
+<td>美元挂钩资产 · 链上美元</td>
+<td>层次风险平价 HRP</td>
+<td>+53.08%</td>
+<td>+447.92%</td>
+<td>1.00</td>
+<td>0.92</td>
+<td>-57.86%</td>
+<td>6</td>
+<td>6/0</td>
+<td>+100.0%</td>
+<td>∞</td>
+<td>1,002.0</td>
+<td>44.3</td>
+<td>+14.15%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>4</td>
+<td>信息优势V7_资产扩展与风险预算</td>
+<td>L1.5</td>
+<td>+52.40%</td>
+<td>+405.33%</td>
+<td>1.94</td>
+<td>3.75</td>
+<td>-13.96%</td>
+<td>138</td>
+<td>99/39</td>
+<td>+71.7%</td>
+<td>4.30</td>
+<td>45.4</td>
+<td>—</td>
+<td>+43.88%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>5</td>
+<td>信息优势V5_回购因子多资产</td>
+<td>L1.5</td>
+<td>+51.30%</td>
+<td>+391.46%</td>
+<td>1.90</td>
+<td>3.68</td>
+<td>-13.93%</td>
+<td>119</td>
+<td>84/35</td>
+<td>+70.6%</td>
+<td>4.26</td>
+<td>51.4</td>
+<td>—</td>
+<td>+40.70%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>6</td>
+<td>产业周期交易法 · 内存/存储</td>
+<td>双均线20/60</td>
+<td>+47.78%</td>
+<td>+376.41%</td>
+<td>1.16</td>
+<td>0.98</td>
+<td>-48.68%</td>
+<td>6</td>
+<td>4/2</td>
+<td>+66.7%</td>
+<td>24.51</td>
+<td>161.2</td>
+<td>3.0</td>
+<td>+1.92%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>7</td>
+<td>HybridDual</td>
+<td>HybridDual_H2_w60</td>
+<td>+46.90%</td>
+<td>+363.46%</td>
+<td>1.63</td>
+<td>1.89</td>
+<td>-24.78%</td>
+<td>167</td>
+<td>92/75</td>
+<td>+55.1%</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>+2.22%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>8</td>
+<td>美元挂钩资产 · 芯片美元</td>
+<td>截面动量 Top40%</td>
+<td>+42.73%</td>
+<td>+314.25%</td>
+<td>1.11</td>
+<td>1.11</td>
+<td>-38.44%</td>
+<td>55</td>
+<td>30/25</td>
+<td>+54.5%</td>
+<td>2.18</td>
+<td>37.3</td>
+<td>39.2</td>
+<td>+9.39%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>9</td>
+<td>近端IPO行业增长</td>
+<td>ml_lgbm</td>
+<td>+42.69%</td>
+<td>+314.20%</td>
+<td>1.07</td>
+<td>1.20</td>
+<td>-35.62%</td>
+<td>396</td>
+<td>218/178</td>
+<td>+55.1%</td>
+<td>1.62</td>
+<td>36.4</td>
+<td>19.6</td>
+<td>+22.53%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>10</td>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_full_cd5</td>
+<td>+39.80%</td>
+<td>+279.31%</td>
+<td>1.28</td>
+<td>1.35</td>
+<td>-29.57%</td>
+<td>422</td>
+<td>236/186</td>
+<td>+55.9%</td>
+<td>1.39</td>
+<td>17.3</td>
+<td>—</td>
+<td>+11.73%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>11</td>
+<td>信息优势V6_分钟线执行与风控</td>
+<td>V6_IS4_EXEC</td>
+<td>+36.47%</td>
+<td>+230.56%</td>
+<td>2.09</td>
+<td>3.90</td>
+<td>-9.36%</td>
+<td>138</td>
+<td>99/39</td>
+<td>+71.7%</td>
+<td>4.98</td>
+<td>45.4</td>
+<td>8.9</td>
+<td>+8.41%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>12</td>
+<td>全球arXivAlpha</td>
+<td>Crypto 最小方差</td>
+<td>+32.67%</td>
+<td>+210.07%</td>
+<td>0.88</td>
+<td>0.63</td>
+<td>-51.63%</td>
+<td>338</td>
+<td>179/159</td>
+<td>+53.0%</td>
+<td>1.62</td>
+<td>75.1</td>
+<td>17.5</td>
+<td>+13.07%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>13</td>
+<td>metrics_all</td>
+<td>alt_shipping_cycle</td>
+<td>+32.67%</td>
+<td>+196.52%</td>
+<td>0.99</td>
+<td>0.82</td>
+<td>-40.04%</td>
+<td>269</td>
+<td>142/127</td>
+<td>+52.8%</td>
+<td>1.53</td>
+<td>15.7</td>
+<td>—</td>
+<td>+9.61%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>14</td>
+<td>信息优势V3_arXiv多模型多资产</td>
+<td>V3_SUE_VT15</td>
+<td>+30.11%</td>
+<td>+175.17%</td>
+<td>1.88</td>
+<td>3.10</td>
+<td>-9.70%</td>
+<td>130</td>
+<td>96/34</td>
+<td>+73.8%</td>
+<td>4.59</td>
+<td>59.2</td>
+<td>6.0</td>
+<td>+5.54%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>15</td>
+<td>全球资产分钟线</td>
+<td>g8 g7 + 30% 目标波动</td>
+<td>+29.80%</td>
+<td>+178.05%</td>
+<td>0.99</td>
+<td>0.79</td>
+<td>-37.84%</td>
+<td>1,172</td>
+<td>614/558</td>
+<td>+52.4%</td>
+<td>1.15</td>
+<td>—</td>
+<td>—</td>
+<td>+32.81%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Top20组合</td>
+<td>Top10 去重组合</td>
+<td>+28.40%</td>
+<td>+185.47%</td>
+<td>1.21</td>
+<td>1.25</td>
+<td>-22.69%</td>
+<td>287</td>
+<td>149/138</td>
+<td>+51.9%</td>
+<td>2.27</td>
+<td>21.6</td>
+<td>—</td>
+<td>+5.91%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>17</td>
+<td>流动性与风险溢价 · 风险承担</td>
+<td>加密风险溢价（BTC/ETH 趋势 + 35% 波动目标）</td>
+<td>+27.90%</td>
+<td>+167.06%</td>
+<td>0.98</td>
+<td>1.12</td>
+<td>-24.83%</td>
+<td>18</td>
+<td>9/9</td>
+<td>+50.0%</td>
+<td>3.61</td>
+<td>96.4</td>
+<td>13.6</td>
+<td>+8.69%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>18</td>
+<td>小微量化</td>
+<td>s1 满仓 + 中证1000 全额对冲</td>
+<td>+27.16%</td>
+<td>+151.95%</td>
+<td>1.30</td>
+<td>1.13</td>
+<td>-24.10%</td>
+<td>849</td>
+<td>460/389</td>
+<td>+54.2%</td>
+<td>1.67</td>
+<td>21.9</td>
+<td>—</td>
+<td>+36.42%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>19</td>
+<td>统计模型</td>
+<td>tsmom_L60_run</td>
+<td>+26.43%</td>
+<td>+154.28%</td>
+<td>1.42</td>
+<td>1.44</td>
+<td>-18.41%</td>
+<td>78</td>
+<td>41/37</td>
+<td>+52.6%</td>
+<td>2.22</td>
+<td>54.8</td>
+<td>—</td>
+<td>+3.97%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>20</td>
+<td>交易类型</td>
+<td>跨境 ETF T+0</td>
+<td>+25.31%</td>
+<td>+130.98%</td>
+<td>1.25</td>
+<td>1.48</td>
+<td>-17.06%</td>
+<td>695</td>
+<td>381/314</td>
+<td>+54.8%</td>
+<td>1.36</td>
+<td>4.0</td>
+<td>—</td>
+<td>+22.96%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>21</td>
+<td>中国资产arXiv高盈利</td>
+<td>IC+LGBM 融合（Top5）</td>
+<td>+25.12%</td>
+<td>+143.92%</td>
+<td>1.60</td>
+<td>2.59</td>
+<td>-9.71%</td>
+<td>111</td>
+<td>76/35</td>
+<td>+68.5%</td>
+<td>2.84</td>
+<td>43.6</td>
+<td>—</td>
+<td>+2.84%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>22</td>
+<td>中国分钟线</td>
+<td>n7 HRP500 与 semi-HRP500 平均</td>
+<td>+24.88%</td>
+<td>+134.99%</td>
+<td>1.49</td>
+<td>1.95</td>
+<td>-12.75%</td>
+<td>1,419</td>
+<td>823/596</td>
+<td>+58.0%</td>
+<td>1.86</td>
+<td>13.7</td>
+<td>29.4</td>
+<td>+26.08%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>23</td>
+<td>LLM小微盘</td>
+<td>LightGBM 截面 alpha</td>
+<td>+24.33%</td>
+<td>+131.01%</td>
+<td>0.81</td>
+<td>0.57</td>
+<td>-42.33%</td>
+<td>3,315</td>
+<td>1,555/1,760</td>
+<td>+46.9%</td>
+<td>1.21</td>
+<td>8.2</td>
+<td>120.3</td>
+<td>+1.25%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Regime五状态策略矩阵</td>
+<td>多因子选股（20 只，月度）</td>
+<td>+24.12%</td>
+<td>+137.02%</td>
+<td>1.06</td>
+<td>0.85</td>
+<td>-28.43%</td>
+<td>960</td>
+<td>517/443</td>
+<td>+53.9%</td>
+<td>1.59</td>
+<td>21.7</td>
+<td>—</td>
+<td>+22.52%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>25</td>
+<td>LightGBM月调(上证/深证)</td>
+<td>ew_bj</td>
+<td>+23.99%</td>
+<td>+136.17%</td>
+<td>0.72</td>
+<td>0.52</td>
+<td>-45.95%</td>
+<td>320</td>
+<td>191/129</td>
+<td>+59.7%</td>
+<td>1.85</td>
+<td>491.3</td>
+<td>2.0</td>
+<td>+2.30%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>26</td>
+<td>黄金主题 · 趋势</td>
+<td>双均线 50/200</td>
+<td>+23.81%</td>
+<td>+134.83%</td>
+<td>1.29</td>
+<td>0.96</td>
+<td>-24.89%</td>
+<td>1</td>
+<td>1/0</td>
+<td>+100.0%</td>
+<td>∞</td>
+<td>910.0</td>
+<td>0.8</td>
+<td>+0.27%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>27</td>
+<td>美元挂钩资产 · 黄金美元</td>
+<td>逆波动率风险平价</td>
+<td>+23.46%</td>
+<td>+132.08%</td>
+<td>0.93</td>
+<td>0.61</td>
+<td>-38.55%</td>
+<td>5</td>
+<td>5/0</td>
+<td>+100.0%</td>
+<td>∞</td>
+<td>1,002.0</td>
+<td>7.7</td>
+<td>+1.54%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>28</td>
+<td>全球资产</td>
+<td>ml_blend_3</td>
+<td>+23.10%</td>
+<td>+135.00%</td>
+<td>1.39</td>
+<td>1.41</td>
+<td>-16.42%</td>
+<td>545</td>
+<td>327/218</td>
+<td>+60.0%</td>
+<td>1.87</td>
+<td>48.9</td>
+<td>—</td>
+<td>+14.29%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>29</td>
+<td>黄金主题 · 相对动量</td>
+<td>黄金股/黄金轮动</td>
+<td>+22.57%</td>
+<td>+125.60%</td>
+<td>0.99</td>
+<td>0.58</td>
+<td>-38.75%</td>
+<td>25</td>
+<td>15/10</td>
+<td>+60.0%</td>
+<td>1.90</td>
+<td>41.5</td>
+<td>23.3</td>
+<td>+8.34%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>30</td>
+<td>A股散户_多资产_arXiv策略族_PIT4年回测</td>
+<td>黄金 ETF 200 日均线</td>
+<td>+22.37%</td>
+<td>+117.70%</td>
+<td>1.19</td>
+<td>0.73</td>
+<td>-30.45%</td>
+<td>11</td>
+<td>10/1</td>
+<td>+90.9%</td>
+<td>62.56</td>
+<td>78.7</td>
+<td>7.5</td>
+<td>+1.39%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>31</td>
+<td>全部资金流策略</td>
+<td>JP 股票 · 时序动量</td>
+<td>+22.32%</td>
+<td>+122.95%</td>
+<td>1.40</td>
+<td>2.42</td>
+<td>-9.24%</td>
+<td>—</td>
+<td>508/244</td>
+<td>+67.6%</td>
+<td>3.56</td>
+<td>74.5</td>
+<td>—</td>
+<td>+4.95%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>32</td>
+<td>盈利策略明细</td>
+<td>60日横截面动量（行业中性）</td>
+<td>+22.12%</td>
+<td>+136.33%</td>
+<td>0.46</td>
+<td>0.46</td>
+<td>-47.59%</td>
+<td>163</td>
+<td>64/99</td>
+<td>+39.3%</td>
+<td>1.72</td>
+<td>—</td>
+<td>—</td>
+<td>+3.19%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>33</td>
+<td>中国资产主题 · 中国黄金</td>
+<td>层次风险平价 HRP</td>
+<td>+22.04%</td>
+<td>+121.67%</td>
+<td>1.12</td>
+<td>0.60</td>
+<td>-36.45%</td>
+<td>4</td>
+<td>4/0</td>
+<td>+100.0%</td>
+<td>∞</td>
+<td>967.0</td>
+<td>7.4</td>
+<td>+1.98%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>34</td>
+<td>A股散户全资产_PIT4年回测_summary_all</td>
+<td>黄金 ETF 200 日均线</td>
+<td>+21.87%</td>
+<td>+117.85%</td>
+<td>1.18</td>
+<td>0.72</td>
+<td>-30.45%</td>
+<td>11</td>
+<td>10/1</td>
+<td>+90.9%</td>
+<td>62.56</td>
+<td>78.7</td>
+<td>7.4</td>
+<td>+1.39%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>35</td>
+<td>美股日线输入_A股波动率放大</td>
+<td>BM-GOLD</td>
+<td>+21.55%</td>
+<td>+111.80%</td>
+<td>1.12</td>
+<td>0.68</td>
+<td>-31.75%</td>
+<td>0</td>
+<td>0/0</td>
+<td>—</td>
+<td>∞</td>
+<td>0.0</td>
+<td>0.3</td>
+<td>+0.04%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>36</td>
+<td>中国资产多资产轮动·第三轮</td>
+<td>行业配对交易（价差 z-score）</td>
+<td>+21.54%</td>
+<td>+111.57%</td>
+<td>1.18</td>
+<td>1.10</td>
+<td>-19.55%</td>
+<td>478</td>
+<td>262/216</td>
+<td>+54.8%</td>
+<td>1.42</td>
+<td>17.2</td>
+<td>—</td>
+<td>+43.49%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>37</td>
+<td>黄金主题 · 统计模型</td>
+<td>EWMA 波动率目标 15%</td>
+<td>+21.49%</td>
+<td>+117.77%</td>
+<td>1.42</td>
+<td>0.91</td>
+<td>-23.51%</td>
+<td>1</td>
+<td>1/0</td>
+<td>+100.0%</td>
+<td>∞</td>
+<td>1,037.0</td>
+<td>3.9</td>
+<td>+1.26%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>38</td>
+<td>散户行为假设</td>
+<td>rtl05_low</td>
+<td>+21.29%</td>
+<td>+109.74%</td>
+<td>0.91</td>
+<td>0.78</td>
+<td>-27.46%</td>
+<td>197</td>
+<td>99/98</td>
+<td>+50.3%</td>
+<td>1.83</td>
+<td>45.6</td>
+<td>—</td>
+<td>+5.48%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>39</td>
+<td>中国资产5min arXiv</td>
+<td>s5 残差反转 + V 形修复</td>
+<td>+20.95%</td>
+<td>+107.79%</td>
+<td>1.42</td>
+<td>1.40</td>
+<td>-14.94%</td>
+<td>1,434</td>
+<td>819/615</td>
+<td>+57.1%</td>
+<td>1.80</td>
+<td>12.4</td>
+<td>28.1</td>
+<td>+22.49%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>40</td>
+<td>结构型模型</td>
+<td>x20_b1_avoid</td>
+<td>+20.88%</td>
+<td>+107.30%</td>
+<td>1.34</td>
+<td>0.98</td>
+<td>-21.32%</td>
+<td>1,941</td>
+<td>1,019/922</td>
+<td>+52.5%</td>
+<td>1.45</td>
+<td>7.3</td>
+<td>53.3</td>
+<td>+44.48%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>41</td>
+<td>黄金主题 · 风险配置</td>
+<td>黄金资产 HRP</td>
+<td>+20.79%</td>
+<td>+112.78%</td>
+<td>1.09</td>
+<td>0.53</td>
+<td>-38.98%</td>
+<td>20</td>
+<td>11/9</td>
+<td>+55.0%</td>
+<td>2.85</td>
+<td>155.8</td>
+<td>8.8</td>
+<td>+2.07%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>42</td>
+<td>黄金主题 · 风险控制</td>
+<td>趋势 + 波动率目标 15%</td>
+<td>+20.72%</td>
+<td>+112.26%</td>
+<td>1.40</td>
+<td>0.84</td>
+<td>-24.74%</td>
+<td>1</td>
+<td>1/0</td>
+<td>+100.0%</td>
+<td>∞</td>
+<td>1,037.0</td>
+<td>4.2</td>
+<td>+1.34%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>43</td>
+<td>路径表示与神经模型</td>
+<td>b1_rev20</td>
+<td>+20.71%</td>
+<td>+106.24%</td>
+<td>1.31</td>
+<td>0.91</td>
+<td>-22.81%</td>
+<td>1,897</td>
+<td>1,003/894</td>
+<td>+52.9%</td>
+<td>1.44</td>
+<td>7.6</td>
+<td>51.9</td>
+<td>+43.40%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>44</td>
+<td>非共识交易_PIT4年回测</td>
+<td>非共识复合_月度</td>
+<td>+20.51%</td>
+<td>+110.71%</td>
+<td>0.83</td>
+<td>0.61</td>
+<td>-33.58%</td>
+<td>1,287</td>
+<td>713/574</td>
+<td>+55.4%</td>
+<td>1.51</td>
+<td>22.5</td>
+<td>31.8</td>
+<td>+14.39%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>45</td>
+<td>黄金主题 · 突破</td>
+<td>52 周新高突破</td>
+<td>+20.16%</td>
+<td>+108.38%</td>
+<td>1.37</td>
+<td>1.20</td>
+<td>-16.76%</td>
+<td>9</td>
+<td>6/3</td>
+<td>+66.7%</td>
+<td>14.07</td>
+<td>77.6</td>
+<td>6.7</td>
+<td>+2.15%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>46</td>
+<td>A股机构行为_PIT4年回测</td>
+<td>机构行为 × 20 日反转 Top15</td>
+<td>+19.92%</td>
+<td>+101.07%</td>
+<td>0.98</td>
+<td>0.56</td>
+<td>-35.83%</td>
+<td>343</td>
+<td>200/143</td>
+<td>+58.3%</td>
+<td>2.00</td>
+<td>38.8</td>
+<td>15.1</td>
+<td>+7.48%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>47</td>
+<td>美元挂钩资产 · 关键矿产美元</td>
+<td>双均线趋势（20/60）</td>
+<td>+19.79%</td>
+<td>+105.72%</td>
+<td>0.65</td>
+<td>0.58</td>
+<td>-34.35%</td>
+<td>53</td>
+<td>14/39</td>
+<td>+26.4%</td>
+<td>1.64</td>
+<td>62.4</td>
+<td>23.0</td>
+<td>+5.51%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>48</td>
+<td>小微盘改进措施</td>
+<td>R3 规模 100 万</td>
+<td>+19.54%</td>
+<td>+98.62%</td>
+<td>0.72</td>
+<td>0.51</td>
+<td>-38.10%</td>
+<td>4,225</td>
+<td>2,141/2,084</td>
+<td>+50.7%</td>
+<td>1.19</td>
+<td>6.8</td>
+<td>118.0</td>
+<td>+85.22%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>49</td>
+<td>突变事件V1</td>
+<td>ML_SELECT_TOP50</td>
+<td>+19.52%</td>
+<td>+92.40%</td>
+<td>1.12</td>
+<td>1.58</td>
+<td>-12.38%</td>
+<td>1,308</td>
+<td>662/646</td>
+<td>+50.6%</td>
+<td>1.68</td>
+<td>1.0</td>
+<td>50.5</td>
+<td>+65.13%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>50</td>
+<td>科技周期与泡沫</td>
+<td>T4 周期相位</td>
+<td>+19.43%</td>
+<td>+103.24%</td>
+<td>1.03</td>
+<td>1.17</td>
+<td>-16.64%</td>
+<td>43</td>
+<td>29/14</td>
+<td>+67.4%</td>
+<td>4.60</td>
+<td>80.0</td>
+<td>7.5</td>
+<td>+2.40%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>51</td>
+<td>A股异象组合(OLPS)·第四轮</td>
+<td>OLMAR 周频</td>
+<td>+19.18%</td>
+<td>+96.22%</td>
+<td>0.98</td>
+<td>1.34</td>
+<td>-14.34%</td>
+<td>1,587</td>
+<td>855/732</td>
+<td>+53.9%</td>
+<td>1.71</td>
+<td>14.6</td>
+<td>—</td>
+<td>+1.74%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>52</td>
+<td>突变事件V3</td>
+<td>SELECT_B100</td>
+<td>+19.12%</td>
+<td>+95.96%</td>
+<td>1.05</td>
+<td>1.15</td>
+<td>-16.67%</td>
+<td>10,036</td>
+<td>4,874/5,162</td>
+<td>+48.6%</td>
+<td>1.44</td>
+<td>1.2</td>
+<td>71.7</td>
+<td>+74.99%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>53</td>
+<td>MACD择时</td>
+<td>S3 指数择时(零轴)+个股共振Top8 [top8]</td>
+<td>+19.00%</td>
+<td>+100.44%</td>
+<td>0.92</td>
+<td>0.65</td>
+<td>-29.32%</td>
+<td>259</td>
+<td>108/151</td>
+<td>+41.7%</td>
+<td>1.91</td>
+<td>12.1</td>
+<td>—</td>
+<td>—</td>
+<td>B</td>
+</tr>
+<tr>
+<td>54</td>
+<td>中国资产因子</td>
+<td>stock_ep_value</td>
+<td>+18.77%</td>
+<td>+109.64%</td>
+<td>1.14</td>
+<td>1.02</td>
+<td>-18.41%</td>
+<td>97</td>
+<td>70/27</td>
+<td>+72.2%</td>
+<td>5.05</td>
+<td>151.3</td>
+<td>—</td>
+<td>+1.09%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>55</td>
+<td>宽域选股</td>
+<td>lgbm·score_weight·k50</td>
+<td>+18.21%</td>
+<td>+95.74%</td>
+<td>0.83</td>
+<td>0.44</td>
+<td>-41.46%</td>
+<td>1,135</td>
+<td>617/518</td>
+<td>+54.4%</td>
+<td>1.83</td>
+<td>—</td>
+<td>—</td>
+<td>+3.13%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>56</td>
+<td>全球资产Type1宏观传导 · 跨资产</td>
+<td>全球双动量</td>
+<td>+17.82%</td>
+<td>+92.09%</td>
+<td>1.34</td>
+<td>1.63</td>
+<td>-10.95%</td>
+<td>160</td>
+<td>136/24</td>
+<td>+85.0%</td>
+<td>5.98</td>
+<td>164.3</td>
+<td>9.3</td>
+<td>+2.13%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>57</td>
+<td>石油与中国油链 · 趋势</td>
+<td>唐奇安 20/20（多空）</td>
+<td>+17.77%</td>
+<td>+92.30%</td>
+<td>0.60</td>
+<td>0.37</td>
+<td>-48.15%</td>
+<td>29</td>
+<td>15/14</td>
+<td>+51.7%</td>
+<td>2.25</td>
+<td>35.7</td>
+<td>14.4</td>
+<td>+2.30%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>58</td>
+<td>中国资产行业与跨境轮动·第五轮</td>
+<td>跨境 + 黄金动量轮动</td>
+<td>+17.64%</td>
+<td>+86.88%</td>
+<td>1.57</td>
+<td>1.45</td>
+<td>-12.13%</td>
+<td>29</td>
+<td>21/8</td>
+<td>+72.4%</td>
+<td>6.61</td>
+<td>97.6</td>
+<td>8.7</td>
+<td>+1.79%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>59</td>
+<td>危机生存与抵抗</td>
+<td>双动量 ETF 轮动（月，Top2）</td>
+<td>+17.41%</td>
+<td>+89.92%</td>
+<td>1.20</td>
+<td>0.85</td>
+<td>-20.44%</td>
+<td>22</td>
+<td>13/9</td>
+<td>+59.1%</td>
+<td>4.44</td>
+<td>86.1</td>
+<td>10.5</td>
+<td>+3.56%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>60</td>
+<td>retail_hedge</td>
+<td>黄金趋势（波动率定尺）</td>
+<td>+17.20%</td>
+<td>+84.21%</td>
+<td>1.88</td>
+<td>2.00</td>
+<td>-8.61%</td>
+<td>2</td>
+<td>2/0</td>
+<td>+100.0%</td>
+<td>∞</td>
+<td>912.0</td>
+<td>4.0</td>
+<td>+1.31%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>61</td>
+<td>黄金主题 · 宏观</td>
+<td>黄金波动率风险状态</td>
+<td>+17.04%</td>
+<td>+87.53%</td>
+<td>1.64</td>
+<td>1.10</td>
+<td>-15.51%</td>
+<td>22</td>
+<td>16/6</td>
+<td>+72.7%</td>
+<td>3.67</td>
+<td>28.1</td>
+<td>17.2</td>
+<td>+5.51%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>62</td>
+<td>拥挤度规避</td>
+<td>TILT</td>
+<td>+16.94%</td>
+<td>+82.54%</td>
+<td>0.68</td>
+<td>0.49</td>
+<td>-34.81%</td>
+<td>5,685</td>
+<td>3,033/2,652</td>
+<td>+53.4%</td>
+<td>1.23</td>
+<td>7.9</td>
+<td>97.9</td>
+<td>+76.33%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>63</td>
+<td>图网络与横截面关系</td>
+<td>g4_community_rev</td>
+<td>+16.80%</td>
+<td>+81.72%</td>
+<td>1.08</td>
+<td>0.80</td>
+<td>-21.02%</td>
+<td>1,442</td>
+<td>743/699</td>
+<td>+51.5%</td>
+<td>1.49</td>
+<td>12.6</td>
+<td>35.9</td>
+<td>+24.69%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>64</td>
+<td>5min×日线日间交易</td>
+<td>20 日反转 + 10:00 确认</td>
+<td>+16.64%</td>
+<td>+80.71%</td>
+<td>1.32</td>
+<td>0.97</td>
+<td>-17.08%</td>
+<td>1,438</td>
+<td>764/674</td>
+<td>+53.1%</td>
+<td>1.47</td>
+<td>7.7</td>
+<td>36.1</td>
+<td>+30.11%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>65</td>
+<td>全球资产Type1宏观传导 · 波动率与尾部</td>
+<td>加密时序动量</td>
+<td>+16.48%</td>
+<td>+84.06%</td>
+<td>0.63</td>
+<td>0.65</td>
+<td>-25.39%</td>
+<td>133</td>
+<td>83/50</td>
+<td>+62.4%</td>
+<td>1.83</td>
+<td>39.6</td>
+<td>10.4</td>
+<td>+6.66%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>66</td>
+<td>中国资产签名与尾部·第八轮</td>
+<td>EVT 尾部 overlay</td>
+<td>+16.39%</td>
+<td>+79.37%</td>
+<td>1.66</td>
+<td>2.03</td>
+<td>-8.06%</td>
+<td>29</td>
+<td>21/8</td>
+<td>+72.4%</td>
+<td>8.27</td>
+<td>97.6</td>
+<td>7.3</td>
+<td>+1.49%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>67</td>
+<td>全球资产arXiv新策略</td>
+<td>异构集成 · Ridge+LightGBM+RF</td>
+<td>+16.36%</td>
+<td>+83.27%</td>
+<td>1.06</td>
+<td>1.25</td>
+<td>-13.08%</td>
+<td>305</td>
+<td>193/112</td>
+<td>+63.3%</td>
+<td>2.29</td>
+<td>50.4</td>
+<td>18.4</td>
+<td>+3.02%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>68</td>
+<td>中国资产多资产优化·第七轮</td>
+<td>GARCH 波动率目标 overlay</td>
+<td>+16.29%</td>
+<td>+78.77%</td>
+<td>1.57</td>
+<td>1.37</td>
+<td>-11.91%</td>
+<td>29</td>
+<td>19/10</td>
+<td>+65.5%</td>
+<td>5.99</td>
+<td>97.6</td>
+<td>8.4</td>
+<td>+1.73%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>69</td>
+<td>基金量价</td>
+<td>fund_lgbm_run</td>
+<td>+16.27%</td>
+<td>+82.19%</td>
+<td>0.93</td>
+<td>0.85</td>
+<td>-19.22%</td>
+<td>183</td>
+<td>100/83</td>
+<td>+54.6%</td>
+<td>1.47</td>
+<td>—</td>
+<td>—</td>
+<td>+4.30%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>70</td>
+<td>指数ETF期指信号</td>
+<td>IDX_BASIS_CHINEXT</td>
+<td>+16.12%</td>
+<td>+77.64%</td>
+<td>0.77</td>
+<td>0.57</td>
+<td>-28.48%</td>
+<td>10</td>
+<td>7/3</td>
+<td>+70.0%</td>
+<td>2.37</td>
+<td>50.1</td>
+<td>4.3</td>
+<td>+3.48%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>71</td>
+<td>RTL_20221101_20261031_00</td>
+<td>RTL-73R_raw</td>
+<td>+16.08%</td>
+<td>+77.45%</td>
+<td>0.71</td>
+<td>0.55</td>
+<td>-29.34%</td>
+<td>186</td>
+<td>93/93</td>
+<td>+50.0%</td>
+<td>1.40</td>
+<td>46.8</td>
+<td>6.6</td>
+<td>+5.27%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>72</td>
+<td>美元挂钩资产 · 工业金属美元</td>
+<td>层次风险平价 HRP</td>
+<td>+15.96%</td>
+<td>+80.67%</td>
+<td>0.69</td>
+<td>0.58</td>
+<td>-27.70%</td>
+<td>5</td>
+<td>5/0</td>
+<td>+100.0%</td>
+<td>∞</td>
+<td>1,002.0</td>
+<td>6.8</td>
+<td>+1.37%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>73</td>
+<td>日线+5min+1min融合</td>
+<td>L2 + 5 分钟确认</td>
+<td>+15.93%</td>
+<td>+76.54%</td>
+<td>1.28</td>
+<td>0.93</td>
+<td>-17.08%</td>
+<td>1,421</td>
+<td>755/666</td>
+<td>+53.1%</td>
+<td>1.46</td>
+<td>7.7</td>
+<td>34.8</td>
+<td>+28.78%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>74</td>
+<td>分红另类收益</td>
+<td>F04_高股息低波_季度</td>
+<td>+15.77%</td>
+<td>+74.77%</td>
+<td>1.15</td>
+<td>1.05</td>
+<td>-14.98%</td>
+<td>408</td>
+<td>263/145</td>
+<td>+64.5%</td>
+<td>2.62</td>
+<td>129.5</td>
+<td>15.6</td>
+<td>+3.92%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>75</td>
+<td>Panel/Hierarchy</td>
+<td>hier_b35m_v1_resmlp_pool</td>
+<td>+15.66%</td>
+<td>+78.44%</td>
+<td>0.98</td>
+<td>1.12</td>
+<td>-13.99%</td>
+<td>0</td>
+<td>0/0</td>
+<td>—</td>
+<td>∞</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>B</td>
+</tr>
+<tr>
+<td>76</td>
+<td>SOTA前沿</td>
+<td>ridge_top5_tpsl</td>
+<td>+15.64%</td>
+<td>+79.23%</td>
+<td>0.99</td>
+<td>0.89</td>
+<td>-17.51%</td>
+<td>210</td>
+<td>91/119</td>
+<td>+43.3%</td>
+<td>1.44</td>
+<td>—</td>
+<td>—</td>
+<td>+4.82%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>77</td>
+<td>突变事件V2</td>
+<td>SELECT_RAND30</td>
+<td>+15.42%</td>
+<td>+69.26%</td>
+<td>0.82</td>
+<td>0.59</td>
+<td>-25.98%</td>
+<td>2,072</td>
+<td>980/1,092</td>
+<td>+47.3%</td>
+<td>1.31</td>
+<td>1.0</td>
+<td>72.9</td>
+<td>+91.97%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>78</td>
+<td>美股日线输入_A股波动率放大_param_scan</td>
+<td>（未命名）</td>
+<td>+15.38%</td>
+<td>+73.32%</td>
+<td>1.34</td>
+<td>2.10</td>
+<td>-7.31%</td>
+<td>9</td>
+<td>—/—</td>
+<td>—</td>
+<td>10.28</td>
+<td>—</td>
+<td>—</td>
+<td>+1.14%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>79</td>
+<td>A股交易规则日间策略</td>
+<td>20日反转 · T+1 10:00 确认 · 逆波动</td>
+<td>+15.15%</td>
+<td>+72.02%</td>
+<td>1.30</td>
+<td>1.00</td>
+<td>-15.09%</td>
+<td>1,471</td>
+<td>763/708</td>
+<td>+51.9%</td>
+<td>1.46</td>
+<td>7.3</td>
+<td>35.2</td>
+<td>+26.89%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>80</td>
+<td>中国资产Type1宏观传导 · 个股 Alpha</td>
+<td>CSI300 低波动 Top20</td>
+<td>+15.02%</td>
+<td>+69.75%</td>
+<td>1.02</td>
+<td>0.80</td>
+<td>-18.68%</td>
+<td>251</td>
+<td>118/133</td>
+<td>+47.0%</td>
+<td>2.60</td>
+<td>122.6</td>
+<td>9.8</td>
+<td>+5.99%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>81</td>
+<td>中国资产arXiv新策略</td>
+<td>排名稳定性过滤</td>
+<td>+14.81%</td>
+<td>+73.66%</td>
+<td>1.02</td>
+<td>0.90</td>
+<td>-16.38%</td>
+<td>402</td>
+<td>187/215</td>
+<td>+46.5%</td>
+<td>1.76</td>
+<td>68.1</td>
+<td>14.0</td>
+<td>+8.98%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>82</td>
+<td>流动性与风险溢价 · 流动性保险</td>
+<td>Flight-to-Liquidity 择时（SPY+QQQ / 现金）</td>
+<td>+14.80%</td>
+<td>+73.15%</td>
+<td>1.00</td>
+<td>1.18</td>
+<td>-12.58%</td>
+<td>30</td>
+<td>18/12</td>
+<td>+60.0%</td>
+<td>7.47</td>
+<td>92.5</td>
+<td>13.0</td>
+<td>+3.00%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>83</td>
+<td>中国资产主题 · 中国芯片</td>
+<td>唐奇安通道突破</td>
+<td>+14.73%</td>
+<td>+73.21%</td>
+<td>0.65</td>
+<td>0.39</td>
+<td>-37.87%</td>
+<td>93</td>
+<td>43/50</td>
+<td>+46.2%</td>
+<td>1.56</td>
+<td>20.5</td>
+<td>35.5</td>
+<td>+13.44%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>84</td>
+<td>事件驱动V2</td>
+<td>E11_unified</td>
+<td>+14.68%</td>
+<td>+74.25%</td>
+<td>0.70</td>
+<td>0.44</td>
+<td>-33.31%</td>
+<td>1,444</td>
+<td>683/761</td>
+<td>+47.3%</td>
+<td>1.17</td>
+<td>5.9</td>
+<td>—</td>
+<td>+51.43%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>85</td>
+<td>LightGBM 5min+日线</td>
+<td>m7_binary_x binary_top/binary/42特征</td>
+<td>+14.62%</td>
+<td>+68.97%</td>
+<td>0.99</td>
+<td>0.75</td>
+<td>-19.44%</td>
+<td>847</td>
+<td>452/395</td>
+<td>+53.4%</td>
+<td>1.68</td>
+<td>19.3</td>
+<td>20.6</td>
+<td>+15.45%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>86</td>
+<td>黄金主题 · 组合</td>
+<td>八子策略等权集成</td>
+<td>+14.46%</td>
+<td>+71.55%</td>
+<td>1.27</td>
+<td>0.82</td>
+<td>-17.52%</td>
+<td>1</td>
+<td>1/0</td>
+<td>+100.0%</td>
+<td>∞</td>
+<td>1,037.0</td>
+<td>6.1</td>
+<td>+1.95%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>87</td>
+<td>黄金主题 · 均值回归</td>
+<td>金银比均值回归</td>
+<td>+14.21%</td>
+<td>+70.11%</td>
+<td>0.80</td>
+<td>0.49</td>
+<td>-29.23%</td>
+<td>34</td>
+<td>23/11</td>
+<td>+67.6%</td>
+<td>2.04</td>
+<td>15.2</td>
+<td>24.0</td>
+<td>+3.84%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>88</td>
+<td>全球资金流 · 宏观资金流</td>
+<td>全球流动性 Risk-on/off</td>
+<td>+14.18%</td>
+<td>+69.59%</td>
+<td>1.05</td>
+<td>1.16</td>
+<td>-12.23%</td>
+<td>8</td>
+<td>5/3</td>
+<td>+62.5%</td>
+<td>14.89</td>
+<td>1,003.0</td>
+<td>10.4</td>
+<td>+4.52%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>89</td>
+<td>波动率与尾部风险 · 尾部/配置</td>
+<td>双动量 + 45% 波动过滤</td>
+<td>+14.16%</td>
+<td>+69.79%</td>
+<td>0.97</td>
+<td>0.89</td>
+<td>-15.95%</td>
+<td>23</td>
+<td>13/10</td>
+<td>+56.5%</td>
+<td>3.23</td>
+<td>87.0</td>
+<td>10.1</td>
+<td>+3.35%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>90</td>
+<td>消息交易 · 事件漂移</td>
+<td>D3 回购/增持·做多 20 日</td>
+<td>+14.08%</td>
+<td>+69.26%</td>
+<td>0.57</td>
+<td>0.36</td>
+<td>-39.49%</td>
+<td>510</td>
+<td>260/250</td>
+<td>+51.0%</td>
+<td>1.29</td>
+<td>19.9</td>
+<td>—</td>
+<td>+18.50%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>91</td>
+<td>黄金主题 · 轮动</td>
+<td>黄金/沪深300 轮动</td>
+<td>+13.67%</td>
+<td>+66.91%</td>
+<td>0.75</td>
+<td>0.46</td>
+<td>-29.58%</td>
+<td>20</td>
+<td>11/9</td>
+<td>+55.0%</td>
+<td>2.45</td>
+<td>48.1</td>
+<td>14.7</td>
+<td>+4.72%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>92</td>
+<td>ML4T</td>
+<td>band·band_full_v2</td>
+<td>+13.62%</td>
+<td>+64.08%</td>
+<td>0.87</td>
+<td>0.86</td>
+<td>-15.82%</td>
+<td>1,910</td>
+<td>928/982</td>
+<td>+48.6%</td>
+<td>1.35</td>
+<td>3.6</td>
+<td>—</td>
+<td>—</td>
+<td>B</td>
+</tr>
+<tr>
+<td>93</td>
+<td>消息交易 · 机器学习</td>
+<td>M2 LightGBM·全特征 walk-forward·前 1% 做多 10 日</td>
+<td>+13.51%</td>
+<td>+65.90%</td>
+<td>0.52</td>
+<td>0.31</td>
+<td>-43.64%</td>
+<td>1,027</td>
+<td>484/543</td>
+<td>+47.1%</td>
+<td>1.12</td>
+<td>10.1</td>
+<td>—</td>
+<td>+50.27%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>94</td>
+<td>美元挂钩资产 · 铁矿石美元</td>
+<td>双均线趋势（20/60）</td>
+<td>+13.44%</td>
+<td>+65.50%</td>
+<td>0.55</td>
+<td>0.34</td>
+<td>-40.10%</td>
+<td>58</td>
+<td>27/31</td>
+<td>+46.6%</td>
+<td>1.73</td>
+<td>63.7</td>
+<td>21.8</td>
+<td>+5.23%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>95</td>
+<td>中国资产 regime 与协整·第六轮</td>
+<td>马尔可夫 overlay on CN16</td>
+<td>+13.31%</td>
+<td>+61.77%</td>
+<td>1.74</td>
+<td>1.97</td>
+<td>-6.77%</td>
+<td>29</td>
+<td>21/8</td>
+<td>+72.4%</td>
+<td>8.87</td>
+<td>97.6</td>
+<td>5.6</td>
+<td>+1.13%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>96</td>
+<td>中国资产主题 · 中国算力</td>
+<td>层次风险平价 HRP</td>
+<td>+13.25%</td>
+<td>+64.47%</td>
+<td>0.59</td>
+<td>0.34</td>
+<td>-38.55%</td>
+<td>6</td>
+<td>5/1</td>
+<td>+83.3%</td>
+<td>5.05</td>
+<td>967.0</td>
+<td>8.9</td>
+<td>+3.28%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>97</td>
+<td>策略多样性</td>
+<td>Eigen / PCA 分散组合</td>
+<td>+13.18%</td>
+<td>+61.05%</td>
+<td>1.39</td>
+<td>1.58</td>
+<td>-8.32%</td>
+<td>43</td>
+<td>31/12</td>
+<td>+72.1%</td>
+<td>11.56</td>
+<td>434.1</td>
+<td>15.1</td>
+<td>+2.22%</td>
+<td>A</td>
+</tr>
+<tr>
+<td>98</td>
+<td>美元挂钩资产 · 石油美元</td>
+<td>逆波动率风险平价</td>
+<td>+12.80%</td>
+<td>+61.77%</td>
+<td>0.57</td>
+<td>0.46</td>
+<td>-28.10%</td>
+<td>5</td>
+<td>5/0</td>
+<td>+100.0%</td>
+<td>∞</td>
+<td>1,002.0</td>
+<td>6.1</td>
+<td>+1.22%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>99</td>
+<td>熊市防御策略 · 趋势</td>
+<td>双动量（300/纳指/黄金/国债）</td>
+<td>+12.35%</td>
+<td>+59.27%</td>
+<td>0.84</td>
+<td>0.58</td>
+<td>-21.15%</td>
+<td>22</td>
+<td>13/9</td>
+<td>+59.1%</td>
+<td>3.41</td>
+<td>92.0</td>
+<td>9.0</td>
+<td>+3.05%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>100</td>
+<td>自上而下多资产</td>
+<td>SAA 层次风险平价 HRP</td>
+<td>+12.34%</td>
+<td>+59.20%</td>
+<td>1.22</td>
+<td>1.76</td>
+<td>-7.00%</td>
+<td>441</td>
+<td>243/197</td>
+<td>+55.2%</td>
+<td>1.83</td>
+<td>21.3</td>
+<td>3.1</td>
+<td>+1.52%</td>
+<td>A</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_009.html">← 收益来源分桶（TOP1000 / 全池 / 亏损池）</a></span><span><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细 →</a></span></div></main>
+</div></body></html>

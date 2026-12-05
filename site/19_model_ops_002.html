@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>02 · 监控体系：四层健康度与告警 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="19_model_ops_index.html">19 · 模型运维</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<ul>
+<li><a href="19_model_ops_000.html">AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></li>
+<li><a href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></li>
+<li><a class="cur" href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警</a></li>
+<li><a href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></li>
+<li><a href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估</a></li>
+<li><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></li>
+<li><a href="19_model_ops_006.html">06 · 选择能力：怎么知道&quot;我会不会选模型</a></li>
+<li><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著</a></li>
+<li><a href="19_model_ops_008.html">08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></li>
+<li><a href="19_model_ops_009.html">09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></li>
+<li><a href="19_model_ops_010.html">10 · 模板与清单：直接抄</a></li>
+<li><a href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法</a></li>
+<li><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天</a></li>
+<li><a href="19_model_ops_013.html">13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据</a></li>
+</ul></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">19 · 模型运维　·　第 3/14 篇　·　专题文库：ai_model_ops/02_监控体系_四层健康度与告警.md</div><h1>02 · 监控体系：四层健康度与告警</h1>
+<blockquote>
+<p>一句话：<strong>监控不是"每天看赚了多少"，而是"尽早知道哪一层坏了"。</strong><br />
+盈亏是体检报告最后一页，信号才是血压和血检。</p>
+</blockquote>
+<hr />
+<h2>0. 先纠正三个常见做法</h2>
+<table>
+<thead>
+<tr>
+<th>常见做法</th>
+<th>为什么错</th>
+<th>应该怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>每天只看净值曲线</td>
+<td>净值是 L3，滞后 1~6 个月；等它说话，模型已经凉了</td>
+<td>先看 L0/L1，净值只作确认</td>
+</tr>
+<tr>
+<td>指标越多越好</td>
+<td>30 个指标 = 30 个假警报 = 全部忽略</td>
+<td>每层 2~4 个核心指标 + 1 个兜底</td>
+</tr>
+<tr>
+<td>一个综合分决定一切</td>
+<td>综合分会把"数据坏了"和"运气差"平均掉</td>
+<td>综合分只用于排序，红绿灯用于决策</td>
+</tr>
+</tbody>
+</table>
+<p><strong>监控的第一原则：指标必须能指向动作。</strong><br />
+如果一个指标变红之后你不知道该干什么，它就不该出现在看板上。</p>
+<hr />
+<h2>1. 四层监控总览</h2>
+<pre><code class="language-text">L0 事实层  数据对不对？成交对不对？版本对不对？        → 不对此，一切免谈
+L1 信号层  模型还看不看得懂市场？                      → 领先 2 周 ~ 3 个月
+L2 组合层  信号变成仓位的过程有没有走样？              → 领先 1 周 ~ 1 个月
+L3 盈亏层  扣掉成本后还剩多少？                        → 滞后、噪音大、不可单独决策
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>更新频率</th>
+<th>主要使用者</th>
+<th>变红的典型后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L0</td>
+<td>每日（盘中+盘后）</td>
+<td>交易/工程</td>
+<td><strong>立即冻结</strong>，不交易</td>
+</tr>
+<tr>
+<td>L1</td>
+<td>每日/每周</td>
+<td>研究</td>
+<td>进入归因，暂停或降权</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>每日/每周</td>
+<td>组合经理</td>
+<td>修组合构建/约束</td>
+</tr>
+<tr>
+<td>L3</td>
+<td>每日/每周/每月</td>
+<td>投委会</td>
+<td>触发调查，不直接判决</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. L0 事实层：账和数据</h2>
+<h3>2.1 指标清单</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>黄线</th>
+<th>红线</th>
+<th>红了怎么办</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据新鲜度</td>
+<td>最新可用交易日 − 今天</td>
+<td>滞后 1 日</td>
+<td>滞后 ≥2 日</td>
+<td>停止生成信号</td>
+</tr>
+<tr>
+<td>缺失率</td>
+<td>关键字段空值占比</td>
+<td>&gt;1%</td>
+<td>&gt;5%</td>
+<td>用上一版数据或停手</td>
+</tr>
+<tr>
+<td>异常值率</td>
+<td>涨跌幅 &gt; 20% / 价格为 0 / 成交量 0</td>
+<td>&gt;0.5%</td>
+<td>&gt;2%</td>
+<td>人工核查</td>
+</tr>
+<tr>
+<td>Schema 变更</td>
+<td>字段名/类型/单位变化</td>
+<td>任一</td>
+<td>—</td>
+<td>冻结，改代码</td>
+</tr>
+<tr>
+<td>对账差异</td>
+<td>券商持仓/现金 vs 本地账本</td>
+<td>≠0 但 &lt;0.01%</td>
+<td>&gt;0.01%</td>
+<td><strong>冻结</strong>，查流水</td>
+</tr>
+<tr>
+<td>成交率</td>
+<td>成交笔数 / 报单笔数</td>
+<td>&lt;90%</td>
+<td>&lt;70%</td>
+<td>查限价/流动性</td>
+</tr>
+<tr>
+<td>拒单率</td>
+<td>拒单 / 报单</td>
+<td>&gt;2%</td>
+<td>&gt;10%</td>
+<td>查风控/额度/停牌</td>
+</tr>
+<tr>
+<td>报单延迟</td>
+<td>信号→报单 p95</td>
+<td>&gt;5s</td>
+<td>&gt;30s</td>
+<td>查链路</td>
+</tr>
+<tr>
+<td>版本哈希</td>
+<td>策略/模型/引擎文件 sha256</td>
+<td>变更未登记</td>
+<td>—</td>
+<td>冻结，人工确认</td>
+</tr>
+<tr>
+<td>复权/公司行动</td>
+<td>除权除息是否正确处理</td>
+<td>任一异常</td>
+<td>—</td>
+<td>重算历史</td>
+</tr>
+</tbody>
+</table>
+<h3>2.2 为什么 L0 必须"一票否决"</h3>
+<p>因为 L0 的错误会<strong>伪装成模型问题</strong>：</p>
+<ul>
+<li>未复权价格 → 模型以为某股票暴跌，疯狂卖出 → 你看到"策略失灵"；</li>
+<li>停牌股用昨收填充 → 模型以为可以交易 → 回测/实盘对不上；</li>
+<li>本地账本漏记一笔卖出 → 你以为还持有 → 风控算出错误的暴露；</li>
+<li>上游改了字段单位（元→万元）→ 因子值放大 10000 倍。</li>
+</ul>
+<blockquote>
+<p>经验：<strong>每次"模型突然疯了"，第一件事不是看模型，是看数据。</strong><br />
+至少三成的"策略事故"最后查出来是数据/工程问题。</p>
+</blockquote>
+<h3>2.3 最小实现</h3>
+<pre><code class="language-python"># 伪代码：盘前 15 分钟的数据闸门
+checks = {
+    &quot;freshness&quot;: latest_date &gt;= prev_trading_day,
+    &quot;missing&quot;: df[KEY_COLS].isna().mean().max() &lt; 0.01,
+    &quot;price_jump&quot;: (df[&quot;ret&quot;].abs() &gt; 0.20).mean() &lt; 0.005,
+    &quot;universe_size&quot;: 250 &lt;= len(df) &lt;= 350,
+    &quot;schema&quot;: set(df.columns) == EXPECTED_COLS,
+    &quot;reconcile&quot;: abs(broker_nav - local_nav) &lt; 1e-6,
+}
+if not all(checks.values()):
+    raise SystemExit(f&quot;[FAIL-CLOSED] {checks}&quot;)   # 今天不交易
+</code></pre>
+<p>本仓库对应：<code>ai_trading_ops/reconcile.py</code>、<code>ai_prop_desk/monitor.py</code>、<code>ai_prop_desk/schedule.py</code>（关键任务失败即停）。</p>
+<hr />
+<h2>3. L1 信号层：模型还"看得懂"吗</h2>
+<p>这是整套监控里<strong>最值钱</strong>的一层，因为它领先盈亏。</p>
+<h3>3.1 五个核心指标</h3>
+<h4>① Rank IC（横截面秩相关）</h4>
+<pre><code class="language-text">IC_t = Spearman( 模型分数_t , 未来收益_{t→t+h} )     # 横截面上算，不是时间序列
+</code></pre>
+<ul>
+<li><code>h</code> 取 1/5/20 日，分别看短/中/长期预测力；</li>
+<li>关注 <strong>20 日均值</strong> 和 <strong>ICIR = mean(IC)/std(IC) × √252</strong>；</li>
+<li>经验参考（A 股日频选股）：IC 20 日均值 0.03~0.06 属正常；&gt;0.08 要怀疑前视；&lt;0.01 要警惕。</li>
+</ul>
+<p><strong>为什么用横截面</strong>：一天有几百只股票，你一天就能得到几百个观测；<br />
+而时间序列一天只有一个观测。<strong>横截面让你在 2 个月内获得时间序列 4 年才能拿到的统计功效</strong>（07 会算）。</p>
+<h4>② 命中率</h4>
+<pre><code class="language-text">hit_t = 预测方向与未来收益方向一致的比例
+</code></pre>
+<ul>
+<li>二分类模型看 accuracy / AUC；</li>
+<li>排序模型看"Top 分位是否真的跑赢"；</li>
+<li>命中率 55% → 50% 是危险信号；但注意样本量（30 只股票的一天命中率没有意义）。</li>
+</ul>
+<h4>③ 十分位单调性</h4>
+<p>把股票按分数分 10 组，算每组未来平均收益：</p>
+<pre><code class="language-text">D1(最低分) ... D10(最高分)
+理想：D1 &lt; D2 &lt; ... &lt; D10
+单调性 = Spearman(组序号, 组平均收益)
+多空价差 = D10 − D1
+</code></pre>
+<ul>
+<li>单调性 &gt; 0.7 且多空价差稳定 → 信号结构健康；</li>
+<li><strong>IC 还是正的，但单调性崩了</strong> → 常见于"中间组赚钱、两端不赚钱"，说明模型在极端分位失效（往往是最需要的地方）。</li>
+</ul>
+<h4>④ 校准（概率模型专用）</h4>
+<p>如果模型输出"上涨概率 0.7"，那么所有 0.7 的样本里应该有约 70% 上涨。</p>
+<pre><code class="language-text">Brier = mean( (p_i − o_i)² )
+BSS   = 1 − Brier / Brier_基准        # &gt;0 才算比基准好
+</code></pre>
+<ul>
+<li>校准漂移往往早于 IC 下降；</li>
+<li>尤其适合 LLM/事件驱动/分类模型。</li>
+</ul>
+<h4>⑤ 分数与特征漂移</h4>
+<pre><code class="language-text">PSI = Σ (p_i − q_i) · ln(p_i / q_i)      # 当前分布 vs 训练/基准分布，按分箱
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>PSI</th>
+<th>含义</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&lt; 0.10</td>
+<td>稳定</td>
+<td>正常</td>
+</tr>
+<tr>
+<td>0.10 ~ 0.25</td>
+<td>轻度漂移</td>
+<td>观察，查原因</td>
+</tr>
+<tr>
+<td>&gt; 0.25</td>
+<td>显著漂移</td>
+<td>预警：模型可能已在"域外"</td>
+</tr>
+</tbody>
+</table>
+<p><strong>注意</strong>：PSI 只说明"输入变了"，不说明"模型错了"。输入变了 + IC 掉了 = 强证据；<br />
+输入变了 + IC 没掉 = 可能只是市场风格变了，模型还扛得住。</p>
+<h3>3.2 一个关键的"信号健康分"</h3>
+<pre><code class="language-text">S = 100
+  − 30 × 1[IC20 &lt; 0.01]
+  − 20 × 1[ICIR20 &lt; 0]
+  − 20 × 1[单调性 &lt; 0.3]
+  − 15 × 1[命中率 &lt; 0.51]
+  − 15 × 1[max PSI &gt; 0.25]
+（下限 0）
+</code></pre>
+<ul>
+<li>S ≥ 80 绿；60~80 黄；&lt; 60 红；</li>
+<li><strong>它只是排序工具</strong>，不要拿它直接下单/停用。</li>
+</ul>
+<h3>3.3 信号层的"三个不要"</h3>
+<ol>
+<li><strong>不要用全样本 IC 掩盖近期衰减</strong>：一定要看滚动窗口（20/60/120 日）。</li>
+<li><strong>不要只看均值，要看分布</strong>：IC 均值 0.04 但一半月份为负，比均值 0.03 全为正更危险。</li>
+<li><strong>不要忽略覆盖率</strong>：模型只对 30% 的股票有分数，其余填 0，IC 会被"填 0"污染。</li>
+</ol>
+<hr />
+<h2>4. L2 组合层：信号→仓位的传导</h2>
+<p>信号好但亏钱，很多时候是这一层的问题。</p>
+<h3>4.1 指标清单</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>黄线</th>
+<th>红线</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>事前跟踪误差 TE</td>
+<td>组合 vs 基准的预测波动</td>
+<td>超目标 50%</td>
+<td>超目标 100%</td>
+<td>风险预算失控</td>
+</tr>
+<tr>
+<td>暴露漂移</td>
+<td>当前因子暴露 vs 模型卡目标（β/Size/Vol/Liquidity/行业）</td>
+<td>任一 |Δ|&gt;0.2σ</td>
+<td>&gt;0.5σ</td>
+<td>模型"偷偷"变成另一个策略</td>
+</tr>
+<tr>
+<td>约束绑定率</td>
+<td>触发仓位/行业/个股上限的天数占比</td>
+<td>&gt;30%</td>
+<td>&gt;50%</td>
+<td>约束在替你做决策</td>
+</tr>
+<tr>
+<td>集中度</td>
+<td>Top10 权重 / HHI</td>
+<td>Top10&gt;50%</td>
+<td>&gt;70%</td>
+<td>伪分散</td>
+</tr>
+<tr>
+<td>换手</td>
+<td>年化单边换手</td>
+<td>超模型卡 1.5×</td>
+<td>2×</td>
+<td>成本与容量</td>
+</tr>
+<tr>
+<td>现金比例</td>
+<td>未投资比例</td>
+<td>&gt;10%</td>
+<td>&gt;30%</td>
+<td>信号覆盖不足/风控过严</td>
+</tr>
+<tr>
+<td>行业偏离</td>
+<td>相对基准的行业主动权重</td>
+<td>单行业 &gt;10%</td>
+<td>&gt;20%</td>
+<td>风格暴露</td>
+</tr>
+</tbody>
+</table>
+<h3>4.2 为什么"约束绑定率"很重要</h3>
+<p>假设模型说"买这 30 只"，但你的行业上限 20% 把其中最好的 10 只挡掉了，<br />
+你实际买到的是"次优 + 被动分散"。回测里如果没模拟这个约束，实盘必然跑输。</p>
+<p><strong>签名</strong>：信号 IC 正常、组合收益差、约束绑定率高、被挡掉的股票后来涨得更好。<br />
+<strong>处置</strong>：放宽约束 / 改组合优化目标 / 在回测里加约束。<strong>不是换模型。</strong></p>
+<h3>4.3 暴露漂移：模型在"悄悄换人格"</h3>
+<p>例：一个"低波动选股"模型，因为市场风格，持仓逐渐偏向高波动小盘股。<br />
+你没改模型，但组合已经不是原来那个策略了。</p>
+<p><strong>做法</strong>：每月把实际持仓的因子暴露和模型卡里的"目标暴露"对比，画一张雷达图。<br />
+偏差超过 0.5 个标准差就要解释。</p>
+<hr />
+<h2>5. L3 盈亏层：症状，不是判决</h2>
+<h3>5.1 指标清单</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>用法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>净收益</td>
+<td>扣费、扣滑点、扣税</td>
+<td>唯一"真"的收益</td>
+</tr>
+<tr>
+<td>毛净差</td>
+<td>(毛收益 − 净收益) / 毛收益</td>
+<td>成本拖累，&gt;40% 要警惕</td>
+</tr>
+<tr>
+<td>EWMA Sharpe</td>
+<td>半衰期 20~30 日的指数加权</td>
+<td>比全样本 Sharpe 更敏感</td>
+</tr>
+<tr>
+<td>回撤 / 包络</td>
+<td>当前回撤 ÷ 历史 bootstrap 90% 分位回撤</td>
+<td>&lt;1 正常，&gt;1 异常</td>
+</tr>
+<tr>
+<td>相对基准超额</td>
+<td>模型 − 同风格基准</td>
+<td>判断 alpha 还是 beta</td>
+</tr>
+<tr>
+<td>同族相对</td>
+<td>模型 − 同族中位数</td>
+<td>判断"它坏了"还是"大家都坏了"</td>
+</tr>
+<tr>
+<td>滚动 60 日胜率</td>
+<td>正收益天数占比</td>
+<td>辅助</td>
+</tr>
+</tbody>
+</table>
+<h3>5.2 回撤包络：把"运气"量化</h3>
+<p>不要问"这个回撤大不大"，要问"<strong>在它自己的历史分布里，这种回撤有多罕见</strong>"。</p>
+<pre><code class="language-python"># 块 bootstrap：保留自相关，模拟 60 日路径
+def dd_envelope(rets, horizon=60, n=5000, block=10):
+    sims = []
+    for _ in range(n):
+        path = []
+        while len(path) &lt; horizon:
+            i = np.random.randint(0, len(rets) - block)
+            path.extend(rets[i:i+block])
+        nav = np.cumprod(1 + np.array(path[:horizon]))
+        peak = np.maximum.accumulate(nav)
+        sims.append((nav / peak - 1).min())
+    return np.percentile(sims, [50, 90, 95, 99])
+</code></pre>
+<ul>
+<li>当前回撤 &lt; P90 → 正常波动，<strong>不构成停用理由</strong>；</li>
+<li>当前回撤 &gt; P95 → 进入调查；</li>
+<li>当前回撤 &gt; P99 → 强证据，暂停。</li>
+</ul>
+<blockquote>
+<p>用 60 日而不是 1 年，是因为你要回答"<strong>最近这段</strong>正不正常"，不是"这个策略历史上正不正常"。</p>
+</blockquote>
+<h3>5.3 盈亏层的三条纪律</h3>
+<ol>
+<li><strong>永不用单日/单周收益做决定</strong>（除非触发风控硬线）。</li>
+<li><strong>永远减基准</strong>：<code>超额 = 模型 − 基准</code>，不是 <code>模型收益</code>。</li>
+<li><strong>永远看同族</strong>：一个人亏是能力问题，一群人亏是环境问题。</li>
+</ol>
+<hr />
+<h2>6. 告警设计：让警报值得被相信</h2>
+<h3>6.1 四种触发规则</h3>
+<table>
+<thead>
+<tr>
+<th>规则</th>
+<th>公式</th>
+<th>适用</th>
+<th>优点/缺点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单点 z-score</td>
+<td><code>z = (x − median_60) / (1.4826·MAD)</code></td>
+<td>突变</td>
+<td>灵敏但误报多</td>
+</tr>
+<tr>
+<td>连续天数</td>
+<td>连续 3 日 |z| &gt; 2</td>
+<td>慢性漂移</td>
+<td>简单，抗噪</td>
+</tr>
+<tr>
+<td>EWMA</td>
+<td><code>e_t = λe_{t-1} + (1−λ)x_t</code></td>
+<td>趋势</td>
+<td>平滑，滞后</td>
+</tr>
+<tr>
+<td>CUSUM</td>
+<td><code>S⁺ = max(0, S⁺ + z − k)</code>，<code>S⁺ &gt; h</code></td>
+<td>小幅持续偏移</td>
+<td>领先，但需调参</td>
+</tr>
+</tbody>
+</table>
+<p>推荐组合：</p>
+<pre><code class="language-text">黄灯：连续 3 日 |z| &gt; 1.5，或 5/7 日同向
+红灯：CUSUM &gt; 5（k=0.5, h=5），或连续 3 日 |z| &gt; 2.5，或硬阈值（如回撤 &gt; P95）
+</code></pre>
+<h3>6.2 告警必须带"动作"</h3>
+<p>每条告警定义成四元组：</p>
+<pre><code class="language-yaml">alert: IC20_below_0.01
+level: red
+owner: research
+action: 暂停新增仓位；48h 内提交归因；确认是否同族同步
+snooze: 不允许（red 不可静音）
+</code></pre>
+<p>没有 owner 和 action 的告警 = 噪音。</p>
+<h3>6.3 防告警疲劳</h3>
+<ul>
+<li><strong>告警预算</strong>：每人每周最多处理 5 条 red；超了说明阈值太松或系统太多。</li>
+<li><strong>去重</strong>：同一根因（如数据源挂了）只发一条，别让 20 个指标各发一条。</li>
+<li><strong>分级</strong>：red 打电话，amber 进日报，green 不进日报。</li>
+<li><strong>定期回顾</strong>：每月统计"发了多少 red、多少是真问题（命中率）"。命中率 &lt; 30% 就调阈值。</li>
+</ul>
+<blockquote>
+<p>监控系统的失败方式不是"没告警"，而是"告警太多，人开始忽略"。</p>
+</blockquote>
+<hr />
+<h2>7. 看板：日 / 周 / 月</h2>
+<h3>7.1 每日（5 分钟）</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>模型 A</th>
+<th>模型 B</th>
+<th>模型 C</th>
+<th>阈值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>状态</td>
+<td>live</td>
+<td>pause</td>
+<td>live</td>
+<td>—</td>
+</tr>
+<tr>
+<td>L0 数据/对账</td>
+<td>✅</td>
+<td>✅</td>
+<td>✅</td>
+<td>任一红→冻结</td>
+</tr>
+<tr>
+<td>IC20</td>
+<td>0.041</td>
+<td>0.008</td>
+<td>0.052</td>
+<td>&lt;0.01 黄</td>
+</tr>
+<tr>
+<td>ICIR20</td>
+<td>0.6</td>
+<td>−0.2</td>
+<td>1.1</td>
+<td>&lt;0 黄</td>
+</tr>
+<tr>
+<td>max PSI</td>
+<td>0.08</td>
+<td>0.31</td>
+<td>0.12</td>
+<td>&gt;0.25 红</td>
+</tr>
+<tr>
+<td>TE / 目标</td>
+<td>1.1×</td>
+<td>—</td>
+<td>0.9×</td>
+<td>&gt;1.5× 黄</td>
+</tr>
+<tr>
+<td>当日净收益</td>
+<td>+0.3%</td>
+<td>影子 −0.1%</td>
+<td>+0.1%</td>
+<td>—</td>
+</tr>
+<tr>
+<td>回撤/P90</td>
+<td>0.4</td>
+<td>—</td>
+<td>0.7</td>
+<td>&gt;1 黄</td>
+</tr>
+<tr>
+<td>TCA bps</td>
+<td>7</td>
+<td>—</td>
+<td>9</td>
+<td>&gt;假设 1.5× 黄</td>
+</tr>
+<tr>
+<td>告警</td>
+<td>—</td>
+<td>🔴 PSI</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>7.2 每周（30 分钟）</h3>
+<ul>
+<li>四层健康分趋势（不是绝对值，是方向）；</li>
+<li>本周新发告警及处理结果；</li>
+<li>同族/基准相对表现；</li>
+<li>下周需要人工确认的事项（数据源变更、公司行动、规则变更）。</li>
+</ul>
+<h3>7.3 每月（2 小时，模型委员会）</h3>
+<ul>
+<li>全量归因报告（03）；</li>
+<li>权重调整建议（09）；</li>
+<li>暂停模型的影子评估（04）；</li>
+<li>决策日志复盘：上月做的停/换/降权，现在看对不对（06）；</li>
+<li>更新模型健康证（是否续期）。</li>
+</ul>
+<hr />
+<h2>8. 一个完整例子：特征漂移如何领先亏损 11 天</h2>
+<blockquote>
+<p>示例（虚构数字，用于演示监控顺序）。</p>
+</blockquote>
+<p>模型 B：ML 选股，20 日调仓，B 级，小资金。</p>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>L1 信号</th>
+<th>L2 组合</th>
+<th>L3 盈亏</th>
+<th>你看到的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T−11</td>
+<td><code>turnover_20d</code> PSI = <strong>0.31</strong></td>
+<td>正常</td>
+<td>+0.2%</td>
+<td>只有一条 amber</td>
+</tr>
+<tr>
+<td>T−8</td>
+<td>IC20 从 0.061 → 0.048</td>
+<td>正常</td>
+<td>+0.1%</td>
+<td>仍绿</td>
+</tr>
+<tr>
+<td>T−6</td>
+<td>IC20 → 0.028；单调性 0.72 → 0.41</td>
+<td>行业偏离 +8%</td>
+<td>+0.4%</td>
+<td>黄灯</td>
+</tr>
+<tr>
+<td>T−3</td>
+<td>命中率 54% → 51%；PSI 0.36</td>
+<td>换手升至 1.4×</td>
+<td>−0.2%</td>
+<td>红灯</td>
+</tr>
+<tr>
+<td>T0</td>
+<td>IC20 → 0.009</td>
+<td>约束绑定率 55%</td>
+<td><strong>−3.1%</strong>（风格切换日）</td>
+<td>崩</td>
+</tr>
+</tbody>
+</table>
+<p><strong>如果只看 L3</strong>：你在 T0 才反应，而且很容易归因为"市场不好"。<br />
+<strong>如果看 L1</strong>：你在 T−11 就知道"输入分布变了"，T−6 就知道"预测力在掉"，有 6 天时间降权。</p>
+<p><strong>但注意</strong>：T−11 的 PSI 只是 amber，<strong>不该单独触发停用</strong>。<br />
+正确动作是：T−6 降权 50%，T−3 暂停新增，T0 冻结并归因。<br />
+<strong>分级响应，而不是一有黄灯就拉闸。</strong></p>
+<hr />
+<h2>9. 四个常见陷阱</h2>
+<h3>9.1 IC 高但不赚钱</h3>
+<ul>
+<li>可能一：IC 集中在你不持有的股票（覆盖/约束问题）；</li>
+<li>可能二：IC 是非线性的，头尾有效、中间无效，而你的组合持有中间；</li>
+<li>可能三：IC 预测的是 20 日收益，但你 1 日就换仓（期限错配）；</li>
+<li>可能四：交易成本 &gt; IC 能带来的收益。</li>
+</ul>
+<p><strong>处置</strong>：看"分位收益"而不是只看 IC；看"扣费后 IC"。</p>
+<h3>9.2 收益好但 IC 低</h3>
+<ul>
+<li>可能一：你在赚 beta，不是 alpha；</li>
+<li>可能二：少数大牛股贡献了全部收益（集中度）；</li>
+<li>可能三：运气（样本太短）。</li>
+</ul>
+<p><strong>处置</strong>：做因子归因 + 剔除最大贡献股后重算。</p>
+<h3>9.3 指标被 regime 主导</h3>
+<p>同一模型在高波动和低波动市场的 IC 天然不同。如果你用全样本阈值，<br />
+会在高波动期频繁误报、在低波动期漏报。</p>
+<p><strong>处置</strong>：分层阈值（按波动率/趋势强度分组），或把 regime 作为显式变量。</p>
+<h3>9.4 多重比较</h3>
+<p>你同时监控 40 个指标、20 个模型，每天总有几个"显著异常"。<br />
+这不是模型坏了，这是<strong>你测了太多次</strong>。</p>
+<p><strong>处置</strong>：核心指标控制在 10 个以内；对"探索性告警"用更严的阈值（Bonferroni/FDR）。</p>
+<hr />
+<h2>10. 最小可用监控（如果只做 8 个指标）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>层</th>
+<th>指标</th>
+<th>阈值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>L0</td>
+<td>对账差异</td>
+<td>≠0 → 冻结</td>
+</tr>
+<tr>
+<td>2</td>
+<td>L0</td>
+<td>数据新鲜度</td>
+<td>滞后 ≥2 日 → 停</td>
+</tr>
+<tr>
+<td>3</td>
+<td>L1</td>
+<td>IC20</td>
+<td>&lt;0.01 → 黄；&lt;0 且同族 &gt;0 → 红</td>
+</tr>
+<tr>
+<td>4</td>
+<td>L1</td>
+<td>max PSI</td>
+<td>&gt;0.25 → 黄</td>
+</tr>
+<tr>
+<td>5</td>
+<td>L1</td>
+<td>单调性</td>
+<td>&lt;0.3 → 黄</td>
+</tr>
+<tr>
+<td>6</td>
+<td>L2</td>
+<td>约束绑定率</td>
+<td>&gt;50% → 黄</td>
+</tr>
+<tr>
+<td>7</td>
+<td>L3</td>
+<td>回撤 / P90 包络</td>
+<td>&gt;1 → 黄；&gt;1.5 → 红</td>
+</tr>
+<tr>
+<td>8</td>
+<td>L3</td>
+<td>净超额（vs 基准）</td>
+<td>滚动 60 日 &lt;0 → 黄</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>这 8 个指标覆盖了 80% 的"真问题"，一个人一天 5 分钟能看完。<br />
+剩下的指标等你有了明确的诊断需求再加，不要一上来就搭 200 个面板。</p>
+</blockquote>
+<hr />
+<h2>11. 本项目映射</h2>
+<table>
+<thead>
+<tr>
+<th>监控层</th>
+<th>现有落点</th>
+<th>可直接复用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L0 数据/对账</td>
+<td><code>ai_trading_ops/reconcile.py</code>、<code>ai_prop_desk/reconcile.py</code>、<code>ai_prop_desk/schedule.py</code></td>
+<td>逐笔现金流对账、任务 DAG fail-closed</td>
+</tr>
+<tr>
+<td>L0 版本</td>
+<td><code>ai_trading_ops</code> 引擎指纹（7 个核心文件 sha256）</td>
+<td>变更检测</td>
+</tr>
+<tr>
+<td>L0 监控</td>
+<td><code>ai_prop_desk/monitor.py</code></td>
+<td>健康检查与 JSONL 告警</td>
+</tr>
+<tr>
+<td>L1 信号</td>
+<td><code>ai_trading_alpha_vs_luck/infer.py</code>、<code>trading/worker/models.py:rank_ic</code></td>
+<td>IC/ICIR/命中率，可直接改成滚动版</td>
+</tr>
+<tr>
+<td>L1 评估闸门</td>
+<td><code>engine/evaluation.py</code>（E-RET/E-SHARPE/E-MDD/E-TRADES/E-DAYS）</td>
+<td>把"红线"代码化</td>
+</tr>
+<tr>
+<td>L2 组合</td>
+<td><code>ai_trading_attribution/</code>、<code>engine/attribution*.py</code>、<code>engine/factor_model.py</code></td>
+<td>暴露/风险/行业/因子</td>
+</tr>
+<tr>
+<td>L3 指标</td>
+<td><code>engine/metrics.py:compute_summary</code></td>
+<td>收益/风险/交易/成本/月度一次算全</td>
+</tr>
+<tr>
+<td>L3 成本</td>
+<td><code>ai_trading_ops/tca.py</code>、<code>ai_prop_desk/tca.py</code></td>
+<td>实现差额分解</td>
+</tr>
+<tr>
+<td>L3 回撤</td>
+<td><code>ai_trading_sim</code> 的净值输出</td>
+<td>接 bootstrap 包络</td>
+</tr>
+<tr>
+<td>L3 统计</td>
+<td><code>engine/statistics.py</code>、<code>engine/multiple_testing.py</code></td>
+<td>PSR/DSR/PBO/SPA/MCS</td>
+</tr>
+<tr>
+<td>Regime 切片</td>
+<td><code>ai_data_miner/miner/regime.py</code></td>
+<td><code>regime_frame</code>、风险预算</td>
+</tr>
+<tr>
+<td>影子模式</td>
+<td><code>engine/shadow.py</code>、<code>engine/realtime.py</code>、<code>ai_trading_sim</code>（shadow_live）</td>
+<td>影子账本的现成容器</td>
+</tr>
+</tbody>
+</table>
+<p><strong>建议的落盘结构</strong>：</p>
+<pre><code class="language-text">state/
+├─ model_registry.json          # 模型卡 + 版本哈希 + 状态
+├─ monitoring/
+│   ├─ daily_2026-11-23.json    # 当日四层指标快照
+│   └─ alerts.jsonl             # 告警流水（含 owner/action/关闭原因）
+├─ shadow/
+│   ├─ &lt;model_id&gt;/
+│   │   ├─ nav.csv             # 影子净值
+│   │   └─ positions.csv       # 影子持仓
+└─ decisions/
+    └─ decisions.jsonl          # 决策日志（06）
+</code></pre>
+<hr />
+<h2>12. 三句话带走</h2>
+<ol>
+<li><strong>先看账，再看信号，再看仓位，最后才看钱。</strong></li>
+<li><strong>IC 是领先指标，回撤是滞后指标；用领先指标决定"要不要查"，用滞后指标决定"查什么"。</strong></li>
+<li><strong>告警必须能指向动作；不能指向动作的指标，删掉。</strong></li>
+</ol>
+<blockquote>
+<p>下一章 <a href="19_model_ops_003.html">03</a>：当 L1/L2/L3 真的变红了，怎么把"亏损"拆成可执行的部件。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="19_model_ops_001.html">← 01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></span><span><a href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件 →</a></span></div></main>
+</div></body></html>

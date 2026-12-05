@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>09 · 组合化：用&quot;权重&quot;代替&quot;开关 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="19_model_ops_index.html">19 · 模型运维</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<ul>
+<li><a href="19_model_ops_000.html">AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></li>
+<li><a href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></li>
+<li><a href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警</a></li>
+<li><a href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></li>
+<li><a href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估</a></li>
+<li><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></li>
+<li><a href="19_model_ops_006.html">06 · 选择能力：怎么知道&quot;我会不会选模型</a></li>
+<li><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著</a></li>
+<li><a href="19_model_ops_008.html">08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></li>
+<li><a class="cur" href="19_model_ops_009.html">09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></li>
+<li><a href="19_model_ops_010.html">10 · 模板与清单：直接抄</a></li>
+<li><a href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法</a></li>
+<li><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天</a></li>
+<li><a href="19_model_ops_013.html">13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据</a></li>
+</ul></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">19 · 模型运维　·　第 10/14 篇　·　专题文库：ai_model_ops/09_组合化替代切换.md</div><h1>09 · 组合化：用"权重"代替"开关"</h1>
+<blockquote>
+<p>一句话：<strong>如果你只有"满仓/空仓"两个档位，你注定要在"停错"和"扛错"之间反复。</strong><br />
+把模型当成组合里的一个仓位，而不是一个"要不要"的决定。</p>
+</blockquote>
+<hr />
+<h2>0. 二选一为什么必然痛苦</h2>
+<p>假设你有两个模型，各自年化 Sharpe 0.8，相关性 0.3。</p>
+<ul>
+<li>只押一个：你的 Sharpe 是 0.8，而且<strong>押错就归零</strong>；</li>
+<li>各押一半：收益不变，波动下降；</li>
+</ul>
+<pre><code class="language-text">组合 Sharpe = (w1·SR1 + w2·SR2) / √(w1² + w2² + 2ρw1w2)
+            = (0.5×0.8 + 0.5×0.8) / √(0.25 + 0.25 + 2×0.3×0.25)
+            = 0.8 / √0.65
+            ≈ 0.99
+</code></pre>
+<p><strong>同样的 alpha，Sharpe 从 0.8 抬到约 1.0，而且不需要预测"哪个更好"。</strong></p>
+<p>再看四个模型（SR 各 0.7、两两相关 0.3）：</p>
+<pre><code class="language-text">SR_p = 0.7 / √(0.25 + 2×0.375×0.3) ≈ 0.7 / 0.689 ≈ 1.02
+</code></pre>
+<p>如果相关性降到 0.1：<code>0.7/0.57 ≈ 1.23</code>。</p>
+<blockquote>
+<p>本仓库的准入文档里有一组真实数字：<br />
+<strong>4 个 B 级模型组合，Sharpe 1.20、最大回撤 −9.9%</strong>，<br />
+而单模型封顶是 A≤40%、B≤25%，相关性 |ρ|&gt;0.6 就报冗余警告。<br />
+这就是"组合层价值大于单模型"的定量版本。</p>
+</blockquote>
+<h3>0.1 组合化解决的三个问题</h3>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>二选一</th>
+<th>组合化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选错模型</td>
+<td>归零</td>
+<td>只是拖累一点</td>
+</tr>
+<tr>
+<td>停错时机</td>
+<td>错过反弹</td>
+<td>权重还在，能加回</td>
+</tr>
+<tr>
+<td>无法评估</td>
+<td>停了就没数据</td>
+<td>影子 + 小权重持续跟踪</td>
+</tr>
+<tr>
+<td>切换成本</td>
+<td>每次全仓换</td>
+<td>每次只动几个点</td>
+</tr>
+</tbody>
+</table>
+<p><strong>组合化不是"和稀泥"，而是把"预测哪个最好"这个极难的问题，换成"分配多少"这个较容易的问题。</strong></p>
+<hr />
+<h2>1. 三种组合方式</h2>
+<h3>1.1 等权（最稳，最反直觉）</h3>
+<pre><code class="language-text">w_i = 1/N
+</code></pre>
+<ul>
+<li>优点：<strong>不需要估计收益/协方差</strong>，避免"优化器误差最大化"；</li>
+<li>缺点：不区分模型质量、不考虑相关性；</li>
+<li>适用：模型数量 4~10 个、质量差不多、你不想过度拟合权重。</li>
+</ul>
+<blockquote>
+<p>学术界和实务都反复发现：<strong>等权经常打败"最优"组合</strong>，因为 μ 的估计误差太大。<br />
+本仓库的 <code>MVO −17.8%</code>、<code>Mean-CVaR −19.1%</code> 就是"用估计误差做优化"的反面教材。</p>
+</blockquote>
+<h3>1.2 风险平价 / 波动率目标</h3>
+<pre><code class="language-text">w_i ∝ 1/σ_i        （简化版，忽略相关）
+组合目标波动 = σ*  （如 8%）
+杠杆 = min(1, σ*/σ_p)
+</code></pre>
+<ul>
+<li>优点：风险贡献均衡，避免某个高波模型主导；</li>
+<li>缺点：仍然需要估 σ；相关性突变时会失效；</li>
+<li>适用：模型波动差异大（如 CTA vs 中性）。</li>
+</ul>
+<h3>1.3 贝叶斯收缩 / 在线权重（推荐）</h3>
+<p>先用<strong>收缩</strong>把"近期表现"打折，再转成权重：</p>
+<pre><code class="language-text">SR_shrunk_i = (T_i/(T_i+T0))·SR_i + (T0/(T_i+T0))·SR_prior
+w_target_i = clip( max(SR_shrunk_i,0) / Σ max(SR_shrunk,0), floor, cap )
+w_new_i    = (1−λ)·w_old_i + λ·w_target_i
+</code></pre>
+<p>参数建议：</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>建议</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>T0</code>（先验强度）</td>
+<td>1~2 年</td>
+<td>防止 3 个月热点被放大</td>
+</tr>
+<tr>
+<td><code>SR_prior</code></td>
+<td>0 或 0.3</td>
+<td>怀疑先验</td>
+</tr>
+<tr>
+<td><code>λ</code>（平滑）</td>
+<td>0.1~0.2/月</td>
+<td>慢更新</td>
+</tr>
+<tr>
+<td><code>floor</code></td>
+<td>3%~5%</td>
+<td>保留观测/期权价值</td>
+</tr>
+<tr>
+<td><code>cap</code></td>
+<td>25%~40%</td>
+<td>防止集中</td>
+</tr>
+<tr>
+<td>再平衡带</td>
+<td>±5pp</td>
+<td>减少无谓交易</td>
+</tr>
+</tbody>
+</table>
+<p><strong>直觉</strong>：</p>
+<ul>
+<li>一个模型跑了 3 个月、Sharpe 2.0，收缩后可能只有 0.6；</li>
+<li>跑了 3 年、Sharpe 0.8，收缩后还是 0.7；</li>
+<li>所以<strong>新模型不会因为短期好运就被重仓</strong>，老模型也不会因为短期坏运就被清零。</li>
+</ul>
+<blockquote>
+<p>这就是"用统计的谨慎，替代人的情绪"。</p>
+</blockquote>
+<hr />
+<h2>2. 核心-卫星-探索：三层结构</h2>
+<pre><code class="language-text">┌─────────────────────────────────────────┐
+│ 核心层 Core        60%~70%               │
+│ 3~5 个经过验证、低相关、容量足的模型       │
+│ 季度调权，慢更新                          │
+├─────────────────────────────────────────┤
+│ 卫星层 Satellite   20%~30%               │
+│ 2~4 个有特色但波动大的模型（CTA/事件/行业）│
+│ 月度调权                                  │
+├─────────────────────────────────────────┤
+│ 探索层 Exploration 5%~10%                │
+│ 新模型/新想法，小资金试用                  │
+│ 严格止损，按季度淘汰                       │
+└─────────────────────────────────────────┘
+</code></pre>
+<p><strong>好处</strong>：</p>
+<ul>
+<li>新模型永远有"小资金入口"，不需要在"全仓上"和"永远不上"之间选；</li>
+<li>老模型即使暂时失效，也可以降到探索层/观察层，而不是直接开除；</li>
+<li>组合的整体风险由核心层决定，不会被一个实验拖垮。</li>
+</ul>
+<p><strong>探索层的纪律</strong>：</p>
+<ul>
+<li>单模型 ≤5%；</li>
+<li>亏 15% 或 60 天不达标 → 退出；</li>
+<li>不许因为"它曾经很牛"而追加；</li>
+<li>探索层的目标是"买信息"，不是"赚钱"。</li>
+</ul>
+<hr />
+<h2>3. 在组合里，"停"是什么意思</h2>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>组合含义</th>
+<th>影子</th>
+<th>可逆性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>降权</td>
+<td>w × 0.5</td>
+<td>继续</td>
+<td>随时</td>
+</tr>
+<tr>
+<td>暂停</td>
+<td>w → 0，但保留在册</td>
+<td><strong>继续</strong></td>
+<td>复活评审后加回</td>
+</tr>
+<tr>
+<td>退役</td>
+<td>从菜单移除</td>
+<td>停止（归档）</td>
+<td>需重新研究</td>
+</tr>
+<tr>
+<td>冻结</td>
+<td>w → 0，立即</td>
+<td>保留现场</td>
+<td>事故复盘后定</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键洞察</strong>：</p>
+<blockquote>
+<p>在组合框架下，"暂停"只是"权重为 0"，<strong>不是一个生死判决</strong>。<br />
+你不需要"证明它死了"才能停，也不需要"证明它活了"才能加回——<br />
+你只需要"它现在的证据支持多少权重"。</p>
+</blockquote>
+<p>这把一个<strong>二元、不可逆、情绪化</strong>的决定，变成了一个<strong>连续、可逆、可校准</strong>的决定。</p>
+<hr />
+<h2>4. 相关性与拥挤：组合也会一起死</h2>
+<h3>4.1 相关性监控</h3>
+<pre><code class="language-text">每月算：
+- 两两 60 日收益相关性
+- 持仓重叠度（Jaccard / 权重余弦）
+- 因子暴露相似度
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>阈值</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>|ρ| &gt; 0.6</td>
+<td>冗余警告</td>
+<td>视为同一模型，合并额度</td>
+</tr>
+<tr>
+<td>|ρ| &gt; 0.8</td>
+<td>高度冗余</td>
+<td>只保留一个，或大幅降权</td>
+</tr>
+<tr>
+<td>持仓重叠 &gt; 60%</td>
+<td>伪分散</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>危机期 ρ 飙升</td>
+<td>尾部风险</td>
+<td>降整体杠杆</td>
+</tr>
+</tbody>
+</table>
+<p><strong>本仓库口径</strong>：相关性 |ρ|&gt;0.6 触发冗余警告；单模型封顶 A≤40%、B≤25%。</p>
+<h3>4.2 拥挤的四个信号</h3>
+<ol>
+<li>与同族相关性上升；</li>
+<li>换手上升但收益不升；</li>
+<li>冲击成本弹性 &gt; 1（规模越大越贵）；</li>
+<li>持仓与公开策略/ETF 高度重叠。</li>
+</ol>
+<p><strong>处置</strong>：降规模、降换手、换标的池。<strong>不要用"再训一个模型"治拥挤。</strong></p>
+<h3>4.3 危机时的相关性</h3>
+<p>平时 ρ=0.3 的模型，在流动性危机里可能变成 ρ=0.8。<br />
+<strong>组合分散在平时有效，在危机时打折。</strong></p>
+<p>所以：</p>
+<ul>
+<li>压力测试要假设"相关性上升"（<code>ai_prop_desk/stress.py</code>）；</li>
+<li>保留现金/国债/黄金等真正的分散器；</li>
+<li>不要用"历史相关性"给尾部风险定价。</li>
+</ul>
+<hr />
+<h2>5. 组合层监控</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>阈值</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>权重漂移</td>
+<td>|w_actual − w_target|</td>
+<td>&gt;5pp</td>
+<td>再平衡</td>
+</tr>
+<tr>
+<td>风险贡献</td>
+<td>各模型对组合波动的贡献</td>
+<td>单模型 &gt;40%</td>
+<td>降权</td>
+</tr>
+<tr>
+<td>事前 TE</td>
+<td>组合 vs 目标</td>
+<td>&gt;1.5×</td>
+<td>检查暴露</td>
+</tr>
+<tr>
+<td>集中度</td>
+<td>Top1/Top3 权重</td>
+<td>Top1&gt;40%</td>
+<td>降权</td>
+</tr>
+<tr>
+<td>相关性</td>
+<td>两两 60 日</td>
+<td>&gt;0.6</td>
+<td>合并额度</td>
+</tr>
+<tr>
+<td>有效模型数</td>
+<td><code>1/Σw_i²</code></td>
+<td>&lt;3</td>
+<td>分散不足</td>
+</tr>
+<tr>
+<td>现金比例</td>
+<td>—</td>
+<td>&gt;20%</td>
+<td>检查信号覆盖</td>
+</tr>
+</tbody>
+</table>
+<h3>5.1 再平衡：用"带"不用"日历"</h3>
+<ul>
+<li>不要每月固定调权（会产生无谓交易）；</li>
+<li>设"带"：<code>|w − target| &gt; 5pp</code> 才动；</li>
+<li>单次调整幅度 ≤10pp，避免大额交易；</li>
+<li>调权也要算成本（05 的切换税同样适用）。</li>
+</ul>
+<hr />
+<h2>6. 例子：追冠军 vs 组合</h2>
+<blockquote>
+<p>示例（虚构数字，用于演示）。</p>
+</blockquote>
+<h3>6.1 追冠军</h3>
+<ul>
+<li>每季度挑"过去一年 Sharpe 最高"的模型，全仓；</li>
+<li>结果：2019–2026 年化 11%，但最大回撤 −28%，Sharpe 0.55；</li>
+<li>切换成本约 3%/年；</li>
+<li>有 3 次"刚换过去就失效"。</li>
+</ul>
+<h3>6.2 四模型组合</h3>
+<ul>
+<li>四个低相关模型，等权/收缩权重；</li>
+<li>年化 9.5%，最大回撤 −11%，Sharpe 0.95；</li>
+<li>切换成本 &lt;1%/年（只在再平衡带触发时调）；</li>
+<li>没有一个模型"必须永远正确"。</li>
+</ul>
+<p><strong>对比</strong>：</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">追冠军</th>
+<th style="text-align: right;">组合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年化</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">9.5%</td>
+</tr>
+<tr>
+<td>最大回撤</td>
+<td style="text-align: right;">−28%</td>
+<td style="text-align: right;">−11%</td>
+</tr>
+<tr>
+<td>Sharpe</td>
+<td style="text-align: right;">0.55</td>
+<td style="text-align: right;">0.95</td>
+</tr>
+<tr>
+<td>切换成本</td>
+<td style="text-align: right;">3%/年</td>
+<td style="text-align: right;">&lt;1%/年</td>
+</tr>
+<tr>
+<td>对"选对"的依赖</td>
+<td style="text-align: right;">极高</td>
+<td style="text-align: right;">低</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>少赚 1.5%，换来回撤减半、对判断力的依赖大幅下降。</strong><br />
+对一个要活很多年的系统，这笔交易几乎总是值得的。</p>
+<blockquote>
+<p>这也解释了为什么"不停切换"是负期望：<br />
+你为了多赚 1.5%，承担了 3% 的切换成本和"选错"的尾部风险。</p>
+</blockquote>
+<hr />
+<h2>7. 什么时候必须"停"，而不是"降"</h2>
+<p>组合化不是万能药。以下情况必须硬停：</p>
+<ol>
+<li><strong>相关性 → 1</strong>：多个模型其实是同一个策略，分散失效；</li>
+<li><strong>共同因子暴露</strong>：所有模型都在押同一个风格（如小盘/动量）；</li>
+<li><strong>容量到顶</strong>：规模再大就伤害收益；</li>
+<li><strong>结构性死亡</strong>：规则变了、数据没了、借券没了；</li>
+<li><strong>欺诈/数据造假/前视</strong>：信任崩塌；</li>
+<li><strong>运维不可控</strong>：对账长期不平、报单频繁出错。</li>
+</ol>
+<blockquote>
+<p>这些不是"权重问题"，是"存在性问题"。<br />
+该停就停，该退就退，别用组合化给坏模型续命。</p>
+</blockquote>
+<hr />
+<h2>8. 落地顺序（从简单到复杂）</h2>
+<pre><code class="language-text">第 1 步：等权 3~5 个模型（先跑起来）
+第 2 步：加相关性监控 + 单模型 cap
+第 3 步：加波动率目标（控制整体风险）
+第 4 步：加收缩权重（慢更新）
+第 5 步：加探索层（新模型小资金入口）
+第 6 步：加压力测试（相关性上升情景）
+</code></pre>
+<p><strong>不要一上来就做"最优组合"</strong>：μ 估不准，优化器会把误差放大。<br />
+<strong>先等权，再慢慢加结构</strong>，这是最稳的路径。</p>
+<hr />
+<h2>9. 本项目映射</h2>
+<table>
+<thead>
+<tr>
+<th>概念</th>
+<th>落点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>准入等级与封顶</td>
+<td><code>ai_quant_fund_know/05_evaluation/03</code>（A≤40%、B≤25%）</td>
+</tr>
+<tr>
+<td>相关性/冗余</td>
+<td>同上（|ρ|&gt;0.6 警告）</td>
+</tr>
+<tr>
+<td>熔断</td>
+<td>同上（−10% 减半、−15% 清仓、冷却 20 天）+ <code>engine/kill_switch.py</code></td>
+</tr>
+<tr>
+<td>仓位/权重方法</td>
+<td><code>trading/worker_position/</code>（Kelly/ERC/MDP/CVaR/CPPI/vol target/no-trade band/多 sleeve 在线学习）</td>
+</tr>
+<tr>
+<td>排名与淘汰</td>
+<td><code>engine/scorecard.py</code>（多维权重）、<code>engine/league.py</code>（赛季/淘汰案）</td>
+</tr>
+<tr>
+<td>组织状态</td>
+<td><code>engine/org_charter.py</code>（promoted/suspended/retired）</td>
+</tr>
+<tr>
+<td>组合压力测试</td>
+<td><code>ai_prop_desk/stress.py</code></td>
+</tr>
+<tr>
+<td>容量</td>
+<td><code>ai_prop_desk/capacity.py</code></td>
+</tr>
+<tr>
+<td>净值/费用</td>
+<td><code>ai_fund_ops/daily_close.py</code>、<code>monthly_report.py</code></td>
+</tr>
+<tr>
+<td>回测组合配方</td>
+<td><code>ai_quant_fund_know/13_playbook/04_portfolio_recipes.md</code></td>
+</tr>
+<tr>
+<td>4 个 B 级组合</td>
+<td>准入文档：Sharpe 1.20、MDD −9.9%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>10. 三句话带走</h2>
+<ol>
+<li><strong>不要问"哪个模型最好"，问"每个模型该给多少权重"。</strong></li>
+<li><strong>收缩 + 慢更新 + 上下限</strong>，能让权重不被短期噪音牵着走。</li>
+<li><strong>组合化不能救"存在性问题"</strong>：相关性→1、容量到顶、结构死亡，必须硬停。</li>
+</ol>
+<blockquote>
+<p>下一章 <a href="19_model_ops_010.html">10</a>：把前面所有方法变成可以直接抄的表格和 JSON。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="19_model_ops_008.html">← 08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></span><span><a href="19_model_ops_010.html">10 · 模板与清单：直接抄 →</a></span></div></main>
+</div></body></html>

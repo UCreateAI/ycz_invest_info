@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>收益率曲线 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<ul>
+<li><a href="04_rates_bonds_00.html">债券基础</a></li>
+<li><a class="cur" href="04_rates_bonds_01.html">收益率曲线</a></li>
+<li><a href="04_rates_bonds_02.html">久期凸性与利率风险</a></li>
+<li><a href="04_rates_bonds_03.html">信用利差与评级</a></li>
+<li><a href="04_rates_bonds_04.html">中国债券市场</a></li>
+<li><a href="04_rates_bonds_05.html">债券组合实务</a></li>
+<li><a href="04_rates_bonds_06.html">全球利率联动</a></li>
+</ul></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">04 · 利率与债券　·　第 2/7 篇</div><h1>收益率曲线</h1>
+<h2>1. 三种形态</h2>
+<table>
+<thead>
+<tr>
+<th>形态</th>
+<th>含义</th>
+<th>常见阶段</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>陡峭（正常）</td>
+<td>长端 &gt; 短端</td>
+<td>经济复苏初期</td>
+</tr>
+<tr>
+<td>平坦</td>
+<td>长短端接近</td>
+<td>周期中后段</td>
+</tr>
+<tr>
+<td>倒挂</td>
+<td>短端 &gt; 长端</td>
+<td>紧缩后期、衰退前</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="美债曲线：短端随政策利率起落，长端受期限溢价支撑" src="charts/04_rates_bonds/ust_yield_curve.png" /></p>
+<p><em>图 1　美债曲线：短端随政策利率起落，长端受期限溢价支撑。2Y、10Y、30Y 名义收益率；2022 年后短端快速抬升。</em></p>
+<h2>2. 期限结构的三种理论</h2>
+<h3>2.1 预期理论</h3>
+<p>长端利率 = 未来短端利率的预期平均值。</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>y</mi><mrow><mi>n</mi></mrow></msub><mo>&#x02248;</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac><msubsup><mo>&#x02211;</mo><mrow><mi>i</mi><mo>&#x0003D;</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></msubsup><mi>E</mi><mo stretchy="false">[</mo><msub><mi>y</mi><mrow><mn>1</mn><mo>&#x0002C;</mo><mi>t</mi><mo>&#x0002B;</mo><mi>i</mi></mrow></msub><mo stretchy="false">]</mo></mrow></math></div></p>
+<p>含义：曲线倒挂 = 市场预期未来降息 = 预期衰退。</p>
+<h3>2.2 期限溢价理论</h3>
+<p>投资者持有长债需要额外补偿（因为价格波动大）。</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>y</mi><mrow><mi>n</mi></mrow></msub><mo>&#x0003D;</mo><mtext>预期短端均值</mtext><mo>&#x0002B;</mo><mtext>期限溢价</mtext></mrow></math></div></p>
+<p>期限溢价不可直接观测，常用 ACM 模型估计。</p>
+<h3>2.3 市场分割理论</h3>
+<p>不同期限的供需独立：养老金买长债、银行买短债。供需变化会扭曲曲线。</p>
+<h2>3. 曲线形态的演化</h2>
+<p><img alt="曲线形态演变：从深度倒挂回到小幅正斜率" src="charts/04_rates_bonds/ust_curve_shape.png" /></p>
+<p><em>图 2　曲线形态演变：从深度倒挂回到小幅正斜率。横轴为期限、纵轴为收益率；四条曲线为不同时点。</em></p>
+<p>这张图把不同时点的曲线叠在一起，可以清楚看到：</p>
+<ul>
+<li>2022 年：短端被政策利率迅速拉高，曲线从陡峭转为倒挂；</li>
+<li>2024 年后：短端见顶回落，长端受期限溢价支撑，曲线重新陡峭化。</li>
+</ul>
+<p><strong>牛陡 / 熊陡 / 牛平 / 熊平</strong> 四种形态，对应不同的宏观环境与资产表现。</p>
+<h2>4. 期限利差</h2>
+<p><img alt="美债 10Y-2Y 曾持续倒挂两年，是衰退的领先信号" src="charts/02_macro/yield_curve_inversion.png" /></p>
+<p><em>图 3　美债 10Y-2Y 曾持续倒挂两年，是衰退的领先信号。倒挂（负值）通常领先衰退 6-18 个月；本轮倒挂时间创纪录。</em></p>
+<table>
+<thead>
+<tr>
+<th>利差</th>
+<th>最新(百分点)</th>
+<th>均值</th>
+<th>最低</th>
+<th>最高</th>
+<th>倒挂天数</th>
+<th>样本天数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10Y-2Y</td>
+<td>0.29</td>
+<td>0.60</td>
+<td>-1.08</td>
+<td>2.61</td>
+<td>544</td>
+<td>3,219</td>
+</tr>
+<tr>
+<td>10Y-3M</td>
+<td>0.78</td>
+<td>0.75</td>
+<td>-1.89</td>
+<td>2.96</td>
+<td>738</td>
+<td>3,219</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　美债期限利差统计。10Y-2Y 与 10Y-3M 的均值、极值与倒挂天数。　<a href="data/ust_spread_stats.csv">下载 CSV</a></em></p>
+<p>10Y-2Y 与 10Y-3M 是最常用的两个利差：</p>
+<ul>
+<li><strong>10Y-2Y</strong>：对衰退预期最敏感；</li>
+<li><strong>10Y-3M</strong>：更贴近实际融资成本（因为短端由政策利率直接控制）。</li>
+</ul>
+<h2>5. 曲线交易</h2>
+<table>
+<thead>
+<tr>
+<th>交易</th>
+<th>操作</th>
+<th>观点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>陡峭化</td>
+<td>多短债、空长债</td>
+<td>预期降息或期限溢价上升</td>
+</tr>
+<tr>
+<td>平坦化</td>
+<td>空短债、多长债</td>
+<td>预期加息或避险</td>
+</tr>
+<tr>
+<td>蝶式</td>
+<td>多/空中间期限</td>
+<td>曲线中段相对贵/便宜</td>
+</tr>
+</tbody>
+</table>
+<p>曲线交易的关键是<strong>久期中性</strong>：按 DV01 配比两个头寸，只赌曲线形状，不赌整体利率方向。</p>
+<h2>5.1 一级市场的需求信号</h2>
+<p><img alt="美债拍卖需求：投标倍数中枢下移，长债更依赖价格让利" src="charts/04_rates_bonds/ust_auctions.png" /></p>
+<p><em>图 4　美债拍卖需求：投标倍数中枢下移，长债更依赖价格让利。2Y/10Y/30Y 拍卖投标倍数（bid-to-cover）。</em></p>
+<p>投标倍数是观察"真实需求"的窗口：倍数下降、尾部利差扩大，说明买家在要求更高补偿。长债尤其敏感，因为它承担了最多的期限风险。</p>
+<h2>6. 热力图看历史</h2>
+<p><img alt="收益率曲线热力图：2022 年短端重定价最快" src="charts/04_rates_bonds/ust_curve_heatmap.png" /></p>
+<p><em>图 5　收益率曲线热力图：2022 年短端重定价最快。每行为期限、每列为月末；颜色越红收益率越高。</em></p>
+<p>每一列是一个时点，每一行是一个期限。颜色变化直观显示：</p>
+<ul>
+<li>2022 年整列变红（全面上行）；</li>
+<li>2023–2024 年短端先见顶，长端仍高；</li>
+<li>2025 年后中长端缓慢下移。</li>
+</ul>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 看的是名义还是实际收益率？</li>
+<li>[ ] 曲线变化来自短端（政策）还是长端（期限溢价）？</li>
+<li>[ ] 倒挂持续多久了？历史平均领先期是多少？</li>
+<li>[ ] 曲线交易是否久期中性？</li>
+<li>[ ] 是否考虑了通胀与汇率？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="04_rates_bonds_00.html">债券基础</a> · <strong>下一篇</strong>：<a href="04_rates_bonds_02.html">久期凸性与利率风险</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="04_rates_bonds_00.html">← 债券基础</a></span><span><a href="04_rates_bonds_02.html">久期凸性与利率风险 →</a></span></div></main>
+</div></body></html>

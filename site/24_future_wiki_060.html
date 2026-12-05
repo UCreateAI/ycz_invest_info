@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>07 · 验证底座：PIT、闸门与可证伪 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<ul>
+<li><a href="24_future_wiki_000.html">万联 · AI 原生综合互联平台（UniversalConnect）</a></li>
+<li><a href="24_future_wiki_001.html">00 总论：为什么“连接”要重做</a></li>
+<li><a href="24_future_wiki_002.html">01 平台解剖：七个平台到底在连接什么</a></li>
+<li><a href="24_future_wiki_003.html">02 问题力学：创作者为什么越努力越不赚钱</a></li>
+<li><a href="24_future_wiki_004.html">03 核心思想：从“流量连接”到“意图连接”</a></li>
+<li><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么</a></li>
+<li><a href="24_future_wiki_006.html">05 供给侧：长尾、日常、高频、低频，怎么连成一张网</a></li>
+<li><a href="24_future_wiki_007.html">06 数据层：用户共享数据，怎么才不是“白送”</a></li>
+<li><a href="24_future_wiki_008.html">07 产能层：AI 调度、数字孪生与柔性制造</a></li>
+<li><a href="24_future_wiki_009.html">08 创作层：Agent 创作什么值钱，IP 怎么变成资产</a></li>
+<li><a href="24_future_wiki_010.html">09 结算层：消费者循环收益的真相</a></li>
+<li><a href="24_future_wiki_011.html">10 平台架构：六网一脑</a></li>
+<li><a href="24_future_wiki_012.html">11 冷启动与竞争：从哪个切口打，怎么打</a></li>
+<li><a href="24_future_wiki_013.html">12 度量与治理：怎么证明“更高效”，怎么不变成新地主</a></li>
+<li><a href="24_future_wiki_014.html">13 示例详解：十二个普通人的一天</a></li>
+<li><a href="24_future_wiki_015.html">14 质疑与回答：二十二个尖锐问题</a></li>
+<li><a href="24_future_wiki_016.html">15 路线图：2026 到 2035</a></li>
+<li><a href="24_future_wiki_017.html">16 数据源地图：制造、商品、创作，到底能拿到哪些数据</a></li>
+<li><a href="24_future_wiki_018.html">17 平台封锁：为什么巨头不给你“Agent 直连”</a></li>
+<li><a href="24_future_wiki_019.html">18 数据互联平台：采集、搜索、分析怎么真正落地</a></li>
+<li><a href="24_future_wiki_020.html">19 个人价值：Agent 如何把“我是谁”变成“可连接的资产”</a></li>
+<li><a href="24_future_wiki_021.html">20 个人价值关系网络：从“认识谁”到“谁愿意为你担保”</a></li>
+<li><a href="24_future_wiki_022.html">21 价值权力 51%：谁控制平台，谁承担后果</a></li>
+<li><a href="24_future_wiki_023.html">22 区块链利益分配：共同体账本怎么记、怎么分、怎么退出</a></li>
+<li><a href="24_future_wiki_024.html">23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></li>
+<li><a href="24_future_wiki_025.html">24 AI Agent 去中心互联：项目图谱与设计改进</a></li>
+<li><a href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</a></li>
+<li><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来”</a></li>
+<li><a href="24_future_wiki_028.html">27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</a></li>
+<li><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权</a></li>
+<li><a href="24_future_wiki_030.html">29 可计算商业数据底座：让 Agent 查得懂、算得出、用得起</a></li>
+<li><a href="24_future_wiki_031.html">30 数据引擎商业化：从信息平台到实时世界基座</a></li>
+<li><a href="24_future_wiki_032.html">31 个人创作节点：开机即在线，创作即数据</a></li>
+<li><a href="24_future_wiki_033.html">32 最小盈利闭环：用一笔订单跑通平台</a></li>
+<li><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒</a></li>
+<li><a href="24_future_wiki_035.html">34 创作数据服务：游戏与短视频可行吗</a></li>
+<li><a href="24_future_wiki_036.html">智联环 · AI 智能循环互联体系（CivicLoop）</a></li>
+<li><a href="24_future_wiki_037.html">00 · 总论：为什么必须现在建这个平台</a></li>
+<li><a href="24_future_wiki_038.html">01 · 问题力学：生产力暴涨，为什么会走向生产关系对抗</a></li>
+<li><a href="24_future_wiki_039.html">02 · 核心思想：把“AI 增量”变成可循环的权利</a></li>
+<li><a href="24_future_wiki_040.html">03 · 平台架构：六层、四网、三池</a></li>
+<li><a href="24_future_wiki_041.html">04 · 规则宪法：十五条协议不变量</a></li>
+<li><a href="24_future_wiki_042.html">05 · 利益循环：钱的完整路径</a></li>
+<li><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户</a></li>
+<li><a href="24_future_wiki_044.html">07 · 顶部补贴底部：可持续的转移支付</a></li>
+<li><a href="24_future_wiki_045.html">08 · 使用手册：八类角色怎么用</a></li>
+<li><a href="24_future_wiki_046.html">09 · 权力结构：AI 权力如何分布、如何变换、如何制衡</a></li>
+<li><a href="24_future_wiki_047.html">10 · 进化路线：从创作平台到社会基础设施</a></li>
+<li><a href="24_future_wiki_048.html">11 · 风险、度量与验收：循环率仪表盘</a></li>
+<li><a href="24_future_wiki_049.html">12 · 示例详解：十二个普通人的账本</a></li>
+<li><a href="24_future_wiki_050.html">13 · 实施映射：ConnectHub 代码怎么改</a></li>
+<li><a href="24_future_wiki_051.html">14 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_052.html">智效网 · 数据驱动的知识工作生产力体系（DataDrivenWork）</a></li>
+<li><a href="24_future_wiki_053.html">00 · 总论：为什么“效率问题”变成了“数据与验证问题”</a></li>
+<li><a href="24_future_wiki_054.html">01 · 问题力学：知识工作的六个断点</a></li>
+<li><a href="24_future_wiki_055.html">02 · 核心思想：从“生成力”到“判断力”</a></li>
+<li><a href="24_future_wiki_056.html">03 · 效率公式：单位结论成本与复用率</a></li>
+<li><a href="24_future_wiki_057.html">04 · 平台架构：六层飞轮，一张网</a></li>
+<li><a href="24_future_wiki_058.html">05 · 数据底座：水厂、矿场与外脑</a></li>
+<li><a href="24_future_wiki_059.html">06 · 知识底座：事实、事件与记忆</a></li>
+<li><a class="cur" href="24_future_wiki_060.html">07 · 验证底座：PIT、闸门与可证伪</a></li>
+<li><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生</a></li>
+<li><a href="24_future_wiki_062.html">09 · 互联协议：能力卡、协商与结算</a></li>
+<li><a href="24_future_wiki_063.html">10 · 商业互联：从流量生意到能力生意</a></li>
+<li><a href="24_future_wiki_064.html">11 · 投资互联：最严苛的压力测试</a></li>
+<li><a href="24_future_wiki_065.html">12 · 组织形态：一人公司与小微网络</a></li>
+<li><a href="24_future_wiki_066.html">13 · 度量体系：效率仪表盘</a></li>
+<li><a href="24_future_wiki_067.html">14 · 实施路线：从个人外脑到联邦网络</a></li>
+<li><a href="24_future_wiki_068.html">15 · 示例详解：十二个知识工作者的账本</a></li>
+<li><a href="24_future_wiki_069.html">16 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_070.html">AI 未来价值创造 · 总目录</a></li>
+<li><a href="24_future_wiki_071.html">00 · 总论：AI 时代真正的稀缺是需求</a></li>
+<li><a href="24_future_wiki_072.html">01 · 底层逻辑：智能成本崩塌后的五种迁移</a></li>
+<li><a href="24_future_wiki_073.html">02 · 需求创造：八种机制与判断公式</a></li>
+<li><a href="24_future_wiki_074.html">03 · 行业地图：24 个新需求赛道</a></li>
+<li><a href="24_future_wiki_075.html">04 · 商业模式：从卖工具到卖结果</a></li>
+<li><a href="24_future_wiki_076.html">05 · AI 原生组织：从金字塔到任务网络</a></li>
+<li><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界</a></li>
+<li><a href="24_future_wiki_078.html">07 · 护城河：模型商品化后，什么值钱</a></li>
+<li><a href="24_future_wiki_079.html">08 · 新巨头：九种可能形态</a></li>
+<li><a href="24_future_wiki_080.html">09 · 价值连接：平台、生态与 Agent 经济</a></li>
+<li><a href="24_future_wiki_081.html">10 · 实施路线图：企业、组织、个人、投资者</a></li>
+<li><a href="24_future_wiki_082.html">11 · 风险与反脆弱：价值创造的边界</a></li>
+<li><a href="24_future_wiki_083.html">12 · 案例库：50 个样本</a></li>
+<li><a href="24_future_wiki_084.html">13 · 工具包：需求真伪评分与商业模型</a></li>
+<li><a href="24_future_wiki_085.html">14 · 未来情景：2026 到 2035</a></li>
+<li><a href="24_future_wiki_086.html">15 · 参考与数据来源</a></li>
+<li><a href="24_future_wiki_087.html">16 · AI 能创造新的有价值的需求吗？证据、争论与判断</a></li>
+<li><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费</a></li>
+<li><a href="24_future_wiki_089.html">18 · 大裁员时代：AI 的效率红利如何变成普通人的收入与需求</a></li>
+<li><a href="24_future_wiki_090.html">19 · 小微组织生态：为什么 AI 时代需要更多“小而强”的组织</a></li>
+<li><a href="24_future_wiki_091.html">20 · 平台推荐、强强叠加与小微组织：AI 时代的新平台可能吗？</a></li>
+<li><a href="24_future_wiki_092.html">21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></li>
+<li><a href="24_future_wiki_093.html">22 · AI 危机的底层结构：为什么先受伤的是基层</a></li>
+<li><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地</a></li>
+<li><a href="24_future_wiki_095.html">24 · AI 时代的创作平台：游戏、短视频、短剧</a></li>
+<li><a href="24_future_wiki_096.html">AI 未来 · 名人观点库（notable）</a></li>
+<li><a href="24_future_wiki_097.html">00 · 共识地图：十二个判断</a></li>
+<li><a href="24_future_wiki_098.html">01 · 效率与就业：少人化不是终点</a></li>
+<li><a href="24_future_wiki_099.html">02 · 组织形态：从金字塔到智能体网络</a></li>
+<li><a href="24_future_wiki_100.html">03 · 新需求与行业地图：五道门与十二个赛道</a></li>
+<li><a href="24_future_wiki_101.html">04 · 新巨头：九种形态与价值捕获</a></li>
+<li><a href="24_future_wiki_102.html">05 · 金融与资本：生产力看多与估值看空</a></li>
+<li><a href="24_future_wiki_103.html">06 · 中国视角：大厂与创业者的组织实验</a></li>
+<li><a href="24_future_wiki_104.html">07 · 反方与实证：怀疑论者的证据</a></li>
+<li><a href="24_future_wiki_105.html">08 · 金句库：按主题索引</a></li>
+<li><a href="24_future_wiki_106.html">09 · 时间线：2023 到 2026 观点演化</a></li>
+<li><a href="24_future_wiki_107.html">10 · 方法与来源：证据分级与更新日志</a></li>
+<li><a href="24_future_wiki_108.html">11 · 观点对照矩阵：30 位人物 × 5 个问题</a></li>
+<li><a href="24_future_wiki_109.html">12 · 第二组声音：24 位 CEO、对冲基金经理、数学家与商业巨头</a></li>
+<li><a href="24_future_wiki_110.html">13 · 第三组声音：20 位行业精英的 AI 判断</a></li>
+<li><a href="24_future_wiki_111.html">人物档案 · 索引</a></li>
+<li><a href="24_future_wiki_112.html">李开复 · 创新工场董事长</a></li>
+<li><a href="24_future_wiki_113.html">梁文锋 · DeepSeek 创始人</a></li>
+<li><a href="24_future_wiki_114.html">马化腾 · 腾讯董事会主席兼 CEO</a></li>
+<li><a href="24_future_wiki_115.html">李彦宏 · 百度创始人</a></li>
+<li><a href="24_future_wiki_116.html">王兴 · 美团 CEO</a></li>
+<li><a href="24_future_wiki_117.html">吴泳铭 · 阿里巴巴 CEO</a></li>
+<li><a href="24_future_wiki_118.html">Bill Winters · Standard Chartered CEO</a></li>
+<li><a href="24_future_wiki_119.html">Brian Moynihan · Bank of America 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_120.html">David Solomon · Goldman Sachs CEO</a></li>
+<li><a href="24_future_wiki_121.html">Jamie Dimon · JPMorgan Chase CEO</a></li>
+<li><a href="24_future_wiki_122.html">Jane Fraser · Citigroup CEO</a></li>
+<li><a href="24_future_wiki_123.html">Ken Griffin · Citadel 创始人</a></li>
+<li><a href="24_future_wiki_124.html">Larry Fink · BlackRock CEO</a></li>
+<li><a href="24_future_wiki_125.html">Ray Dalio · Bridgewater 创始人</a></li>
+<li><a href="24_future_wiki_126.html">Ted Pick · Morgan Stanley 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_127.html">Bill Ackman · Pershing Square CEO</a></li>
+<li><a href="24_future_wiki_128.html">Cliff Asness · AQR 联合创始人</a></li>
+<li><a href="24_future_wiki_129.html">Dan Loeb · Third Point 创始人</a></li>
+<li><a href="24_future_wiki_130.html">Howard Marks · Oaktree 联合创始人</a></li>
+<li><a href="24_future_wiki_131.html">Stanley Druckenmiller · Duquesne Family Office</a></li>
+<li><a href="24_future_wiki_132.html">行业精英 · 索引</a></li>
+<li><a href="24_future_wiki_133.html">Adam Silver · NBA 总裁</a></li>
+<li><a href="24_future_wiki_134.html">Bernard Arnault · LVMH 董事长/CEO</a></li>
+<li><a href="24_future_wiki_135.html">Bob Iger · Disney 前 CEO</a></li>
+<li><a href="24_future_wiki_136.html">Brad Karp · Paul, Weiss 前主席</a></li>
+<li><a href="24_future_wiki_137.html">Dara Khosrowshahi · Uber CEO</a></li>
+<li><a href="24_future_wiki_138.html">Darren Woods · ExxonMobil 董事长/CEO</a></li>
+<li><a href="24_future_wiki_139.html">Doug McMillon · Walmart 前 CEO</a></li>
+<li><a href="24_future_wiki_140.html">Eric Topol · Scripps 心血管医生 / 数字医学</a></li>
+<li><a href="24_future_wiki_141.html">Jennifer Doudna · UC Berkeley / CRISPR 诺奖得主</a></li>
+<li><a href="24_future_wiki_142.html">John Ketchum · NextEra Energy CEO</a></li>
+<li><a href="24_future_wiki_143.html">John May · John Deere CEO</a></li>
+<li><a href="24_future_wiki_144.html">Jon Gray · Blackstone 总裁/COO</a></li>
+<li><a href="24_future_wiki_145.html">Kristalina Georgieva · IMF 总裁</a></li>
+<li><a href="24_future_wiki_146.html">Michael Crow · Arizona State University 校长</a></li>
+<li><a href="24_future_wiki_147.html">Palmer Luckey · Anduril 创始人</a></li>
+<li><a href="24_future_wiki_148.html">Robert Wachter · UCSF 内科主任</a></li>
+<li><a href="24_future_wiki_149.html">Roland Busch · Siemens CEO</a></li>
+<li><a href="24_future_wiki_150.html">Sal Khan · Khan Academy 创始人</a></li>
+<li><a href="24_future_wiki_151.html">Steve Hasker · Thomson Reuters CEO</a></li>
+<li><a href="24_future_wiki_152.html">Ted Sarandos · Netflix 联席 CEO</a></li>
+<li><a href="24_future_wiki_153.html">Garry Tan · Y Combinator CEO</a></li>
+<li><a href="24_future_wiki_154.html">Julie Sweet · Accenture CEO</a></li>
+<li><a href="24_future_wiki_155.html">Marc Andreessen · a16z 联合创始人</a></li>
+<li><a href="24_future_wiki_156.html">Peter Thiel · Founders Fund</a></li>
+<li><a href="24_future_wiki_157.html">Jeff Bezos · Amazon 创始人 / Prometheus 联合 CEO</a></li>
+<li><a href="24_future_wiki_158.html">Masayoshi Son · SoftBank 创始人/CEO</a></li>
+<li><a href="24_future_wiki_159.html">Stephen Schwarzman · Blackstone 董事长/CEO</a></li>
+<li><a href="24_future_wiki_160.html">Warren Buffett · Berkshire Hathaway 董事长</a></li>
+<li><a href="24_future_wiki_161.html">Alex Karp · Palantir CEO</a></li>
+<li><a href="24_future_wiki_162.html">Andy Jassy · Amazon CEO</a></li>
+<li><a href="24_future_wiki_163.html">Arvind Krishna · IBM CEO</a></li>
+<li><a href="24_future_wiki_164.html">Brian Chesky · Airbnb CEO</a></li>
+<li><a href="24_future_wiki_165.html">Dario Amodei · Anthropic CEO</a></li>
+<li><a href="24_future_wiki_166.html">Demis Hassabis · Google DeepMind CEO</a></li>
+<li><a href="24_future_wiki_167.html">Elon Musk · Tesla / SpaceX / xAI</a></li>
+<li><a href="24_future_wiki_168.html">Jensen Huang · Nvidia CEO</a></li>
+<li><a href="24_future_wiki_169.html">Larry Ellison · Oracle 联合创始人 / CTO / 董事长</a></li>
+<li><a href="24_future_wiki_170.html">Lisa Su · AMD CEO</a></li>
+<li><a href="24_future_wiki_171.html">Marc Benioff · Salesforce CEO</a></li>
+<li><a href="24_future_wiki_172.html">Mark Zuckerberg · Meta CEO</a></li>
+<li><a href="24_future_wiki_173.html">Patrick Collison · Stripe CEO</a></li>
+<li><a href="24_future_wiki_174.html">Sam Altman · OpenAI CEO</a></li>
+<li><a href="24_future_wiki_175.html">Satya Nadella · Microsoft CEO</a></li>
+<li><a href="24_future_wiki_176.html">Sundar Pichai · Google / Alphabet CEO</a></li>
+<li><a href="24_future_wiki_177.html">Tim Cook · Apple CEO（2026 年 9 月转任执行董事长）</a></li>
+<li><a href="24_future_wiki_178.html">Tobi Lütke · Shopify CEO</a></li>
+<li><a href="24_future_wiki_179.html">Bill Gates · Microsoft 创始人 / 慈善家</a></li>
+<li><a href="24_future_wiki_180.html">Cathy O&#x27;Neil · 数学家 / ORCAA 创始人</a></li>
+<li><a href="24_future_wiki_181.html">Daron Acemoglu · MIT 教授 / 诺贝尔经济学奖得主</a></li>
+<li><a href="24_future_wiki_182.html">Erik Brynjolfsson · Stanford 教授 / 数字经济学</a></li>
+<li><a href="24_future_wiki_183.html">Terence Tao · UCLA 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_184.html">Timothy Gowers · 剑桥大学 / Collège de France 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_185.html">Tyler Cowen · George Mason 大学教授 / Marginal Revolution</a></li>
+<li><a href="24_future_wiki_186.html">Yann LeCun · AMI Labs / 前 Meta 首席 AI 科学家</a></li>
+</ul></div></nav>
+<main><div class="meta">24 · AI 与未来　·　第 61/187 篇　·　专题文库：ai_future/connect_platform_efficiency/07_验证底座_PIT闸门与可证伪.md</div><h1>07 · 验证底座：PIT、闸门与可证伪</h1>
+<blockquote>
+<p><strong>一句话：不能复现的结论只是意见；验证底座要做的，是让“任何人拿着这个包重跑，都得到同一句话”。</strong></p>
+</blockquote>
+<hr />
+<h2>1. 为什么拿投资当压力测试</h2>
+<p>一般知识工作里，判断错了，代价是“下版再改”；投资里，判断错了，账户已经扣钱。四个条件同时成立的地方不多，投资是其中之一。</p>
+<table>
+<thead>
+<tr>
+<th>条件</th>
+<th>含义</th>
+<th>对应机制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>时间不可逆</strong></td>
+<td>不能等结果出来再改当时的判断</td>
+<td><code>as_of</code> 可见性令牌、分支只前进</td>
+</tr>
+<tr>
+<td><strong>结果可计量</strong></td>
+<td>赚了亏了有唯一口径，不能自我解释</td>
+<td>交易级证据单、归因</td>
+</tr>
+<tr>
+<td><strong>错误要付钱</strong></td>
+<td>判断错直接变亏损，不是“观点不同”</td>
+<td>托管、止损、弃权</td>
+</tr>
+<tr>
+<td><strong>可反事实</strong></td>
+<td>能问“如果当时不这么做会怎样”</td>
+<td>反事实分支、对照实验</td>
+</tr>
+</tbody>
+</table>
+<p>这四条的厉害之处，是把“说得漂亮”全部作废。一份逻辑自洽、文笔优美的报告，只要偷看了未来一天的数据，在投资场景里就是负资产。反过来说，能在投资场景站住的流程，放到报告、课程、选品上，是降维。</p>
+<blockquote>
+<p>本册讲验证方法，不推荐标的。涉及投资的部分<strong>不构成投资建议</strong>。</p>
+</blockquote>
+<hr />
+<h2>2. PIT 三件套</h2>
+<p>PIT 不是“加个日期字段”，而是三道互相咬合的机械约束。</p>
+<h3>2.1 <code>as_of</code>：可见性令牌</h3>
+<p><code>ai_trading_sim</code> 的 <code>DataAccessGateway</code> 对<strong>所有</strong>查询强制 <code>timestamp &lt;= as_of</code>。注意措辞：不是“建议加过滤”，是不给 <code>as_of</code> 就查不出数据。</p>
+<pre><code class="language-text">真实时间线  ──●────────●─────────●─────────●──→
+              t1       t2        t3       now
+as_of = t2：  [ 可见 ]  [ 不可见 ] [ 不可见 ]
+</code></pre>
+<p><strong>防的是</strong>用今天的数据回答昨天的问题（前视偏差）；<strong>症状</strong>是回测曲线平滑得不像话、最大回撤小得不符合常识；<strong>工程要点</strong>是 <code>as_of</code> 由调用方传入、由网关强制，不许下游自己拼 SQL。</p>
+<h3>2.2 <code>PitAttestation</code>：证据单</h3>
+<p>每笔判断/成交附一张证据单，含 <code>C01–C15</code> 共 15 项校验，通过后签名；<strong>无证据不成交</strong>。这 15 项至少覆盖以下五类约束（编号与规则以仓库实现为准）：</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>查什么</th>
+<th>不过会怎样</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>时间</td>
+<td>每个输入的时间戳都不越过 <code>as_of</code></td>
+<td>直接拒绝</td>
+</tr>
+<tr>
+<td>身份</td>
+<td><code>model_id</code>、<code>strategy_version</code> 非空且可解析</td>
+<td>无法归因到版本</td>
+</tr>
+<tr>
+<td>来源</td>
+<td>数据可追到数据集/快照/字段</td>
+<td>结论变成“无主”</td>
+</tr>
+<tr>
+<td>一致性</td>
+<td>快照清单与实际读取一致</td>
+<td>中间被替换过</td>
+</tr>
+<tr>
+<td>签名</td>
+<td>签名可验、未被篡改</td>
+<td>证据不可采信</td>
+</tr>
+</tbody>
+</table>
+<p>配套两个不起眼但关键的部件：<strong><code>ClockAuthority</code></strong> 统一发时间，否则各模块自报时间，<code>as_of</code> 没有公共基准；<strong>branch / frontier 只前进</strong>，防“事后回到过去补一笔”，把亏损记到另一条分支。</p>
+<h3>2.3 <code>embargo</code>：隔离带</h3>
+<pre><code class="language-text">[──── 训练 ────][embargo][──── 验证 ────]
+                 ↑ 这段既不训练也不验证
+</code></pre>
+<p>标签窗口与特征窗口不许重叠。防的是标签泄漏：比如用“未来 5 日收益”做标签，特征窗口又跨进这 5 天。</p>
+<table>
+<thead>
+<tr>
+<th>组件</th>
+<th>防什么</th>
+<th>失效后的症状</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>as_of</code></td>
+<td>看见未来的数据</td>
+<td>回测好、实盘差</td>
+</tr>
+<tr>
+<td><code>PitAttestation</code></td>
+<td>证据事后补、证据被篡改</td>
+<td>出事查不到原因</td>
+</tr>
+<tr>
+<td><code>embargo</code></td>
+<td>标签与特征时间重叠</td>
+<td>指标虚高、泛化崩溃</td>
+</tr>
+<tr>
+<td><code>ClockAuthority</code></td>
+<td>各模块时间不一致</td>
+<td>校验通过但顺序错乱</td>
+</tr>
+<tr>
+<td>分支只前进</td>
+<td>回到过去改记录</td>
+<td>业绩可被“修饰”</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 信息可得时间 ≠ 数据日期</h2>
+<p>这是最容易被忽略、也最容易被“合法地”违反的一条。</p>
+<p>回测里真正能用的时间是<strong>发布日（T2）或拿到日（T3）</strong>，不是期末日（T1），更不是事件发生日（T0）；T1 与 T2 之差就是 <code>pit_lag_days</code>。</p>
+<table>
+<thead>
+<tr>
+<th>数据类型</th>
+<th>常被误用的日期</th>
+<th>真正可用</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>宏观月度</td>
+<td>期末日（如 9-30）</td>
+<td>发布日（如 10-20）</td>
+<td><code>dim_series.pit_lag_days</code> 就是这段差</td>
+</tr>
+<tr>
+<td>公司财报</td>
+<td>报告期（如 12-31）</td>
+<td><code>filed_date</code></td>
+<td>年报可能次年 3–4 月才披露</td>
+</tr>
+<tr>
+<td>新闻事件</td>
+<td>事件发生时间</td>
+<td>发布时间 / 更正时间</td>
+<td>抓取时间通常晚于发布</td>
+</tr>
+<tr>
+<td>行情</td>
+<td>当日收盘价</td>
+<td>收盘之后</td>
+<td>不能用收盘价做盘中决策</td>
+</tr>
+</tbody>
+</table>
+<p><code>ai_data_miner</code> 已把这件事写进模型：观测值存在 <code>obs_series(series_id, date)</code>，可得性由 <code>dim_series.pit_lag_days</code> 描述，<code>meta_fetch</code> / <code>meta_quality</code> 记录抓取与质量。<strong>期末日期 ≠ 发布日</strong>，这不是细节，是口径。</p>
+<h3>算例一：20 天 lag 到底偷了多少</h3>
+<p>某宏观指标 <code>pit_lag_days = 20</code>，回测区间 2020-01 至 2026-09，共 81 个月。</p>
+<pre><code class="language-text">81 期 × 20 天 = 1,620 天 ≈ 4.4 年（累计越界天数）
+</code></pre>
+<p>不是说“样本多了 4.4 年”，而是说<strong>每一次判断都提前了 20 天</strong>。对依赖拐点的策略，20 天足以让“确认”变成“预知”。修正只要一行：可用时间从 <code>date</code> 换成 <code>date + pit_lag_days</code>；这一行不写，后面所有归因都是假的。</p>
+<hr />
+<h2>4. 知识领域的 PIT</h2>
+<p>PIT 不只属于行情。任何“当时可知”的问题，都需要一个 <code>as_of</code>。</p>
+<table>
+<thead>
+<tr>
+<th>场景</th>
+<th>隐性未来镜</th>
+<th>正确做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>检索</td>
+<td>检索引擎给的是“现在”的网页</td>
+<td>过滤 <code>发布时间 &lt;= as_of</code></td>
+</tr>
+<tr>
+<td>模型</td>
+<td>训练截止之后的事，模型已经知道</td>
+<td>事实走检索，模型只做加工</td>
+</tr>
+<tr>
+<td>引用</td>
+<td>“某网页说……”随时会变</td>
+<td>冻结到 commit / 段落哈希 / 快照</td>
+</tr>
+<tr>
+<td>会议</td>
+<td>用会议时间当“可知时间”</td>
+<td>用纪要分发时间；口头信息不等于全员可知</td>
+</tr>
+<tr>
+<td>访谈</td>
+<td>受访者事后补充的说法</td>
+<td>标注“首次陈述”与“修订”两个时间</td>
+</tr>
+<tr>
+<td>价格/费率</td>
+<td>当前价套到历史订单</td>
+<td>带生效区间的价格表</td>
+</tr>
+</tbody>
+</table>
+<p>最隐蔽的是<strong>模型训练截止</strong>。让模型“扮演 2024 年的分析师”，它会不自觉把 2025 年的事实带进来，而且说得非常自然。所以模型负责结构与表达，事实必须来自带 <code>as_of</code> 的数据层。</p>
+<p>引用同理。“某报告说……”不是证据，“某报告 v3 第 12 页，commit <code>a1b2c3</code>，2026-10-20 发布”才是。</p>
+<hr />
+<h2>5. 三类泄漏</h2>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>机制</th>
+<th>通俗例子</th>
+<th>症状</th>
+<th>对应闸门</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>数据泄漏</strong></td>
+<td>特征含未来信息</td>
+<td>预测 Q1 是否超预期，特征里放了全年营收</td>
+<td>离线极好、上线归零</td>
+<td><code>as_of</code> + 证据单</td>
+</tr>
+<tr>
+<td><strong>标签泄漏</strong></td>
+<td>标签由结果定义，且与特征重叠</td>
+<td>预测流失，特征里有“账户关闭日期”</td>
+<td>指标异常高、逻辑说不通</td>
+<td><code>embargo</code> + 特征时点审查</td>
+</tr>
+<tr>
+<td><strong>选择泄漏</strong></td>
+<td>多次试验只报最优</td>
+<td>试 20 个模型，挑回测最好的那个上报</td>
+<td>换样本就失效</td>
+<td>记录试验次数 + DSR/PBO</td>
+</tr>
+</tbody>
+</table>
+<p>三条判据问一遍就够：这个特征在<strong>预测时刻</strong>存在吗（数据泄漏）；它是不是<strong>结果反推</strong>出来的（标签泄漏）；这个“最好”是<strong>第几次</strong>试出来的（选择泄漏）。</p>
+<p>选择泄漏还有三个常见变体：幸存者偏差（只统计还活着的公司）、区间挑选（先看哪段好看再定区间）、指标挑选（年化/夏普/卡玛哪个好看报哪个）。</p>
+<hr />
+<h2>6. 闸门体系</h2>
+<p>闸门不是“检查一下”，是<strong>不通过就不能进入下一环节</strong>。</p>
+<pre><code class="language-text">产物
+ ├─→ G-CONNECT 四查 ── 不过 → 退回 + 生长修复
+ ├─→ QC 独立评审（reviewer ≠ author）── 不过 → 退回
+ ├─→ MR（scope_check + data_lint）── 守门失败 → 自动 revert
+ ├─→ 发布三检 ── 全过 → published ／ 有不过 → awaiting_human
+ └─→ 派生件再走 G-DERIVE
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>闸门</th>
+<th>查什么</th>
+<th>失败处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G-CONNECT 四查</td>
+<td>分区完整、JSON 合法、manifest 与哈希一致、引用不悬空</td>
+<td>退回 + 生长修复</td>
+</tr>
+<tr>
+<td>G-DERIVE</td>
+<td>派生件能否回指母体版本、事实与许可是否一致</td>
+<td>退回派生 stage</td>
+</tr>
+<tr>
+<td>QC 独立评审</td>
+<td>产物 + 复现包是否达标</td>
+<td>退回，意见入 <code>reviews</code></td>
+</tr>
+<tr>
+<td>MR <code>scope_check</code></td>
+<td>改动是否越过声明范围</td>
+<td>拒绝合并</td>
+</tr>
+<tr>
+<td>MR <code>data_lint</code></td>
+<td>数据分区规范、字段、命名</td>
+<td>拒绝合并</td>
+</tr>
+<tr>
+<td>发布三检</td>
+<td>可重放、素材许可、导出包完整</td>
+<td><code>awaiting_human</code></td>
+</tr>
+</tbody>
+</table>
+<h3>“独立复跑”是关键词</h3>
+<p>看日志不算验证。日志只能证明“它跑过”，不能证明“它现在还能跑出同样结果”。</p>
+<p><strong>独立复跑 = 从 checkpoint 重新执行，用同一份输入，得到同一份输出。</strong> 跑不过就是没过；解释不算通过。这也是为什么评审人不能是作者：作者知道自己“想写什么”，会不自觉地替产物补上没写的部分。</p>
+<hr />
+<h2>7. 复现包五件套</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>组成</th>
+<th>具体到什么程度</th>
+<th>缺失后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>数据快照</td>
+<td>数据集 + 版本 + 哈希 + <code>as_of</code></td>
+<td>数据一变，结论无法重来</td>
+</tr>
+<tr>
+<td>2</td>
+<td>步骤/代码版本</td>
+<td>commit hash + 入口命令 + 中间产物</td>
+<td>只能“讲一遍”，不能“跑一遍”</td>
+</tr>
+<tr>
+<td>3</td>
+<td>环境</td>
+<td>依赖版本、镜像、算力规格</td>
+<td>换机器就崩</td>
+</tr>
+<tr>
+<td>4</td>
+<td>参数</td>
+<td>全部显式参数，含随机种子</td>
+<td>结果不可重复</td>
+</tr>
+<tr>
+<td>5</td>
+<td>结论与失效条件</td>
+<td>一句话结论 + 区间 + 何时作废</td>
+<td>结论无法被正确使用</td>
+</tr>
+</tbody>
+</table>
+<p>验收标准一句话：<strong>换一台机器、换一个人、只给这个包，能否在约定时间内得到同一结论。</strong></p>
+<h3>算例二：RepR 从 35% 到 85% 值多少钱</h3>
+<p>100 人团队，2,000 条有效结论，UCC ¥10,000/条。</p>
+<pre><code class="language-text">基线 RepR 35% → 可复现 700 条，不可复现 1,300 条
+不可复现里 30% 会被要求重做：1,300 × 30% = 390 条
+重做一条直接工时 40 h × ¥85 = ¥3,400
+年损失 ≈ 390 × ¥3,400 = ¥133 万
+
+目标 RepR 85% → 不可复现 300 条 → 需重做 90 条 → ≈ ¥31 万
+差额 ≈ ¥102 万/年
+</code></pre>
+<p>这还没算“因为不敢重做，于是沿用旧结论”的隐性损失。复现包不是文档工作，它是<strong>把返工从“项目”变成“操作”</strong>。</p>
+<hr />
+<h2>8. 置信度分级与弃权</h2>
+<table>
+<thead>
+<tr>
+<th>置信度</th>
+<th>行为</th>
+<th>输出模板</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高（≥ 0.8）</td>
+<td>给结论</td>
+<td>结论 + 证据 + 失效条件 + 责任人</td>
+</tr>
+<tr>
+<td>中（0.5–0.8）</td>
+<td>给区间</td>
+<td>区间 + 主要不确定性 + 需要补的证据</td>
+</tr>
+<tr>
+<td>低（&lt; 0.5）</td>
+<td><strong>明确弃权</strong></td>
+<td>不下结论 + 列出“还缺什么”</td>
+</tr>
+</tbody>
+</table>
+<p>低置信时的三行清单：<strong>还缺数据</strong>（哪个数据集/字段/时间段）、<strong>还缺对照</strong>（哪个基准/反例/另一个口径）、<strong>还缺时间</strong>（等到哪个发布日/事件才能判断）。</p>
+<p>弃权不是失败，是把“错误”转换成“待补信息”。一个只会说“我什么都懂”的系统，命中率一定平庸；一个敢弃权的系统，才有资格谈可信。</p>
+<hr />
+<h2>9. 多重检验：试得越多，越要打折</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>一句话</th>
+<th>防什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PSR</strong></td>
+<td>概率化夏普：把偏度、峰度、样本长度算进去</td>
+<td>用短样本吹高夏普</td>
+</tr>
+<tr>
+<td><strong>DSR</strong></td>
+<td>按试验次数给夏普打折</td>
+<td>试了 100 次挑最好</td>
+</tr>
+<tr>
+<td><strong>PBO</strong></td>
+<td>用 CSCV 估计“回测最优在样本外变差”的概率</td>
+<td>过拟合</td>
+</tr>
+<tr>
+<td><strong>FDR</strong></td>
+<td>控制“被判显著里有多少假阳性”</td>
+<td>批量测试</td>
+</tr>
+<tr>
+<td><strong>SPA</strong></td>
+<td>与基准比较时控制数据窥探</td>
+<td>“比基准好”是挑出来的</td>
+</tr>
+<tr>
+<td><strong>MCS</strong></td>
+<td>给出“真实可信的模型集合”，而不是一个冠军</td>
+<td>冠军幻觉</td>
+</tr>
+</tbody>
+</table>
+<p>核心只有一句：<strong>你试的次数，是结论的一部分。</strong></p>
+<h3>算例三：20 个策略里挑一个“显著”的</h3>
+<p>单次检验取 α = 0.05。若 20 个策略全是纯噪声，至少出现一个“显著”的概率：</p>
+<pre><code class="language-text">1 − 0.95²⁰ ≈ 1 − 0.358 ≈ 64%
+</code></pre>
+<p>什么都不做，也有 64% 的概率能挑出一个“看起来有效”的策略。这就是 <code>ai_trading_sim</code> 同时上 PSR/DSR/CSCV PBO 与 FDR/SPA/MCS 的原因：不是学术洁癖，是防止把运气写进业绩。</p>
+<p>工程上的四条纪律：假设先登记再跑；记录试验次数 <code>N</code> 并写进结论；留一段“只用一次”的最终测试集；归因必须拆到 Brinson / 因子 / 交易三层，拆不开就说明不知道钱从哪来。</p>
+<hr />
+<h2>10. 算例四：两条一模一样的结论，三个月后</h2>
+<p>同一句话：“2027 年新能源车出口增速 15–20%。”</p>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>A（带复现包）</th>
+<th>B（只有一句话）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T+0</td>
+<td>结论 + 数据快照 + 代码 + 参数 + 失效条件</td>
+<td>PPT 第 8 页</td>
+</tr>
+<tr>
+<td>T+30</td>
+<td>新项目引用，改口径 2 h，¥170</td>
+<td>找不到原始数据，重做 40 h，¥3,400</td>
+</tr>
+<tr>
+<td>T+60</td>
+<td>再引用 2 次，各 2 h</td>
+<td>再重做 2 次，各 40 h</td>
+</tr>
+<tr>
+<td>T+90</td>
+<td>合计 8 h ≈ ¥680</td>
+<td>合计 160 h ≈ ¥13,600，另加错误返工 24 h（¥2,040）</td>
+</tr>
+</tbody>
+</table>
+<p><code>A ≈ ¥680，B ≈ ¥15,640，差距 ≈ 23 倍。</code></p>
+<p>三个月后，两条结论可能一字不差。差别不在结论，在<strong>能不能被接手</strong>。组织里绝大多数“重复劳动”，都来自“无法接手”。</p>
+<hr />
+<h2>11. 反模式：回测很美、实盘很惨的 6 个原因</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>原因</th>
+<th>典型表现</th>
+<th>对应闸门</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>偷看未来</td>
+<td>用期末值、收盘价、事后修订数据</td>
+<td><code>as_of</code>、<code>pit_lag_days</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td>幸存者偏差</td>
+<td>只测还在的公司/还在架的标的</td>
+<td>样本准入清单</td>
+</tr>
+<tr>
+<td>3</td>
+<td>过拟合</td>
+<td>参数调到小数点后两位，换样本就废</td>
+<td>DSR、CSCV PBO</td>
+</tr>
+<tr>
+<td>4</td>
+<td>忽略成本</td>
+<td>不算手续费、滑点、冲击成本</td>
+<td>交易级成本模型</td>
+</tr>
+<tr>
+<td>5</td>
+<td>制度/结构变化</td>
+<td>规则改了，历史规律失效</td>
+<td>分段回测、regime 标记</td>
+</tr>
+<tr>
+<td>6</td>
+<td>执行不可行</td>
+<td>涨停买不到、跌停卖不掉、集合竞价不能交易</td>
+<td>执行约束校验</td>
+</tr>
+</tbody>
+</table>
+<p>第 6 条在模拟器里是硬约束：禁止手动下单、禁止改单、集合竞价禁交易。不是为了“像真的”，而是因为<strong>不可执行的收益不是收益</strong>。</p>
+<p>还有一条不在表里但最致命：<strong>没有责任人</strong>。任何一条结论，如果出了问题找不到人，它就不该进决策链。</p>
+<hr />
+<h2>12. 本册结论</h2>
+<blockquote>
+<p>PIT 三件套解决“有没有偷看未来”，闸门解决“有没有人独立验过”，复现包解决“换个人能不能重来”，弃权解决“不知道时敢不敢说不知道”。</p>
+<p>这四件事做完，结论才配叫结论。否则它只是“一段读起来很顺的话”。</p>
+<p>验证不是给产出加成本，是把“返工、误判、无法交接”这三项隐性成本，提前变成一次性成本。</p>
+</blockquote>
+<p>下一篇讲：验证过的知识，怎么被规模化地生产、评审、发布和派生。</p>
+<hr />
+<blockquote>
+<p>下一篇：<a href="24_future_wiki_061.html">08_创作底座</a></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="24_future_wiki_059.html">← 06 · 知识底座：事实、事件与记忆</a></span><span><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生 →</a></span></div></main>
+</div></body></html>

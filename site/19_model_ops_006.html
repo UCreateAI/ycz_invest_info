@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06 · 选择能力：怎么知道&quot;我会不会选模型 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="19_model_ops_index.html">19 · 模型运维</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<ul>
+<li><a href="19_model_ops_000.html">AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></li>
+<li><a href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></li>
+<li><a href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警</a></li>
+<li><a href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></li>
+<li><a href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估</a></li>
+<li><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></li>
+<li><a class="cur" href="19_model_ops_006.html">06 · 选择能力：怎么知道&quot;我会不会选模型</a></li>
+<li><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著</a></li>
+<li><a href="19_model_ops_008.html">08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></li>
+<li><a href="19_model_ops_009.html">09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></li>
+<li><a href="19_model_ops_010.html">10 · 模板与清单：直接抄</a></li>
+<li><a href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法</a></li>
+<li><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天</a></li>
+<li><a href="19_model_ops_013.html">13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据</a></li>
+</ul></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">19 · 模型运维　·　第 7/14 篇　·　专题文库：ai_model_ops/06_选择能力_决策质量度量.md</div><h1>06 · 选择能力：怎么知道"我会不会选模型"</h1>
+<blockquote>
+<p>一句话：<strong>你不可能找到一个永远不亏的模型，但你可以练出"选得比别人好、退得比别人早"的手艺。</strong><br />
+手艺必须用<strong>决策</strong>来度量，不能用<strong>某一次结果</strong>来度量。</p>
+</blockquote>
+<hr />
+<h2>0. 先分清三种能力</h2>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>定义</th>
+<th>怎么度量</th>
+<th>归谁</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>模型能力</strong></td>
+<td>给定模型和状态，它的条件期望超额</td>
+<td>并行影子、OOS、IC</td>
+<td>研究</td>
+</tr>
+<tr>
+<td><strong>选择能力</strong></td>
+<td>从当期菜单里挑中的，比菜单平均好多少</td>
+<td>选择者 alpha、Brier</td>
+<td>PM/投委会</td>
+</tr>
+<tr>
+<td><strong>运维能力</strong></td>
+<td>把信号安全变成成交、及时降权/停机</td>
+<td>滑点、误停率、恢复时间</td>
+<td>交易/风控</td>
+</tr>
+</tbody>
+</table>
+<p>大多数团队只盯第一种，然后抱怨"模型不行"。<br />
+但<strong>长期收益的差异，很大一部分来自第二、第三种</strong>：</p>
+<ul>
+<li>菜单里最好的模型，可能只比平均好 1%/年；</li>
+<li>你选错一次，损失 2%；</li>
+<li>你晚停一个月，损失 3%；</li>
+<li>你多换两次，成本 0.8%。</li>
+</ul>
+<blockquote>
+<p>三种能力里，<strong>选择能力和运维能力是"可控的"，模型能力是"碰运气 + 长期积累的"</strong>。<br />
+先把可控的练好。</p>
+</blockquote>
+<hr />
+<h2>1. 为什么"选择能力"特别难测</h2>
+<h3>1.1 菜单在变</h3>
+<p>这个月有 5 个候选，下个月只有 2 个。你选中的"最好"，可能只是因为"这个月没得选"。</p>
+<p><strong>解药</strong>：记录<strong>当期完整菜单</strong>，用"相对菜单"而不是"绝对收益"评分。</p>
+<h3>1.2 结果噪音太大</h3>
+<p>一次切换的结果，90% 是市场。你不可能用 6 次决策判断"选人水平"。</p>
+<p><strong>解药</strong>：累计 20~30 次决策后再评估；同时看<strong>过程指标</strong>（有没有预注册、有没有对照）。</p>
+<h3>1.3 候选之间高度相关</h3>
+<p>5 个候选都是"价值+质量"，选哪个差别不大。<br />
+你选中的那个赢，可能只是风格暴露差 0.1。</p>
+<p><strong>解药</strong>：记录候选的相关性/持仓重叠；选择 alpha 要在"可比子集"内算。</p>
+<h3>1.4 后见之明</h3>
+<p>事后你总能找到理由："我当时就觉得 E 更好。"<br />
+但你没有记录<strong>当时的概率</strong>。</p>
+<p><strong>解药</strong>：决策时写"事前概率/排序/理由"，事后不能改。</p>
+<h3>1.5 幸存者偏差</h3>
+<p>你只记得自己选中的模型，忘了被否掉的。<br />
+被否掉的后来怎样？不知道——因为你没跟踪。</p>
+<p><strong>解药</strong>：<strong>反事实账本</strong>，跟踪所有被拒绝的候选（见第 7 节）。</p>
+<hr />
+<h2>2. 决策日志：一切度量的地基</h2>
+<p>每一次"停 / 换 / 降权 / 复活"都必须落一条记录。字段如下：</p>
+<pre><code class="language-json">{
+  &quot;decision_id&quot;: &quot;DEC-2026-10-08-001&quot;,
+  &quot;date&quot;: &quot;2026-10-08&quot;,
+  &quot;type&quot;: &quot;switch&quot;,                  // switch | pause | reduce | revive | retire
+  &quot;incumbent&quot;: &quot;model_F@v2.1&quot;,
+  &quot;challenger&quot;: &quot;model_E@v0.9&quot;,
+  &quot;menu&quot;: [&quot;model_A@v1&quot;, &quot;model_B@v2&quot;, &quot;model_C@v3&quot;, &quot;model_E@v0.9&quot;],
+  &quot;menu_metrics&quot;: {
+    &quot;horizon_days&quot;: 60,
+    &quot;trailing_excess&quot;: {&quot;A&quot;: 0.021, &quot;B&quot;: 0.014, &quot;C&quot;: 0.008, &quot;E&quot;: 0.032},
+    &quot;corr_to_incumbent&quot;: {&quot;A&quot;: 0.81, &quot;B&quot;: 0.62, &quot;C&quot;: 0.55, &quot;E&quot;: 0.78}
+  },
+  &quot;ex_ante_prob&quot;: 0.62,              // 你认为&quot;这次切换会更好&quot;的概率
+  &quot;ex_ante_rank&quot;: 1,                 // 在你的排序里排第几
+  &quot;reason&quot;: &quot;F 的 IC 连续 3 月下降；E 在影子中超额 +2.1%&quot;,
+  &quot;expected_gain&quot;: 0.03,             // 年化预期改善
+  &quot;switch_cost&quot;: 0.004,
+  &quot;window&quot;: [&quot;2026-10-08&quot;, &quot;2027-01-08&quot;],
+  &quot;success_criteria&quot;: &quot;配对差年化 ≥ 3%，t ≥ 1.5&quot;,
+  &quot;failure_criteria&quot;: &quot;配对差 ≤ 0，或 IC20 &lt; 0.02 连续 10 日&quot;,
+  &quot;approver&quot;: [&quot;PM&quot;, &quot;Risk&quot;],
+  &quot;outcome&quot;: null,                   // 到期后回填
+  &quot;realized_excess&quot;: null,
+  &quot;menu_mean&quot;: null,
+  &quot;selection_alpha&quot;: null,
+  &quot;postmortem&quot;: null
+}
+</code></pre>
+<p><strong>三条纪律</strong>：</p>
+<ol>
+<li><code>ex_ante_prob</code> 必须在看到结果前写；</li>
+<li><code>menu</code> 必须完整（包括你否掉的）；</li>
+<li><code>outcome</code> 到期必须回填，不许烂尾。</li>
+</ol>
+<hr />
+<h2>3. 选择者 alpha：核心指标</h2>
+<h3>3.1 定义</h3>
+<p>在第 <code>t</code> 次决策，菜单有 <code>K_t</code> 个候选，选中 <code>c_t</code>，共同持有 <code>H</code> 天，实现超额收益 <code>r_{i,t}</code>：</p>
+<pre><code class="language-text">selection_alpha_t = r_{c_t,t} − (1/K_t) · Σ_i r_{i,t}
+</code></pre>
+<p>即：<strong>你选的，比"闭眼等权买下整个菜单"好多少。</strong></p>
+<p>再标准化，消除不同时期波动差异：</p>
+<pre><code class="language-text">z_t = (r_{c_t,t} − mean_i r_{i,t}) / std_i(r_{i,t})
+</code></pre>
+<h3>3.2 汇总</h3>
+<pre><code class="language-text">selection_alpha = mean_t(selection_alpha_t)
+selection_z     = mean_t(z_t)
+t 值            = selection_z_mean / (std(z)/√N)
+</code></pre>
+<ul>
+<li><code>N</code> 是<strong>独立决策数</strong>（不是天数）；</li>
+<li>如果决策窗口重叠（比如每 20 天决策一次、持有 60 天），要用 block bootstrap 或只取不重叠样本。</li>
+</ul>
+<h3>3.3 判读</h3>
+<table>
+<thead>
+<tr>
+<th>结果</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>selection_alpha &gt; 0 且 t &gt; 1.5</td>
+<td>有选择能力（仍需更多样本）</td>
+</tr>
+<tr>
+<td>selection_alpha ≈ 0</td>
+<td>你的选择和菜单平均差不多；收益主要来自菜单/beta</td>
+</tr>
+<tr>
+<td>selection_alpha &lt; 0</td>
+<td><strong>负选择能力</strong>：你在追热点/追近期赢家</td>
+</tr>
+<tr>
+<td>selection_z 波动极大</td>
+<td>决策风格不稳定，靠运气</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>注意：selection_alpha ≈ 0 <strong>不等于</strong>"你很差"。<br />
+它可能说明"菜单本身已经很好，选谁都差不多"——这时候应该优化<strong>菜单</strong>（研究），而不是换人。</p>
+</blockquote>
+<h3>3.4 一个数字例子</h3>
+<p>6 次切换，每次菜单 5 个候选，持有 60 天的超额收益（%）：</p>
+<table>
+<thead>
+<tr>
+<th>决策</th>
+<th style="text-align: right;">选中</th>
+<th style="text-align: right;">菜单均值</th>
+<th style="text-align: right;">alpha</th>
+<th style="text-align: right;">选中排名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td style="text-align: right;">+1.2</td>
+<td style="text-align: right;">+0.9</td>
+<td style="text-align: right;"><strong>+0.3</strong></td>
+<td style="text-align: right;">2/5</td>
+</tr>
+<tr>
+<td>2</td>
+<td style="text-align: right;">−0.8</td>
+<td style="text-align: right;">+0.2</td>
+<td style="text-align: right;"><strong>−1.0</strong></td>
+<td style="text-align: right;">5/5</td>
+</tr>
+<tr>
+<td>3</td>
+<td style="text-align: right;">+0.3</td>
+<td style="text-align: right;">+0.6</td>
+<td style="text-align: right;"><strong>−0.3</strong></td>
+<td style="text-align: right;">4/5</td>
+</tr>
+<tr>
+<td>4</td>
+<td style="text-align: right;">−1.1</td>
+<td style="text-align: right;">−0.3</td>
+<td style="text-align: right;"><strong>−0.8</strong></td>
+<td style="text-align: right;">4/5</td>
+</tr>
+<tr>
+<td>5</td>
+<td style="text-align: right;">+0.5</td>
+<td style="text-align: right;">+0.8</td>
+<td style="text-align: right;"><strong>−0.3</strong></td>
+<td style="text-align: right;">3/5</td>
+</tr>
+<tr>
+<td>6</td>
+<td style="text-align: right;">−0.4</td>
+<td style="text-align: right;">+0.1</td>
+<td style="text-align: right;"><strong>−0.5</strong></td>
+<td style="text-align: right;">4/5</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>平均 selection alpha = <strong>−0.43%</strong>；</li>
+<li>6 次里 5 次低于菜单平均；</li>
+<li>排名多在 4/5 附近 → <strong>系统性选到"菜单里偏差的那一档"</strong>。</li>
+</ul>
+<p><strong>诊断</strong>：不是运气，是<strong>追近期赢家</strong>（你总选"最近涨得最好的"，而模型收益有均值回归）。<br />
+<strong>处方</strong>：把"近期收益"从选择标准里降权，改用 OOS + 并行影子 + 相关性。</p>
+<hr />
+<h2>4. 后悔值与命中率</h2>
+<h3>4.1 后悔值（regret）</h3>
+<pre><code class="language-text">regret_t = max_i(r_{i,t}) − r_{c_t,t}
+</code></pre>
+<ul>
+<li>衡量"你错过了多少"；</li>
+<li>但不能只看平均 regret（会被极端值拉高），要看<strong>中位数</strong>和<strong>分布</strong>；</li>
+<li>如果 regret 长期很大，说明菜单里有明显更好的，但你没选到 → 选择能力问题。</li>
+</ul>
+<h3>4.2 命中率</h3>
+<pre><code class="language-text">hit = P(选中排名进入前 1/3)
+</code></pre>
+<ul>
+<li>随机选 → 约 33%；</li>
+<li>有选择能力 → 50%+；</li>
+<li>长期 &lt; 33% → 负能力。</li>
+</ul>
+<h3>4.3 "避雷率"也很重要</h3>
+<pre><code class="language-text">avoid = P(选中不是最后 1/3)
+</code></pre>
+<p>有些人不会选最好的，但很会避开最差的——这也是能力，尤其在风险管理上。</p>
+<hr />
+<h2>5. 概率评分：你"说"的有多准</h2>
+<h3>5.1 Brier Score</h3>
+<pre><code class="language-text">Brier = mean( (p_t − o_t)² )
+</code></pre>
+<ul>
+<li><code>p_t</code>：你事前认为"这次决策会成功"的概率；</li>
+<li><code>o_t</code>：实际是否成功（1/0）；</li>
+<li>越小越好。</li>
+</ul>
+<h3>5.2 Brier Skill Score</h3>
+<pre><code class="language-text">BSS = 1 − Brier / Brier_ref
+Brier_ref = p̄(1 − p̄)      # 永远预测基准概率
+</code></pre>
+<ul>
+<li>BSS &gt; 0：比"永远说基准概率"强；</li>
+<li>BSS &lt; 0：你过度自信或方向错了。</li>
+</ul>
+<h3>5.3 例子</h3>
+<p>6 次切换，你每次都说"70% 会更好"，实际成功 2 次：</p>
+<pre><code class="language-text">Brier = [4 × (0.7−0)² + 2 × (0.7−1)²] / 6
+      = [4 × 0.49 + 2 × 0.09] / 6
+      = 0.357
+Brier_ref = 0.333 × 0.667 = 0.222
+BSS = 1 − 0.357/0.222 = −0.61
+</code></pre>
+<p><strong>结论</strong>：你不仅不准，而且<strong>过度自信</strong>（说 70%，实际 33%）。<br />
+这比"选错"更值得警惕，因为它会让你反复加注。</p>
+<h3>5.4 校准曲线</h3>
+<p>把"你说 60%~70%"的决策归一组，看实际成功率是否落在 60%~70%。<br />
+长期偏离 → 你的直觉需要打折（例如把"70%"当"50%"用）。</p>
+<hr />
+<h2>6. 过程指标：结果不好时，怎么知道决策本身是对的</h2>
+<p><strong>好决策 + 坏结果 = 运气差；坏决策 + 好结果 = 运气好。</strong><br />
+如果只看结果，你会奖励坏决策、惩罚好决策。</p>
+<h3>6.1 决策质量五问（每项 0/1）</h3>
+<ol>
+<li>有没有<strong>事前</strong>写下假设、阈值、窗口？</li>
+<li>有没有<strong>同期对照</strong>（并行影子/回测）？</li>
+<li>有没有记录<strong>完整菜单</strong>和候选相关性？</li>
+<li>有没有把<strong>切换成本</strong>算进去？</li>
+<li>有没有<strong>预设失败线并执行</strong>？</li>
+</ol>
+<pre><code class="language-text">process_score = 五项之和（0~5）
+</code></pre>
+<h3>6.2 2×2</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>结果好</th>
+<th>结果差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>过程好</strong></td>
+<td>✅ 应得的</td>
+<td>🟡 不幸但可复制（继续）</td>
+</tr>
+<tr>
+<td><strong>过程差</strong></td>
+<td>🟠 危险（会重复）</td>
+<td>🔴 应得的（改流程）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>团队最容易犯的错：因为一次"过程差但结果好"的胜利，把坏习惯固化下来。<br />
+例如"我上次没预注册也赚了，所以预注册没用"。</p>
+</blockquote>
+<h3>6.3 过程分与结果的相关性</h3>
+<p>长期看，<code>process_score</code> 高的决策，平均结果应该更好。<br />
+如果<strong>没有相关性</strong>，说明你的流程是形式主义（或者市场真的纯随机）。<br />
+这本身就是一个重要发现。</p>
+<hr />
+<h2>7. 反事实账本：被你否掉的模型去哪了</h2>
+<p>这是选择能力评估里<strong>最容易被跳过、但最重要</strong>的一环。</p>
+<ul>
+<li>你每年否掉 20 个候选；</li>
+<li>如果不跟踪，你永远不知道"否对了还是否错了"；</li>
+<li>你只会记得"那个我否掉的后来涨了"（选择性记忆）。</li>
+</ul>
+<h3>7.1 做法</h3>
+<p>给每个被否掉的候选建一条"墓碑记录"：</p>
+<pre><code class="language-json">{
+  &quot;candidate_id&quot;: &quot;C-2026-014&quot;,
+  &quot;rejected_at&quot;: &quot;2026-06-12&quot;,
+  &quot;reason&quot;: &quot;PBO 0.62，参数针尖&quot;,
+  &quot;rejected_by&quot;: &quot;research&quot;,
+  &quot;shadow_tracking&quot;: true,
+  &quot;forward_60d_excess&quot;: 0.011,
+  &quot;forward_180d_excess&quot;: -0.004,
+  &quot;verdict&quot;: &quot;correct_reject&quot;       // correct_reject | wrong_reject | inconclusive
+}
+</code></pre>
+<ul>
+<li>每季度统计：<code>wrong_reject_rate</code>、<code>correct_reject_rate</code>；</li>
+<li>如果"否错率"很高 → 你的筛选太严/标准错了；</li>
+<li>如果"否对率"很高 → 筛选有效，继续保持。</li>
+</ul>
+<h3>7.2 这能回答的问题</h3>
+<ul>
+<li>"我是不是错过了很多好模型？"</li>
+<li>"我的 DSR/PBO 门槛是不是太高/太低？"</li>
+<li>"我否掉它们的原因，后来被证实了吗？"</li>
+</ul>
+<blockquote>
+<p>没有反事实账本，你只能靠记忆；有它，你才能算<strong>筛选的混淆矩阵</strong>。</p>
+</blockquote>
+<hr />
+<h2>8. 小样本下怎么估</h2>
+<h3>8.1 先算"需要多少次决策"</h3>
+<p>选择 alpha 的噪音很大。假设每次决策的 z 值标准差 ≈ 1：</p>
+<pre><code class="language-text">要 t=1.5，需要 N ≈ (1.5/0.5)² = 9 次（若平均 z=0.5）
+要 t=2.0，需要 N ≈ 16 次
+</code></pre>
+<ul>
+<li>一年 4~8 次切换 → 需要 <strong>2~4 年</strong>才能有统计结论；</li>
+<li>所以：<strong>短期只能看过程分和方向，不能下"我会/不会选"的结论</strong>。</li>
+</ul>
+<h3>8.2 提升功效的办法</h3>
+<ol>
+<li><strong>不重叠窗口</strong>：每次决策持有期一致，避免重叠；</li>
+<li><strong>分层</strong>：按"切换/降权/退役"分开算，别混在一起；</li>
+<li><strong>配对</strong>：同一菜单内比较，消掉市场；</li>
+<li><strong>bootstrap</strong>：对决策重采样，给区间而不是点估计；</li>
+<li><strong>贝叶斯</strong>：给一个"选择能力"的后验分布，而不是二值结论。</li>
+</ol>
+<h3>8.3 报告方式</h3>
+<pre><code class="language-text">选择 alpha = −0.4%/次（90% 区间：−1.1% ~ +0.2%）
+解读：目前没有证据表明有正选择能力；点估计偏负，但区间跨 0。
+建议：继续记录，先把 process_score 提到 4/5。
+</code></pre>
+<blockquote>
+<p><strong>给区间，不给结论</strong>。这是小样本下唯一诚实的做法。</p>
+</blockquote>
+<hr />
+<h2>9. 组织制度：让选择能力可积累</h2>
+<h3>9.1 菜单治理</h3>
+<ul>
+<li><strong>谁定菜单</strong>：研究团队提供候选池，PM 不能只看到"三个精选"；</li>
+<li><strong>菜单快照</strong>：每次决策存档当期全量候选及指标；</li>
+<li><strong>禁止事后加人</strong>：决策后不许把"后来表现好的"补进菜单。</li>
+</ul>
+<h3>9.2 审批</h3>
+<ul>
+<li>切换/退役：PM + 风控<strong>双钥匙</strong>；</li>
+<li>紧急停机：交易可单独执行，但 48h 内补决策单；</li>
+<li>复活：必须引用预注册的复活门槛。</li>
+</ul>
+<h3>9.3 事后叙事禁令</h3>
+<ul>
+<li>复盘会先看<strong>决策单</strong>，再看结果；</li>
+<li>禁止"我早就知道"式发言，除非有当时的书面记录；</li>
+<li>对"过程差但结果好"的决策，明确标注"运气"，不推广。</li>
+</ul>
+<h3>9.4 季度校准会</h3>
+<p>议程：</p>
+<ol>
+<li>上季度所有决策列表（含被否候选）；</li>
+<li>每条的实际结果 vs 事前预期；</li>
+<li>selection alpha、Brier、process_score；</li>
+<li>误停率/误留率；</li>
+<li>下季度改进项（通常只改 1~2 条）。</li>
+</ol>
+<hr />
+<h2>10. 例子：一年 6 次切换，选择 alpha 为负</h2>
+<blockquote>
+<p>示例（虚构数字）。</p>
+</blockquote>
+<ul>
+<li>6 次切换，平均每次"感觉"都很好；</li>
+<li>实际 selection alpha = −0.43%/次；</li>
+<li>BSS = −0.61（过度自信）；</li>
+<li>process_score 平均 2.3/5（经常没预注册、没并行影子）；</li>
+<li>被否候选 12 个，其中 4 个后来 6 个月跑赢菜单平均 → <code>wrong_reject_rate = 33%</code>。</li>
+</ul>
+<p><strong>诊断</strong>：</p>
+<ol>
+<li>选择标准偏向"近期收益" → 追热点；</li>
+<li>没有并行影子 → 无法区分能力与时机；</li>
+<li>否决标准过严（PBO 0.62 就否）→ 错过一些"高不确定性但正期望"的候选。</li>
+</ol>
+<p><strong>改进</strong>：</p>
+<ul>
+<li>切换标准改为"OOS + 并行影子 + 相关性"，近期收益权重降到 20%；</li>
+<li>每次切换强制 60 天并行影子；</li>
+<li>否决改为"分档"：直接否 / 观察池 / 小资金；</li>
+<li>季度复盘 selection alpha 和 wrong_reject_rate。</li>
+</ul>
+<p><strong>一年后</strong>（假设）：</p>
+<ul>
+<li>selection alpha 从 −0.43% 升到 +0.12%（仍不显著）；</li>
+<li>process_score 从 2.3 升到 4.2；</li>
+<li>切换次数从 6 降到 3，成本省了约 1.1%。</li>
+</ul>
+<blockquote>
+<p>这才是"完善系统"的样子：<strong>不是找到一个神模型，而是让决策过程慢慢变好。</strong></p>
+</blockquote>
+<hr />
+<h2>11. 七个常见错误</h2>
+<ol>
+<li><strong>用一次结果评价选择能力</strong>——样本量根本不够。</li>
+<li><strong>不记录菜单</strong>——无法区分"选得好"和"没得选"。</li>
+<li><strong>不记录事前概率</strong>——事后必然过度自信。</li>
+<li><strong>只跟踪选中的，不跟踪否掉的</strong>——筛选能力永远是黑箱。</li>
+<li><strong>把"结果好"当"决策好"</strong>——奖励坏习惯。</li>
+<li><strong>用总收益而不是相对菜单</strong>——把 beta 当能力。</li>
+<li><strong>决策太多</strong>——每次决策都是噪音，且切换成本累积。</li>
+</ol>
+<hr />
+<h2>12. 本项目映射</h2>
+<table>
+<thead>
+<tr>
+<th>概念</th>
+<th>落点</th>
+<th>用法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>决策日志</td>
+<td><code>state/decisions/decisions.jsonl</code>（建议新建）</td>
+<td>每条决策一行的追加日志</td>
+</tr>
+<tr>
+<td>菜单/版本</td>
+<td><code>engine/model_registry.py</code>（<code>list/get</code>）</td>
+<td>当期候选池与版本</td>
+</tr>
+<tr>
+<td>排名/淘汰赛</td>
+<td><code>engine/league.py</code>、<code>engine/scorecard.py</code></td>
+<td>多维打分、赛季排名、淘汰案</td>
+</tr>
+<tr>
+<td>试验登记</td>
+<td><code>ai_trading_ops/trials.py</code></td>
+<td>把每次候选/切换计入 N</td>
+</tr>
+<tr>
+<td>多重检验惩罚</td>
+<td><code>ai_trading_DSR_PBO/</code>、<code>engine/statistics.py</code></td>
+<td>防止 winner's curse</td>
+</tr>
+<tr>
+<td>并行影子</td>
+<td><code>engine/shadow.py</code>、<code>ai_trading_sim</code> shadow_live</td>
+<td>配对差的来源</td>
+</tr>
+<tr>
+<td>事后归因</td>
+<td><code>ai_trading_attribution/</code></td>
+<td>决策结果的归因</td>
+</tr>
+<tr>
+<td>负结果归档</td>
+<td><code>ai_quant_fund_know/05_evaluation/04</code></td>
+<td>被否候选的"墓碑"</td>
+</tr>
+<tr>
+<td>月报</td>
+<td><code>ai_fund_ops/monthly_report.py</code></td>
+<td>把选择 alpha 写进月报</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最小可行版本</strong>：</p>
+<pre><code class="language-text">1. 建 decisions.jsonl，字段照第 2 节；
+2. 每次决策写 ex_ante_prob + menu + 成功/失败标准；
+3. 60 天后回填 outcome 和 selection_alpha；
+4. 每季度算一次均值/区间/process_score；
+5. 建 rejected.jsonl，跟踪被否候选。
+</code></pre>
+<hr />
+<h2>13. 三句话带走</h2>
+<ol>
+<li><strong>选择能力 = 选中的比菜单平均好多少</strong>，不是"选中的赚了多少"。</li>
+<li><strong>没有菜单记录和事前概率，你无法度量选择能力</strong>，只能事后讲故事。</li>
+<li><strong>短期看过程分，长期看 selection alpha</strong>；两者都别用一次结果下结论。</li>
+</ol>
+<blockquote>
+<p>下一章 <a href="19_model_ops_007.html">07</a>：所有"显不显著"的问题，一次算清楚。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="19_model_ops_005.html">← 05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></span><span><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著 →</a></span></div></main>
+</div></body></html>

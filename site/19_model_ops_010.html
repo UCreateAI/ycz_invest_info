@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10 · 模板与清单：直接抄 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="19_model_ops_index.html">19 · 模型运维</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<ul>
+<li><a href="19_model_ops_000.html">AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></li>
+<li><a href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></li>
+<li><a href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警</a></li>
+<li><a href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></li>
+<li><a href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估</a></li>
+<li><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></li>
+<li><a href="19_model_ops_006.html">06 · 选择能力：怎么知道&quot;我会不会选模型</a></li>
+<li><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著</a></li>
+<li><a href="19_model_ops_008.html">08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></li>
+<li><a href="19_model_ops_009.html">09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></li>
+<li><a class="cur" href="19_model_ops_010.html">10 · 模板与清单：直接抄</a></li>
+<li><a href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法</a></li>
+<li><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天</a></li>
+<li><a href="19_model_ops_013.html">13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据</a></li>
+</ul></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">19 · 模型运维　·　第 11/14 篇　·　专题文库：ai_model_ops/10_模板与清单.md</div><h1>10 · 模板与清单：直接抄</h1>
+<blockquote>
+<p>一句话：<strong>把"感觉"变成"表格"，把"争论"变成"字段"。</strong><br />
+本章所有模板都可以直接复制到 <code>state/</code> 或项目文档里。</p>
+</blockquote>
+<hr />
+<h2>1. 模型卡（Model Card）</h2>
+<blockquote>
+<p>对应仓库 <code>engine/model_card.py</code> 的 <code>ModelCard</code>。建议在此基础上扩展<br />
+<code>regime_map</code>、<code>kill_criteria</code>、<code>structural_assumptions</code> 三块——这三块是"运维"最需要的。</p>
+</blockquote>
+<pre><code class="language-yaml"># state/models/&lt;model_id&gt;/model_card.yaml
+model_id: sm_tsmom_l60
+version: 3
+family: momentum
+status: approved            # trained | evaluated | approved | active | rejected
+owner: research
+created_at: 2026-03-12
+approved_by: [research_lead, risk]
+approved_at: 2026-03-20
+
+# ---------- 它是什么 ----------
+thesis: &gt;
+  60 日时序动量在 ETF 上存在正溢价；用波动率目标控制回撤。
+ 赚的是&quot;趋势延续&quot;的钱，不是选股的钱。
+universe: cn_etf_13
+label_horizon: 20
+rebalance: monthly
+feature_set: [mom_20, mom_60, vol_20, ma_gap_60]
+segments:
+  train: [2018-01-01, 2022-12-31]
+  valid: [2023-01-01, 2023-12-31]
+  test:  [2024-01-01, 2026-10-23]
+embargo_days: 10
+cutoff: 2026-10-23
+
+# ---------- 它有多可信 ----------
+metrics:
+  sharpe: 0.82
+  annual_return: 0.121
+  max_drawdown: -0.148
+  turnover_annual: 4.2
+  dsr: 0.91
+  pbo: 0.31
+  oos_sharpe: 0.58
+trials_registered: 42
+
+# ---------- 它在什么天气里会亏 ----------
+regime_map:
+  good: [低波+趋势, 高波+趋势]
+  bad:  [高波+震荡]
+  worst_monthly: -0.038       # 高波震荡月均
+  evidence: &quot;2022-2026 分状态切片；ADX&lt;20 时条件收益为负&quot;
+  throttle: &quot;ADX&lt;20 时权重×0.5（待 OOS 验证）&quot;
+
+# ---------- 它依赖什么假设 ----------
+structural_assumptions:
+  - id: SA1
+    text: &quot;动量溢价在 ETF 上持续为正&quot;
+    check: &quot;rolling 12m momentum factor return &gt; 0&quot;
+  - id: SA2
+    text: &quot;ETF 可交易、无涨跌停导致的无法成交&quot;
+    check: &quot;fill_rate &gt; 0.9&quot;
+  - id: SA3
+    text: &quot;双边成本 &lt; 20bps&quot;
+    check: &quot;tca_roundtrip_bps &lt; 20&quot;
+
+# ---------- 什么时候必须停 ----------
+kill_criteria:
+  signal:
+    rule: &quot;IC20 &lt; 0.01 连续 20 日 且 同族 IC20 &gt; 0.02&quot;
+    action: pause
+  pnl:
+    rule: &quot;回撤 &gt; bootstrap P95 包络 且 同族同步&quot;
+    action: reduce
+  exec:
+    rule: &quot;实现差额 &gt; 回测假设 1.5× 连续 20 日&quot;
+    action: reduce
+  data:
+    rule: &quot;对账差异 ≠ 0 或 关键数据缺失 &gt; 5%&quot;
+    action: freeze
+  structural:
+    rule: &quot;SA1/SA2/SA3 任一失败&quot;
+    action: pause
+
+# ---------- 怎么复活 ----------
+revival:
+  min_shadow_days: 60
+  require:
+    - &quot;IC20 ≥ 0.02 连续 40 日&quot;
+    - &quot;影子净收益 &gt; 0 且 相对同族 ≥ 0&quot;
+    - &quot;结构假设全部通过&quot;
+    - &quot;近 20 日无 L0 事故&quot;
+  probation:
+    size: 0.2
+    days: 30
+    fail_if: &quot;实盘-影子偏离 &gt; 2pp 或 IC20 &lt; 0.02 连续 10 日&quot;
+
+# ---------- 容量与限制 ----------
+capacity:
+  soft_limit: 30000000
+  hard_limit: 50000000
+  basis: &quot;ADV 10% + 冲击弹性&quot;
+limitations:
+  - &quot;高波震荡月均 -3.8%&quot;
+  - &quot;不做空，牛市末端机会成本高&quot;
+  - &quot;容量约 3000 万&quot;
+</code></pre>
+<hr />
+<h2>2. 每日监控快照</h2>
+<h3>2.1 JSON（机器读）</h3>
+<pre><code class="language-json">{
+  &quot;date&quot;: &quot;2026-11-23&quot;,
+  &quot;model_id&quot;: &quot;sm_tsmom_l60&quot;,
+  &quot;version&quot;: 3,
+  &quot;state&quot;: &quot;L2&quot;,
+  &quot;L0&quot;: {
+    &quot;data_fresh&quot;: true,
+    &quot;reconcile_diff&quot;: 0.0,
+    &quot;fill_rate&quot;: 0.96,
+    &quot;reject_rate&quot;: 0.01
+  },
+  &quot;L1&quot;: {
+    &quot;ic20&quot;: 0.041,
+    &quot;icir20&quot;: 0.62,
+    &quot;hit_rate&quot;: 0.53,
+    &quot;monotonicity&quot;: 0.71,
+    &quot;max_psi&quot;: 0.08,
+    &quot;coverage&quot;: 0.96
+  },
+  &quot;L2&quot;: {
+    &quot;te_ratio&quot;: 1.08,
+    &quot;max_factor_drift_sigma&quot;: 0.21,
+    &quot;constraint_binding&quot;: 0.18,
+    &quot;turnover_annual&quot;: 4.4,
+    &quot;top10_weight&quot;: 0.42
+  },
+  &quot;L3&quot;: {
+    &quot;net_return_1d&quot;: 0.0031,
+    &quot;ewma_sharpe&quot;: 0.79,
+    &quot;drawdown&quot;: -0.041,
+    &quot;dd_p90&quot;: -0.062,
+    &quot;dd_ratio&quot;: 0.66,
+    &quot;tca_roundtrip_bps&quot;: 11.2
+  },
+  &quot;alerts&quot;: [],
+  &quot;health_score&quot;: 88,
+  &quot;action&quot;: &quot;none&quot;
+}
+</code></pre>
+<h3>2.2 Markdown（人读）</h3>
+<pre><code class="language-markdown">## 2026-11-23 模型健康日报
+
+| 模型 | 状态 | IC20 | PSI | 回撤/P90 | TCA | 告警 | 动作 |
+|---|---|---:|---:|---:|---:|---|---|
+| sm_tsmom_l60 | L2 | 0.041 | 0.08 | 0.66 | 11bps | — | — |
+| hier_b35m | P | 0.028 | 0.31 | — | — | 🔴 PSI | 归因 |
+| sif_carryw | H | 0.004 | 0.12 | — | — | — | 等复活评审 |
+
+**今日必做**：
+- [ ] hier_b35m：确认 turnover_20d 上游是否改口径
+- [ ] 检查明日是否有公司行动
+</code></pre>
+<hr />
+<h2>3. 停机决定单（Pause Decision Record）</h2>
+<pre><code class="language-yaml">decision_id: DEC-2026-08-15-001
+date: 2026-08-15
+type: pause
+model_id: hier_b35m_resmlp
+version: 2
+current_state: L1
+trigger:
+  - &quot;IC20 = 0.008（&lt; 0.01 连续 12 日）&quot;
+  - &quot;max PSI = 0.34（turnover_20d）&quot;
+  - &quot;影子 20 日 -2.1%，同族 +0.8%&quot;
+evidence:
+  l0: &quot;对账正常；数据无缺失&quot;
+  l1: &quot;IC/单调性/命中率同时下降；PSI 高&quot;
+  l2: &quot;换手 1.6×，约束绑定 42%&quot;
+  l3: &quot;回撤 -6.8%，P95 包络 -5.1%&quot;
+hypothesis: &quot;特征漂移导致信号失效（H1 + H4）&quot;
+counter_evidence: &quot;同族 IC 仍 0.03，说明不是全市场问题&quot;
+actions:
+  - &quot;停止新开仓，3 个交易日内平旧仓&quot;
+  - &quot;冻结影子：hier_b35m@v2，成本按最近 60 日 TCA&quot;
+  - &quot;不改参数；如需改 → v3，重新走 C&quot;
+review_dates: [2026-09-15, 2026-10-15, 2026-11-15]
+revival_gate: &quot;见 model_card.revival&quot;
+owner: PM
+approvers: [PM, risk]
+</code></pre>
+<hr />
+<h2>4. 复活评审单（Revival Review）</h2>
+<pre><code class="language-yaml">review_id: REV-2026-11-15-001
+model_id: hier_b35m_resmlp
+version: 2
+paused_at: 2026-08-15
+shadow_days: 62
+
+scorecards:
+  predictive:
+    ic20_mean: 0.036
+    icir20: 0.41
+    monotonicity: 0.58
+    max_psi: 0.19
+    pass: true
+  economic:
+    shadow_net: 0.021
+    shadow_sharpe: 0.62
+    excess_vs_peer: 0.011
+    excess_vs_bench: 0.004
+    pass: true
+  robustness:
+    subperiods_positive: &quot;2/3&quot;
+    param_retention: 0.54
+    placebo_p: 0.04
+    pass: true
+  structural:
+    sa1: true
+    sa2: true
+    sa3: true
+    pass: true
+
+decision: revive_probation
+probation:
+  target_weight: 0.2
+  days: 30
+  fail_if: &quot;实盘-影子偏离 &gt; 2pp 或 IC20 &lt; 0.02 连续 10 日&quot;
+
+conditions:
+  - &quot;先加 10%，两周无异常再加到 20%&quot;
+  - &quot;每日对比实盘 vs 影子&quot;
+approvers: [PM, risk, research]
+</code></pre>
+<hr />
+<h2>5. 切换实验设计单</h2>
+<pre><code class="language-yaml">switch_id: SW-2026Q4-001
+date: 2026-10-08
+incumbent: model_F@v2.1
+challenger: model_E@v0.9
+type: switch
+
+hypothesis: &quot;E 的 20 日 rank IC 比 F 高 0.015 以上，且扣费后年化超额 ≥ 3%&quot;
+primary_metric: &quot;并行影子日差年化&quot;
+secondary_metrics:
+  - &quot;Sharpe 差&quot;
+  - &quot;最大回撤差&quot;
+  - &quot;持仓重叠度&quot;
+  - &quot;TCA 差&quot;
+
+design: paired_shadow          # paired_shadow | interleaved | ABA | DiD | synthetic
+window: [2026-10-08, 2027-01-08]
+min_days: 60
+success: &quot;年化配对差 ≥ 3% 且 t ≥ 1.5 且 回撤不显著变差&quot;
+failure: &quot;年化配对差 ≤ 0 或 IC20 &lt; 0.02 连续 10 日&quot;
+cost_budget_bps: 40
+initial_weight: 0.3
+kill_rule: &quot;实盘-影子偏离 &gt; 2pp → 回到 incumbent&quot;
+approvers: [PM, risk]
+</code></pre>
+<hr />
+<h2>6. 决策日志（JSONL）</h2>
+<pre><code class="language-jsonl">{&quot;decision_id&quot;:&quot;DEC-2026-10-08-001&quot;,&quot;date&quot;:&quot;2026-10-08&quot;,&quot;type&quot;:&quot;switch&quot;,&quot;incumbent&quot;:&quot;model_F@v2.1&quot;,&quot;challenger&quot;:&quot;model_E@v0.9&quot;,&quot;menu&quot;:[&quot;model_A@v1&quot;,&quot;model_B@v2&quot;,&quot;model_C@v3&quot;,&quot;model_E@v0.9&quot;],&quot;ex_ante_prob&quot;:0.62,&quot;ex_ante_rank&quot;:1,&quot;expected_gain&quot;:0.03,&quot;switch_cost&quot;:0.004,&quot;window&quot;:[&quot;2026-10-08&quot;,&quot;2027-01-08&quot;],&quot;success_criteria&quot;:&quot;配对差年化≥3%且t≥1.5&quot;,&quot;failure_criteria&quot;:&quot;配对差≤0或IC20&lt;0.02连续10日&quot;,&quot;approver&quot;:[&quot;PM&quot;,&quot;risk&quot;],&quot;outcome&quot;:null}
+</code></pre>
+<p><strong>回填脚本伪代码</strong>：</p>
+<pre><code class="language-python">import json, datetime
+def fill_outcome(decision_id, realized_excess, menu_returns):
+    rec = load(decision_id)
+    rec[&quot;outcome&quot;] = &quot;success&quot; if realized_excess &gt;= 0.03 else &quot;failure&quot;
+    rec[&quot;realized_excess&quot;] = realized_excess
+    rec[&quot;menu_mean&quot;] = sum(menu_returns.values()) / len(menu_returns)
+    rec[&quot;selection_alpha&quot;] = realized_excess - rec[&quot;menu_mean&quot;]
+    save(rec)
+</code></pre>
+<hr />
+<h2>7. 归因报告（一页版）</h2>
+<pre><code class="language-markdown"># 归因报告 · &lt;model_id&gt; · &lt;start&gt;~&lt;end&gt;
+
+## 结论
+- 主因：&lt;环境错配 / 信号失效 / 执行 / 数据 / 容量 / 过拟合&gt;
+- 次因：
+- 证据强度：强 / 中 / 弱
+- 建议动作：降权 / 暂停 / 退役 / 修复
+
+## 1. P&amp;L 桥
+| 项目 | 收益 | 占总亏损 |
+|---|---:|---:|
+| 市场 beta | | |
+| 风格/行业 | | |
+| 特异 alpha | | |
+| 组合约束 | | |
+| 执行/成本 | | |
+| 残差 | | |
+
+## 2. 信号健康
+| 指标 | 期初 | 期末 | 判断 |
+|---|---:|---:|---|
+| IC20 | | | |
+| 单调性 | | | |
+| 命中率 | | | |
+| max PSI | | | |
+
+## 3. 执行
+| 项目 | 实际 | 假设 | 差 |
+|---|---:|---:|---:|
+| 滑点 | | | |
+| 延迟 | | | |
+| 未成交 | | | |
+
+## 4. 状态切片
+| 状态 | 月均收益 | 天数 |
+|---|---:|---:|
+
+## 5. 反事实
+- 影子：
+- 同族：
+- 基准：
+- 安慰剂：
+
+## 6. 证据强度与缺口
+- 强证据：
+- 弱证据：
+- 缺什么数据：
+
+## 7. 动作
+- 谁：
+- 做什么：
+- 复核日：
+- 验收标准：
+</code></pre>
+<hr />
+<h2>8. 模型健康证</h2>
+<pre><code class="language-yaml">certificate_id: HC-2026Q4-007
+model_id: sm_tsmom_l60
+version: 3
+issued_at: 2026-10-01
+expires_at: 2027-01-01
+grade: B
+
+evidence:
+  dsr: 0.91
+  pbo: 0.31
+  oos_sharpe: 0.58
+  shadow_60d_excess: 0.011
+  regime_coverage: [低波趋势, 高波趋势]
+  structural_checks_passed: true
+
+limitations:
+  - &quot;高波震荡月均 -3.8%&quot;
+  - &quot;容量约 3000 万&quot;
+
+reviewer: [research, risk]
+next_review: 2026-12-15
+status: valid              # valid | expiring | expired | revoked
+</code></pre>
+<p><strong>规则</strong>：到期未续 → 自动转 W（观察），不许按原预算继续跑。</p>
+<hr />
+<h2>9. 月度模型委员会议程</h2>
+<pre><code class="language-markdown"># 月度模型委员会 · 2026-11
+
+## 0. 上次行动项（10 min）
+- [ ] 行动 / 负责人 / 状态
+
+## 1. 决策回顾（20 min）
+| 决策 | 事前预期 | 实际 | 判断 |
+|---|---|---|---|
+| 停 B | 影子继续跌 | -3.1% | 停对 |
+| 加 E | 配对差 +3% | +0.3% | 证据不足 |
+
+## 2. 模型健康（30 min）
+| 模型 | 状态 | 健康分 | 变化 | 备注 |
+|---|---|---:|---|---|
+
+## 3. 暂停模型影子（20 min）
+- B：影子 -3.1%，同族 +1.2% → 建议退役
+- C：影子 +1.1%，基准 +3.5% → 继续观察
+
+## 4. 权重调整（20 min）
+| 模型 | 当前 | 建议 | 理由 |
+|---|---:|---:|---|
+
+## 5. 健康证续期（10 min）
+- 到期：3 个；建议续期：2 个；降级：1 个
+
+## 6. 行动项（10 min）
+- [ ] ...
+</code></pre>
+<hr />
+<h2>10. 季度"葬礼"模板</h2>
+<pre><code class="language-markdown"># 模型葬礼 · &lt;model_id&gt; · &lt;date&gt;
+
+## 生平
+- 上线时间 / 规模 / 主要业绩
+
+## 死因
+- 类型：漂移 / 过拟合 / 结构 / 容量 / 数据 / 执行
+- 证据：IC / 影子 / 同族 / 结构
+
+## 时间线
+| 日期 | 事件 | 证据 |
+|---|---|---|
+
+## 它教会我们什么
+- 1.
+- 2.
+
+## 哪些东西可以复用
+- 数据管道 / 因子 / 回测框架 / 执行代码
+
+## 替代方案
+- 谁接替 / 还是空着
+
+## 归档
+- 版本 / 报告 / 影子数据 / 决策单路径
+
+## 如果再来一次，我们会在哪一步做得不同
+- 1.
+- 2.
+</code></pre>
+<hr />
+<h2>11. 三张"十问"清单</h2>
+<h3>11.1 停机前 10 问</h3>
+<ol>
+<li>我查过 L0（对账/数据/版本）了吗？</li>
+<li>是信号坏了，还是盈亏坏了？</li>
+<li>同族是不是也在跌？</li>
+<li>回撤在 bootstrap 包络内吗？</li>
+<li>扣掉基准后还差吗？</li>
+<li>TCA 超假设了吗？</li>
+<li>是环境错配还是信号失效？有证据吗？</li>
+<li>能不能先降权，而不是停？</li>
+<li>停了之后影子怎么跑？谁负责？</li>
+<li>复活门槛和复核日定了吗？</li>
+</ol>
+<h3>11.2 复活前 10 问</h3>
+<ol>
+<li>影子跑够 60 日了吗？</li>
+<li>影子成本是 TCA 校准的吗？</li>
+<li>IC/单调性/PSI 恢复了吗？</li>
+<li>影子相对同族/基准为正吗？</li>
+<li>子区间稳定吗（≥2/3）？</li>
+<li>参数扰动还稳吗？</li>
+<li>结构假设全部通过吗？</li>
+<li>近 20 日有 L0 事故吗？</li>
+<li>我用的数据是不是决策窗用过的？</li>
+<li>试用期仓位、失败线、复核日定了吗？</li>
+</ol>
+<h3>11.3 切换前 10 问</h3>
+<ol>
+<li>有同期并行影子吗？</li>
+<li>两个模型用同一套约束/成本吗？</li>
+<li>持仓重叠度多少？</li>
+<li>新模型只是 beta/杠杆更高吗？</li>
+<li>切换成本算了多少？</li>
+<li>空窗期会影响比较吗？</li>
+<li>我是从多少个候选里挑的？计进 N 了吗？</li>
+<li>预注册的成功/失败标准写了吗？</li>
+<li>失败了我真的会退回去吗？</li>
+<li>这次切换占用了季度预算吗？</li>
+</ol>
+<hr />
+<h2>12. 一页纸 RACI 卡片</h2>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>提议</th>
+<th>批准</th>
+<th>执行</th>
+<th>知会</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新模型进 C</td>
+<td>研究</td>
+<td>研究负责人 + 风控</td>
+<td>研究</td>
+<td>PM</td>
+</tr>
+<tr>
+<td>C → P</td>
+<td>研究</td>
+<td>研究负责人</td>
+<td>研究/工程</td>
+<td>PM</td>
+</tr>
+<tr>
+<td>P → L1</td>
+<td>研究 + PM</td>
+<td>PM + 风控</td>
+<td>交易</td>
+<td>投委会</td>
+</tr>
+<tr>
+<td>L1 → L2</td>
+<td>PM</td>
+<td>投委会</td>
+<td>交易</td>
+<td>全体</td>
+</tr>
+<tr>
+<td>降权</td>
+<td>PM/风控</td>
+<td>PM</td>
+<td>交易</td>
+<td>研究</td>
+</tr>
+<tr>
+<td>暂停</td>
+<td>PM/风控</td>
+<td>PM + 风控</td>
+<td>交易</td>
+<td>投委会</td>
+</tr>
+<tr>
+<td>紧急冻结</td>
+<td>任何人</td>
+<td>事后补</td>
+<td>交易</td>
+<td>全体</td>
+</tr>
+<tr>
+<td>复活</td>
+<td>研究 + PM</td>
+<td>投委会</td>
+<td>交易</td>
+<td>风控</td>
+</tr>
+<tr>
+<td>退役</td>
+<td>研究 + PM</td>
+<td>投委会</td>
+<td>研究</td>
+<td>全体</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>13. 使用建议</h2>
+<ul>
+<li>不要一次上全部模板。<strong>先上模型卡 + 决策日志 + 停机单</strong>这三样；</li>
+<li>模板的字段可以少，但不能没有 <code>ex_ante</code>（事前）和 <code>review_date</code>（复核日）；</li>
+<li>所有模板都存成<strong>纯文本</strong>（YAML/JSONL/Markdown），方便 diff、审计、Agent 读取；</li>
+<li>每季度精简一次：半年没用过的字段删掉，避免形式主义。</li>
+</ul>
+<blockquote>
+<p>下一章 <a href="19_model_ops_011.html">11</a>：用 7 个故事把前面所有概念串起来。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="19_model_ops_009.html">← 09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></span><span><a href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法 →</a></span></div></main>
+</div></body></html>

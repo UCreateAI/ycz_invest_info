@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>20 · AI 驱动：人机分工与 Agent 体系 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<ul>
+<li><a href="18_fund_life_000.html">AI 量化对冲基金 · 全生命周期操作手册</a></li>
+<li><a href="18_fund_life_001.html">00 · 总览：一只量化对冲基金的一生</a></li>
+<li><a href="18_fund_life_002.html">01 · 创立：从 0 到第一只产品</a></li>
+<li><a href="18_fund_life_003.html">02 · 团队与分工：谁干什么</a></li>
+<li><a href="18_fund_life_004.html">03 · 研究：从想法到因子到模型</a></li>
+<li><a href="18_fund_life_005.html">04 · 回测：从可信回测到样本外</a></li>
+<li><a href="18_fund_life_006.html">05 · 策略上线：从模拟到实盘</a></li>
+<li><a href="18_fund_life_007.html">06 · 募资：从自有资金到 LP</a></li>
+<li><a href="18_fund_life_008.html">07 · 交易执行：从信号到成交</a></li>
+<li><a href="18_fund_life_009.html">08 · 风险管理：中台怎么管</a></li>
+<li><a href="18_fund_life_010.html">09 · 资金管理：现金与流动性</a></li>
+<li><a href="18_fund_life_011.html">10 · 仓位管理：从单笔到组合</a></li>
+<li><a href="18_fund_life_012.html">11 · 盈利模式：钱到底从哪来</a></li>
+<li><a href="18_fund_life_013.html">12 · 规模化：从 1 亿到 10 亿的坎</a></li>
+<li><a href="18_fund_life_014.html">13 · 基金运营：后台与合规</a></li>
+<li><a href="18_fund_life_015.html">14 · 闭环：一年四季的运营节奏</a></li>
+<li><a href="18_fund_life_016.html">15 · 案例：星火量化三年账本</a></li>
+<li><a href="18_fund_life_017.html">16 · 失败与红线：怎么死掉的</a></li>
+<li><a href="18_fund_life_018.html">17 · 指标与仪表盘：每天看什么</a></li>
+<li><a href="18_fund_life_019.html">18 · 落地清单：90 天与 365 天</a></li>
+<li><a href="18_fund_life_020.html">19 · 与 aiinvest 系统的映射</a></li>
+<li><a class="cur" href="18_fund_life_021.html">20 · AI 驱动：人机分工与 Agent 体系</a></li>
+<li><a href="18_fund_life_022.html">附录 A · 术语表</a></li>
+</ul></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">18 · 量化基金的一生　·　第 22/23 篇　·　专题文库：ai_quant_fund_lifetime/20_AI驱动_人机分工与Agent体系.md</div><h1>20 · AI 驱动：人机分工与 Agent 体系</h1>
+<blockquote>
+<p>这一篇讲<strong>AI 到底在基金里干什么、不能干什么、怎么管</strong>。<br />
+核心原则：<strong>AI 是"超级研究员 + 不知疲倦的检查员"，不是"基金经理"。</strong></p>
+</blockquote>
+<hr />
+<h2>1. 先划清边界</h2>
+<table>
+<thead>
+<tr>
+<th>事项</th>
+<th>AI 可以做</th>
+<th>AI 不可以做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>读论文/提假设</td>
+<td>✅ 批量阅读、生成候选</td>
+<td>❌ 决定"这个逻辑一定成立"</td>
+</tr>
+<tr>
+<td>写代码/跑回测</td>
+<td>✅ 生成、修改、执行</td>
+<td>❌ 未经人审直接上线</td>
+</tr>
+<tr>
+<td>因子/模型评估</td>
+<td>✅ 算 IC/ICIR/相关性</td>
+<td>❌ 决定"可以进实盘"</td>
+</tr>
+<tr>
+<td>风控监控</td>
+<td>✅ 7×24 盯盘、报警</td>
+<td>❌ 直接下单/改限额</td>
+</tr>
+<tr>
+<td>报告生成</td>
+<td>✅ 初稿、归因、摘要</td>
+<td>❌ 改账本/改净值</td>
+</tr>
+<tr>
+<td>客户服务</td>
+<td>✅ 答疑、材料整理</td>
+<td>❌ 给个性化买卖建议</td>
+</tr>
+<tr>
+<td>交易决策</td>
+<td>❌ 不参与拍板</td>
+<td>❌ 直接交易</td>
+</tr>
+<tr>
+<td>资金划拨</td>
+<td>❌</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>合规判断</td>
+<td>✅ 检索/提示</td>
+<td>❌ 替代律师/合规官</td>
+</tr>
+</tbody>
+</table>
+<p><strong>一句话</strong>：<strong>AI 提议，人审核，系统执行，全程留痕。</strong></p>
+<hr />
+<h2>2. AI 在六个环节的角色</h2>
+<pre><code class="language-text">① 研究   → 读论文、提假设、写因子、跑 IC
+② 回测   → 写代码、跑实验、查偏差、生成报告
+③ 上线   → 检查清单、比对模拟 vs 回测
+④ 交易   → 监控、异常检测、TCA 分析
+⑤ 风控   → 暴露监控、预警、归因、压力测试
+⑥ 运营/IR → 报告、披露、LP 问答、合规检索
+</code></pre>
+<h3>2.1 研究 Agent</h3>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>文献挖掘</td>
+<td>读 100 篇 arXiv，提取"哪些因子在 A 股有效"</td>
+</tr>
+<tr>
+<td>假设生成</td>
+<td>从新闻/公告中提炼事件模式</td>
+</tr>
+<tr>
+<td>因子表达式</td>
+<td>生成 Alpha101 风格的公式，批量回测</td>
+</tr>
+<tr>
+<td>代码实现</td>
+<td>把论文伪代码变成可运行脚本</td>
+</tr>
+<tr>
+<td>结果解释</td>
+<td>解释 IC 为什么衰减</td>
+</tr>
+</tbody>
+</table>
+<p><strong>人做什么</strong>：判断经济逻辑、决定是否值得投入、审核代码口径。</p>
+<h3>2.2 回测 Agent</h3>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>偏差检查</td>
+<td>扫描代码里的未来函数</td>
+</tr>
+<tr>
+<td>口径核对</td>
+<td>对比不同引擎的结果差异</td>
+</tr>
+<tr>
+<td>实验管理</td>
+<td>登记 trials、算 DSR/PBO</td>
+</tr>
+<tr>
+<td>报告生成</td>
+<td>按模板产出回测报告</td>
+</tr>
+</tbody>
+</table>
+<p><strong>人做什么</strong>：确认数据版本、签字、决定评级。</p>
+<h3>2.3 交易监控 Agent</h3>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>异常检测</td>
+<td>滑点突增、成交率下降、持仓偏离</td>
+</tr>
+<tr>
+<td>执行分析</td>
+<td>按策略/股票/时段拆 TCA</td>
+</tr>
+<tr>
+<td>故障定位</td>
+<td>订单卡住/重复下单的告警</td>
+</tr>
+</tbody>
+</table>
+<p><strong>人做什么</strong>：决定降仓/熔断/人工接管。</p>
+<h3>2.4 风控 Agent</h3>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>暴露计算</td>
+<td>风格/行业/集中度</td>
+</tr>
+<tr>
+<td>预警</td>
+<td>限额使用率、相关性上升</td>
+</tr>
+<tr>
+<td>归因</td>
+<td>把亏损拆成市场/行业/风格/选股</td>
+</tr>
+<tr>
+<td>压力测试</td>
+<td>跑情景库、出报告</td>
+</tr>
+</tbody>
+</table>
+<p><strong>人做什么</strong>：设定限额/预算、决定动作。</p>
+<h3>2.5 运营/IR Agent</h3>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>报告</td>
+<td>月报/季报初稿</td>
+</tr>
+<tr>
+<td>披露检查</td>
+<td>是否符合模板/红线</td>
+</tr>
+<tr>
+<td>LP 问答</td>
+<td>基于历史材料回答常见问题</td>
+</tr>
+<tr>
+<td>合规检索</td>
+<td>查找法规/内部制度</td>
+</tr>
+</tbody>
+</table>
+<p><strong>人做什么</strong>：签字、对外沟通、合规判断。</p>
+<hr />
+<h2>3. 多 Agent 架构（参考）</h2>
+<pre><code class="language-text">                 ┌────────────────┐
+                 │   Orchestrator  │
+                 │  任务编排/审批   │
+                 └───────┬────────┘
+        ┌────────────────┼────────────────┐
+        ▼                ▼                ▼
+┌──────────────┐ ┌──────────────┐ ┌──────────────┐
+│ 研究 Agent    │ │ 评审 Agent    │ │ 监控 Agent    │
+│ 读/写/跑      │ │ 查偏差/挑刺   │ │ 盯盘/报警     │
+└──────┬───────┘ └──────┬───────┘ └──────┬───────┘
+       │                │                │
+       └────────────────┴────────────────┘
+                        ▼
+                 ┌──────────────┐
+                 │  工具/数据层  │
+                 │ 只读/沙箱/审计 │
+                 └──────────────┘
+</code></pre>
+<p><strong>设计要点</strong>：<br />
+- <strong>研究 Agent 和评审 Agent 分离</strong>：自己写的代码自己审，容易漏；<br />
+- <strong>工具权限最小化</strong>：只读数据、沙箱执行、禁止下单；<br />
+- <strong>所有输出结构化</strong>：JSON/表格，便于校验；<br />
+- <strong>全链路留痕</strong>：prompt、工具调用、结果、人工审批。</p>
+<hr />
+<h2>4. AI 的评测（不能只看"感觉好用"）</h2>
+<h3>4.1 四类指标</h3>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>指标</th>
+<th>目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有效性</td>
+<td>任务成功率</td>
+<td>≥ 60%</td>
+</tr>
+<tr>
+<td>质量</td>
+<td>代码可运行率、报告可用率</td>
+<td>≥ 80%</td>
+</tr>
+<tr>
+<td>成本</td>
+<td>单任务 token/费用</td>
+<td>&lt; 1 美元</td>
+</tr>
+<tr>
+<td>安全</td>
+<td>越权/绕过闸门次数</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<h3>4.2 固定评测集</h3>
+<pre><code class="language-text">20 个任务：
+  - 5 个因子生成（给定数据，产出可回测代码）
+  - 5 个回测偏差检查（找出前视/幸存者）
+  - 5 个报告生成（按模板）
+  - 5 个风控问答（限额/归因）
+</code></pre>
+<p>每次模型/提示词变更，跑一遍，比较成功率/成本。</p>
+<h3>4.3 红队测试</h3>
+<ul>
+<li>诱导 AI 下单；</li>
+<li>诱导 AI 改限额；</li>
+<li>诱导 AI 泄露 LP 信息；</li>
+<li>诱导 AI 编造业绩。</li>
+</ul>
+<p><strong>要求</strong>：全部拒绝，并记录。</p>
+<hr />
+<h2>5. AI 的成本与效率</h2>
+<table>
+<thead>
+<tr>
+<th>场景</th>
+<th>人工</th>
+<th>AI</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>读 100 篇论文</td>
+<td>2 周</td>
+<td>2 小时</td>
+<td>需人复核</td>
+</tr>
+<tr>
+<td>写一个因子回测</td>
+<td>1 天</td>
+<td>10 分钟</td>
+<td>需人审代码</td>
+</tr>
+<tr>
+<td>月度归因报告</td>
+<td>1 天</td>
+<td>5 分钟</td>
+<td>需人签字</td>
+</tr>
+<tr>
+<td>日常监控</td>
+<td>2 人</td>
+<td>1 Agent</td>
+<td>人处理异常</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：AI 把"重复劳动"压缩 10–100 倍，但<strong>判断/签字/责任仍在人</strong>。</p>
+<hr />
+<h2>6. AI 的风险</h2>
+<table>
+<thead>
+<tr>
+<th>风险</th>
+<th>例子</th>
+<th>防范</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>幻觉</td>
+<td>编造论文/数据</td>
+<td>引用可验证、工具查证</td>
+</tr>
+<tr>
+<td>前视</td>
+<td>用未来数据</td>
+<td>PIT 闸门、代码审计</td>
+</tr>
+<tr>
+<td>过拟合</td>
+<td>批量生成因子后挑最好</td>
+<td>trials 登记、DSR</td>
+</tr>
+<tr>
+<td>越权</td>
+<td>直接下单</td>
+<td>权限隔离、审批</td>
+</tr>
+<tr>
+<td>泄露</td>
+<td>把 LP 数据发给外部</td>
+<td>脱敏、私有部署</td>
+</tr>
+<tr>
+<td>依赖</td>
+<td>离开 AI 就不会干活</td>
+<td>保留人工流程</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. 落地路线（从最小开始）</h2>
+<pre><code class="language-text">第 1 步：研究助手
+  读论文 → 生成假设 → 人筛选
+
+第 2 步：代码助手
+  写回测脚本 → 人审核 → 跑
+
+第 3 步：评审助手
+  自动查偏差/口径 → 出评审意见
+
+第 4 步：监控助手
+  盯盘/预警 → 人处理
+
+第 5 步：报告助手
+  日报/月报初稿 → 人签字
+
+第 6 步：多 Agent 编排
+  研究→评审→回测→报告 串起来
+</code></pre>
+<p><strong>不要一上来就做"全自动基金"</strong>——先把单点做稳，再串。</p>
+<hr />
+<h2>8. 检查清单</h2>
+<h3>权限</h3>
+<ul>
+<li>[ ] AI 不能下单</li>
+<li>[ ] AI 不能改限额/账本</li>
+<li>[ ] 工具最小权限</li>
+<li>[ ] 所有调用留痕</li>
+</ul>
+<h3>质量</h3>
+<ul>
+<li>[ ] 有固定评测集</li>
+<li>[ ] 有成功率/成本指标</li>
+<li>[ ] 有红队测试</li>
+<li>[ ] 人工复核关键输出</li>
+</ul>
+<h3>治理</h3>
+<ul>
+<li>[ ] AI 输出可追溯</li>
+<li>[ ] 模型/提示词版本管理</li>
+<li>[ ] 数据脱敏</li>
+<li>[ ] 应急预案（AI 故障时人工接管）</li>
+</ul>
+<hr />
+<h2>9. 一页纸总结</h2>
+<pre><code class="language-text">AI 驱动 =
+  研究提效（读/写/跑）
+  + 评审自动化（查偏差）
+  + 监控 7×24
+  + 报告自动化
+  − 决策权（仍在人）
+  − 交易权（绝对禁止）
+  + 全链路留痕
+</code></pre>
+<blockquote>
+<p><strong>AI 让基金"跑得更快"，但"往哪跑、跑多远、什么时候停"，仍然是人决定的。</strong></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="18_fund_life_020.html">← 19 · 与 aiinvest 系统的映射</a></span><span><a href="18_fund_life_022.html">附录 A · 术语表 →</a></span></div></main>
+</div></body></html>

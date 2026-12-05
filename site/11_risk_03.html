@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>压力测试 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="11_risk_index.html">11 · 风险管理</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<ul>
+<li><a href="11_risk_00.html">风险管理框架</a></li>
+<li><a href="11_risk_01.html">风险度量</a></li>
+<li><a href="11_risk_02.html">回撤与路径依赖</a></li>
+<li><a class="cur" href="11_risk_03.html">压力测试</a></li>
+<li><a href="11_risk_04.html">流动性与杠杆</a></li>
+<li><a href="11_risk_05.html">行为与治理风险</a></li>
+</ul></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">11 · 风险管理　·　第 4/6 篇</div><h1>压力测试</h1>
+<h2>1. 三种压力测试方法</h2>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>做法</th>
+<th>优点</th>
+<th>缺点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>历史重演</td>
+<td>用历史冲击场景</td>
+<td>真实、可信</td>
+<td>未必涵盖新风险</td>
+</tr>
+<tr>
+<td>假设情景</td>
+<td>设定参数冲击</td>
+<td>灵活</td>
+<td>主观</td>
+</tr>
+<tr>
+<td>反向压力</td>
+<td>问"亏多少会致命"</td>
+<td>直击要害</td>
+<td>不告诉概率</td>
+</tr>
+</tbody>
+</table>
+<h2>2. 历史情景</h2>
+<p><img alt="历史压力情景：同一次冲击下，各资产跌幅差异巨大" src="charts/11_risk/stress_table.png" /></p>
+<p><em>图 1　历史压力情景：同一次冲击下，各资产跌幅差异巨大。指定区间内的最大回撤（%）；2020 为疫情冲击，2022 为加息冲击。</em></p>
+<table>
+<thead>
+<tr>
+<th>资产</th>
+<th>2015 股灾</th>
+<th>2018 Q4</th>
+<th>2020 疫情</th>
+<th>2022 加息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标普500</td>
+<td>-14.06</td>
+<td>-19.78</td>
+<td>-33.92</td>
+<td>-25.43</td>
+</tr>
+<tr>
+<td>沪深300</td>
+<td>-46.70</td>
+<td>-13.04</td>
+<td>-16.08</td>
+<td>-28.65</td>
+</tr>
+<tr>
+<td>长期美债</td>
+<td>-3.30</td>
+<td>-4.75</td>
+<td>-15.73</td>
+<td>-35.97</td>
+</tr>
+<tr>
+<td>黄金</td>
+<td>-9.35</td>
+<td>-2.57</td>
+<td>-12.62</td>
+<td>-11.38</td>
+</tr>
+<tr>
+<td>比特币</td>
+<td>—</td>
+<td>-52.48</td>
+<td>-53.60</td>
+<td>-61.32</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　历史压力情景下的最大回撤（%）。指定区间的最大回撤；空白表示数据不足。　<a href="data/stress_scenarios.csv">下载 CSV</a></em></p>
+<p>四个典型情景：</p>
+<table>
+<thead>
+<tr>
+<th>情景</th>
+<th>特征</th>
+<th>最受伤的资产</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2015 股灾</td>
+<td>A 股杠杆去化</td>
+<td>A 股、小盘股</td>
+</tr>
+<tr>
+<td>2018 Q4</td>
+<td>美联储紧缩</td>
+<td>股票、信用债</td>
+</tr>
+<tr>
+<td>2020 疫情</td>
+<td>流动性危机</td>
+<td>所有风险资产</td>
+</tr>
+<tr>
+<td>2022 加息</td>
+<td>通胀 + 紧缩</td>
+<td>长债、成长股</td>
+</tr>
+</tbody>
+</table>
+<h2>3. 反向压力测试</h2>
+<p>不问"概率多大"，而问"能承受多大"：</p>
+<pre><code>1. 我的组合最大可承受回撤是多少？（如 20%）
+2. 哪些情景会导致 20% 回撤？
+3. 这些情景的概率有多大？
+4. 是否需要提前对冲？
+</code></pre>
+<p>这种方法能避免"概率小所以不担心"的麻痹。</p>
+<h2>4. 传导路径</h2>
+<p>压力测试不只是"资产价格跌多少"，还要看<strong>传导</strong>：</p>
+<pre><code>股票下跌 → 抵押品贬值 → 追加保证金 → 被迫卖出 → 进一步下跌
+        → 基金赎回 → 流动性冲击 → 相关性上升
+</code></pre>
+<p>杠杆与流动性是放大器。</p>
+<h2>5. 情景设计的原则</h2>
+<ol>
+<li><strong>涵盖多资产</strong>：股、债、商品、汇率、信用；</li>
+<li><strong>涵盖相关性变化</strong>：危机时相关性上升；</li>
+<li><strong>涵盖流动性</strong>：不是所有资产都能按市价卖出；</li>
+<li><strong>涵盖二阶效应</strong>：抵押品、保证金、赎回。</li>
+</ol>
+<h2>6. 一个简单的情景表</h2>
+<table>
+<thead>
+<tr>
+<th>情景</th>
+<th>股票</th>
+<th>债券</th>
+<th>商品</th>
+<th>汇率</th>
+<th>组合影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>温和衰退</td>
+<td>−15%</td>
+<td>+5%</td>
+<td>−10%</td>
+<td>美元 +3%</td>
+<td>−8%</td>
+</tr>
+<tr>
+<td>滞胀</td>
+<td>−25%</td>
+<td>−8%</td>
+<td>+15%</td>
+<td>美元 +5%</td>
+<td>−14%</td>
+</tr>
+<tr>
+<td>流动性危机</td>
+<td>−30%</td>
+<td>+8%</td>
+<td>−20%</td>
+<td>美元 +8%</td>
+<td>−18%</td>
+</tr>
+<tr>
+<td>软着陆</td>
+<td>+10%</td>
+<td>+2%</td>
+<td>+5%</td>
+<td>美元 −2%</td>
+<td>+8%</td>
+</tr>
+</tbody>
+</table>
+<p>（示意性假设，用于说明方法，不是预测。）</p>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 我做过压力测试吗？</li>
+<li>[ ] 情景是否涵盖股债商品汇率？</li>
+<li>[ ] 是否考虑了相关性上升？</li>
+<li>[ ] 是否考虑了流动性？</li>
+<li>[ ] 最坏情况下我会怎么做？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="11_risk_02.html">回撤与路径依赖</a> · <strong>下一篇</strong>：<a href="11_risk_04.html">流动性与杠杆</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="11_risk_02.html">← 回撤与路径依赖</a></span><span><a href="11_risk_04.html">流动性与杠杆 →</a></span></div></main>
+</div></body></html>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>因子体系 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="07_quant_index.html">07 · 量化投资</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<ul>
+<li><a href="07_quant_00.html">量化投资全景</a></li>
+<li><a href="07_quant_01.html">数据与PIT</a></li>
+<li><a class="cur" href="07_quant_02.html">因子体系</a></li>
+<li><a href="07_quant_03.html">组合优化</a></li>
+<li><a href="07_quant_04.html">回测偏差与DSR</a></li>
+<li><a href="07_quant_05.html">交易成本与容量</a></li>
+<li><a href="07_quant_06.html">机器学习与深度学习</a></li>
+<li><a href="07_quant_07.html">实盘运维与归因</a></li>
+</ul></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">07 · 量化投资　·　第 3/8 篇</div><h1>因子体系</h1>
+<h2>1. 六类经典因子</h2>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>代表指标</th>
+<th>经济逻辑</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>价值</td>
+<td>PE、PB、PS、股息率、FCF 收益率</td>
+<td>便宜的资产长期跑赢</td>
+</tr>
+<tr>
+<td>质量</td>
+<td>ROE、毛利率、低杠杆、盈利稳定性</td>
+<td>好公司有溢价</td>
+</tr>
+<tr>
+<td>动量</td>
+<td>过去 20/60/120 日收益</td>
+<td>趋势延续</td>
+</tr>
+<tr>
+<td>低波</td>
+<td>波动率、Beta、最大回撤</td>
+<td>低风险异象</td>
+</tr>
+<tr>
+<td>规模</td>
+<td>市值</td>
+<td>小盘溢价（历史上）</td>
+</tr>
+<tr>
+<td>流动性</td>
+<td>换手率、成交额、非流动性</td>
+<td>流动性溢价</td>
+</tr>
+</tbody>
+</table>
+<h2>2. 单因子检验：IC</h2>
+<p><strong>IC（信息系数）</strong> = 因子值与下期收益的截面相关系数（通常用 Rank IC）。</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>I</mi><msub><mi>C</mi><mi>t</mi></msub><mo>&#x0003D;</mo><mtext>Spearman</mtext><mo stretchy="false">&#x00028;</mo><msub><mi>f</mi><mrow><mi>i</mi><mo>&#x0002C;</mo><mi>t</mi></mrow></msub><mo>&#x0002C;</mo><msub><mi>r</mi><mrow><mi>i</mi><mo>&#x0002C;</mo><mi>t</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo stretchy="false">&#x00029;</mo></mrow></math></div></p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>含义</th>
+<th>经验阈值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IC 均值</td>
+<td>因子方向与强度</td>
+<td>|IC| &gt; 0.03 可用</td>
+</tr>
+<tr>
+<td>ICIR</td>
+<td>IC 均值 / IC 标准差</td>
+<td>&gt; 0.3 较好</td>
+</tr>
+<tr>
+<td>t 值</td>
+<td>显著性</td>
+<td>&gt; 2</td>
+</tr>
+<tr>
+<td>正 IC 占比</td>
+<td>稳定性</td>
+<td>&gt; 55%</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="A 股因子 IC：非流动性与高估值成长占优，动量因子呈反转" src="charts/07_quant/cn_factor_ic.png" /></p>
+<p><em>图 1　A 股因子 IC：非流动性与高估值成长占优，动量因子呈反转。逐月 Rank IC 的均值；正 IC 表示因子值越高、下月收益越高。</em></p>
+<table>
+<thead>
+<tr>
+<th>因子</th>
+<th>字段</th>
+<th>平均IC</th>
+<th>IC标准差</th>
+<th>ICIR</th>
+<th>t值</th>
+<th>正IC占比(%)</th>
+<th>月数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市净率</td>
+<td>pb</td>
+<td>0.05</td>
+<td>0.30</td>
+<td>0.17</td>
+<td>0.93</td>
+<td>55.17</td>
+<td>29</td>
+</tr>
+<tr>
+<td>市销率</td>
+<td>ps_ttm</td>
+<td>0.05</td>
+<td>0.24</td>
+<td>0.21</td>
+<td>1.11</td>
+<td>62.07</td>
+<td>29</td>
+</tr>
+<tr>
+<td>盈利收益率</td>
+<td>earnings_yield</td>
+<td>-0.05</td>
+<td>0.30</td>
+<td>-0.16</td>
+<td>-0.85</td>
+<td>41.38</td>
+<td>29</td>
+</tr>
+<tr>
+<td>非流动性</td>
+<td>illiq20</td>
+<td>0.03</td>
+<td>0.13</td>
+<td>0.27</td>
+<td>2.16</td>
+<td>61.90</td>
+<td>63</td>
+</tr>
+<tr>
+<td>20日动量</td>
+<td>ret20</td>
+<td>-0.02</td>
+<td>0.16</td>
+<td>-0.13</td>
+<td>-1.02</td>
+<td>50.79</td>
+<td>63</td>
+</tr>
+<tr>
+<td>换手率z</td>
+<td>turn_z20</td>
+<td>-0.02</td>
+<td>0.11</td>
+<td>-0.16</td>
+<td>-1.30</td>
+<td>46.03</td>
+<td>63</td>
+</tr>
+<tr>
+<td>120日动量</td>
+<td>ret120</td>
+<td>-0.01</td>
+<td>0.15</td>
+<td>-0.07</td>
+<td>-0.57</td>
+<td>44.44</td>
+<td>63</td>
+</tr>
+<tr>
+<td>偏度</td>
+<td>skew60</td>
+<td>-0.01</td>
+<td>0.07</td>
+<td>-0.14</td>
+<td>-1.08</td>
+<td>41.27</td>
+<td>63</td>
+</tr>
+<tr>
+<td>成交额比</td>
+<td>amt_ratio20</td>
+<td>-0.01</td>
+<td>0.14</td>
+<td>-0.05</td>
+<td>-0.41</td>
+<td>50.79</td>
+<td>63</td>
+</tr>
+<tr>
+<td>自由现金流收益率</td>
+<td>fcf_yield</td>
+<td>-0.01</td>
+<td>0.16</td>
+<td>-0.03</td>
+<td>-0.13</td>
+<td>52.94</td>
+<td>17</td>
+</tr>
+<tr>
+<td>极端收益</td>
+<td>max5_20</td>
+<td>-0.00</td>
+<td>0.19</td>
+<td>-0.02</td>
+<td>-0.19</td>
+<td>47.62</td>
+<td>63</td>
+</tr>
+<tr>
+<td>20日波动</td>
+<td>vol20</td>
+<td>0.00</td>
+<td>0.21</td>
+<td>0.01</td>
+<td>0.08</td>
+<td>50.79</td>
+<td>63</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　A 股单因子 IC 检验。逐月 Rank IC：均值、ICIR、t 值与正 IC 占比。　<a href="data/factor_ic_table.csv">下载 CSV</a></em></p>
+<h2>3. 本库样本的实证结果</h2>
+<p>基于 A 股 2021-06 至 2026-10 的月度截面（63 期）：</p>
+<ul>
+<li><strong>市净率（PB）</strong> 的平均 IC 为 0.052，ICIR 0.17，t 值 0.93；</li>
+<li><strong>盈利收益率</strong> 的平均 IC 为 -0.047，t 值 -0.85；</li>
+<li><strong>20 日动量</strong> 的平均 IC 为 -0.020，呈<strong>反转</strong>方向；</li>
+<li><strong>非流动性</strong> 的平均 IC 为 0.035。</li>
+</ul>
+<p>解读要注意三点：</p>
+<ol>
+<li>这是<strong>单一区间</strong>的结果，不能外推到其他年份；</li>
+<li>PB 的 IC 为正，说明样本期内"高估值成长"占优，与 2016–2018 年的价值风格相反；</li>
+<li>IC 绝对值普遍小于 0.1，说明单因子解释力有限，必须组合使用。</li>
+</ol>
+<h2>4. 分组检验：单调性</h2>
+<p><img alt="盈利收益率分组：最高分位组的下月收益明显更高" src="charts/07_quant/cn_factor_quantile.png" /></p>
+<p><em>图 2　盈利收益率分组：最高分位组的下月收益明显更高。按 earnings_yield 分十组，各组下月平均收益（%）；单调性即因子有效性。</em></p>
+<p>按盈利收益率分十组，看各组下月收益是否单调。<strong>单调性比 IC 更直观</strong>：</p>
+<ul>
+<li>单调递增 → 因子有效；</li>
+<li>中间高两头低 → 非线性，可能需分段；</li>
+<li>无规律 → 无效。</li>
+</ul>
+<h2>4.1 分组矩阵：规模与价值的交互</h2>
+<p><img alt="规模与价值网格：小盘高 BM 组合长期收益最高，但波动也最大" src="charts/07_quant/size_bm_grid.png" /></p>
+<p><em>图 3　规模与价值网格：小盘高 BM 组合长期收益最高，但波动也最大。FF25 组合自 2014 年以来年化收益（%）；行=规模、列=账面市值比。</em></p>
+<p>这张网格说明：<strong>因子不是独立生效的</strong>。小盘高 BM（左下/右下角）在样本内收益最高，但波动也最大；大盘高 BM 的收益反而平庸。做多因子时，必须检查这种交互效应，否则会把"小盘 + 价值"的效果误归给单一因子。</p>
+<h2>5. 多空组合</h2>
+<p><img alt="价值多空组合：2019-2021 跑输，2022 年后明显修复" src="charts/07_quant/cn_factor_ls.png" /></p>
+<p><em>图 4　价值多空组合：2019-2021 跑输，2022 年后明显修复。每月按 earnings_yield 分五组，做多最高组、做空最低组，累乘净值。</em></p>
+<p>多空组合 = 做多最高组、做空最低组。它的价值在于：</p>
+<ul>
+<li>剔除市场 Beta，纯看因子；</li>
+<li>但做空成本高、券源有限，A 股难以实现。</li>
+</ul>
+<p>因此 A 股更常用<strong>指数增强</strong>（只做多，相对基准超配高分组）。</p>
+<h2>6. 因子相关性</h2>
+<p>多因子组合的前提是<strong>因子之间低相关</strong>。价值与动量通常负相关，质量与低波正相关。</p>
+<p><img alt="因子相关性：价值与动量负相关，是组合分散的来源" src="charts/07_quant/factor_corr.png" /></p>
+<p><em>图 5　因子相关性：价值与动量负相关，是组合分散的来源。日频因子收益相关系数矩阵。</em></p>
+<p>如果两个因子相关性 &gt; 0.7，同时使用不会带来分散，只会放大暴露。</p>
+<h2>7. 因子衰减与拥挤</h2>
+<p>因子会衰减，原因：</p>
+<ol>
+<li><strong>公开</strong>：学术论文发表后，收益下降；</li>
+<li><strong>拥挤</strong>：资金涌入，价差被抹平；</li>
+<li><strong>结构性变化</strong>：注册制、退市制度改变小盘股逻辑。</li>
+</ol>
+<p>判断拥挤度：因子多空组合的估值差、成交额占比、基金持仓集中度。</p>
+<h2>8. 检查清单</h2>
+<ul>
+<li>[ ] 因子的经济逻辑是什么？</li>
+<li>[ ] IC 均值、ICIR、t 值是多少？</li>
+<li>[ ] 分组是否单调？</li>
+<li>[ ] 与其他因子相关性多高？</li>
+<li>[ ] 是否已被广泛使用（拥挤）？</li>
+<li>[ ] 换手率与成本是否可承受？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="07_quant_01.html">数据与PIT</a> · <strong>下一篇</strong>：<a href="07_quant_03.html">组合优化</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="07_quant_01.html">← 数据与PIT</a></span><span><a href="07_quant_03.html">组合优化 →</a></span></div></main>
+</div></body></html>

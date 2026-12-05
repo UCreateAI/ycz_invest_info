@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13-07 · 数字审计：同一策略为什么会有三个收益？ · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<ul>
+<li><a href="17_quant_wiki_000.html">AI 量化对冲基金知识库</a></li>
+<li><a href="17_quant_wiki_001.html">00 · 学习地图与能力模型</a></li>
+<li><a href="17_quant_wiki_002.html">01-00 · 量化对冲基金到底是什么</a></li>
+<li><a href="17_quant_wiki_003.html">01-01 · 全球资产 × 策略家族一张图</a></li>
+<li><a href="17_quant_wiki_004.html">01-02 · 模型家族地图：从线性回归到 LLM Agent</a></li>
+<li><a href="17_quant_wiki_005.html">01-03 · 从想法到实盘的十二道闸门</a></li>
+<li><a href="17_quant_wiki_006.html">01-04 · 知识图谱与术语表</a></li>
+<li><a href="17_quant_wiki_007.html">02-00 · 全球宏观四象限：增长、通胀、利率、流动性</a></li>
+<li><a href="17_quant_wiki_008.html">02-01 · 国家、地缘政治、行业轮动与产业链</a></li>
+<li><a href="17_quant_wiki_009.html">02-02 · 九类资产适用手册</a></li>
+<li><a href="17_quant_wiki_010.html">02-03 · 跨资产相关性、Regime 与危机传导</a></li>
+<li><a href="17_quant_wiki_011.html">02-04 · 全球数据地图与宏观案例复盘</a></li>
+<li><a href="17_quant_wiki_012.html">03-00 · 策略选择决策树 + 多因子选股</a></li>
+<li><a href="17_quant_wiki_013.html">03-01 · 趋势跟踪、时序动量与 CTA</a></li>
+<li><a href="17_quant_wiki_014.html">03-02 · 统计套利：配对、协整、OU 与 PCA</a></li>
+<li><a href="17_quant_wiki_015.html">03-03 · 事件驱动、文本信号、期权波动率与尾部</a></li>
+<li><a href="17_quant_wiki_016.html">03-04 · 做市、高频与订单簿</a></li>
+<li><a href="17_quant_wiki_017.html">03-05 · 机器学习、深度学习、强化学习与 LLM Agent</a></li>
+<li><a href="17_quant_wiki_018.html">03-06 · 策略适用性矩阵与负结果博物馆</a></li>
+<li><a href="17_quant_wiki_019.html">04-00 · 资产配置第一性原理、仓位与凯利</a></li>
+<li><a href="17_quant_wiki_020.html">04-01 · 组合优化 20 法：从均值方差到 HRP</a></li>
+<li><a href="17_quant_wiki_021.html">04-02 · 17 种风险度量、回撤控制与熔断</a></li>
+<li><a href="17_quant_wiki_022.html">04-03 · 压力测试、尾部风险、交易成本与容量</a></li>
+<li><a href="17_quant_wiki_023.html">04-04 · 组合层真实案例复盘</a></li>
+<li><a href="17_quant_wiki_024.html">05-00 · 评估总纲与收益/风险指标</a></li>
+<li><a href="17_quant_wiki_025.html">05-01 · 回测偏差、PIT 与前视审计</a></li>
+<li><a href="17_quant_wiki_026.html">05-02 · DSR、PBO 与多重检验：怎么判断“不是运气”</a></li>
+<li><a href="17_quant_wiki_027.html">05-03 · 稳健性三件套、准入评级、晋级与归因</a></li>
+<li><a href="17_quant_wiki_028.html">05-04 · 负结果的价值、模型葬礼与退役流程</a></li>
+<li><a href="17_quant_wiki_029.html">06-00 · AI 原生基金：组织、五闭环、权限与自治</a></li>
+<li><a href="17_quant_wiki_030.html">06-01 · 七层架构与接口契约</a></li>
+<li><a href="17_quant_wiki_031.html">06-02 · Agent 角色手册与多智能体协作模式</a></li>
+<li><a href="17_quant_wiki_032.html">06-03 · Prompt、记忆、工具、评测与重放</a></li>
+<li><a href="17_quant_wiki_033.html">06-04 · 数据工程、特征商店、因子工厂、模型工厂</a></li>
+<li><a href="17_quant_wiki_034.html">06-05 · 执行 OMS、监控运维、合规审计</a></li>
+<li><a href="17_quant_wiki_035.html">06-06 · AI Worker 时代的人机分工与 90 天落地路线</a></li>
+<li><a href="17_quant_wiki_036.html">07-00 · 四周模拟营：用 1000 万虚拟资金跑一遍基金全流程</a></li>
+<li><a href="17_quant_wiki_037.html">07-01 · 第 1 周：看懂一个策略</a></li>
+<li><a href="17_quant_wiki_038.html">07-02 · 第 2 周：跑通一次可复现回测</a></li>
+<li><a href="17_quant_wiki_039.html">07-03 · 第 3 周：组合构建与风控</a></li>
+<li><a href="17_quant_wiki_040.html">07-04 · 第 4 周：投委会答辩</a></li>
+<li><a href="17_quant_wiki_041.html">07-05 · 基金一日运行 + 危机周演习</a></li>
+<li><a href="17_quant_wiki_042.html">07-06 · 能力自评表与下一步</a></li>
+<li><a href="17_quant_wiki_043.html">08-00 · 项目全景：每个目录在基金里的位置</a></li>
+<li><a href="17_quant_wiki_044.html">08-01 · 数据、模型、策略资产清单</a></li>
+<li><a href="17_quant_wiki_045.html">08-02 · 关键回测结果索引（真实数字）</a></li>
+<li><a href="17_quant_wiki_046.html">08-03 · 运行手册、复现路径与已知坑</a></li>
+<li><a href="17_quant_wiki_047.html">09-00 · 文献地图与 30 篇必读</a></li>
+<li><a href="17_quant_wiki_048.html">09-01 · arXiv 检索、下载与精读模板</a></li>
+<li><a href="17_quant_wiki_049.html">09-02 · 经典书单、课程、数据源与工具</a></li>
+<li><a href="17_quant_wiki_050.html">10-00 · 公式与指标速查</a></li>
+<li><a href="17_quant_wiki_051.html">10-01 · 检查清单合集（可打印）</a></li>
+<li><a href="17_quant_wiki_052.html">10-02 · 面试题、模板与演练</a></li>
+<li><a href="17_quant_wiki_053.html">11-00 · 自上而下总框架：从全球宏观到基金组合</a></li>
+<li><a href="17_quant_wiki_054.html">11-01 · 全球增长与通胀：nowcast、surprise 与 regime 打分</a></li>
+<li><a href="17_quant_wiki_055.html">11-02 · 利率、收益率曲线与流动性：资产的“重力”</a></li>
+<li><a href="17_quant_wiki_056.html">11-03 · 汇率、资本流动与全球美元周期</a></li>
+<li><a href="17_quant_wiki_057.html">11-04 · 国家筛选：六张表、打分卡与可交易性</a></li>
+<li><a href="17_quant_wiki_058.html">11-05 · 行业轮动与产业链：从景气到瓶颈</a></li>
+<li><a href="17_quant_wiki_059.html">11-06 · 地缘政治事件图谱：从新闻到仓位</a></li>
+<li><a href="17_quant_wiki_060.html">11-07 · 战略配置 SAA 与战术偏离 TAA：从观点到权重</a></li>
+<li><a href="17_quant_wiki_061.html">11-08 · Regime 与策略匹配：什么市场用什么策略</a></li>
+<li><a href="17_quant_wiki_062.html">11-09 · 自上而下组合案例：从 2026 全球判断到 1000 万组合</a></li>
+<li><a href="17_quant_wiki_063.html">11-10 · 自上而下检查清单、数据字典与决策日志</a></li>
+<li><a href="17_quant_wiki_064.html">12-00 · 自下而上总框架：从数据/代码到基金</a></li>
+<li><a href="17_quant_wiki_065.html">12-01 · 数据管线实战：market.db、PIT 与数据证书</a></li>
+<li><a href="17_quant_wiki_066.html">12-02 · 因子研究实战：从表达式到 IC 报告</a></li>
+<li><a href="17_quant_wiki_067.html">12-03 · 模型训练实战：LightGBM、标签、走前验证与模型注册</a></li>
+<li><a href="17_quant_wiki_068.html">12-04 · 回测引擎实战：撮合、费用、T+1 与对账</a></li>
+<li><a href="17_quant_wiki_069.html">12-05 · 组合优化实战：从信号到权重与约束</a></li>
+<li><a href="17_quant_wiki_070.html">12-06 · 风险引擎实战：限额、预检、熔断与压力测试</a></li>
+<li><a href="17_quant_wiki_071.html">12-07 · 执行 OMS 实战：订单生命周期、切片与对账</a></li>
+<li><a href="17_quant_wiki_072.html">12-08 · Agent 编排实战：FundCycle、DAG、调度器与工具权限</a></li>
+<li><a href="17_quant_wiki_073.html">12-09 · 基金模拟实战：组织、多模型、资本分配与赛季</a></li>
+<li><a href="17_quant_wiki_074.html">12-10 · 从模型到基金：一个模型的“成人礼”</a></li>
+<li><a href="17_quant_wiki_075.html">12-11 · 自下而上检查清单：代码、复现、测试与发布</a></li>
+<li><a href="17_quant_wiki_076.html">13-00 · 盈利策略与模型实战榜（先读这页）</a></li>
+<li><a href="17_quant_wiki_077.html">13-01 · 资产实战手册：每类资产到底怎么赚钱</a></li>
+<li><a href="17_quant_wiki_078.html">13-02 · 策略卡：18 个值得先研究的盈利策略</a></li>
+<li><a href="17_quant_wiki_079.html">13-03 · 模型卡：从线性回归到 LLM Agent，哪些模型真的能赚钱</a></li>
+<li><a href="17_quant_wiki_080.html">13-04 · 组合配方：为什么“拼起来”比“选最强”更赚钱</a></li>
+<li><a href="17_quant_wiki_081.html">13-05 · 风险与失败手册：先想清楚怎么亏，再想怎么赚</a></li>
+<li><a href="17_quant_wiki_082.html">13-06 · 运行手册：从回测到模拟盘，怎么跑、怎么复现</a></li>
+<li><a class="cur" href="17_quant_wiki_083.html">13-07 · 数字审计：同一策略为什么会有三个收益？</a></li>
+<li><a href="17_quant_wiki_084.html">14 · 自有资金量化闭环</a></li>
+<li><a href="17_quant_wiki_085.html">14-00 · 自有资金闭环：定义、六环与七个常见错误</a></li>
+<li><a href="17_quant_wiki_086.html">14-01 · 资金分层、生存线与回撤承受力</a></li>
+<li><a href="17_quant_wiki_087.html">14-02 · 账户、券商与权限：自有资金的基础设施</a></li>
+<li><a href="17_quant_wiki_088.html">14-03 · 现金、流动性与资金效率</a></li>
+<li><a href="17_quant_wiki_089.html">14-04 · 杠杆、融资与资金成本</a></li>
+<li><a href="17_quant_wiki_090.html">14-05 · 税务、成本基准与盈亏台账</a></li>
+<li><a href="17_quant_wiki_091.html">14-06 · 绩效衡量：TWR、MWR 与机会成本</a></li>
+<li><a href="17_quant_wiki_092.html">14-07 · 个人风控与心理：人是最脆弱的环节</a></li>
+<li><a href="17_quant_wiki_093.html">14-08 · 小资金执行：成本、时点与故障处理</a></li>
+<li><a href="17_quant_wiki_094.html">14-09 · 法律边界：自有资金 vs 代客理财</a></li>
+<li><a href="17_quant_wiki_095.html">14-10 · 日常运行手册与复盘节奏</a></li>
+<li><a href="17_quant_wiki_096.html">14-11 · 从自有资金到家族办公室 / 私募基金</a></li>
+<li><a href="17_quant_wiki_097.html">14-12 · 知识缺口清单与补齐路线</a></li>
+<li><a href="17_quant_wiki_098.html">14-13 · 一页纸速查（打印版）</a></li>
+<li><a href="17_quant_wiki_099.html">14 · 模板使用说明</a></li>
+<li><a href="17_quant_wiki_100.html">月度报告模板（YYYY-MM）</a></li>
+</ul></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">17 · 量化基金知识库　·　第 84/101 篇　·　专题文库：ai_quant_fund_know/13_playbook/07_number_audit.md</div><h1>13-07 · 数字审计：同一策略为什么会有三个收益？</h1>
+<blockquote>
+<p>这一章是“防骗指南”：<strong>同一个策略在不同文档里数字不一样，不是一定有人造假，而是口径不同。</strong><br />
+你如果不注明口径，就会被数字骗；你如果不会审计，就会把 bug 当 alpha。</p>
+<p>读法：先看“冲突表”，再看“口径七问”，最后看“引用模板”。</p>
+</blockquote>
+<hr />
+<h2>1. 先记住一句话</h2>
+<blockquote>
+<p><strong>任何收益数字，必须同时带上：区间、资产池、成本、杠杆、持仓数、执行假设。</strong><br />
+缺一个，数字就不可比。</p>
+</blockquote>
+<p>本仓库最常见的“假冲突”来源：</p>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>例子</th>
+<th>影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>裸策略 vs 门控+杠杆</strong></td>
+<td>B2 +4.81% vs +10.5%</td>
+<td>差 5~6pp/年</td>
+</tr>
+<tr>
+<td><strong>不同模型</strong></td>
+<td>SIF final vs E2</td>
+<td>名字像，模型不同</td>
+</tr>
+<tr>
+<td><strong>累计 vs 年化</strong></td>
+<td>S23 +50.63%（累计） vs +11.23%/年</td>
+<td>差 4 倍</td>
+</tr>
+<tr>
+<td><strong>年化口径</strong></td>
+<td>3 年 vs 4 年 vs 4.1 年</td>
+<td>差 1~2pp</td>
+</tr>
+<tr>
+<td><strong>成本</strong></td>
+<td>0bps vs 10bps vs 23% 本金</td>
+<td>高换手差 10pp+</td>
+</tr>
+<tr>
+<td><strong>杠杆</strong></td>
+<td>1× vs 3×</td>
+<td>收益/回撤同倍放大</td>
+</tr>
+<tr>
+<td><strong>样本/种子</strong></td>
+<td>单窗 vs 4 窗；单 seed vs 多 seed</td>
+<td>显著性差异</td>
+</tr>
+<tr>
+<td><strong>选择偏差</strong></td>
+<td>节点冠军 vs 节点中位数</td>
+<td>组合 Sharpe 2.0 vs 1.0</td>
+</tr>
+<tr>
+<td><strong>合成/mock</strong></td>
+<td>期权合成、LLM mock</td>
+<td>不可当真实收益</td>
+</tr>
+<tr>
+<td><strong>数据修订</strong></td>
+<td>前复权数据更新</td>
+<td>结果 ±5~20pp</td>
+</tr>
+<tr>
+<td><strong>净值计算 bug</strong></td>
+<td>复利/对数收益</td>
+<td>结果放大 10~100 倍</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. 已知冲突逐条对账</h2>
+<h3>2.1 债券 B2：+4.81% 还是 +10.5%？</h3>
+<table>
+<thead>
+<tr>
+<th>版本</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>来源</th>
+<th>解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B2 裸策略</td>
+<td style="text-align: right;">+4.81%</td>
+<td style="text-align: right;">0.84</td>
+<td style="text-align: right;">10.5%</td>
+<td><code>Bond_models/README.md</code></td>
+<td>无门控、无波动定尺、无杠杆</td>
+</tr>
+<tr>
+<td>B2 门控 + 定尺 3%</td>
+<td style="text-align: right;">+10.5%</td>
+<td style="text-align: right;">1.66</td>
+<td style="text-align: right;">9.8%</td>
+<td><code>doc/models_eval/08</code></td>
+<td>利率上行门控 + 3% 波动目标（隐含杠杆）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<br />
+- 两者不是同一个东西；后者收益提升主要来自<strong>杠杆/波动定尺</strong>，不是“模型变强”；<br />
+- B2 真实超额只有约 <strong>+2.4pp/年</strong>，其余是票息 + 杠杆；<br />
+- 引用时必须写“门控 + 定尺 3%”。</p>
+<h3>2.2 债券 B3：+1.77% 还是 +6.0%？</h3>
+<table>
+<thead>
+<tr>
+<th>版本</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B3 裸策略</td>
+<td style="text-align: right;">+1.77%</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">4.8%</td>
+<td>无门控/无定尺</td>
+</tr>
+<tr>
+<td>B3 门控 + 定尺 3%</td>
+<td style="text-align: right;">+6.0%</td>
+<td style="text-align: right;">1.65</td>
+<td style="text-align: right;">3.7%</td>
+<td>杠杆/定尺放大</td>
+</tr>
+</tbody>
+</table>
+<p>同上：<strong>不要把 +6.0% 当纯 alpha</strong>。</p>
+<h3>2.3 股指期货：+7.3%/0.66/9.5% 还是 +7.3%/1.02/6.8%？</h3>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>来源</th>
+<th>是什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SIF final model</td>
+<td style="text-align: right;">+7.3%</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">9.5%</td>
+<td><code>stock_index_futures/README.md</code></td>
+<td>SMA200 闸门 × 贴水加权 × 波动目标 × carry 加权</td>
+</tr>
+<tr>
+<td>E2 逆波动率组合</td>
+<td style="text-align: right;">+7.3%</td>
+<td style="text-align: right;">1.02</td>
+<td style="text-align: right;">6.8%</td>
+<td><code>doc/models_eval/08</code></td>
+<td>把 LGBM 方向信号做成风险平价组合</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>名字不同、模型不同</strong>。一个是“贴水收割最终模型”，一个是“方向信号的逆波动组合”；<br />
+不要因为年化相同就以为是一个东西。</p>
+<h3>2.4 债券 × 股 50/50：+30.4% 累计、+9.5% 年化，4 年复合却只有 6.9%？</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">数值</th>
+<th>来源</th>
+<th>问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>累计</td>
+<td style="text-align: right;">+30.4%</td>
+<td><code>2026-11-15_全策略4年回测详细数据总表.md</code></td>
+<td>4 年累计</td>
+</tr>
+<tr>
+<td>报告年化</td>
+<td style="text-align: right;">+9.5%</td>
+<td>同上 / <code>08_模型排名总榜.md</code></td>
+<td>若 4 年，复合应约 6.9%</td>
+</tr>
+<tr>
+<td>4 年复合（计算）</td>
+<td style="text-align: right;">≈6.9%</td>
+<td><code>(1.304)^(1/4)−1</code></td>
+<td>与 9.5% 不符</td>
+</tr>
+<tr>
+<td>3 年复合（计算）</td>
+<td style="text-align: right;">≈9.2%</td>
+<td><code>(1.304)^(1/3)−1</code></td>
+<td>接近 9.5%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>年化疑似按 3 年口径</strong>（文档未统一）。<br />
+引用时优先用 <strong>Sharpe 2.04 / MDD 2.7%</strong>，年化写“报告 +9.5%（口径疑为 3 年）”。<br />
+<code>doc/backtest/2026-11-16_盈利风险排名_策略思想通俗详解.md</code> 也明确标注“年化口径疑为 3 年”。</p>
+<h3>2.5 HybridDual H2b_w60：+28.3%/1.03/24.8% 还是 +38%/1.40/13.6%？</h3>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ai_model/HybridDual/DESIGN.md</code></td>
+<td style="text-align: right;">4 年 +265.1% → 约 +38%/年</td>
+<td style="text-align: right;">1.40</td>
+<td style="text-align: right;">13.6%</td>
+<td>2026-11-04 数据快照，H2b_w60（L0+L2）</td>
+</tr>
+<tr>
+<td><code>doc/models_eval/10_优秀模型排序</code></td>
+<td style="text-align: right;">+28.3%</td>
+<td style="text-align: right;">1.03</td>
+<td style="text-align: right;">24.8%</td>
+<td>另一套评估产物/窗口/成本/去重口径</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>两套评测口径冲突</strong>，不要混用。<br />
+- 若引用 DESIGN，必须写“4 年 +265.1%、Sharpe 1.40、MDD 13.6%、2026-11-04 快照”；<br />
+- 若引用 10_eval，必须写“年化 +28.3%、Sharpe 1.03、MDD 24.8%、评估产物口径”；<br />
+- 两者都不能单独作为“未来可复制”的证据。</p>
+<h3>2.6 H2_w60：1.63 / +46.9% 是“不能引用”的旧数字</h3>
+<ul>
+<li><code>doc/models_eval/10</code> 把 <code>HybridDual_H2_w60</code> 列为 Sharpe 1.63、年化 +46.9%、MDD 24.8%、B 级；</li>
+<li>但 <code>ai_model/HybridDual/DESIGN.md</code> 明确勘误：<br />
+<strong>H2_w60 的旧数字含 L1 RegimeSizer β，β 曲线快照已失效，重跑 W1/W2/W3 收益漂移 ±10~21pp，不可复现</strong>；</li>
+<li>生产配置是 <strong>H2b_w60（不含 β）</strong>，应引用 H2b。</li>
+</ul>
+<p><strong>结论</strong>：<strong>H2_w60 = 消融冠军/不可复现；H2b_w60 = 生产配置</strong>。<br />
+看到“1.63/+46.9%”要先问“哪条 β 曲线”。</p>
+<h3>2.7 全球 46 节点组合：+5.76% 年化，累计 +38.4%，4 年复合却是 8.5%？</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">数值</th>
+<th>问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>累计</td>
+<td style="text-align: right;">+38.4%</td>
+<td>若 4 年，复合约 8.5%</td>
+</tr>
+<tr>
+<td>年化</td>
+<td style="text-align: right;">+5.76%</td>
+<td>与累计不一致，可能窗口 &gt;4 年</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>不要用“年化”横比</strong>；这个组合的价值是 <strong>Sharpe 2.03 / MDD 3.43%</strong>，<br />
+且它使用<strong>节点冠军</strong>，有选择偏差（DSR≥0.95 只有 3/46）。引用必须带这两条警告。</p>
+<h3>2.8 33 策略多样性：+69.38% 是累计，不是年化</h3>
+<ul>
+<li><code>ai_trading_diversity/README.md</code>：33 策略逆波动组合 <strong>累计 +69.38%、Sharpe 1.87、MDD 5.51%</strong>；</li>
+<li>4 年复合约 <strong>+14.1%/年</strong>；</li>
+<li>有些二手总结会写成“年化 69%”，这是错的。</li>
+</ul>
+<p><strong>结论</strong>：<strong>累计 ≠ 年化</strong>；看到大数字先问“几年”。</p>
+<h3>2.9 高盈利对冲 S23：+50.63% 是累计，年化 +11.23%</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>累计</td>
+<td style="text-align: right;">+50.63%</td>
+</tr>
+<tr>
+<td>年化</td>
+<td style="text-align: right;">+11.23%</td>
+</tr>
+<tr>
+<td>Sharpe</td>
+<td style="text-align: right;">0.90</td>
+</tr>
+<tr>
+<td>MDD</td>
+<td style="text-align: right;">8.87%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：S23 是“4 年 +50.6%”，不是“年化 50.6%”。<br />
+同理，第一批 S08 的 <strong>+14.39% 是 4 年累计</strong>，年化约 3.4%。</p>
+<h3>2.10 期权卖波动率：+181.69% 累计，年化 +17.42%，但不可当真实收益</h3>
+<ul>
+<li><code>ai_trade_types/README.md</code>：期权卖波动率 <strong>累计 +181.69%、年化 +17.42%、Sharpe 1.51、MDD 14.20%</strong>；</li>
+<li>但期权价格是 <strong>QVIX + BS 合成定价</strong>，没有 4 年逐合约历史；</li>
+<li>4 策略组合 +12.96%/年、Sharpe 1.47、MDD 7.96%，<strong>主要靠卖波动率压回撤</strong>；</li>
+<li>去掉卖波动率后，3 策略组合 +10.57%/年、Sharpe 0.93、MDD 14.0%。</li>
+</ul>
+<p><strong>结论</strong>：<strong>合成定价 + 尾部风险</strong>，只能作为研究方向；不能把 +17.42% 当可实现收益。</p>
+<h3>2.11 Agentic Trading：+15.61% 是 mock，不是真实 LLM</h3>
+<ul>
+<li><code>sota/README.md</code>：agentic_trading (mock) 4 年 +78.12%、年化 +15.61%、Sharpe 1.01、MDD 14.9%；</li>
+<li><strong>LLM 是规则 mock</strong>，没有接真实 LLM API；</li>
+<li>真实 LLM 的延迟、成本、幻觉、合规都未建模。</li>
+</ul>
+<p><strong>结论</strong>：<strong>mock 结果只能证明管线跑通</strong>，不能证明 LLM 能赚钱。</p>
+<h3>2.12 DRL：+14.04% 是桥接口径，不是原生 DRL</h3>
+<ul>
+<li><code>sota/README.md</code>：DRL 全量 +68.69%、年化 +14.04%、Sharpe 0.87、MDD 16.1%；</li>
+<li>原生连续权重约 +46.86%、年化 +10.14%；</li>
+<li>Ridge-only 消融 +79.19% 累计，PPO 排序为 <strong>−10.49pp</strong>；</li>
+<li>旧 +153.69% 已因一日前视作废。</li>
+</ul>
+<p><strong>结论</strong>：DRL 的“alpha”可能来自 Ridge 基座；引用必须写“桥接口径/原生口径”。</p>
+<h3>2.13 治理评级：A=0、B=6、C=11 还是 B=5？</h3>
+<ul>
+<li><code>doc/models_eval/08</code>：104 个模型，A=0、B=6、C=11；</li>
+<li><code>doc/models_eval/10</code>：577 个条目，去重后第一梯队 5 个 B；</li>
+<li>差异来自<strong>去重/样本门槛/日期</strong>。</li>
+</ul>
+<p><strong>结论</strong>：引用治理评级要带日期和口径；不要用“B 级有几个”当绝对真理。</p>
+<h3>2.14 424 次改进试验：DSR 0.34~0.72，全部 &lt;0.95</h3>
+<ul>
+<li><code>ai_trading_models_improve/output/RESULTS.md</code>（08_project 引用）：15 个账本 DSR 0.34~0.72，全部 &lt;0.95；</li>
+<li>但 <code>doc/models_eval/10</code> 有 DSR 0.999 的模型（HybridDual H2_w60）。</li>
+<li>差异来自<strong>试验族/候选数/DSR 计算口径</strong>；不是矛盾，而是“不同族的多重检验”。</li>
+</ul>
+<p><strong>结论</strong>：<strong>DSR 是族内相对量</strong>；跨族比较无意义。</p>
+<h3>2.15 <code>strategy/defensive_bear/003</code> 与 <code>ab_top5</code>：物理上不可信</h3>
+<table>
+<thead>
+<tr>
+<th>报告</th>
+<th>声称</th>
+<th>为什么不可信</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>strategy/defensive_bear/003/report.md</code></td>
+<td>244 天 +39,878%、年化 +48,555%、Sharpe 896.7、MDD 7.19%</td>
+<td>1 亿→398.8 亿；54% 波动下 399 倍不现实</td>
+</tr>
+<tr>
+<td><code>strategy/top_reversal_uptrend/ab_top5_tp_notp/comparison.md</code></td>
+<td>122 天 +2502%、Sharpe 50.0、MDD 75.69%</td>
+<td>同样超出物理上限；切分/标签/净值需审计</td>
+</tr>
+</tbody>
+</table>
+<p><strong>可能原因</strong>（按概率排序）：<br />
+1. 净值重复复利/把简单收益当对数收益（报告自己提过 expm1 bug）；<br />
+2. 标签用了未来价格（<code>Ref($close,-8)</code> 方向/对齐错误）；<br />
+3. 成交用了当日收盘/未来价格；<br />
+4. 未计成本/杠杆；<br />
+5. 训练/测试切分泄漏。</p>
+<p><strong>结论</strong>：<strong>在独立审计前，一律不引用</strong>。<br />
+这两个目录最大的价值，是提醒你“回测引擎/净值计算的一个 bug 能放大 100 倍”。</p>
+<hr />
+<h2>3. 口径七问（引用任何数字前先问）</h2>
+<ol>
+<li><strong>区间</strong>：3 年、4 年、4.1 年？W1~W4 还是单窗？</li>
+<li><strong>资产池</strong>：CSI300 PIT、全 A、全球 16 国、ETF 池？有没有幸存者偏差？</li>
+<li><strong>成本</strong>：佣金/印花税/过户费/滑点/冲击/融券费？多少 bps？</li>
+<li><strong>杠杆</strong>：1×、2×、3×？保证金/融资成本？</li>
+<li><strong>持仓</strong>：Top5、Top30、Top50？等权/风险平价/优化？</li>
+<li><strong>执行</strong>：T-1 信号/T 开盘？涨跌停/停牌/量约束？</li>
+<li><strong>口径</strong>：累计还是年化？CAGR 还是算术平均？扣费前/后？</li>
+</ol>
+<blockquote>
+<p>七问缺一，数字就不可比。</p>
+</blockquote>
+<hr />
+<h2>4. 证据可信度分级（数字版）</h2>
+<table>
+<thead>
+<tr>
+<th>级别</th>
+<th>特征</th>
+<th>本仓库例子</th>
+<th>用法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>绿</strong></td>
+<td>4 窗/扣费/可复现/低换手/参数高原</td>
+<td>B3 门控+定尺、M6、BroadUniverse 3 seed</td>
+<td>可作核心研究</td>
+</tr>
+<tr>
+<td><strong>黄</strong></td>
+<td>4 窗但单 seed/高换手/样本短/选择偏差</td>
+<td>sm_tsmom_l60、SIF final、GEM</td>
+<td>模拟盘/小仓</td>
+</tr>
+<tr>
+<td><strong>橙</strong></td>
+<td>单窗/网格最优/合成/mock/容量小</td>
+<td>跨境 ETF、期权卖波动率、Agentic mock</td>
+<td>只做研究</td>
+</tr>
+<tr>
+<td><strong>红</strong></td>
+<td>物理不可能/前视/净值 bug</td>
+<td>defensive_bear 003、ab_top5</td>
+<td>不引用</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>5. 引用模板（直接抄）</h2>
+<h3>5.1 单策略</h3>
+<pre><code class="language-text">在 2022-10 ~ 2026-10（4 窗链式）、CSI300 PIT、T-1 信号/T 开盘、扣费、
+Top30 月频、无杠杆的口径下，23 因子 LightGBM 年化 +13.3%、Sharpe 0.87、
+最大回撤 14.0%、月度胜率 55.1%（来源：ai_trading_factors/README.md；
+证据级 E2；未做行业/市值中性）。
+</code></pre>
+<h3>5.2 组合</h3>
+<pre><code class="language-text">债券 × 股指期货 50/50：4 年累计 +30.4%、报告年化 +9.5%（口径疑为 3 年；
+4 年复合约 6.9%）、Sharpe 2.04、最大回撤 2.7%、逐年全正；
+两腿相关性约 −0.07（来源：doc/models_eval/08；证据级 E1，但年化需重算）。
+</code></pre>
+<h3>5.3 不确定时</h3>
+<pre><code class="language-text">该数字来自 XX 报告，口径为 XX；与 YY 报告的差异主要来自
+（裸策略/门控/杠杆/区间/成本）；在未统一口径前，不做横比。
+</code></pre>
+<hr />
+<h2>6. 数字版本登记（建议维护）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>快照日期</th>
+<th>数据/版本</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 股多因子</td>
+<td>2026-11-17</td>
+<td>qlib bin + PIT 财务</td>
+<td>4 窗</td>
+</tr>
+<tr>
+<td>历史基金</td>
+<td>2026-11-18</td>
+<td>本地 ETF/CSI300 PIT</td>
+<td>34 策略</td>
+</tr>
+<tr>
+<td>债券</td>
+<td>2026-11-12</td>
+<td>中债/期货</td>
+<td>B1~B5</td>
+</tr>
+<tr>
+<td>股指期货</td>
+<td>2026-11-10</td>
+<td>主连+分合约</td>
+<td>展期校正</td>
+</tr>
+<tr>
+<td>全球</td>
+<td>2026-11-16</td>
+<td>16 国 ETF/股票</td>
+<td>1449 次</td>
+</tr>
+<tr>
+<td>全球 Type1</td>
+<td>2026-11-17</td>
+<td>25 策略</td>
+<td>10 万本金</td>
+</tr>
+<tr>
+<td>CTA</td>
+<td>2026-11-18</td>
+<td>97 资产</td>
+<td>21 策略</td>
+</tr>
+<tr>
+<td>多样性</td>
+<td>2026-11-18</td>
+<td>33 策略</td>
+<td>48 篇论文</td>
+</tr>
+<tr>
+<td>中国对冲</td>
+<td>2026-10-23</td>
+<td>10 策略</td>
+<td>970 天</td>
+</tr>
+<tr>
+<td>T+0</td>
+<td>2026-11</td>
+<td>转债/跨境/期权</td>
+<td>合成期权</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>2026-11-04</td>
+<td>β 快照</td>
+<td>H2_w60 不可复现</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>建议</strong>：每次引用数字，把“快照日期 + 数据版本 + 口径”写进报告脚注；<br />
+数据更新后，旧数字要么重跑，要么标注“历史快照，不复现”。</p>
+</blockquote>
+<hr />
+<h2>7. 最后一句话</h2>
+<blockquote>
+<p><strong>在量化里，最贵的不是模型，是“知道自己不知道”。</strong></p>
+<p>一个 Sharpe 1.0、口径清楚、可复现的策略，<br />
+比一个 Sharpe 5.0、来源不明、无法复现的“神迹”值钱 100 倍。</p>
+<p>回到实战榜：<a href="17_quant_wiki_076.html">00_index_and_top_picks.md</a>；<br />
+看风险：<a href="17_quant_wiki_081.html">05_risk_and_failure.md</a>。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="17_quant_wiki_082.html">← 13-06 · 运行手册：从回测到模拟盘，怎么跑、怎么复现</a></span><span><a href="17_quant_wiki_084.html">14 · 自有资金量化闭环 →</a></span></div></main>
+</div></body></html>

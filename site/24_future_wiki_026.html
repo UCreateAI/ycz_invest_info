@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<ul>
+<li><a href="24_future_wiki_000.html">万联 · AI 原生综合互联平台（UniversalConnect）</a></li>
+<li><a href="24_future_wiki_001.html">00 总论：为什么“连接”要重做</a></li>
+<li><a href="24_future_wiki_002.html">01 平台解剖：七个平台到底在连接什么</a></li>
+<li><a href="24_future_wiki_003.html">02 问题力学：创作者为什么越努力越不赚钱</a></li>
+<li><a href="24_future_wiki_004.html">03 核心思想：从“流量连接”到“意图连接”</a></li>
+<li><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么</a></li>
+<li><a href="24_future_wiki_006.html">05 供给侧：长尾、日常、高频、低频，怎么连成一张网</a></li>
+<li><a href="24_future_wiki_007.html">06 数据层：用户共享数据，怎么才不是“白送”</a></li>
+<li><a href="24_future_wiki_008.html">07 产能层：AI 调度、数字孪生与柔性制造</a></li>
+<li><a href="24_future_wiki_009.html">08 创作层：Agent 创作什么值钱，IP 怎么变成资产</a></li>
+<li><a href="24_future_wiki_010.html">09 结算层：消费者循环收益的真相</a></li>
+<li><a href="24_future_wiki_011.html">10 平台架构：六网一脑</a></li>
+<li><a href="24_future_wiki_012.html">11 冷启动与竞争：从哪个切口打，怎么打</a></li>
+<li><a href="24_future_wiki_013.html">12 度量与治理：怎么证明“更高效”，怎么不变成新地主</a></li>
+<li><a href="24_future_wiki_014.html">13 示例详解：十二个普通人的一天</a></li>
+<li><a href="24_future_wiki_015.html">14 质疑与回答：二十二个尖锐问题</a></li>
+<li><a href="24_future_wiki_016.html">15 路线图：2026 到 2035</a></li>
+<li><a href="24_future_wiki_017.html">16 数据源地图：制造、商品、创作，到底能拿到哪些数据</a></li>
+<li><a href="24_future_wiki_018.html">17 平台封锁：为什么巨头不给你“Agent 直连”</a></li>
+<li><a href="24_future_wiki_019.html">18 数据互联平台：采集、搜索、分析怎么真正落地</a></li>
+<li><a href="24_future_wiki_020.html">19 个人价值：Agent 如何把“我是谁”变成“可连接的资产”</a></li>
+<li><a href="24_future_wiki_021.html">20 个人价值关系网络：从“认识谁”到“谁愿意为你担保”</a></li>
+<li><a href="24_future_wiki_022.html">21 价值权力 51%：谁控制平台，谁承担后果</a></li>
+<li><a href="24_future_wiki_023.html">22 区块链利益分配：共同体账本怎么记、怎么分、怎么退出</a></li>
+<li><a href="24_future_wiki_024.html">23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></li>
+<li><a href="24_future_wiki_025.html">24 AI Agent 去中心互联：项目图谱与设计改进</a></li>
+<li><a class="cur" href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</a></li>
+<li><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来”</a></li>
+<li><a href="24_future_wiki_028.html">27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</a></li>
+<li><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权</a></li>
+<li><a href="24_future_wiki_030.html">29 可计算商业数据底座：让 Agent 查得懂、算得出、用得起</a></li>
+<li><a href="24_future_wiki_031.html">30 数据引擎商业化：从信息平台到实时世界基座</a></li>
+<li><a href="24_future_wiki_032.html">31 个人创作节点：开机即在线，创作即数据</a></li>
+<li><a href="24_future_wiki_033.html">32 最小盈利闭环：用一笔订单跑通平台</a></li>
+<li><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒</a></li>
+<li><a href="24_future_wiki_035.html">34 创作数据服务：游戏与短视频可行吗</a></li>
+<li><a href="24_future_wiki_036.html">智联环 · AI 智能循环互联体系（CivicLoop）</a></li>
+<li><a href="24_future_wiki_037.html">00 · 总论：为什么必须现在建这个平台</a></li>
+<li><a href="24_future_wiki_038.html">01 · 问题力学：生产力暴涨，为什么会走向生产关系对抗</a></li>
+<li><a href="24_future_wiki_039.html">02 · 核心思想：把“AI 增量”变成可循环的权利</a></li>
+<li><a href="24_future_wiki_040.html">03 · 平台架构：六层、四网、三池</a></li>
+<li><a href="24_future_wiki_041.html">04 · 规则宪法：十五条协议不变量</a></li>
+<li><a href="24_future_wiki_042.html">05 · 利益循环：钱的完整路径</a></li>
+<li><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户</a></li>
+<li><a href="24_future_wiki_044.html">07 · 顶部补贴底部：可持续的转移支付</a></li>
+<li><a href="24_future_wiki_045.html">08 · 使用手册：八类角色怎么用</a></li>
+<li><a href="24_future_wiki_046.html">09 · 权力结构：AI 权力如何分布、如何变换、如何制衡</a></li>
+<li><a href="24_future_wiki_047.html">10 · 进化路线：从创作平台到社会基础设施</a></li>
+<li><a href="24_future_wiki_048.html">11 · 风险、度量与验收：循环率仪表盘</a></li>
+<li><a href="24_future_wiki_049.html">12 · 示例详解：十二个普通人的账本</a></li>
+<li><a href="24_future_wiki_050.html">13 · 实施映射：ConnectHub 代码怎么改</a></li>
+<li><a href="24_future_wiki_051.html">14 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_052.html">智效网 · 数据驱动的知识工作生产力体系（DataDrivenWork）</a></li>
+<li><a href="24_future_wiki_053.html">00 · 总论：为什么“效率问题”变成了“数据与验证问题”</a></li>
+<li><a href="24_future_wiki_054.html">01 · 问题力学：知识工作的六个断点</a></li>
+<li><a href="24_future_wiki_055.html">02 · 核心思想：从“生成力”到“判断力”</a></li>
+<li><a href="24_future_wiki_056.html">03 · 效率公式：单位结论成本与复用率</a></li>
+<li><a href="24_future_wiki_057.html">04 · 平台架构：六层飞轮，一张网</a></li>
+<li><a href="24_future_wiki_058.html">05 · 数据底座：水厂、矿场与外脑</a></li>
+<li><a href="24_future_wiki_059.html">06 · 知识底座：事实、事件与记忆</a></li>
+<li><a href="24_future_wiki_060.html">07 · 验证底座：PIT、闸门与可证伪</a></li>
+<li><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生</a></li>
+<li><a href="24_future_wiki_062.html">09 · 互联协议：能力卡、协商与结算</a></li>
+<li><a href="24_future_wiki_063.html">10 · 商业互联：从流量生意到能力生意</a></li>
+<li><a href="24_future_wiki_064.html">11 · 投资互联：最严苛的压力测试</a></li>
+<li><a href="24_future_wiki_065.html">12 · 组织形态：一人公司与小微网络</a></li>
+<li><a href="24_future_wiki_066.html">13 · 度量体系：效率仪表盘</a></li>
+<li><a href="24_future_wiki_067.html">14 · 实施路线：从个人外脑到联邦网络</a></li>
+<li><a href="24_future_wiki_068.html">15 · 示例详解：十二个知识工作者的账本</a></li>
+<li><a href="24_future_wiki_069.html">16 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_070.html">AI 未来价值创造 · 总目录</a></li>
+<li><a href="24_future_wiki_071.html">00 · 总论：AI 时代真正的稀缺是需求</a></li>
+<li><a href="24_future_wiki_072.html">01 · 底层逻辑：智能成本崩塌后的五种迁移</a></li>
+<li><a href="24_future_wiki_073.html">02 · 需求创造：八种机制与判断公式</a></li>
+<li><a href="24_future_wiki_074.html">03 · 行业地图：24 个新需求赛道</a></li>
+<li><a href="24_future_wiki_075.html">04 · 商业模式：从卖工具到卖结果</a></li>
+<li><a href="24_future_wiki_076.html">05 · AI 原生组织：从金字塔到任务网络</a></li>
+<li><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界</a></li>
+<li><a href="24_future_wiki_078.html">07 · 护城河：模型商品化后，什么值钱</a></li>
+<li><a href="24_future_wiki_079.html">08 · 新巨头：九种可能形态</a></li>
+<li><a href="24_future_wiki_080.html">09 · 价值连接：平台、生态与 Agent 经济</a></li>
+<li><a href="24_future_wiki_081.html">10 · 实施路线图：企业、组织、个人、投资者</a></li>
+<li><a href="24_future_wiki_082.html">11 · 风险与反脆弱：价值创造的边界</a></li>
+<li><a href="24_future_wiki_083.html">12 · 案例库：50 个样本</a></li>
+<li><a href="24_future_wiki_084.html">13 · 工具包：需求真伪评分与商业模型</a></li>
+<li><a href="24_future_wiki_085.html">14 · 未来情景：2026 到 2035</a></li>
+<li><a href="24_future_wiki_086.html">15 · 参考与数据来源</a></li>
+<li><a href="24_future_wiki_087.html">16 · AI 能创造新的有价值的需求吗？证据、争论与判断</a></li>
+<li><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费</a></li>
+<li><a href="24_future_wiki_089.html">18 · 大裁员时代：AI 的效率红利如何变成普通人的收入与需求</a></li>
+<li><a href="24_future_wiki_090.html">19 · 小微组织生态：为什么 AI 时代需要更多“小而强”的组织</a></li>
+<li><a href="24_future_wiki_091.html">20 · 平台推荐、强强叠加与小微组织：AI 时代的新平台可能吗？</a></li>
+<li><a href="24_future_wiki_092.html">21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></li>
+<li><a href="24_future_wiki_093.html">22 · AI 危机的底层结构：为什么先受伤的是基层</a></li>
+<li><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地</a></li>
+<li><a href="24_future_wiki_095.html">24 · AI 时代的创作平台：游戏、短视频、短剧</a></li>
+<li><a href="24_future_wiki_096.html">AI 未来 · 名人观点库（notable）</a></li>
+<li><a href="24_future_wiki_097.html">00 · 共识地图：十二个判断</a></li>
+<li><a href="24_future_wiki_098.html">01 · 效率与就业：少人化不是终点</a></li>
+<li><a href="24_future_wiki_099.html">02 · 组织形态：从金字塔到智能体网络</a></li>
+<li><a href="24_future_wiki_100.html">03 · 新需求与行业地图：五道门与十二个赛道</a></li>
+<li><a href="24_future_wiki_101.html">04 · 新巨头：九种形态与价值捕获</a></li>
+<li><a href="24_future_wiki_102.html">05 · 金融与资本：生产力看多与估值看空</a></li>
+<li><a href="24_future_wiki_103.html">06 · 中国视角：大厂与创业者的组织实验</a></li>
+<li><a href="24_future_wiki_104.html">07 · 反方与实证：怀疑论者的证据</a></li>
+<li><a href="24_future_wiki_105.html">08 · 金句库：按主题索引</a></li>
+<li><a href="24_future_wiki_106.html">09 · 时间线：2023 到 2026 观点演化</a></li>
+<li><a href="24_future_wiki_107.html">10 · 方法与来源：证据分级与更新日志</a></li>
+<li><a href="24_future_wiki_108.html">11 · 观点对照矩阵：30 位人物 × 5 个问题</a></li>
+<li><a href="24_future_wiki_109.html">12 · 第二组声音：24 位 CEO、对冲基金经理、数学家与商业巨头</a></li>
+<li><a href="24_future_wiki_110.html">13 · 第三组声音：20 位行业精英的 AI 判断</a></li>
+<li><a href="24_future_wiki_111.html">人物档案 · 索引</a></li>
+<li><a href="24_future_wiki_112.html">李开复 · 创新工场董事长</a></li>
+<li><a href="24_future_wiki_113.html">梁文锋 · DeepSeek 创始人</a></li>
+<li><a href="24_future_wiki_114.html">马化腾 · 腾讯董事会主席兼 CEO</a></li>
+<li><a href="24_future_wiki_115.html">李彦宏 · 百度创始人</a></li>
+<li><a href="24_future_wiki_116.html">王兴 · 美团 CEO</a></li>
+<li><a href="24_future_wiki_117.html">吴泳铭 · 阿里巴巴 CEO</a></li>
+<li><a href="24_future_wiki_118.html">Bill Winters · Standard Chartered CEO</a></li>
+<li><a href="24_future_wiki_119.html">Brian Moynihan · Bank of America 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_120.html">David Solomon · Goldman Sachs CEO</a></li>
+<li><a href="24_future_wiki_121.html">Jamie Dimon · JPMorgan Chase CEO</a></li>
+<li><a href="24_future_wiki_122.html">Jane Fraser · Citigroup CEO</a></li>
+<li><a href="24_future_wiki_123.html">Ken Griffin · Citadel 创始人</a></li>
+<li><a href="24_future_wiki_124.html">Larry Fink · BlackRock CEO</a></li>
+<li><a href="24_future_wiki_125.html">Ray Dalio · Bridgewater 创始人</a></li>
+<li><a href="24_future_wiki_126.html">Ted Pick · Morgan Stanley 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_127.html">Bill Ackman · Pershing Square CEO</a></li>
+<li><a href="24_future_wiki_128.html">Cliff Asness · AQR 联合创始人</a></li>
+<li><a href="24_future_wiki_129.html">Dan Loeb · Third Point 创始人</a></li>
+<li><a href="24_future_wiki_130.html">Howard Marks · Oaktree 联合创始人</a></li>
+<li><a href="24_future_wiki_131.html">Stanley Druckenmiller · Duquesne Family Office</a></li>
+<li><a href="24_future_wiki_132.html">行业精英 · 索引</a></li>
+<li><a href="24_future_wiki_133.html">Adam Silver · NBA 总裁</a></li>
+<li><a href="24_future_wiki_134.html">Bernard Arnault · LVMH 董事长/CEO</a></li>
+<li><a href="24_future_wiki_135.html">Bob Iger · Disney 前 CEO</a></li>
+<li><a href="24_future_wiki_136.html">Brad Karp · Paul, Weiss 前主席</a></li>
+<li><a href="24_future_wiki_137.html">Dara Khosrowshahi · Uber CEO</a></li>
+<li><a href="24_future_wiki_138.html">Darren Woods · ExxonMobil 董事长/CEO</a></li>
+<li><a href="24_future_wiki_139.html">Doug McMillon · Walmart 前 CEO</a></li>
+<li><a href="24_future_wiki_140.html">Eric Topol · Scripps 心血管医生 / 数字医学</a></li>
+<li><a href="24_future_wiki_141.html">Jennifer Doudna · UC Berkeley / CRISPR 诺奖得主</a></li>
+<li><a href="24_future_wiki_142.html">John Ketchum · NextEra Energy CEO</a></li>
+<li><a href="24_future_wiki_143.html">John May · John Deere CEO</a></li>
+<li><a href="24_future_wiki_144.html">Jon Gray · Blackstone 总裁/COO</a></li>
+<li><a href="24_future_wiki_145.html">Kristalina Georgieva · IMF 总裁</a></li>
+<li><a href="24_future_wiki_146.html">Michael Crow · Arizona State University 校长</a></li>
+<li><a href="24_future_wiki_147.html">Palmer Luckey · Anduril 创始人</a></li>
+<li><a href="24_future_wiki_148.html">Robert Wachter · UCSF 内科主任</a></li>
+<li><a href="24_future_wiki_149.html">Roland Busch · Siemens CEO</a></li>
+<li><a href="24_future_wiki_150.html">Sal Khan · Khan Academy 创始人</a></li>
+<li><a href="24_future_wiki_151.html">Steve Hasker · Thomson Reuters CEO</a></li>
+<li><a href="24_future_wiki_152.html">Ted Sarandos · Netflix 联席 CEO</a></li>
+<li><a href="24_future_wiki_153.html">Garry Tan · Y Combinator CEO</a></li>
+<li><a href="24_future_wiki_154.html">Julie Sweet · Accenture CEO</a></li>
+<li><a href="24_future_wiki_155.html">Marc Andreessen · a16z 联合创始人</a></li>
+<li><a href="24_future_wiki_156.html">Peter Thiel · Founders Fund</a></li>
+<li><a href="24_future_wiki_157.html">Jeff Bezos · Amazon 创始人 / Prometheus 联合 CEO</a></li>
+<li><a href="24_future_wiki_158.html">Masayoshi Son · SoftBank 创始人/CEO</a></li>
+<li><a href="24_future_wiki_159.html">Stephen Schwarzman · Blackstone 董事长/CEO</a></li>
+<li><a href="24_future_wiki_160.html">Warren Buffett · Berkshire Hathaway 董事长</a></li>
+<li><a href="24_future_wiki_161.html">Alex Karp · Palantir CEO</a></li>
+<li><a href="24_future_wiki_162.html">Andy Jassy · Amazon CEO</a></li>
+<li><a href="24_future_wiki_163.html">Arvind Krishna · IBM CEO</a></li>
+<li><a href="24_future_wiki_164.html">Brian Chesky · Airbnb CEO</a></li>
+<li><a href="24_future_wiki_165.html">Dario Amodei · Anthropic CEO</a></li>
+<li><a href="24_future_wiki_166.html">Demis Hassabis · Google DeepMind CEO</a></li>
+<li><a href="24_future_wiki_167.html">Elon Musk · Tesla / SpaceX / xAI</a></li>
+<li><a href="24_future_wiki_168.html">Jensen Huang · Nvidia CEO</a></li>
+<li><a href="24_future_wiki_169.html">Larry Ellison · Oracle 联合创始人 / CTO / 董事长</a></li>
+<li><a href="24_future_wiki_170.html">Lisa Su · AMD CEO</a></li>
+<li><a href="24_future_wiki_171.html">Marc Benioff · Salesforce CEO</a></li>
+<li><a href="24_future_wiki_172.html">Mark Zuckerberg · Meta CEO</a></li>
+<li><a href="24_future_wiki_173.html">Patrick Collison · Stripe CEO</a></li>
+<li><a href="24_future_wiki_174.html">Sam Altman · OpenAI CEO</a></li>
+<li><a href="24_future_wiki_175.html">Satya Nadella · Microsoft CEO</a></li>
+<li><a href="24_future_wiki_176.html">Sundar Pichai · Google / Alphabet CEO</a></li>
+<li><a href="24_future_wiki_177.html">Tim Cook · Apple CEO（2026 年 9 月转任执行董事长）</a></li>
+<li><a href="24_future_wiki_178.html">Tobi Lütke · Shopify CEO</a></li>
+<li><a href="24_future_wiki_179.html">Bill Gates · Microsoft 创始人 / 慈善家</a></li>
+<li><a href="24_future_wiki_180.html">Cathy O&#x27;Neil · 数学家 / ORCAA 创始人</a></li>
+<li><a href="24_future_wiki_181.html">Daron Acemoglu · MIT 教授 / 诺贝尔经济学奖得主</a></li>
+<li><a href="24_future_wiki_182.html">Erik Brynjolfsson · Stanford 教授 / 数字经济学</a></li>
+<li><a href="24_future_wiki_183.html">Terence Tao · UCLA 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_184.html">Timothy Gowers · 剑桥大学 / Collège de France 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_185.html">Tyler Cowen · George Mason 大学教授 / Marginal Revolution</a></li>
+<li><a href="24_future_wiki_186.html">Yann LeCun · AMI Labs / 前 Meta 首席 AI 科学家</a></li>
+</ul></div></nav>
+<main><div class="meta">24 · AI 与未来　·　第 27/187 篇　·　专题文库：ai_future/connect_platform_universal/25_比特币以太坊原理_Agent互联与创作权益设计.md</div><h1>25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</h1>
+<blockquote>
+<p><strong>一句话：借比特币的“自托管、可验证、抗审查、条件支付”，借以太坊的“可编程合约、账户抽象、标准资产、Rollup”；不要借 PoW 能耗、10 分钟最终性、Gas 投机、Token 炒作、桥中心化。</strong></p>
+<p>这一册回答：比特币/以太坊到底解决了什么？哪些机制能迁移到 AI Agent 去中心互联、创作权益和商业平台？哪些必须丢掉？</p>
+</blockquote>
+<hr />
+<h2>1. 为什么还要研究比特币和以太坊</h2>
+<p>不是为了“信仰”，而是为了拆机制。两者解决的是同一个底层问题：</p>
+<blockquote>
+<p><strong>在没有共同信任方的情况下，如何证明“谁拥有什么、谁改了什么、谁该付钱”。</strong></p>
+</blockquote>
+<p>Agent 互联、创作权益、商业平台，本质上是同一个问题的三个变体：</p>
+<table>
+<thead>
+<tr>
+<th>场景</th>
+<th>要证明什么</th>
+<th>比特币/以太坊的启示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agent 互联</td>
+<td>这个 Agent 是谁、干过什么、能不能信</td>
+<td>地址/账户、交易历史、智能合约</td>
+</tr>
+<tr>
+<td>创作权益</td>
+<td>谁先创作、谁有权授权、收益怎么分</td>
+<td>时间戳、UTXO/账户、分账合约</td>
+</tr>
+<tr>
+<td>商业平台</td>
+<td>钱什么时候放、出了问题谁负责</td>
+<td>多签、时间锁、哈希锁、托管合约</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键：借“机制”，不借“叙事”。</strong></p>
+<hr />
+<h2>2. 比特币的十个原理</h2>
+<h3>2.1 UTXO：未花费的输出</h3>
+<ul>
+<li>比特币没有“账户余额”，只有一堆“未花费交易输出（UTXO）”；</li>
+<li>每笔交易消耗旧 UTXO，产生新 UTXO；</li>
+<li>优点：并行验证、避免双花、状态简单；</li>
+<li>缺点：复杂合约/状态管理困难。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>把“未结算的任务/未分配的权益”看成一笔“未花费的 claim”：完成交付才“花费”它，产生新的“收益/版权/信誉”输出。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要把创作权益硬做成 UTXO，复杂许可/衍生关系用账户模型更清晰；</li>
+<li>不要为了“UTXO 纯粹性”牺牲可读性。</li>
+</ul>
+<h3>2.2 PoW：用算力买“发言权”</h3>
+<ul>
+<li>矿工竞争记账，最长链代表共识；</li>
+<li>攻击者要掌握 &gt;51% 算力；</li>
+<li>代价是能源、矿池集中、专用硬件。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>“有成本的承诺”这个思想：Agent/创作者要获得信誉/排序/治理权，必须押上某种成本（质押、保证金、履约记录、审计）。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要把“工作量证明”理解成“耗电”；</li>
+<li>Agent 场景更适合“交付证明 + 质押 + 抽样验证”，不是算力竞赛。</li>
+</ul>
+<h3>2.3 最长链与概率最终性</h3>
+<ul>
+<li>比特币是概率最终性：6 个确认后“几乎不可逆”；</li>
+<li>没有绝对最终性，只有“重组成本越来越高”。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>交易/任务可以分阶段确认：<code>已提交 → 已交付 → 已验收 → 已最终</code>；高价值任务加挑战期。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>电商/Agent 交易不能等 60 分钟；</li>
+<li>用 BFT/检查点/挑战期做“秒级–分钟级”最终性。</li>
+</ul>
+<h3>2.4 难度调整：系统自适应</h3>
+<ul>
+<li>每 2016 个块调整难度，保持出块时间约 10 分钟；</li>
+<li>这是“负反馈”机制。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>平台可以动态调整“任务难度/验证强度/费率/奖励”，让系统在负载变化时保持稳定。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要用固定公式硬套业务；</li>
+<li>难度调整要有治理上限，防止操纵。</li>
+</ul>
+<h3>2.5 固定供给与减半</h3>
+<ul>
+<li>总量 2100 万，约每 21 万个块减半；</li>
+<li>制造稀缺性，也制造投机。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>贡献奖励可以有预算上限/递减曲线，防止无限通胀。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要把“通缩”当商业模式；</li>
+<li>创作/服务平台的奖励应跟真实收入挂钩，不是靠新买家。</li>
+</ul>
+<h3>2.6 Script：多签、时间锁、哈希锁</h3>
+<ul>
+<li>Bitcoin Script 支持多签、<code>OP_CHECKLOCKTIMEVERIFY</code>、哈希锁（HTLC）；</li>
+<li>这是“条件支付”的原始积木。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>托管、里程碑、原子交换、退款、争议冻结，都可以用“多签 + 时间锁 + 哈希锁”的组合表达。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要用非图灵完备脚本写复杂分账；</li>
+<li>复杂逻辑用 EVM/WASM 合约，简单条件用 Script 思路。</li>
+</ul>
+<h3>2.7 Mempool 与手续费市场</h3>
+<ul>
+<li>交易进内存池，矿工按费率排序；</li>
+<li>高拥堵时费率飙升，产生“插队”。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>意图/任务可以有一个“优先级市场”：急单付更高路由费，但要有公平排序/上限，防止 MEV。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要让“出价高”完全决定谁被服务；</li>
+<li>需要公平排序、批处理、反抢跑。</li>
+</ul>
+<h3>2.8 SPV / 轻客户端</h3>
+<ul>
+<li>轻节点不下载全链，只验证区块头 + Merkle 证明；</li>
+<li>这是“可验证但不重”的关键。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>跨 Hub、移动端、Agent 端不需要全链数据；用轻客户端 + Merkle 证明验证“这笔订单/版权/分账确实上链”。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>轻客户端有信任假设（最长链/检查点）；</li>
+<li>关键资产仍要多源验证。</li>
+</ul>
+<h3>2.9 自托管与私钥</h3>
+<ul>
+<li>“不是你的钥匙，就不是你的币”；</li>
+<li>好处：真正所有权；坏处：丢钥匙=丢资产。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>Agent 钱包要“用户自托管 + 社交恢复 + 多签 + 限额”，不是把私钥交给平台。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要让普通用户直接管理裸私钥；</li>
+<li>用智能账户/社交恢复/硬件钱包降低门槛。</li>
+</ul>
+<h3>2.10 抗审查与无许可</h3>
+<ul>
+<li>任何人可广播交易，无需许可；</li>
+<li>代价：非法内容/洗钱/诈骗。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>开放接入、可退出、可分叉，防止平台单方封禁。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不做“完全匿名、不可追责”；</li>
+<li>合规入口（KYC/AML）和可追责身份要保留。</li>
+</ul>
+<hr />
+<h2>3. 以太坊的十个原理</h2>
+<h3>3.1 账户模型：余额、nonce、代码</h3>
+<ul>
+<li>外部账户（EOA）与合约账户；</li>
+<li>每笔交易有 nonce，防重放；</li>
+<li>状态是全局的，合约可组合。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>Agent/创作者/作品都可以是“账户”：有余额、有历史、有权限、可被调用。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>全局状态会膨胀；</li>
+<li>业务数据放链下，链上只放状态根/关键状态。</li>
+</ul>
+<h3>3.2 EVM 与 Gas：可编程 + 计费</h3>
+<ul>
+<li>智能合约在 EVM 上执行；</li>
+<li>每个操作消耗 Gas，防止无限循环/滥用。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>Agent 调用工具/合约要有“预算/限额/计费”，防止死循环、刷接口、成本失控。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>Gas 价格波动会破坏用户体验；</li>
+<li>用稳定币/平台积分/赞助 Gas 平滑。</li>
+</ul>
+<h3>3.3 智能合约：自动执行</h3>
+<ul>
+<li>代码即规则，条件满足自动执行；</li>
+<li>好处：托管、分账、许可、治理；</li>
+<li>坏处：漏洞不可逆、代码≠法律。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>托管、里程碑、版税分账、许可到期、治理投票，都可以合约化。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要“代码即法律”绝对化；</li>
+<li>合约要有暂停、升级、仲裁、法律映射。</li>
+</ul>
+<h3>3.4 PoS、验证者与罚没</h3>
+<ul>
+<li>验证者质押 32 ETH，作恶被罚没；</li>
+<li>最终性由 Casper FFG 检查点提供；</li>
+<li>好处：能源低、经济安全；坏处：质押集中、治理 plutocracy。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>Agent/创作者/评估人可以质押/保证金，作恶罚没；信誉与责任绑定。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要让“质押多的人”垄断治理；</li>
+<li>设上限、平方根投票、身份/贡献权重。</li>
+</ul>
+<h3>3.5 最终性与检查点</h3>
+<ul>
+<li>以太坊 L1 最终性约 2 个 epoch（约 12.8 分钟）；</li>
+<li>L2 可以更快，但依赖 L1 安全。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>分层最终性：L2 秒级确认，L1 检查点最终；高价值交易等检查点。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>零售/Agent 交易不能等 13 分钟；</li>
+<li>用 BFT/乐观确认/挑战期做体验层。</li>
+</ul>
+<h3>3.6 EIP-1559：基础费 + 优先费</h3>
+<ul>
+<li>基础费被销毁，优先费给矿工/验证者；</li>
+<li>降低费用波动，增加通缩压力。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>费用 = 基础费（进金库/销毁）+ 优先费（给服务方）；基础费随拥堵调整。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要用“销毁”制造稀缺叙事；</li>
+<li>费用要可预测，最好稳定币计价。</li>
+</ul>
+<h3>3.7 Rollup / L2：执行链下，证明/数据上链</h3>
+<ul>
+<li>Optimistic Rollup：挑战期 + 欺诈证明；</li>
+<li>ZK Rollup：零知识证明；</li>
+<li>好处：低成本、高吞吐；坏处：桥风险、排序器中心化。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>高频创作/交易/微支付放 L2/状态通道，批量结算到 L1；关键证据上链。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要用单一多签桥；</li>
+<li>排序器要防审查/防 MEV。</li>
+</ul>
+<h3>3.8 ERC 标准：资产、账户、身份、任务</h3>
+<table>
+<thead>
+<tr>
+<th>标准</th>
+<th>作用</th>
+<th>创作/Agent 场景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ERC-20</td>
+<td>同质化代币</td>
+<td>结算币/积分（谨慎）</td>
+</tr>
+<tr>
+<td>ERC-721</td>
+<td>唯一 NFT</td>
+<td>唯一作品/权利凭证</td>
+</tr>
+<tr>
+<td>ERC-1155</td>
+<td>多版本</td>
+<td>版画/授权副本</td>
+</tr>
+<tr>
+<td>ERC-2981</td>
+<td>版税信息</td>
+<td>二级版税信号（非强制）</td>
+</tr>
+<tr>
+<td>ERC-4337</td>
+<td>账户抽象</td>
+<td>Agent 钱包/会话密钥</td>
+</tr>
+<tr>
+<td>ERC-6551</td>
+<td>Token Bound Account</td>
+<td>作品自己的收款账户</td>
+</tr>
+<tr>
+<td>ERC-8004</td>
+<td>Agent 身份/信誉/验证</td>
+<td>Agent 注册表</td>
+</tr>
+<tr>
+<td>ERC-8183</td>
+<td>Agent 任务托管</td>
+<td>创作委托/验收</td>
+</tr>
+</tbody>
+</table>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>用标准表达“资产/权利/账户/任务”，降低互操作成本。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不是每个东西都要发 NFT/Token；</li>
+<li>版税标准只是“信号”，不是“强制执行的版权”。</li>
+</ul>
+<h3>3.9 DAO 与链上治理</h3>
+<ul>
+<li>提案、投票、时间锁、金库；</li>
+<li>好处：透明、可审计；坏处：投票冷漠、巨鲸、贿选。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>51% 共同体治理、时间锁、金库多签、提案押金。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>不要用可交易代币做投票权；</li>
+<li>不要把所有运营决策都投票。</li>
+</ul>
+<h3>3.10 可组合性与模块化</h3>
+<ul>
+<li>合约可互相调用，形成“乐高”；</li>
+<li>模块化：执行/结算/DA/共识分离。</li>
+</ul>
+<p><strong>可借鉴：</strong></p>
+<blockquote>
+<p>Agent 能力可组合、跨 Hub 可插拔、执行/结算/存储可替换。</p>
+</blockquote>
+<p><strong>不要照搬：</strong></p>
+<ul>
+<li>组合会放大漏洞/清算风险；</li>
+<li>要有权限、限额、熔断。</li>
+</ul>
+<hr />
+<h2>4. 映射：Agent 去中心互联借什么</h2>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>比特币</th>
+<th>以太坊</th>
+<th>万联设计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>身份</td>
+<td>地址/UTXO</td>
+<td>账户/ENS/ERC-8004</td>
+<td>DID + VC + ERC-8004 兼容</td>
+</tr>
+<tr>
+<td>发现</td>
+<td>无</td>
+<td>合约注册表</td>
+<td>A2A AgentCard + OASF/ANP</td>
+</tr>
+<tr>
+<td>任务</td>
+<td>Script HTLC</td>
+<td>合约状态机</td>
+<td>ERC-8183 Job</td>
+</tr>
+<tr>
+<td>支付</td>
+<td>UTXO/Lightning</td>
+<td>ERC-20/x402/AP2</td>
+<td>x402 + AP2 + 法币</td>
+</tr>
+<tr>
+<td>托管</td>
+<td>多签/时间锁</td>
+<td>Escrow 合约</td>
+<td>里程碑 + 评估人</td>
+</tr>
+<tr>
+<td>信誉</td>
+<td>无</td>
+<td>ERC-8004 Reputation</td>
+<td>支付证明 + 挑战期</td>
+</tr>
+<tr>
+<td>验证</td>
+<td>PoW</td>
+<td>ZK/TEE/质押重执行</td>
+<td>分级验证</td>
+</tr>
+<tr>
+<td>治理</td>
+<td>矿工/节点</td>
+<td>DAO/合约</td>
+<td>51% 共同体</td>
+</tr>
+<tr>
+<td>跨 Hub</td>
+<td>SPV/HTLC</td>
+<td>轻客户端/桥</td>
+<td>轻客户端 + 原子交换</td>
+</tr>
+<tr>
+<td>创作</td>
+<td>OP_RETURN 时间戳</td>
+<td>NFT/ERC-2981</td>
+<td>权利凭证 + 许可 + 分账</td>
+</tr>
+<tr>
+<td>数据</td>
+<td>无</td>
+<td>DA/存储</td>
+<td>哈希上链 + 本地存储</td>
+</tr>
+</tbody>
+</table>
+<p><strong>一句话：</strong></p>
+<blockquote>
+<p><strong>比特币给“结算与条件支付”的骨架，以太坊给“合约与标准”的肌肉，A2A/MCP 给“互联”的神经，创作权益账本给“价值归属”的灵魂。</strong></p>
+</blockquote>
+<hr />
+<h2>5. 创作权益：从“版权声明”到“可执行权利”</h2>
+<h3>5.1 先把权利拆开</h3>
+<table>
+<thead>
+<tr>
+<th>权利</th>
+<th>内容</th>
+<th>能否转让</th>
+<th>链上表达</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>署名权</strong></td>
+<td>表明作者身份</td>
+<td>通常不可转让</td>
+<td>作品元数据 + 签名</td>
+</tr>
+<tr>
+<td><strong>修改权/保护作品完整权</strong></td>
+<td>防止歪曲/篡改</td>
+<td>通常不可转让</td>
+<td>版本哈希 + 变更记录</td>
+</tr>
+<tr>
+<td><strong>复制权</strong></td>
+<td>复制作品</td>
+<td>可许可/转让</td>
+<td>许可凭证</td>
+</tr>
+<tr>
+<td><strong>发行权</strong></td>
+<td>出售/出租 copies</td>
+<td>可许可/转让</td>
+<td>许可 + 分账</td>
+</tr>
+<tr>
+<td><strong>信息网络传播权</strong></td>
+<td>在线提供</td>
+<td>可许可/转让</td>
+<td>许可 + 访问控制</td>
+</tr>
+<tr>
+<td><strong>改编/翻译/汇编权</strong></td>
+<td>二创/衍生</td>
+<td>可许可/转让</td>
+<td>衍生谱系 + 分账</td>
+</tr>
+<tr>
+<td><strong>AI 训练权</strong></td>
+<td>用于模型训练</td>
+<td>需明确约定</td>
+<td>训练许可 + 审计</td>
+</tr>
+<tr>
+<td><strong>收益权/版税</strong></td>
+<td>分享收入</td>
+<td>可约定</td>
+<td>分账合约</td>
+</tr>
+<tr>
+<td><strong>撤回/终止权</strong></td>
+<td>合同约定的退出</td>
+<td>依合同</td>
+<td>时间锁 + 状态</td>
+</tr>
+</tbody>
+</table>
+<p><strong>法律边界：</strong></p>
+<ul>
+<li>署名权、修改权、保护作品完整权通常属于<strong>人身权</strong>，在很多法域不可转让；</li>
+<li>复制、发行、信息网络传播、改编等属于<strong>财产权</strong>，可以许可/转让；</li>
+<li>链上记录是<strong>证据与执行工具</strong>，不自动产生法律权利；</li>
+<li>具体以当地著作权法/合同法/税法为准，重要交易需法律意见。</li>
+</ul>
+<blockquote>
+<p>注：“AI 训练权”在多数法域不是一项独立的法定著作权，通常通过合同/许可约定；不要把它当成自动存在的法定权利。</p>
+</blockquote>
+<h3>5.2 创作权益账本：字段设计</h3>
+<pre><code class="language-yaml">work_id: work_20261130_001
+creator: did:web:example.com:creator:lin
+content:
+  hash: sha256:...
+  c2pa: manifest_...
+  created_at: 2026-11-30T10:00:00Z
+  legal_deposit: optional
+rights:
+  moral:
+    attribution: &quot;小林&quot;
+    integrity: true
+  economic:
+    reproduction: license_only
+    distribution: license_only
+    communication: license_only
+    adaptation: license_only
+    ai_training: opt_in
+license:
+  scope: [reproduction, communication, adaptation]
+  territory: CN
+  duration: 2026-12-01/2027-12-01
+  exclusivity: non_exclusive
+  compensation:
+    model: revenue_share
+    rate: 0.15
+    minimum: 0
+  revocation: 30_days_notice
+  audit: true
+royalty_split:
+  creator: 0.70
+  co_author: 0.10
+  platform: 0.04
+  data_reward: 0.02
+  tax_reserve: 0.14
+derivatives:
+  allowed: true
+  approval: creator
+  revenue_share: 0.20
+disputes: []
+</code></pre>
+<h3>5.3 合约模块</h3>
+<table>
+<thead>
+<tr>
+<th>模块</th>
+<th>功能</th>
+<th>关键点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>WorkRegistry</strong></td>
+<td>作品登记/哈希/时间戳/C2PA</td>
+<td>不存全文，只存哈希/指针</td>
+</tr>
+<tr>
+<td><strong>LicenseRegistry</strong></td>
+<td>许可条款/期限/地域/用途</td>
+<td>机器可读 + 法律合同</td>
+</tr>
+<tr>
+<td><strong>RoyaltySplitter</strong></td>
+<td>多方分账</td>
+<td>允许白名单/托管/税务预留</td>
+</tr>
+<tr>
+<td><strong>DerivativeRegistry</strong></td>
+<td>衍生谱系/授权/分账</td>
+<td>防止“洗稿”/断链</td>
+</tr>
+<tr>
+<td><strong>Dispute</strong></td>
+<td>侵权/违约/下架</td>
+<td>挑战期 + 专家 + 保险</td>
+</tr>
+<tr>
+<td><strong>Revocation</strong></td>
+<td>撤回/到期/终止</td>
+<td>时间锁 + 通知</td>
+</tr>
+<tr>
+<td><strong>AccessControl</strong></td>
+<td>访问/解密/授权</td>
+<td>链上许可 + 链下密钥</td>
+</tr>
+</tbody>
+</table>
+<h3>5.4 版税：标准只是信号，执行要靠合约</h3>
+<ul>
+<li>ERC-2981 只是“告诉市场版税是多少”，<strong>不保证市场执行</strong>；</li>
+<li>真正可执行的做法：</li>
+<li>平台内交易走自营合约/白名单市场；</li>
+<li>分账在托管合约里完成，不依赖二级市场自觉；</li>
+<li>跨平台用 VC/收据 + 法律合同 + 审计；</li>
+<li>对不执行版税的市场，限制授权/停止供版。</li>
+</ul>
+<p><strong>一句话：</strong></p>
+<blockquote>
+<p><strong>版税不是“写一个数字”，而是“钱在谁手里、按什么规则分”。</strong></p>
+</blockquote>
+<h3>5.5 AI 训练与 AI 生成</h3>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>设计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>作品是否允许训练</td>
+<td>许可里单独列 <code>ai_training: opt_in/opt_out</code></td>
+</tr>
+<tr>
+<td>训练补偿</td>
+<td>一次性/按使用/按收入分成</td>
+</tr>
+<tr>
+<td>训练审计</td>
+<td>数据来源清单 + 用途回执 + 第三方审计</td>
+</tr>
+<tr>
+<td>AI 生成内容</td>
+<td>记录提示词/模型/素材/C2PA，披露 AI 参与</td>
+</tr>
+<tr>
+<td>人类作者身份</td>
+<td>依当地法律；不要声称“纯 AI 独立创作”</td>
+</tr>
+<tr>
+<td>风格模仿</td>
+<td>风格通常不受版权保护；靠品牌/合同/社区</td>
+</tr>
+</tbody>
+</table>
+<p><strong>原则：</strong></p>
+<blockquote>
+<p><strong>默认不是“允许训练”，而是“明确授权”。</strong> 没有许可，不训练、不商用、不再分发。</p>
+</blockquote>
+<h3>5.6 侵权与争议</h3>
+<pre><code class="language-text">发现疑似侵权
+  → 取证（哈希/截图/C2PA/时间戳）
+  → 通知/下架（临时）
+  → 申辩/挑战期（7–30 天）
+  → 专家/仲裁
+  → 赔偿/恢复/保险
+</code></pre>
+<ul>
+<li>链上存证，链下法律程序；</li>
+<li>恶意投诉要有惩罚（保证金/信誉）；</li>
+<li>重复侵权者降权/清退；</li>
+<li>保险覆盖高价值作品。</li>
+</ul>
+<hr />
+<h2>6. 商业平台：借比特币/以太坊的“交易结构”</h2>
+<h3>6.1 商品/服务描述</h3>
+<ul>
+<li>商品：UCP/ACP + schema.org；</li>
+<li>服务/能力：A2A AgentCard + OASF；</li>
+<li>创作：WorkCard（作品/许可/价格/交付）；</li>
+<li>所有描述都要有“可验证字段”（哈希、证书、履约记录）。</li>
+</ul>
+<h3>6.2 订单与托管</h3>
+<pre><code class="language-text">询价 → 报价 → 选标 → 托管 → 交付 → 验收 → 分账 → 争议
+</code></pre>
+<ul>
+<li>借鉴 Bitcoin Script：多签 + 时间锁 + 哈希锁；</li>
+<li>借鉴 ERC-8183：Job 状态机 + Evaluator；</li>
+<li>借鉴 Lightning：小额高频走通道/批量结算；</li>
+<li>大额走托管 + 里程碑 + 保险。</li>
+</ul>
+<h3>6.3 分账</h3>
+<table>
+<thead>
+<tr>
+<th>角色</th>
+<th>分账</th>
+<th>依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>创作者</td>
+<td>主要</td>
+<td>作品/许可</td>
+</tr>
+<tr>
+<td>合作者</td>
+<td>约定</td>
+<td>贡献记录</td>
+</tr>
+<tr>
+<td>平台</td>
+<td>低费率</td>
+<td>路由/履约</td>
+</tr>
+<tr>
+<td>数据贡献者</td>
+<td>小额</td>
+<td>许可</td>
+</tr>
+<tr>
+<td>保险/税务</td>
+<td>预留</td>
+<td>合规</td>
+</tr>
+</tbody>
+</table>
+<p><strong>原则：</strong></p>
+<ul>
+<li>分账规则写进合同 + 合约；</li>
+<li>税务/保险单独账户；</li>
+<li>每笔分账有回执；</li>
+<li>争议时冻结，不自动放款。</li>
+</ul>
+<h3>6.4 争议</h3>
+<ul>
+<li>挑战期 + 证据 + 专家 + 保险；</li>
+<li>链上裁决哈希，链下法律执行；</li>
+<li>评估人/仲裁人质押，防止被收买。</li>
+</ul>
+<h3>6.5 信誉</h3>
+<ul>
+<li>只来自已结算订单；</li>
+<li>绑定支付回执/交付哈希/验收单；</li>
+<li>多维 + 衰减 + 挑战；</li>
+<li>跨平台可携带（VC/收据）。</li>
+</ul>
+<h3>6.6 跨 Hub</h3>
+<ul>
+<li>轻客户端验证对方状态；</li>
+<li>原子交换/托管；</li>
+<li>限额/熔断/延迟提款；</li>
+<li>不做单一多签桥。</li>
+</ul>
+<hr />
+<h2>7. 架构：比特币式结算 + 以太坊式执行 + Agent 互联 + 创作权益账本</h2>
+<pre><code class="language-text">┌──────────────────────────────────────────────────────────────┐
+│ 应用：创作工作台 │ Agent 市场 │ 商业平台 │ 版权许可 │ 治理     │
+├──────────────────────────────────────────────────────────────┤
+│ 权利/信任层：WorkRegistry │ License │ Royalty │ Dispute       │
+│              ERC-8004 │ VC │ C2PA │ 信誉证据                  │
+├──────────────────────────────────────────────────────────────┤
+│ 互联层：A2A │ MCP │ AP2 │ UCP │ ACP │ x402 │ ERC-8183        │
+├──────────────────────────────────────────────────────────────┤
+│ 执行层：EVM/WASM │ 账户抽象 │ Rollup/App-chain │ 批量结算     │
+├──────────────────────────────────────────────────────────────┤
+│ 结算层：BFT 最终性 │ 检查点 │ 轻客户端 │ 多签/时间锁          │
+└──────────────────────────────────────────────────────────────┘
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>借谁</th>
+<th>万联实现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>结算</td>
+<td>比特币的 UTXO/多签/时间锁/SPV</td>
+<td>BFT + 轻客户端 + 托管</td>
+</tr>
+<tr>
+<td>执行</td>
+<td>以太坊 EVM/Gas/合约/标准</td>
+<td>EVM/WASM + AA + ERC 标准</td>
+</tr>
+<tr>
+<td>互联</td>
+<td>A2A/MCP/AP2/UCP/ACP/x402</td>
+<td>协议适配层</td>
+</tr>
+<tr>
+<td>权利</td>
+<td>比特币时间戳 + 以太坊 NFT/版税</td>
+<td>WorkRegistry + License + Split</td>
+</tr>
+<tr>
+<td>治理</td>
+<td>比特币节点/以太坊 DAO</td>
+<td>51% 共同体 + 时间锁</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>8. 十二条设计改进</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>改进</th>
+<th>落到哪一册</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>创作权益账本：人身权/经济权分离</td>
+<td>08/19/25</td>
+</tr>
+<tr>
+<td>2</td>
+<td>作品登记 = 哈希 + C2PA + 时间戳 + 素材许可</td>
+<td>08/25</td>
+</tr>
+<tr>
+<td>3</td>
+<td>许可条款机器可读（范围/地域/期限/AI 训练）</td>
+<td>08/22/25</td>
+</tr>
+<tr>
+<td>4</td>
+<td>版税分账合约 + 白名单市场 + 税务预留</td>
+<td>09/22/25</td>
+</tr>
+<tr>
+<td>5</td>
+<td>AI 训练默认“需授权”，可审计/可撤回</td>
+<td>06/25</td>
+</tr>
+<tr>
+<td>6</td>
+<td>衍生作品谱系 + 分账 + 审批</td>
+<td>08/25</td>
+</tr>
+<tr>
+<td>7</td>
+<td>侵权争议：挑战期 + 专家 + 保险</td>
+<td>12/25</td>
+</tr>
+<tr>
+<td>8</td>
+<td>AgentCard/OASF + A2A/MCP 适配</td>
+<td>10/24</td>
+</tr>
+<tr>
+<td>9</td>
+<td>支付多轨：x402/AP2/ERC-8183/法币</td>
+<td>22/23/24</td>
+</tr>
+<tr>
+<td>10</td>
+<td>验证分级：自动/质检/TEE/ZK</td>
+<td>21/23/24</td>
+</tr>
+<tr>
+<td>11</td>
+<td>跨 Hub 轻客户端 + 原子结算</td>
+<td>23/24</td>
+</tr>
+<tr>
+<td>12</td>
+<td>51% 共同体治理 + 不可转让凭证</td>
+<td>21/22</td>
+</tr>
+</tbody>
+</table>
+<h3>8.1 创作权益的最小可行版本</h3>
+<ol>
+<li>作品发布时生成：<code>hash + C2PA + 时间戳 + 素材许可清单</code>；</li>
+<li>签署一份标准许可合同（可读文本 + 机器可读 JSON）；</li>
+<li>平台内交易走托管 + 分账合约；</li>
+<li>版税只对白名单市场/自营渠道生效；</li>
+<li>争议走“通知 → 下架 → 申辩 → 仲裁”；</li>
+<li>创作者可导出作品/许可/收益记录。</li>
+</ol>
+<p><strong>先做“证据 + 合同 + 分账”，再谈“链上版权”。</strong></p>
+<h3>8.2 Agent 互联的最小可行版本</h3>
+<ol>
+<li>每个能力提供 MCP Server；</li>
+<li>每个 Agent 发布 A2A AgentCard；</li>
+<li>任务用 ERC-8183 状态机托管；</li>
+<li>微支付用 x402，授权用 AP2；</li>
+<li>信誉只来自已结算订单；</li>
+<li>跨 Hub 用轻客户端，不用单一多签桥。</li>
+</ol>
+<hr />
+<h2>9. 度量</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>创作者收入中位数</strong></td>
+<td>median(月净收入)</td>
+<td>18 个月 +30%</td>
+</tr>
+<tr>
+<td><strong>版税回收率</strong></td>
+<td>实收版税 ÷ 应收版税</td>
+<td>≥ 90%</td>
+</tr>
+<tr>
+<td><strong>许可转化率</strong></td>
+<td>许可成交 ÷ 作品被浏览</td>
+<td>上升</td>
+</tr>
+<tr>
+<td><strong>侵权处理时长</strong></td>
+<td>投诉到下架/裁决</td>
+<td>≤ 7 天</td>
+</tr>
+<tr>
+<td><strong>争议率</strong></td>
+<td>争议 ÷ 交易</td>
+<td>≤ 2%</td>
+</tr>
+<tr>
+<td><strong>AI 训练许可覆盖率</strong></td>
+<td>有明确训练许可的作品 ÷ 被训练作品</td>
+<td>100%</td>
+</tr>
+<tr>
+<td><strong>跨平台迁移率</strong></td>
+<td>成功导出作品/许可/收益</td>
+<td>100%</td>
+</tr>
+<tr>
+<td><strong>复购率</strong></td>
+<td>同一买家再次购买/委托</td>
+<td>≥ 30%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>10. 落地路线</h2>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>时间</th>
+<th>做什么</th>
+<th>验收</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P0 证据</strong></td>
+<td>0–6 月</td>
+<td>作品哈希/C2PA/时间戳/合同模板</td>
+<td>100 件作品可验证</td>
+</tr>
+<tr>
+<td><strong>P1 许可</strong></td>
+<td>6–18 月</td>
+<td>许可 Registry、版税分账、白名单市场</td>
+<td>50 笔许可/分账</td>
+</tr>
+<tr>
+<td><strong>P2 互联</strong></td>
+<td>18–36 月</td>
+<td>AgentCard、A2A/MCP、ERC-8183 托管、跨 Hub</td>
+<td>100 笔付费任务</td>
+</tr>
+<tr>
+<td><strong>P3 共同体</strong></td>
+<td>36 月+</td>
+<td>创作者合作社/DAO、集体授权、跨 Hub 互认</td>
+<td>创作者收入中位数 +30%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>11. 反模式</h2>
+<table>
+<thead>
+<tr>
+<th>反模式</th>
+<th>为什么</th>
+<th>替代</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NFT = 版权</strong></td>
+<td>NFT 只是凭证，不自动转移版权</td>
+<td>合同 + 登记 + 许可</td>
+</tr>
+<tr>
+<td><strong>发币 = 创作收益</strong></td>
+<td>投机/监管/错配</td>
+<td>收入分成 + 版税</td>
+</tr>
+<tr>
+<td><strong>链上 = 法律</strong></td>
+<td>代码不等于判决</td>
+<td>法律实体 + 链上证据</td>
+</tr>
+<tr>
+<td><strong>版税靠市场自觉</strong></td>
+<td>多数市场不强制执行</td>
+<td>白名单 + 合约分账</td>
+</tr>
+<tr>
+<td><strong>AI 训练默认授权</strong></td>
+<td>侵权/争议</td>
+<td>opt-in + 补偿 + 审计</td>
+</tr>
+<tr>
+<td><strong>复杂 Tokenomics</strong></td>
+<td>难以理解/操纵</td>
+<td>简单分账 + 贡献凭证</td>
+</tr>
+<tr>
+<td><strong>匿名侵权</strong></td>
+<td>无法追责</td>
+<td>实名入口 + 信誉/保证金</td>
+</tr>
+<tr>
+<td><strong>版权流氓</strong></td>
+<td>滥用投诉</td>
+<td>投诉保证金 + 惩罚</td>
+</tr>
+<tr>
+<td><strong>全作品上链</strong></td>
+<td>贵/泄露</td>
+<td>哈希 + 链下存储</td>
+</tr>
+<tr>
+<td><strong>跳过合同</strong></td>
+<td>链上无法执行法律权利</td>
+<td>合同先行</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>12. 一句话总结</h2>
+<blockquote>
+<p><strong>比特币教我们“怎么在没有信任时证明所有权和完成条件支付”，以太坊教我们“怎么用合约和标准表达资产、身份、任务与治理”。</strong></p>
+<p><strong>创作权益的关键不是“发 NFT”，而是“人身权不可剥夺、经济权可许可、收益可分成、使用可审计、争议可追责”。</strong></p>
+<p><strong>Agent 互联的关键不是“再建一条链”，而是“接 A2A/MCP/AP2/UCP/x402/ERC-8004/ERC-8183，把履约、证据、分账、治理串起来”。</strong></p>
+</blockquote>
+<hr />
+<h2>13. 参考来源</h2>
+<ul>
+<li>Bitcoin: https://bitcoin.org/bitcoin.pdf</li>
+<li>Bitcoin Developer Guide: https://developer.bitcoin.org/</li>
+<li>Ethereum: https://ethereum.org/en/developers/docs/</li>
+<li>Ethereum PoS/Casper FFG: https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/</li>
+<li>EIP-1559: https://eips.ethereum.org/EIPS/eip-1559</li>
+<li>ERC-721: https://eips.ethereum.org/EIPS/eip-721</li>
+<li>ERC-1155: https://eips.ethereum.org/EIPS/eip-1155</li>
+<li>ERC-2981: https://eips.ethereum.org/EIPS/eip-2981</li>
+<li>ERC-4337: https://eips.ethereum.org/EIPS/eip-4337</li>
+<li>ERC-6551: https://eips.ethereum.org/EIPS/eip-6551</li>
+<li>ERC-8004: https://eips.ethereum.org/EIPS/eip-8004</li>
+<li>ERC-8183: https://eips.ethereum.org/EIPS/eip-8183</li>
+<li>C2PA: https://c2pa.org/</li>
+<li>A2A: https://a2a-protocol.org/</li>
+<li>MCP: https://modelcontextprotocol.io/</li>
+<li>AP2: https://ap2-protocol.org/</li>
+<li>UCP: https://ucp.dev/</li>
+<li>x402: https://www.x402.org/</li>
+</ul>
+<blockquote>
+<p>注：本册是技术与制度设计讨论，不构成法律意见；著作权/合同/税务/证券合规请咨询当地专业机构。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>返回：<a href="24_future_wiki_000.html">README</a> ｜ 关联：<a href="24_future_wiki_009.html">08 创作层</a> · <a href="24_future_wiki_020.html">19 个人价值</a> · <a href="24_future_wiki_023.html">22 共同体账本</a> · <a href="24_future_wiki_025.html">24 Agent 互联</a> · <a href="24_future_wiki_027.html">26 可行改进</a> · <a href="24_future_wiki_030.html">29 数据底座</a> · <a href="24_future_wiki_032.html">31 个人创作节点</a> · <a href="24_future_wiki_035.html">34 创作数据服务</a></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="24_future_wiki_025.html">← 24 AI Agent 去中心互联：项目图谱与设计改进</a></span><span><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来” →</a></span></div></main>
+</div></body></html>

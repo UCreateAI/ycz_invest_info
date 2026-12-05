@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公司与行业数据字典 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="14_data_index.html">14 · 数据字典</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<ul>
+<li><a href="14_data_00.html">数据字典总览</a></li>
+<li><a href="14_data_01.html">数据源清单</a></li>
+<li><a href="14_data_02.html">指标定义与口径</a></li>
+<li><a href="14_data_03.html">数据质量与陷阱</a></li>
+<li><a class="cur" href="14_data_04.html">公司与行业数据字典</a></li>
+</ul></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">14 · 数据字典　·　第 5/5 篇</div><h1>公司与行业数据字典</h1>
+<blockquote>
+<p><strong>一句话</strong>：行业与龙头分析最容易错的不是模型，而是<strong>股票池、行业映射、财务口径与报告期</strong>。<br />
+这一页把本项目新增的公司/行业数据表、字段和已知缺陷写清楚。</p>
+</blockquote>
+<h2>1. 表清单</h2>
+<table>
+<thead>
+<tr>
+<th>库</th>
+<th>表</th>
+<th>行数</th>
+<th>主要内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a_share_base</td>
+<td>dim_security</td>
+<td>6,110</td>
+<td>证券主表：行业、板块、指数成分</td>
+</tr>
+<tr>
+<td>a_share_base</td>
+<td>fact_financial_indicator</td>
+<td>26,554</td>
+<td>季度财务：营收、净利、ROE、毛利率、负债率</td>
+</tr>
+<tr>
+<td>a_share_base</td>
+<td>fact_fundamental</td>
+<td>696,478</td>
+<td>财报科目长表：利润表/资产负债表/现金流</td>
+</tr>
+<tr>
+<td>a_share_base</td>
+<td>fact_valuation_monthly</td>
+<td>110,728</td>
+<td>月频估值：PE/PB/PS/市值/股息率</td>
+</tr>
+<tr>
+<td>a_share_base</td>
+<td>fact_score_monthly</td>
+<td>220,985</td>
+<td>六维评分：质量/成长/价值/平衡/动量/稳定</td>
+</tr>
+<tr>
+<td>a_share_base</td>
+<td>fact_factor_monthly</td>
+<td>370,825</td>
+<td>月频因子：收益、波动、换手、拥挤、估值</td>
+</tr>
+<tr>
+<td>a_share_base</td>
+<td>fact_industry_daily</td>
+<td>106,700</td>
+<td>行业日频动量与波动（51 个行业）</td>
+</tr>
+<tr>
+<td>company_intel</td>
+<td>fact_metric_monthly</td>
+<td>7,114,090</td>
+<td>全球公司月频指标：增长、利润率、风险</td>
+</tr>
+<tr>
+<td>company_intel</td>
+<td>fact_score_total</td>
+<td>375,643</td>
+<td>公司总分与评级（全球/市场排名）</td>
+</tr>
+<tr>
+<td>company_intel</td>
+<td>fact_valuation_monthly</td>
+<td>264,689</td>
+<td>全球公司月频估值</td>
+</tr>
+<tr>
+<td>company_intel</td>
+<td>fact_price_monthly</td>
+<td>619,312</td>
+<td>全球公司月频价格与成交</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　公司与行业数据表清单。行数为当前数据库计数；字段为常用字段，完整字段见 design/09。　<a href="data/company_data_inventory.csv">下载 CSV</a></em></p>
+<p>三套数据库分工：</p>
+<table>
+<thead>
+<tr>
+<th>库</th>
+<th>覆盖</th>
+<th>强项</th>
+<th>局限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>a_share_base.db</code></td>
+<td>A 股约 6,110 只证券</td>
+<td>行业、财务、估值、评分、月频因子、行业日频动量</td>
+<td>行业映射只覆盖约 828 只</td>
+</tr>
+<tr>
+<td><code>company_intel.db</code></td>
+<td>全球约 5,690 家公司</td>
+<td>月频指标、评分、估值、价格</td>
+<td>美股仅 20 家样本（科技/平台为主）</td>
+</tr>
+<tr>
+<td><code>eco_miner.db</code></td>
+<td>全球宏观/市场序列</td>
+<td>中美宏观、利率、指数、行业指数</td>
+<td>公司基本面以 SEC CIK 为主，行业映射弱</td>
+</tr>
+</tbody>
+</table>
+<h2>2. 关键字段与口径</h2>
+<h3>2.1 A 股</h3>
+<table>
+<thead>
+<tr>
+<th>表</th>
+<th>字段</th>
+<th>口径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dim_security</code></td>
+<td><code>symbol</code> / <code>industry_l1</code></td>
+<td><code>SH</code>/<code>SZ</code>/<code>BJ</code> + 6 位代码；申万一级行业</td>
+</tr>
+<tr>
+<td><code>fact_financial_indicator</code></td>
+<td><code>report_date</code> / <code>revenue</code> / <code>net_income</code></td>
+<td>报告期；营收与净利润为<strong>年初至今累计</strong></td>
+</tr>
+<tr>
+<td>同上</td>
+<td><code>roe</code> / <code>gross_margin</code> / <code>debt_ratio</code></td>
+<td>报告期值；银行与制造业口径不同</td>
+</tr>
+<tr>
+<td><code>fact_valuation_monthly</code></td>
+<td><code>pe_ttm</code> / <code>pb</code> / <code>market_cap</code></td>
+<td>月末；PE 仅正盈利样本</td>
+</tr>
+<tr>
+<td><code>fact_score_monthly</code></td>
+<td><code>total_score</code> / <code>quality</code> …</td>
+<td>0–100 分；<code>method='v1.0'</code> 为全市场口径</td>
+</tr>
+<tr>
+<td><code>fact_factor_monthly</code></td>
+<td><code>ret20</code> / <code>ret250</code> / <code>vol60</code></td>
+<td>月频因子；收益为小数，展示时乘 100</td>
+</tr>
+<tr>
+<td><code>fact_industry_daily</code></td>
+<td><code>ind_mom20</code> / <code>ind_vol20</code></td>
+<td>51 个行业；日频动量与波动</td>
+</tr>
+</tbody>
+</table>
+<h3>2.2 全球公司</h3>
+<table>
+<thead>
+<tr>
+<th>表</th>
+<th>字段</th>
+<th>口径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fact_valuation_monthly</code></td>
+<td><code>market_cap</code> / <code>pe_ttm</code> / <code>pb</code></td>
+<td>月末；美元计价（样本内）</td>
+</tr>
+<tr>
+<td><code>fact_metric_monthly</code></td>
+<td><code>revenue_yoy</code> / <code>net_income_yoy</code> / <code>roe</code></td>
+<td>月频最新可得，可能滞后于估值月</td>
+</tr>
+<tr>
+<td><code>fact_score_total</code></td>
+<td><code>total_score</code> / <code>grade</code> / <code>rank_market</code></td>
+<td>相对排名；v1.0</td>
+</tr>
+<tr>
+<td><code>fact_price_monthly</code></td>
+<td><code>close</code></td>
+<td>月末收盘；部分为 ADR/代理价格</td>
+</tr>
+</tbody>
+</table>
+<h2>3. 行业龙头的选择规则</h2>
+<ol>
+<li>行业：<code>dim_security.industry_l1</code>（申万一级）；</li>
+<li>市值：<code>fact_factor_monthly.market_cap</code> 最新月末；</li>
+<li>行业内按市值降序，取前 3，展示第 1；</li>
+<li>财务：<code>fact_financial_indicator</code> 最近报告期；</li>
+<li>评分：<code>fact_score_monthly</code> 最新月、<code>method='v1.0'</code>；</li>
+<li>回撤：月频 <code>price</code> 的 5 年最大峰谷跌幅。</li>
+</ol>
+<blockquote>
+<p>规则写死，换一个月重新构建，名单会随市值变化。不要把它当静态“核心资产池”。</p>
+</blockquote>
+<h2>4. 已知缺陷</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>缺陷</th>
+<th>影响</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D12</td>
+<td>行业映射仅 828 / 6,110</td>
+<td>大量小票不在行业龙头样本</td>
+<td>文中注明“有行业映射的样本”</td>
+</tr>
+<tr>
+<td>D13</td>
+<td><code>fact_financial_indicator</code> 仅 589 只</td>
+<td>部分行业龙头财务为空</td>
+<td>表中显示“—”，不补数</td>
+</tr>
+<tr>
+<td>D14</td>
+<td><code>fact_valuation_monthly</code> 仅 1,303 只</td>
+<td>估值覆盖小于全市场</td>
+<td>PE/PB 缺失时用因子表兜底</td>
+</tr>
+<tr>
+<td>D15</td>
+<td>美股样本仅 20 家</td>
+<td>不能代表美股全行业</td>
+<td>文中明确“覆盖样本”</td>
+</tr>
+<tr>
+<td>D16</td>
+<td>中国 CPI 止于 2025-08、GDP 止于 2025-07</td>
+<td>宏观对照的“最新”偏旧</td>
+<td>表中列“截止”日期</td>
+</tr>
+<tr>
+<td>D17</td>
+<td>财务为累计值</td>
+<td>季度间不可直接比较</td>
+<td>只做同期/年报比较</td>
+</tr>
+<tr>
+<td>D18</td>
+<td>价格为月末、未复权</td>
+<td>长期收益低估分红</td>
+<td>与总回报分开表述</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 复现</h2>
+<pre><code class="language-powershell">python tools/build.py --part 05_equity
+python tools/build.py --part 02_macro
+python tools/build.py --part 14_data
+</code></pre>
+<p>每张图对应 <code>tools/charts/part_05_09.py</code> 或 <code>part_00_04.py</code> 中的一个 <code>@chart</code>；<br />
+每张表对应 <code>tools/tablelib.py</code> 中的一个 <code>@table</code>，并导出到 <code>data/*.csv</code>。</p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="14_data_03.html">← 数据质量与陷阱</a></span><span></span></div></main>
+</div></body></html>

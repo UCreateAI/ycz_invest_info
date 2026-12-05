@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>量化投资全景 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="07_quant_index.html">07 · 量化投资</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<ul>
+<li><a class="cur" href="07_quant_00.html">量化投资全景</a></li>
+<li><a href="07_quant_01.html">数据与PIT</a></li>
+<li><a href="07_quant_02.html">因子体系</a></li>
+<li><a href="07_quant_03.html">组合优化</a></li>
+<li><a href="07_quant_04.html">回测偏差与DSR</a></li>
+<li><a href="07_quant_05.html">交易成本与容量</a></li>
+<li><a href="07_quant_06.html">机器学习与深度学习</a></li>
+<li><a href="07_quant_07.html">实盘运维与归因</a></li>
+</ul></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">07 · 量化投资　·　第 1/8 篇</div><h1>量化投资全景</h1>
+<h2>1. 量化不是"用 AI 预测涨跌"</h2>
+<p>量化的本质是：<strong>把投资决策拆成可测量、可复现、可检验的规则</strong>。</p>
+<pre><code>收益 = 市场 Beta × 市场收益
+     + 风格 Beta × 风格收益（价值/成长/小盘/动量/低波）
+     + 选股 Alpha
+     + 择时 Alpha
+     - 交易成本 - 融资成本 - 税费
+</code></pre>
+<p>只有"扣费后仍稳定为正"的部分才算 Alpha。多数所谓"量化策略"，实际上是<strong>风格 Beta 的包装</strong>。</p>
+<h2>2. 策略家族</h2>
+<table>
+<thead>
+<tr>
+<th>家族</th>
+<th>收益来源</th>
+<th>容量</th>
+<th>典型夏普</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>指数增强</td>
+<td>因子选股</td>
+<td>大</td>
+<td>1.0–2.0</td>
+</tr>
+<tr>
+<td>市场中性</td>
+<td>多空对冲</td>
+<td>中</td>
+<td>1.5–3.0</td>
+</tr>
+<tr>
+<td>CTA/趋势</td>
+<td>动量</td>
+<td>中</td>
+<td>0.5–1.2</td>
+</tr>
+<tr>
+<td>统计套利</td>
+<td>价差收敛</td>
+<td>小</td>
+<td>2.0–4.0</td>
+</tr>
+<tr>
+<td>高频</td>
+<td>微观结构</td>
+<td>很小</td>
+<td>高但衰减快</td>
+</tr>
+<tr>
+<td>事件驱动</td>
+<td>事件定价</td>
+<td>小</td>
+<td>1.0–2.0</td>
+</tr>
+</tbody>
+</table>
+<p>容量与收益通常负相关：<strong>越好的策略越容易拥挤，越拥挤收益越低</strong>。</p>
+<h2>3. 因子的长期证据</h2>
+<p><img alt="因子长期表现：市场因子主导，价值与动量提供分散" src="charts/07_quant/factor_cumret.png" /></p>
+<p><em>图 1　因子长期表现：市场因子主导，价值与动量提供分散。Fama-French 五因子 + 动量，日频收益累乘；不含交易成本。</em></p>
+<table>
+<thead>
+<tr>
+<th>因子</th>
+<th>年化收益(%)</th>
+<th>年化波动(%)</th>
+<th>夏普</th>
+<th>正收益月份占比(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市场(Mkt-RF)</td>
+<td>12.28</td>
+<td>17.68</td>
+<td>0.69</td>
+<td>68.63</td>
+</tr>
+<tr>
+<td>规模(SMB)</td>
+<td>-2.55</td>
+<td>10.59</td>
+<td>-0.24</td>
+<td>47.71</td>
+</tr>
+<tr>
+<td>价值(HML)</td>
+<td>-0.98</td>
+<td>13.50</td>
+<td>-0.07</td>
+<td>39.22</td>
+</tr>
+<tr>
+<td>盈利(RMW)</td>
+<td>1.57</td>
+<td>8.63</td>
+<td>0.18</td>
+<td>56.86</td>
+</tr>
+<tr>
+<td>投资(CMA)</td>
+<td>-0.98</td>
+<td>7.56</td>
+<td>-0.13</td>
+<td>45.10</td>
+</tr>
+<tr>
+<td>动量(MOM)</td>
+<td>3.96</td>
+<td>17.18</td>
+<td>0.23</td>
+<td>57.52</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　Fama-French 因子绩效。2014 年以来，日频收益转换为年化。　<a href="data/ff_factor_stats.csv">下载 CSV</a></em></p>
+<p>读法：</p>
+<ul>
+<li>市场因子（Mkt-RF）长期年化最高，但波动也最大；</li>
+<li>价值（HML）与动量（MOM）在不同时期交替占优；</li>
+<li>规模（SMB）在 2010 年代后明显走弱，说明因子会"衰减"。</li>
+</ul>
+<p>因子衰减的原因：<strong>公开后被套利</strong>。这是量化研究最残酷的现实。</p>
+<h2>4. 一年一年的看</h2>
+<p><img alt="因子年度收益：没有年年有效的因子" src="charts/07_quant/factor_annual.png" /></p>
+<p><em>图 2　因子年度收益：没有年年有效的因子。各因子每年收益（%）；红为正、蓝为负。</em></p>
+<p>没有年年有效的因子。价值因子在 2020 年大幅跑输，2022 年大幅跑赢；动量因子在 2020 年 3 月崩盘（动量崩溃）。</p>
+<p><strong>因子择时的难度，不亚于选股</strong>。</p>
+<h2>5. 一个策略从想法到实盘的 12 道闸门</h2>
+<pre><code>1. 经济逻辑        7. 成本与容量
+2. 数据可得性      8. 样本外检验
+3. 精确定义        9. 稳健性（参数/子样本）
+4. 单因子检验     10. 组合集成
+5. 多重检验校正   11. 模拟盘
+6. 回测偏差排查   12. 小资金实盘
+</code></pre>
+<p>任何一道没过，都不该上实盘。第 6 与第 8 道是最容易"自我欺骗"的。</p>
+<h2>6. Alpha 的三条来源</h2>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>说明</th>
+<th>持续性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>信息优势</td>
+<td>更快、更全、更独特的数据</td>
+<td>中（会被追赶）</td>
+</tr>
+<tr>
+<td>处理优势</td>
+<td>更好的模型、更强的算力</td>
+<td>中</td>
+</tr>
+<tr>
+<td>行为优势</td>
+<td>利用他人的系统性偏差</td>
+<td>高（人性不变）</td>
+</tr>
+</tbody>
+</table>
+<p>散户与机构的差距，主要不在"模型"，而在<strong>数据与纪律</strong>。</p>
+<h2>7. 量化不是万能</h2>
+<p>量化的三个盲区：</p>
+<ol>
+<li><strong>结构性变化</strong>：政策、战争、技术革命，历史数据无法外推；</li>
+<li><strong>流动性危机</strong>：相关性瞬间变为 1，分散失效；</li>
+<li><strong>模型风险</strong>：过拟合、数据错误、执行偏差。</li>
+</ol>
+<p>因此，量化必须与<strong>风险控制</strong>和<strong>人工判断</strong>结合。</p>
+<h2>8. 检查清单</h2>
+<ul>
+<li>[ ] 我的收益里，多少是 Beta，多少是 Alpha？</li>
+<li>[ ] 因子是否已被公开、拥挤？</li>
+<li>[ ] 策略容量多大？</li>
+<li>[ ] 极端行情下会发生什么？</li>
+<li>[ ] 12 道闸门过了几道？</li>
+</ul>
+<hr />
+<p><strong>下一篇</strong>：<a href="07_quant_01.html">数据与PIT</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span></span><span><a href="07_quant_01.html">数据与PIT →</a></span></div></main>
+</div></body></html>

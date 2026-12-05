@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高盈量化 Going Quant · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<ul>
+<li><a href="21_org_wiki_000.html">全球金融机构 Wiki · 投资 / 量化 / 对冲 / 做市 / AI 金融</a></li>
+<li><a href="21_org_wiki_001.html">00 · 全球金融版图与榜单</a></li>
+<li><a href="21_org_wiki_002.html">01 · 十种盈利模式：金融机构到底怎么赚钱</a></li>
+<li><a href="21_org_wiki_003.html">02 · AI 盈利地图：AI 在金融里到底怎么赚钱</a></li>
+<li><a href="21_org_wiki_004.html">03 · 策略、模型与算法总谱</a></li>
+<li><a href="21_org_wiki_005.html">04 · 风险管理：金融机构的“第二利润表”</a></li>
+<li><a href="21_org_wiki_006.html">05 · 机构尽调清单：怎么判断一家金融机构靠不靠谱</a></li>
+<li><a href="21_org_wiki_007.html">06 · 中国金融机构地图（投行/公募/量化/金融科技）</a></li>
+<li><a href="21_org_wiki_008.html">07 · 金融术语速查（通俗版）</a></li>
+<li><a href="21_org_wiki_009.html">08 · AI 金融案例库：10 个“AI 怎么变成钱”的拆解</a></li>
+<li><a href="21_org_wiki_010.html">09 · 中国金融机构榜单与速览（投行/公募/量化/保险资管/PE/金融科技）</a></li>
+<li><a href="21_org_wiki_011.html">10 · 65 家核心机构横向对比矩阵</a></li>
+<li><a href="21_org_wiki_012.html">11 · 金融机构财报阅读指南：从报表到商业模式</a></li>
+<li><a href="21_org_wiki_013.html">12 · 数据附录：上市机构 2024 财年关键指标</a></li>
+<li><a href="21_org_wiki_014.html">13 · 2020–2024 趋势：七家上市机构五年复盘</a></li>
+<li><a href="21_org_wiki_015.html">14 · 机构组合：怎么把 95 家机构放进一个投资组合</a></li>
+<li><a href="21_org_wiki_016.html">旗舰机构深度拆解 · 写作模板</a></li>
+<li><a href="21_org_wiki_017.html">机构事实包（写作参考）</a></li>
+<li><a href="21_org_wiki_018.html">{中文名} {English Name}</a></li>
+<li><a href="21_org_wiki_019.html">写作指南 · 金融机构 Wiki</a></li>
+<li><a href="21_org_wiki_020.html">金融科技/AI 金融平台 AI Fintech</a></li>
+<li><a href="21_org_wiki_021.html">蚂蚁集团 Ant Group</a></li>
+<li><a href="21_org_wiki_022.html">蚂蚁集团 深度拆解：从支付入口到金融货架，再到 AI 重估</a></li>
+<li><a href="21_org_wiki_023.html">顶点软件 Apex Software</a></li>
+<li><a href="21_org_wiki_024.html">度小满 Du Xiaoman</a></li>
+<li><a href="21_org_wiki_025.html">恒生电子 Hundsun Technologies</a></li>
+<li><a href="21_org_wiki_026.html">京东科技 JD Technology</a></li>
+<li><a href="21_org_wiki_027.html">奇富科技 Qifu Technology</a></li>
+<li><a href="21_org_wiki_028.html">腾讯金融科技 Tencent Fintech</a></li>
+<li><a href="21_org_wiki_029.html">微众银行 WeBank</a></li>
+<li><a href="21_org_wiki_030.html">易鑫集团 Yixin Group</a></li>
+<li><a href="21_org_wiki_031.html">AI 原生金融 AI-Native Finance</a></li>
+<li><a href="21_org_wiki_032.html">阿尔法感知 AlphaSense</a></li>
+<li><a class="cur" href="21_org_wiki_033.html">高盈量化 Going Quant</a></li>
+<li><a href="21_org_wiki_034.html">态势感知 Situational Awareness</a></li>
+<li><a href="21_org_wiki_035.html">上启 Upstart</a></li>
+<li><a href="21_org_wiki_036.html">另类资管 Alternatives</a></li>
+<li><a href="21_org_wiki_037.html">安宏资本 Advent International</a></li>
+<li><a href="21_org_wiki_038.html">阿波罗 Apollo Global Management</a></li>
+<li><a href="21_org_wiki_039.html">Ares Management</a></li>
+<li><a href="21_org_wiki_040.html">贝恩资本 Bain Capital</a></li>
+<li><a href="21_org_wiki_041.html">BC 合伙人 BC Partners</a></li>
+<li><a href="21_org_wiki_042.html">黑石 Blackstone</a></li>
+<li><a href="21_org_wiki_043.html">黑石 深度拆解：把&quot;项目制&quot;做成&quot;类年金&quot;的四十年</a></li>
+<li><a href="21_org_wiki_044.html">凯雷 Carlyle</a></li>
+<li><a href="21_org_wiki_045.html">CVC 资本 CVC Capital Partners</a></li>
+<li><a href="21_org_wiki_046.html">殷拓集团 EQT AB</a></li>
+<li><a href="21_org_wiki_047.html">高瓴 Hillhouse Investment</a></li>
+<li><a href="21_org_wiki_048.html">KKR KKR &amp; Co.</a></li>
+<li><a href="21_org_wiki_049.html">太盟投资集团 PAG</a></li>
+<li><a href="21_org_wiki_050.html">璞米 Permira</a></li>
+<li><a href="21_org_wiki_051.html">TPG</a></li>
+<li><a href="21_org_wiki_052.html">华平投资 Warburg Pincus</a></li>
+<li><a href="21_org_wiki_053.html">资产管理 Asset Management</a></li>
+<li><a href="21_org_wiki_054.html">东方汇理资产管理 Amundi</a></li>
+<li><a href="21_org_wiki_055.html">贝莱德 BlackRock</a></li>
+<li><a href="21_org_wiki_056.html">贝莱德 BlackRock 深度拆解：把风控系统做成第二门生意</a></li>
+<li><a href="21_org_wiki_057.html">纽约梅隆投资 BNY Investments</a></li>
+<li><a href="21_org_wiki_058.html">资本集团 Capital Group</a></li>
+<li><a href="21_org_wiki_059.html">华夏基金 ChinaAMC</a></li>
+<li><a href="21_org_wiki_060.html">易方达基金 E Fund Management</a></li>
+<li><a href="21_org_wiki_061.html">富达投资 Fidelity Investments</a></li>
+<li><a href="21_org_wiki_062.html">广发基金 GF Fund Management</a></li>
+<li><a href="21_org_wiki_063.html">高盛资产管理 Goldman Sachs Asset Management（GSAM）</a></li>
+<li><a href="21_org_wiki_064.html">摩根大通资产管理 J.P. Morgan Asset Management</a></li>
+<li><a href="21_org_wiki_065.html">品浩 PIMCO</a></li>
+<li><a href="21_org_wiki_066.html">南方基金 China Southern Asset Management</a></li>
+<li><a href="21_org_wiki_067.html">道富集团 State Street</a></li>
+<li><a href="21_org_wiki_068.html">先锋领航 Vanguard</a></li>
+<li><a href="21_org_wiki_069.html">数据目录 · orgmetrics2024.csv</a></li>
+<li><a href="21_org_wiki_070.html">金融数据/终端 Fintech Data &amp; Terminals</a></li>
+<li><a href="21_org_wiki_071.html">彭博 Bloomberg</a></li>
+<li><a href="21_org_wiki_072.html">伦敦证券交易所集团 LSEG</a></li>
+<li><a href="21_org_wiki_073.html">明晟 MSCI</a></li>
+<li><a href="21_org_wiki_074.html">标普全球 S&amp;P Global</a></li>
+<li><a href="21_org_wiki_075.html">对冲基金 Hedge Funds</a></li>
+<li><a href="21_org_wiki_076.html">AQR 资本管理 AQR Capital Management</a></li>
+<li><a href="21_org_wiki_077.html">巴尔亚斯尼 Balyasny Asset Management</a></li>
+<li><a href="21_org_wiki_078.html">桥水 Bridgewater Associates</a></li>
+<li><a href="21_org_wiki_079.html">城堡 Citadel LLC</a></li>
+<li><a href="21_org_wiki_080.html">城堡 Citadel LLC 深度拆解：把“交易”做成一家工业公司</a></li>
+<li><a href="21_org_wiki_081.html">德劭 D.E. Shaw</a></li>
+<li><a href="21_org_wiki_082.html">埃利奥特 Elliott Investment Management</a></li>
+<li><a href="21_org_wiki_083.html">英仕曼 Man Group</a></li>
+<li><a href="21_org_wiki_084.html">千禧 Millennium Management</a></li>
+<li><a href="21_org_wiki_085.html">Point72 资产管理 Point72 Asset Management</a></li>
+<li><a href="21_org_wiki_086.html">文艺复兴科技 Renaissance Technologies</a></li>
+<li><a href="21_org_wiki_087.html">双西格玛 Two Sigma Investments</a></li>
+<li><a href="21_org_wiki_088.html">保险资管 Insurance Asset Management</a></li>
+<li><a href="21_org_wiki_089.html">中国人寿资产管理 China Life Asset Management</a></li>
+<li><a href="21_org_wiki_090.html">太平洋资产管理 Pacific Asset Management</a></li>
+<li><a href="21_org_wiki_091.html">平安资产管理 Ping An Asset Management</a></li>
+<li><a href="21_org_wiki_092.html">泰康资产管理 Taikang Asset Management</a></li>
+<li><a href="21_org_wiki_093.html">保险控股/综合投资 Insurance Holding</a></li>
+<li><a href="21_org_wiki_094.html">伯克希尔·哈撒韦 Berkshire Hathaway</a></li>
+<li><a href="21_org_wiki_095.html">伯克希尔·哈撒韦 深度拆解：用保险浮存金滚了六十年的复利机器</a></li>
+<li><a href="21_org_wiki_096.html">投资银行/券商 Investment Banks &amp; Brokerages</a></li>
+<li><a href="21_org_wiki_097.html">美银证券 BofA Securities</a></li>
+<li><a href="21_org_wiki_098.html">招商证券 China Merchants Securities</a></li>
+<li><a href="21_org_wiki_099.html">中金公司 CICC</a></li>
+<li><a href="21_org_wiki_100.html">中信证券 CITIC Securities</a></li>
+<li><a href="21_org_wiki_101.html">花旗集团 Citigroup</a></li>
+<li><a href="21_org_wiki_102.html">中信建投 CSC Financial</a></li>
+<li><a href="21_org_wiki_103.html">广发证券 GF Securities</a></li>
+<li><a href="21_org_wiki_104.html">高盛 Goldman Sachs</a></li>
+<li><a href="21_org_wiki_105.html">高盛 Goldman Sachs 深度拆解：从合伙制顾问到资产负债表机器</a></li>
+<li><a href="21_org_wiki_106.html">国泰海通 Guotai Haitong Securities</a></li>
+<li><a href="21_org_wiki_107.html">华泰证券 Huatai Securities</a></li>
+<li><a href="21_org_wiki_108.html">摩根大通企业与投资银行 J.P. Morgan CIB</a></li>
+<li><a href="21_org_wiki_109.html">摩根士丹利 Morgan Stanley</a></li>
+<li><a href="21_org_wiki_110.html">东方证券 Orient Securities</a></li>
+<li><a href="21_org_wiki_111.html">瑞银集团 UBS</a></li>
+<li><a href="21_org_wiki_112.html">做市商/自营交易 Market Makers &amp; Prop Trading</a></li>
+<li><a href="21_org_wiki_113.html">城堡证券 Citadel Securities</a></li>
+<li><a href="21_org_wiki_114.html">哈德逊河交易 Hudson River Trading (HRT)</a></li>
+<li><a href="21_org_wiki_115.html">简街 Jane Street</a></li>
+<li><a href="21_org_wiki_116.html">简街 Jane Street 深度拆解：把“报价”写成一套可验证的软件</a></li>
+<li><a href="21_org_wiki_117.html">跳跃交易 Jump Trading</a></li>
+<li><a href="21_org_wiki_118.html">澳普达 Optiver</a></li>
+<li><a href="21_org_wiki_119.html">海纳国际 Susquehanna International Group (SIG)</a></li>
+<li><a href="21_org_wiki_120.html">维图 Virtu Financial</a></li>
+<li><a href="21_org_wiki_121.html">XTX Markets</a></li>
+<li><a href="21_org_wiki_122.html">中国量化私募 China Quant Private Funds</a></li>
+<li><a href="21_org_wiki_123.html">世纪前沿 Century Frontier</a></li>
+<li><a href="21_org_wiki_124.html">诚奇资产 Chengqi Asset</a></li>
+<li><a href="21_org_wiki_125.html">幻方量化 High-Flyer</a></li>
+<li><a href="21_org_wiki_126.html">幻方量化 深度拆解：把算力变成超额，再把算力变成故事</a></li>
+<li><a href="21_org_wiki_127.html">灵均投资 Lingjun Investment</a></li>
+<li><a href="21_org_wiki_128.html">龙旗科技 Longqi Technology</a></li>
+<li><a href="21_org_wiki_129.html">明汯投资 Minghong Investment</a></li>
+<li><a href="21_org_wiki_130.html">鸣石基金 Mingshi Fund</a></li>
+<li><a href="21_org_wiki_131.html">宽德投资 Quantstar</a></li>
+<li><a href="21_org_wiki_132.html">九坤投资 Ubiquant</a></li>
+<li><a href="21_org_wiki_133.html">顽岩资产 Wanyan Asset</a></li>
+<li><a href="21_org_wiki_134.html">衍复投资 Yanfu Investment</a></li>
+</ul></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">21 · 金融机构图谱　·　第 34/135 篇　·　专题文库：financial_org/ai_native/going-quant/README.md</div><h1>高盈量化 Going Quant</h1>
+<blockquote>
+<p><strong>一句话定位</strong>：替机构与家族资金做 <strong>AI 原生高频/短周期量化交易</strong> → 卖基金份额与超额收益 → 收“管理费 + 业绩报酬” → 利润来自<strong>对微观结构的预测力与执行速度</strong>。</p>
+<p><strong>档案卡</strong></p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>机构类型</td>
+<td>ai_native（量化基金 / 高频交易）</td>
+</tr>
+<tr>
+<td>成立/总部</td>
+<td>公开资料未明确披露（跨境团队）</td>
+</tr>
+<tr>
+<td>创始人/关键人物</td>
+<td>公开资料未明确披露；报道称团队以量化工程与机器学习背景为主</td>
+</tr>
+<tr>
+<td>股权结构</td>
+<td>私有，未上市</td>
+</tr>
+<tr>
+<td>管理规模</td>
+<td>AUM 约 32–33 亿美元（<strong>榜单口径</strong>，非审计数）</td>
+</tr>
+<tr>
+<td>员工人数</td>
+<td>数十人量级（估算，人少、工程密度高）</td>
+</tr>
+<tr>
+<td>监管/牌照</td>
+<td>按展业地登记（如 SEC/NFA 等，以披露为准）</td>
+</tr>
+<tr>
+<td>一句话记住它</td>
+<td>不是“用 AI 选股”的基金，而是把 AI 放进交易系统每一层</td>
+</tr>
+</tbody>
+</table>
+</blockquote>
+<p><a href="21_org_wiki_031.html">← 返回 AI 原生金融索引</a> · <a href="21_org_wiki_003.html">AI 盈利地图</a></p>
+<hr />
+<h2>1. 3 分钟看懂</h2>
+<p>它管别人的钱，投<strong>持有几分钟到几天的短周期机会</strong>：客户出资 → 基金在交易所下单 → 赚价差与短期定价偏差 → 扣费后按份额返还。特别之处不在“买什么”，而在“<strong>怎么决定、怎么下单</strong>”：信号、组合、执行、风控都由模型驱动，人负责设边界和兜底。</p>
+<blockquote>
+<p>把高频量化想成菜市场里“搬箱子的人”：两个摊位同一时刻差两毛钱，谁的腿快、秤准、箱子结实，谁就把差价收走。AI 不是更聪明的买菜人，而是<strong>更快的腿 + 更准的秤 + 更稳的手</strong>。</p>
+<p><strong>不做什么</strong>：不做长期基本面重仓，不做零售投顾，不承诺保本，不公布完整持仓与模型细节。</p>
+</blockquote>
+<hr />
+<h2>2. 业务地图</h2>
+<table>
+<thead>
+<tr>
+<th>业务线</th>
+<th>客户</th>
+<th>产品/服务</th>
+<th style="text-align: right;">收费方式</th>
+<th style="text-align: right;">收入占比（估算）</th>
+<th>资本占用</th>
+<th>竞争壁垒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>量化基金（旗舰）</td>
+<td>机构、FOF、家办</td>
+<td>多策略短周期基金</td>
+<td style="text-align: right;">管理费 + 业绩报酬</td>
+<td style="text-align: right;">80%</td>
+<td>低</td>
+<td>执行基础设施、迭代速度</td>
+</tr>
+<tr>
+<td>专户/定制策略</td>
+<td>大型机构</td>
+<td>按风险预算定制</td>
+<td style="text-align: right;">管理费 + 业绩报酬</td>
+<td style="text-align: right;">15%</td>
+<td>低</td>
+<td>客户信任、容量分配</td>
+</tr>
+<tr>
+<td>技术与数据能力</td>
+<td>关联方/合作方</td>
+<td>交易系统、数据管线</td>
+<td style="text-align: right;">服务费（若有）</td>
+<td style="text-align: right;">5%</td>
+<td>低</td>
+<td>工程能力</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：利润几乎全部来自基金这条线；管理费只够覆盖固定成本，<strong>业绩报酬才是利润开关</strong>。</p>
+<pre><code class="language-text">投资者资金 → 基金 → 经纪商/交易所 → 市场成交 → 净值（扣管理费与业绩报酬）→ 赎回/分红
+</code></pre>
+<p>投资者承担市场风险，基金公司承担经营风险（人力、技术、房租），经纪商与交易所赚通道费。<strong>谁离成交最近，谁先拿到信息。</strong></p>
+<hr />
+<h2>3. 盈利模式拆解（核心）</h2>
+<h3>3.1 收入公式与结构</h3>
+<pre><code class="language-text">收入 = AUM × 管理费率（按日/月计提）
+     + max(0, 当期收益 − 高水位线) × 业绩报酬率
+     + 自有资金投资收益（若有） − 渠道分成
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>收入项</th>
+<th>驱动因素</th>
+<th>稳定性</th>
+<th style="text-align: right;">毛利率</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>管理费</td>
+<td>AUM × 1%–2%</td>
+<td>高</td>
+<td style="text-align: right;">高</td>
+<td>覆盖人力与技术底盘</td>
+</tr>
+<tr>
+<td>业绩报酬</td>
+<td>超额收益 × 15%–25%</td>
+<td>低</td>
+<td style="text-align: right;">极高</td>
+<td>通常设高水位线</td>
+</tr>
+<tr>
+<td>自有资金</td>
+<td>公司自有资本</td>
+<td>中</td>
+<td style="text-align: right;">高</td>
+<td>同策略，放大波动</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：管理费是“工资”，业绩报酬是“奖金”。奖金决定它是普通作坊还是印钞机，也决定收入曲线有多陡。</p>
+<h3>3.2 单位经济算例（示意）</h3>
+<blockquote>
+<p><strong>假设</strong>：AUM 33 亿美元，管理费 1.5%，当年收益 15%，业绩报酬 20%，渠道分成 15%，运营成本 0.8 亿美元。</p>
+<ul>
+<li>管理费 = 33 × 1.5% = <strong>0.495 亿美元</strong></li>
+<li>超额收益 = 33 × 15% = 4.95 亿；业绩报酬 = 4.95 × 20% = <strong>0.99 亿美元</strong></li>
+<li>毛收入 = 1.485 亿；渠道分成 = 1.485 × 15% = 0.223 亿</li>
+<li>净收入 ≈ 1.262 亿；扣成本 0.8 亿 → 税前利润 ≈ <strong>0.46 亿美元</strong></li>
+</ul>
+<p><strong>结论</strong>：收益从 15% 降到 5%，业绩报酬就从 0.99 亿降到 0.33 亿，税前利润接近腰斩。最敏感的变量不是 AUM，而是<strong>收益率</strong>。</p>
+</blockquote>
+<h3>3.3 成本结构与经营杠杆</h3>
+<table>
+<thead>
+<tr>
+<th>成本项</th>
+<th style="text-align: right;">占比（估算）</th>
+<th>性质</th>
+<th>规模上去后怎么变</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人力（研究/工程/交易/合规）</td>
+<td style="text-align: right;">45%</td>
+<td>半固定</td>
+<td>人数增长慢于 AUM，摊薄</td>
+</tr>
+<tr>
+<td>技术/数据/托管</td>
+<td style="text-align: right;">30%</td>
+<td>固定</td>
+<td>明显摊薄，是护城河支出</td>
+</tr>
+<tr>
+<td>交易/滑点/融资</td>
+<td style="text-align: right;">15%</td>
+<td>变动</td>
+<td>随成交量上升，可能恶化</td>
+</tr>
+<tr>
+<td>分销/渠道</td>
+<td style="text-align: right;">10%</td>
+<td>变动</td>
+<td>按收入分成，永远跟着走</td>
+</tr>
+</tbody>
+</table>
+<p><strong>经营杠杆</strong>：七成成本是固定或半固定，收入涨 10%，利润可能涨 25%–35%；反过来跌得也更快。这就是“好年份极赚、差年份极难受”的原因。</p>
+<h3>3.4 利润的可持续性</h3>
+<ul>
+<li><strong>能持续</strong>：执行基础设施、数据管线、风控纪律、容量管理。</li>
+<li><strong>不能持续</strong>：某年高波动带来的高收益、单一策略的阶段红利、榜单募资效应。</li>
+<li><strong>最怕</strong>：策略拥挤、费率下行、高频监管收紧、核心模型负责人离职。</li>
+</ul>
+<hr />
+<h2>4. 投资策略、模型与算法</h2>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th>赚什么钱</th>
+<th>交易标的</th>
+<th>核心算法</th>
+<th>主要风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>微观结构套利</td>
+<td>买卖价差、短期偏离</td>
+<td>股票/ETF/期货，秒级到日级</td>
+<td>盘口模型、深度学习</td>
+<td>延迟落后、规则变化</td>
+</tr>
+<tr>
+<td>短周期统计套利</td>
+<td>均值回归、跨市场价差</td>
+<td>多标的对冲组合</td>
+<td>协整、因子、树模型</td>
+<td>相关性突变、拥挤</td>
+</tr>
+<tr>
+<td>短周期动量/事件</td>
+<td>短期趋势延续</td>
+<td>高流动性标的</td>
+<td>时序模型、事件抽取</td>
+<td>反转、假突破</td>
+</tr>
+</tbody>
+</table>
+<p><strong>代表策略解剖：短周期统计套利</strong></p>
+<ul>
+<li><strong>收益来源</strong>：短期偏离回归 + 价差捕获，几乎不承担市场 beta。</li>
+<li><strong>信号</strong>：盘口失衡、成交簿斜率、跨市场价差、分钟级动量、波动率状态。</li>
+<li><strong>组合与执行</strong>：多标的分散、单标的净敞口硬上限、行业风格近似中性；低延迟链路 + 智能路由 + 按冲击成本拆单。</li>
+<li><strong>风控</strong>：单日止损、异常波动自动降仓、kill switch。</li>
+<li><strong>数字例子（示意）</strong>：日均成交名义 40 亿美元，每美元名义净赚 2bp → 80 万美元/日 → 250 个交易日约 <strong>2 亿美元/年</strong>，对 33 亿 AUM 约 6% 毛收益。</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>方法</th>
+<th>解决什么</th>
+<th>典型失败</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>预测</td>
+<td>GBDT、时序 Transformer、订单簿 CNN</td>
+<td>短期方向/价差</td>
+<td>过拟合、样本外失效</td>
+</tr>
+<tr>
+<td>组合</td>
+<td>带约束均值-方差、风险平价</td>
+<td>敞口与风险预算</td>
+<td>协方差估计误差</td>
+</tr>
+<tr>
+<td>执行</td>
+<td>RL、VWAP/TWAP、冲击成本模型</td>
+<td>降低滑点</td>
+<td>延迟抖动、信息泄漏</td>
+</tr>
+<tr>
+<td>风控</td>
+<td>VaR/CVaR、压力测试、异常检测</td>
+<td>尾部与故障</td>
+<td>历史样本不足</td>
+</tr>
+</tbody>
+</table>
+<p><strong>业绩归因</strong>：收益 ≈ 市场 beta（接近 0）+ 微观结构 alpha + 执行节约 − 成本。它最强的是第三项：同样信号，执行好 1bp，在几十亿美元名义成交上就是数千万美元。</p>
+<hr />
+<h2>5. AI 怎么用、怎么赚钱</h2>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>AI 应用</th>
+<th>改善的经济性</th>
+<th>变现方式</th>
+<th>成熟度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据</td>
+<td>逐笔成交/盘口特征工程</td>
+<td>提高信噪比</td>
+<td>内部使用</td>
+<td>高</td>
+</tr>
+<tr>
+<td>信号</td>
+<td>深度学习预测短期收益</td>
+<td>提高胜率/夏普</td>
+<td>基金业绩</td>
+<td>中高</td>
+</tr>
+<tr>
+<td>组合</td>
+<td>风险预算与约束优化</td>
+<td>降低回撤</td>
+<td>基金业绩</td>
+<td>高</td>
+</tr>
+<tr>
+<td>交易</td>
+<td>RL 拆单、智能路由</td>
+<td>滑点降 1–2bp</td>
+<td>交易利润</td>
+<td>中</td>
+</tr>
+<tr>
+<td>风控/运维</td>
+<td>异常检测、状态切换识别、故障自愈</td>
+<td>减少尾部损失与停机</td>
+<td>降本控损</td>
+<td>中高</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-text">行情/成交回报 → 特征库 → 模型预测 → 下单执行 → 成交质量 → 归因 → 再训练
+</code></pre>
+<blockquote>
+<p><strong>AI 算例（示意）</strong>：日均成交名义 40 亿美元，AI 执行把平均滑点从 3bp 降到 2.2bp。<br />
+- 每美元名义省 0.8bp = 0.008%<br />
+- 每日节省 = 40 亿 × 0.008% = <strong>32 万美元</strong>；年化 250 天 ≈ <strong>8,000 万美元</strong></p>
+<p><strong>结论</strong>：在薄利的高频生意里，<strong>执行环节的 1bp 比研究环节的 1% 更值钱</strong>。</p>
+</blockquote>
+<p><strong>AI 的边界</strong>：① 模型风险——最小报价单位、费率规则一变，历史样本瞬间失效；② 数据风险——逐笔数据清洗错误会被模型放大；③ 执行风险——延迟抖动、断线、程序越权下单；④ 监管风险——报单/撤单比规则直接改变策略经济性；⑤ 组织风险——过度依赖少数模型负责人。</p>
+<hr />
+<h2>6. 风险管理</h2>
+<table>
+<thead>
+<tr>
+<th>风险类型</th>
+<th>来源</th>
+<th>计量</th>
+<th>限额/对冲</th>
+<th>案例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市场风险</td>
+<td>短周期价格反转</td>
+<td>日 VaR、最大回撤</td>
+<td>净敞口上限、日内止损</td>
+<td>2024-08 波动率冲击</td>
+</tr>
+<tr>
+<td>模型风险</td>
+<td>过拟合、状态切换</td>
+<td>样本外夏普、实盘偏离</td>
+<td>独立验证、人工否决</td>
+<td>多次量化黑天鹅</td>
+</tr>
+<tr>
+<td>流动性/杠杆风险</td>
+<td>成交簿变薄、融资回撤</td>
+<td>冲击成本、平仓天数、净杠杆</td>
+<td>只做高流动性标的、杠杆上限</td>
+<td>2020-03 流动性危机</td>
+</tr>
+<tr>
+<td>操作风险</td>
+<td>系统/网络/人为</td>
+<td>故障时长、错单损失</td>
+<td>双活、熔断、双人复核</td>
+<td>交易所宕机</td>
+</tr>
+<tr>
+<td>监管风险</td>
+<td>高频交易规则</td>
+<td>合规检查、罚单</td>
+<td>法务合规前置</td>
+<td>各地监管收紧</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最致命的是“模型 + 流动性”同时发作</strong>：信号失效时所有人同时想跑，但盘口已经没有对手方。<strong>传导链</strong>：策略拥挤 → 信号同质 → 同时同向平仓 → 盘口变薄 → 滑点飙升 → 净值回撤 → 赎回 → 被迫降杠杆 → 进一步砸盘。</p>
+<p><strong>限额与治理</strong>：单策略资金上限、单标的净敞口上限、单日/单周止损（如 2%/5%）；盘前校验、盘中监控、盘后归因；独立风控有一票否决与 kill switch；模型上线前独立验证。<strong>压力测试</strong>至少覆盖 2020 年 3 月流动性危机、2024 年 8 月波动率冲击、交易所故障——重点不是“亏多少”，而是“<strong>还能不能交易</strong>”。</p>
+<hr />
+<h2>7. 竞争格局与护城河</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本机构</th>
+<th>主要对手</th>
+<th>优势/劣势</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>规模</td>
+<td>约 32–33 亿美元</td>
+<td>千禧、城堡、Two Sigma</td>
+<td>小，灵活但议价弱</td>
+</tr>
+<tr>
+<td>费率</td>
+<td>常见 1.5%/20%</td>
+<td>大型平台 2/20 或更低</td>
+<td>中性</td>
+</tr>
+<tr>
+<td>产品</td>
+<td>短周期多策略</td>
+<td>全谱系平台</td>
+<td>专注但单一</td>
+</tr>
+<tr>
+<td>技术</td>
+<td>AI 原生架构</td>
+<td>老牌量化技术栈</td>
+<td>迭代快，历史短</td>
+</tr>
+<tr>
+<td>分销/人才</td>
+<td>机构直客、小团队高密度</td>
+<td>全球销售网络</td>
+<td>招人难，留人更难</td>
+</tr>
+</tbody>
+</table>
+<p><strong>护城河</strong>：执行基础设施 + 数据管线 + 迭代速度，叠加成“同样信号，它赚得更多”。<br />
+<strong>最易被颠覆</strong>：算力与模型平民化让“AI 原生”不再稀缺；容量见顶后费率下行。</p>
+<hr />
+<h2>8. 常见误解 / 关键术语</h2>
+<table>
+<thead>
+<tr>
+<th>常见误解</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 原生 = 一定赚钱</td>
+<td>模型、数据、执行、风控缺一不可</td>
+</tr>
+<tr>
+<td>高频 = 无风险套利</td>
+<td>本质是赚流动性提供的钱，拥挤时价差消失</td>
+</tr>
+<tr>
+<td>AUM 大 = 收入高</td>
+<td>收入取决于费率与收益，规模大可能稀释收益率</td>
+</tr>
+<tr>
+<td>榜单排名 = 真实业绩</td>
+<td>口径、区间、费用扣除方式都可能不同</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键术语</strong>：AUM、bps（1bp = 0.01%）、高水位线（high-water mark）、夏普比率、最大回撤（MDD）、滑点、冲击成本、容量（capacity）、kill switch。</p>
+<hr />
+<h2>9. 一页纸总结</h2>
+<ul>
+<li><strong>类型/客户</strong>：AI 原生短周期量化基金；客户为机构、FOF、家族办公室。</li>
+<li><strong>收入公式</strong>：AUM × 管理费 + 超额收益 × 业绩报酬。</li>
+<li><strong>利润来源</strong>：微观结构 alpha 与执行效率，被规模放大。</li>
+<li><strong>AI 一句话</strong>：把“预测—下单—复盘”的循环压到分钟级；<strong>最大风险</strong>是策略拥挤叠加流动性枯竭。</li>
+<li><strong>最值得学</strong>：薄利生意里，<strong>执行环节的 1bp 就是利润本身</strong>。</li>
+</ul>
+<hr />
+<h2>10. 数据说明</h2>
+<ul>
+<li>AUM 约 32–33 亿美元来自公开榜单/媒体报道，非公司审计披露；成立时间、总部、创始人公开资料有限，本文不做推断。</li>
+<li>收入结构、成本占比与全部算例均为<strong>示意</strong>，不代表真实财报；榜单表现受区间与口径影响，不可与审计业绩直接比较。</li>
+</ul>
+<hr />
+<blockquote>
+<p><strong>数据说明</strong>：本文数字来自公开资料、公司披露与行业榜单，部分为量级估算或示意算例；口径不同不可直接比较。本文只用于理解商业模式，不构成投资建议。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="21_org_wiki_032.html">← 阿尔法感知 AlphaSense</a></span><span><a href="21_org_wiki_034.html">态势感知 Situational Awareness →</a></span></div></main>
+</div></body></html>

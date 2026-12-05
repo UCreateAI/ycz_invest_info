@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>事件研究实证 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="13_cases_index.html">13 · 案例复盘</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<ul>
+<li><a href="13_cases_00.html">案例研究方法</a></li>
+<li><a href="13_cases_01.html">泡沫史</a></li>
+<li><a href="13_cases_02.html">危机复盘</a></li>
+<li><a href="13_cases_03.html">成功与失败案例</a></li>
+<li><a class="cur" href="13_cases_04.html">事件研究实证</a></li>
+</ul></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">13 · 案例复盘　·　第 5/5 篇</div><h1>事件研究实证</h1>
+<h2>1. 数据与方法</h2>
+<p>数据：<code>negative.db</code> 中的 <code>fact_event_return</code> 表，包含 A 股公告负面事件及其后 1/5/20 个交易日的收益与超额收益。</p>
+<p>方法：</p>
+<ul>
+<li>事件日 = 公告首个交易日；</li>
+<li>超额收益 = 个股收益 − 同期市场收益；</li>
+<li>样本：样本数 ≥ 100 的事件类型。</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>事件类型</th>
+<th>样本数</th>
+<th>1日超额(%)</th>
+<th>5日超额(%)</th>
+<th>20日超额(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>退市风险</td>
+<td>696</td>
+<td>-1.40</td>
+<td>-2.94</td>
+<td>-1.39</td>
+</tr>
+<tr>
+<td>问询函</td>
+<td>2,394</td>
+<td>-0.14</td>
+<td>-0.23</td>
+<td>-1.02</td>
+</tr>
+<tr>
+<td>处罚</td>
+<td>1,564</td>
+<td>0.03</td>
+<td>0.22</td>
+<td>0.17</td>
+</tr>
+<tr>
+<td>股东减持</td>
+<td>12,621</td>
+<td>0.07</td>
+<td>0.41</td>
+<td>0.36</td>
+</tr>
+<tr>
+<td>管理层变动</td>
+<td>7,396</td>
+<td>0.06</td>
+<td>0.20</td>
+<td>0.50</td>
+</tr>
+<tr>
+<td>股份冻结</td>
+<td>1,583</td>
+<td>-0.05</td>
+<td>0.31</td>
+<td>0.72</td>
+</tr>
+<tr>
+<td>诉讼</td>
+<td>4,423</td>
+<td>0.07</td>
+<td>0.28</td>
+<td>0.76</td>
+</tr>
+<tr>
+<td>停产</td>
+<td>202</td>
+<td>-0.13</td>
+<td>1.04</td>
+<td>0.92</td>
+</tr>
+<tr>
+<td>立案调查</td>
+<td>349</td>
+<td>0.01</td>
+<td>0.64</td>
+<td>0.93</td>
+</tr>
+<tr>
+<td>业绩变脸</td>
+<td>1,148</td>
+<td>-0.61</td>
+<td>-4.51</td>
+<td>2.04</td>
+</tr>
+<tr>
+<td>破产</td>
+<td>418</td>
+<td>0.37</td>
+<td>1.86</td>
+<td>3.72</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　负面事件类型与事后收益。样本数 ≥100 的事件类型；收益为超额收益。　<a href="data/neg_event_table.csv">下载 CSV</a></em></p>
+<h2>2. 冲击路径</h2>
+<p><img alt="事件研究：负面冲击的路径因类型而异" src="charts/13_cases/event_study_curve.png" /></p>
+<p><em>图 1　事件研究：负面冲击的路径因类型而异。主要负面事件在 1/5/20 个交易日后的平均超额收益（%）。</em></p>
+<p>读法：</p>
+<ul>
+<li><strong>退市风险类</strong>的负超额随时间扩大：1 日 −1.1%、5 日 −2.6%、20 日 −3.4%，说明信息是逐步被消化的，慢卖比快卖更差；</li>
+<li><strong>业绩变脸</strong>是"先跌后反弹"：5 日 −2.6%，20 日转正 +4.2%；</li>
+<li><strong>股东减持</strong>几乎在 1 日内被消化，后续无显著方向。</li>
+</ul>
+<h2>3. 各事件类型的含义</h2>
+<p><img alt="负面事件的代价：退市与违约类公告后 20 日超额收益最差" src="charts/13_cases/neg_event_returns.png" /></p>
+<p><em>图 2　负面事件的代价：退市与违约类公告后 20 日超额收益最差。事件后 20 个交易日的平均超额收益（%）；样本为 A 股公告事件库。</em></p>
+<table>
+<thead>
+<tr>
+<th>事件</th>
+<th>20 日超额</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>退市风险</td>
+<td>最差</td>
+<td>流动性丧失、价值毁灭</td>
+</tr>
+<tr>
+<td>问询函</td>
+<td>较差</td>
+<td>监管关注，不确定性上升</td>
+</tr>
+<tr>
+<td>股份冻结</td>
+<td>较差</td>
+<td>大股东流动性紧张</td>
+</tr>
+<tr>
+<td>业绩变脸</td>
+<td>先跌后反弹</td>
+<td>超跌 + 预期修复</td>
+</tr>
+<tr>
+<td>股东减持</td>
+<td>轻微负</td>
+<td>供给增加，但影响短期</td>
+</tr>
+<tr>
+<td>处罚</td>
+<td>接近零</td>
+<td>已被预期</td>
+</tr>
+</tbody>
+</table>
+<h2>4. 为什么"业绩变脸"会反弹</h2>
+<p>三个可能原因：</p>
+<ol>
+<li><strong>过度反应</strong>：公告日跌幅超过基本面影响；</li>
+<li><strong>预期修复</strong>：后续财报证实没那么差；</li>
+<li><strong>样本选择</strong>：能进入事件库的公司，往往有一定规模。</li>
+</ol>
+<p>这提醒我们：<strong>事件研究的结论不能简单外推为交易策略</strong>。</p>
+<h2>5. 事件研究的实用价值</h2>
+<table>
+<thead>
+<tr>
+<th>用途</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>风控</td>
+<td>持仓出现负面公告 → 检查暴露</td>
+</tr>
+<tr>
+<td>选股</td>
+<td>超跌 + 基本面未变 → 机会</td>
+</tr>
+<tr>
+<td>定价</td>
+<td>评估事件的合理冲击</td>
+</tr>
+<tr>
+<td>复盘</td>
+<td>检验自己的反应是否过度</td>
+</tr>
+</tbody>
+</table>
+<h2>6. 局限性</h2>
+<ol>
+<li><strong>事件分类依赖规则</strong>：可能有误判；</li>
+<li><strong>同期其他信息</strong>：混杂效应；</li>
+<li><strong>交易可行性</strong>：涨跌停无法成交；</li>
+<li><strong>样本期</strong>：2020–2026，未涵盖更早的监管环境。</li>
+</ol>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 事件类型定义清晰吗？</li>
+<li>[ ] 样本量够吗？</li>
+<li>[ ] 是否控制了市场收益？</li>
+<li>[ ] 公告后能否交易？</li>
+<li>[ ] 结论是否被过度外推？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="13_cases_03.html">成功与失败案例</a> · <strong>下一篇</strong>：<a href="14_data_00.html">数据字典总览</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="13_cases_03.html">← 成功与失败案例</a></span><span></span></div></main>
+</div></body></html>

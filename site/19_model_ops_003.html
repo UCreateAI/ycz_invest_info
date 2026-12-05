@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="19_model_ops_index.html">19 · 模型运维</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<ul>
+<li><a href="19_model_ops_000.html">AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></li>
+<li><a href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></li>
+<li><a href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警</a></li>
+<li><a class="cur" href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></li>
+<li><a href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估</a></li>
+<li><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></li>
+<li><a href="19_model_ops_006.html">06 · 选择能力：怎么知道&quot;我会不会选模型</a></li>
+<li><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著</a></li>
+<li><a href="19_model_ops_008.html">08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></li>
+<li><a href="19_model_ops_009.html">09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></li>
+<li><a href="19_model_ops_010.html">10 · 模板与清单：直接抄</a></li>
+<li><a href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法</a></li>
+<li><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天</a></li>
+<li><a href="19_model_ops_013.html">13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据</a></li>
+</ul></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">19 · 模型运维　·　第 4/14 篇　·　专题文库：ai_model_ops/03_归因方法_把亏损拆开.md</div><h1>03 · 归因：把"亏钱"拆成可以动手的部件</h1>
+<blockquote>
+<p>一句话：<strong>归因不是为了解释过去，而是为了决定下一步改哪里。</strong><br />
+如果一份归因报告的结论是"市场不好"，那它基本没用；有用的结论是"市场不好占了 70%，但执行多吃了 2 个点，可以修"。</p>
+</blockquote>
+<hr />
+<h2>0. 归因的第一原则：先分层，再分钱</h2>
+<p>不要一上来就做因子回归。先按"谁动了这笔钱"排个序：</p>
+<pre><code class="language-text">实际净收益
+  = 市场给的（beta）
+  + 风格/行业给的（factor）
+  + 模型选出来的（alpha / specific）
+  + 组合构建放大或缩小的（constraints / sizing）
+  + 执行多花或少花的（TCA）
+  + 残差（模型没解释的、数据的、运气的）
+</code></pre>
+<p>每一步都要能对上账（<strong>归因项之和 = 实际收益</strong>，容差内）。<br />
+对不上账的归因，只是讲故事。</p>
+<hr />
+<h2>1. 第一层：P&amp;L 桥（从"应该"到"实际"）</h2>
+<h3>1.1 五段桥</h3>
+<pre><code class="language-text">① 回测预期           假设完全按回测规则执行，这段时间&quot;应该&quot;赚多少
+② 信号实现           用真实信号、真实持仓，但按回测成本算
+③ 组合实现           加上真实约束（行业/个股权重/现金）
+④ 执行实现           加上真实成交价、滑点、延迟、未成交
+⑤ 实际净收益         扣掉全部费用和税
+</code></pre>
+<p>每一段的差，就是一个"责任部门"：</p>
+<table>
+<thead>
+<tr>
+<th>段落</th>
+<th>差额来源</th>
+<th>责任人</th>
+<th>可修？</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>①→②</td>
+<td>信号覆盖、数据、标的池差异</td>
+<td>研究</td>
+<td>是</td>
+</tr>
+<tr>
+<td>②→③</td>
+<td>约束绑定、权重上限、现金拖累</td>
+<td>组合</td>
+<td>是</td>
+</tr>
+<tr>
+<td>③→④</td>
+<td>滑点、冲击、延迟、拒单</td>
+<td>交易</td>
+<td>是</td>
+</tr>
+<tr>
+<td>④→⑤</td>
+<td>佣金、印花税、过户费、融券费</td>
+<td>运营</td>
+<td>是</td>
+</tr>
+<tr>
+<td>残差</td>
+<td>模型没解释的部分</td>
+<td>—</td>
+<td>需要更多数据</td>
+</tr>
+</tbody>
+</table>
+<h3>1.2 例子（示例数字）</h3>
+<p>某趋势策略，10 万小资金，3 个月：</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align: right;">收益</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>回测预期（年化 15% × 0.25）</td>
+<td style="text-align: right;">+3.6%</td>
+<td>假设满仓、无摩擦</td>
+</tr>
+<tr>
+<td>信号实现（真实信号+回测成本）</td>
+<td style="text-align: right;">+1.1%</td>
+<td>覆盖率 92%，漏掉几只</td>
+</tr>
+<tr>
+<td>组合实现（加约束）</td>
+<td style="text-align: right;">−0.6%</td>
+<td>行业上限挡掉了最好的 3 只</td>
+</tr>
+<tr>
+<td>执行实现（真实成交）</td>
+<td style="text-align: right;">−1.3%</td>
+<td>滑点 + 延迟 + 一次未成交</td>
+</tr>
+<tr>
+<td>费用</td>
+<td style="text-align: right;">−0.3%</td>
+<td>佣金/印花税</td>
+</tr>
+<tr>
+<td><strong>实际净收益</strong></td>
+<td style="text-align: right;"><strong>−1.6%</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>读法</strong>：</p>
+<ul>
+<li>从 +3.6% 到 +1.1%，少了 2.5pp：信号/覆盖问题；</li>
+<li>从 +1.1% 到 −0.6%，少了 1.7pp：约束问题；</li>
+<li>从 −0.6% 到 −1.3%，少了 0.7pp：执行问题；</li>
+<li>最后 −0.3%：费用。</li>
+</ul>
+<p><strong>结论</strong>：这不是"模型不行"，是<strong>三层漏损叠加</strong>。先修执行（最大单项），再评估约束。</p>
+<blockquote>
+<p>注意：P&amp;L 桥的价值在于<strong>把"模型"从一堆杂音里摘出来</strong>。<br />
+如果你不做这座桥，你会把所有亏损都算到模型头上。</p>
+</blockquote>
+<hr />
+<h2>2. 第二层：因子归因（这笔钱是不是市场给的）</h2>
+<h3>2.1 分解公式</h3>
+<pre><code class="language-text">r_p − r_f = α + β_mkt·(r_m − r_f) + Σ β_k·f_k + Σ w_ind·r_ind + ε
+</code></pre>
+<p>其中 <code>f_k</code> 是风格因子（动量、规模、波动、价值、流动性…），<code>r_ind</code> 是行业收益。</p>
+<p>组合层再拆：</p>
+<pre><code class="language-text">市场   = 基准收益
+Timing = (β_p − β_b) × r_m
+行业   = 主动行业权重 × 行业因子收益
+风格   = 主动风格暴露 × 风格因子收益
+特异   = 总收益 − 以上各项
+</code></pre>
+<h3>2.2 一个关键判断</h3>
+<table>
+<thead>
+<tr>
+<th>归因结果</th>
+<th>含义</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>亏损 80% 来自市场 beta</td>
+<td>你在赚/亏 beta，不是 alpha</td>
+<td>降 beta 或对冲，不是换模型</td>
+</tr>
+<tr>
+<td>亏损集中在动量因子</td>
+<td>风格逆风</td>
+<td>降动量暴露 / 等风格回归</td>
+</tr>
+<tr>
+<td>亏损集中在某行业</td>
+<td>行业押注</td>
+<td>查行业约束</td>
+</tr>
+<tr>
+<td>特异收益为负且显著</td>
+<td>选股真的不行</td>
+<td>进入信号归因</td>
+</tr>
+<tr>
+<td>特异收益为正、总收益为负</td>
+<td>选股有效，被暴露拖累</td>
+<td>调暴露，别换模型</td>
+</tr>
+</tbody>
+</table>
+<h3>2.3 本项目工具</h3>
+<p><code>ai_invest/ai_trading_attribution/</code> 已经实现了 Barra-like 分解：</p>
+<ul>
+<li>8 个风格暴露：Beta、Momentum、ResidVol、Size（成交额代理）、Value、Liquidity、Growth、ROE；</li>
+<li>横截面 WLS（权重 √成交额），行业保留前 12 + Other；</li>
+<li>输出 <code>attribution_report.md</code> + 收益/风险/风格/行业 CSV。</li>
+</ul>
+<p><strong>限制（必须知道）</strong>：</p>
+<ul>
+<li>Size 是成交额代理，不是真实市值；</li>
+<li>Value/Growth/ROE 覆盖不完整，缺失归 Unknown/Other；</li>
+<li>特异收益是残差 plug，包含未解释的行业、事件、执行与费用；</li>
+<li>月度频率，不含日内与真实逐笔成本。</li>
+</ul>
+<blockquote>
+<p>所以：<strong>因子归因用来"排除"，不用来"定罪"</strong>。<br />
+它能告诉你"这不是选股问题"，但不能告诉你"这一定是执行问题"——后者要靠 TCA。</p>
+</blockquote>
+<hr />
+<h2>3. 第三层：信号归因（模型的预测力去哪了）</h2>
+<p>因子归因回答"钱从哪来"，信号归因回答"模型还准不准"。</p>
+<h3>3.1 五个检查</h3>
+<h4>① IC 的衰减曲线</h4>
+<pre><code class="language-text">IC(h) = corr( score_t , return_{t→t+h} )   for h = 1, 5, 10, 20, 60
+</code></pre>
+<ul>
+<li>如果 IC 在短周期为正、长周期为负 → 模型预测的是反转，但你在做趋势；</li>
+<li>如果所有周期都掉到 0 → 信号真死；</li>
+<li>如果只是长周期掉 → 可能是市场记忆变短。</li>
+</ul>
+<h4>② 分位收益与单调性</h4>
+<pre><code class="language-text">D1 ... D10 的平均未来收益
+</code></pre>
+<ul>
+<li>单调性还在，只是幅度变小 → 信号弱化，不是死；</li>
+<li>头尾失效、中间有效 → 极端分位被套利，模型需要重新校准；</li>
+<li>完全无序 → 信号死。</li>
+</ul>
+<h4>③ 命中率与盈亏比</h4>
+<pre><code class="language-text">命中率 = 方向正确比例
+盈亏比 = 平均盈利 / 平均亏损
+期望 = 命中率 × 盈亏比 − (1 − 命中率)
+</code></pre>
+<ul>
+<li>命中率下降但盈亏比上升 → 可能是止损/止盈参数变了，不一定是信号坏；</li>
+<li>两者同时下降 → 信号坏。</li>
+</ul>
+<h4>④ 覆盖率与"填 0"污染</h4>
+<p>模型只对 60% 的股票有分数，其余填 0：</p>
+<ul>
+<li>IC 会被大量 0 拉低；</li>
+<li>组合会系统性偏向"有分数的股票"（可能是大盘股）；</li>
+<li>看起来像"模型失效"，其实是"覆盖不足"。</li>
+</ul>
+<p><strong>做法</strong>：只在有分数的子样本内算 IC，并单独监控覆盖率。</p>
+<h4>⑤ 期限错配</h4>
+<p>模型预测 20 日收益，但你每天调仓：</p>
+<ul>
+<li>信号没变，交易却把收益磨没了；</li>
+<li>签名：IC(20) 正常，IC(1) 为负，换手极高。</li>
+</ul>
+<p><strong>做法</strong>：让调仓频率匹配预测期限，或对信号做平滑。</p>
+<h3>3.2 "信号→仓位"的传导损失</h3>
+<p>即使信号完美，仓位也可能走样：</p>
+<pre><code class="language-text">信号收益（理论多空组合）
+  − 约束损失（行业/个股/现金）
+  − 权重方案损失（等权 vs 优化 vs 风险平价）
+  − 换手/成本损失
+  = 实际组合收益
+</code></pre>
+<p><strong>逐项算</strong>：每次调仓，记录"理论组合"和"实际组合"的权重差异，以及差异带来的收益差。<br />
+如果差异主要来自约束，就去修约束；如果来自优化器，就去修优化器。</p>
+<hr />
+<h2>4. 第四层：执行归因（TCA）</h2>
+<h3>4.1 实现差额（Implementation Shortfall）</h3>
+<pre><code class="language-text">决策价格 P_d  →  到达价格 P_a  →  成交均价 P_e
+延迟成本 = (P_a − P_d) / P_d
+冲击成本 = (P_e − P_a) / P_a
+机会成本 = 未成交比例 × (P_close − P_d) / P_d
+显性费用 = 佣金 + 印花税 + 过户费 + 融券费
+</code></pre>
+<p><strong>总实现差额 = 延迟 + 冲击 + 机会 + 费用</strong>（买入方向；卖出反向）。</p>
+<h3>4.2 按"出场原因"拆分</h3>
+<p>同一笔成本，在不同交易类型下意义不同：</p>
+<table>
+<thead>
+<tr>
+<th>交易类型</th>
+<th>典型成本</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>定期调仓</td>
+<td>低</td>
+<td>可预测、可拆单</td>
+</tr>
+<tr>
+<td>止损</td>
+<td>高</td>
+<td>追价、流动性差</td>
+</tr>
+<tr>
+<td>信号反转</td>
+<td>中</td>
+<td>有时被迫追</td>
+</tr>
+<tr>
+<td>强平/风控</td>
+<td>最高</td>
+<td>不计成本</td>
+</tr>
+</tbody>
+</table>
+<p><strong>做法</strong>：TCA 报表必须按 <code>exit_reason</code> 分组，否则你会用"调仓的低成本"掩盖"止损的高成本"。</p>
+<h3>4.3 判断规则</h3>
+<table>
+<thead>
+<tr>
+<th>观察</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>毛收益 &gt; 0，净收益 &lt; 0，实现差额 &gt; 回测假设 1.5×</td>
+<td>执行问题</td>
+</tr>
+<tr>
+<td>延迟成本占比 &gt; 50%</td>
+<td>信号到报单链路太慢</td>
+</tr>
+<tr>
+<td>冲击成本随金额上升明显</td>
+<td>容量/拆单问题</td>
+</tr>
+<tr>
+<td>机会成本高（未成交多）</td>
+<td>限价太保守/流动性不足</td>
+</tr>
+<tr>
+<td>费用占比高</td>
+<td>换手太高/费率结构不匹配</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>一句话：<strong>TCA 之前，不要说"模型不行"；TCA 之后，你往往发现该修的是交易。</strong></p>
+</blockquote>
+<hr />
+<h2>5. 第五层：状态归因（它在什么天气里亏）</h2>
+<p>把收益按市场状态分组：</p>
+<pre><code class="language-python">regime = combine(
+    vol_bucket   = pd.qcut(realized_vol_20d, 3, labels=[&quot;低波&quot;,&quot;中波&quot;,&quot;高波&quot;]),
+    trend_bucket = pd.qcut(trend_strength, 3, labels=[&quot;震荡&quot;,&quot;中性&quot;,&quot;趋势&quot;]),
+)
+perf = returns.groupby(regime).agg([&quot;mean&quot;, &quot;std&quot;, &quot;count&quot;])
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>状态</th>
+<th style="text-align: right;">年化收益</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">样本天数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>低波 + 趋势</td>
+<td style="text-align: right;">+14%</td>
+<td style="text-align: right;">1.6</td>
+<td style="text-align: right;">180</td>
+</tr>
+<tr>
+<td>低波 + 震荡</td>
+<td style="text-align: right;">+2%</td>
+<td style="text-align: right;">0.3</td>
+<td style="text-align: right;">210</td>
+</tr>
+<tr>
+<td>高波 + 趋势</td>
+<td style="text-align: right;">+9%</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: right;">90</td>
+</tr>
+<tr>
+<td>高波 + 震荡</td>
+<td style="text-align: right;"><strong>−18%</strong></td>
+<td style="text-align: right;">−1.2</td>
+<td style="text-align: right;">75</td>
+</tr>
+</tbody>
+</table>
+<p><strong>读法</strong>：策略不是"死了"，是"在高波震荡里会死"。<br />
+<strong>动作</strong>：加状态开关（高波+震荡 → 降权/空仓），但<strong>开关本身要样本外验证</strong>。</p>
+<h3>5.1 状态变量的选择</h3>
+<p>常用四个，够用且可解释：</p>
+<ol>
+<li><strong>波动率</strong>：20 日已实现波动率的分位；</li>
+<li><strong>趋势强度</strong>：ADX 或 <code>|60 日收益| / 60 日波动</code>；</li>
+<li><strong>离散度</strong>：横截面收益标准差（选股策略的"鱼多不多"）；</li>
+<li><strong>流动性</strong>：成交额/换手的分位。</li>
+</ol>
+<p>不要一上来搞 20 个宏观变量——你会过拟合出一套"完美解释过去"的故事。</p>
+<hr />
+<h2>6. 第六层：反事实归因（如果没有停/如果没有换）</h2>
+<p>这是最容易被忽略、但对"停用/切换"决策最重要的一层。</p>
+<table>
+<thead>
+<tr>
+<th>反事实</th>
+<th>怎么得到</th>
+<th>回答的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>继续持有会怎样</td>
+<td>影子账本（04）</td>
+<td>停对了吗？</td>
+</tr>
+<tr>
+<td>旧版本会怎样</td>
+<td>冻结旧版本并行跑</td>
+<td>新版本真的更好吗？</td>
+</tr>
+<tr>
+<td>同族会怎样</td>
+<td>同风格模型/ETF</td>
+<td>是环境还是它？</td>
+</tr>
+<tr>
+<td>随机策略会怎样</td>
+<td>安慰剂组合（随机选股/随机权重）</td>
+<td>收益是不是噪音？</td>
+</tr>
+<tr>
+<td>基准会怎样</td>
+<td>同风格指数</td>
+<td>有没有 alpha？</td>
+</tr>
+</tbody>
+</table>
+<p><strong>没有反事实，你只能事后讲故事；有反事实，你才能算差值。</strong></p>
+<blockquote>
+<p>例：停用后市场涨了 3%，同族涨了 2.8%，你的模型影子涨了 3.1%。<br />
+结论：它没有"复活"，它只是跟着环境涨；特异部分只有 +0.3%，不显著。<br />
+——这就是反事实归因的价值。</p>
+</blockquote>
+<hr />
+<h2>7. 归因树：从"亏钱"走到"改哪里"</h2>
+<pre><code class="language-text">净收益为负
+│
+├─ L0 账/数据不平？ ──是──► 冻结，修工程（不是模型问题）
+│
+├─ 减掉基准后还是负？
+│   ├─ 否 ──► beta 问题：降 beta / 对冲 / 换基准
+│   └─ 是 ↓
+│
+├─ 因子归因：亏损主要来自？
+│   ├─ 市场/行业/风格 ──► 暴露问题：调暴露、加约束、等风格
+│   └─ 特异/alpha ↓
+│
+├─ 信号归因：IC/单调性/命中率？
+│   ├─ 还健康 ──► 组合/执行问题（去下一层）
+│   └─ 明显坏了 ↓
+│       ├─ 同族也坏 ──► 环境：降权、设状态开关
+│       └─ 只有它坏 ──► 信号失效/漂移：暂停、归因、重训或退役
+│
+├─ 组合归因：约束绑定/权重/集中度？
+│   └─ 是 ──► 修组合构建
+│
+├─ 执行归因：TCA 超假设？
+│   └─ 是 ──► 修执行（拆单/时段/限价/流动性）
+│
+└─ 都不是 ──► 统计上是否在包络内？ ──是──► 运气，降权别停
+                                   └─否──► 继续查（数据/结构/容量）
+</code></pre>
+<hr />
+<h2>8. 证据组合 → 结论对照表</h2>
+<p>单条证据不足以定罪。至少要"一票领先指标 + 一票结构指标"。</p>
+<table>
+<thead>
+<tr>
+<th>证据组合</th>
+<th>最可能的结论</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IC 掉 + PSI 高 + 同族正常</td>
+<td>信号失效/特征漂移</td>
+<td>暂停 → 重训/退役</td>
+</tr>
+<tr>
+<td>IC 正常 + 因子亏损 + 同族同跌</td>
+<td>环境错配</td>
+<td>降权 + 状态开关</td>
+</tr>
+<tr>
+<td>IC 正常 + 约束绑定高 + 被挡股票跑赢</td>
+<td>组合构建问题</td>
+<td>放宽约束/改优化</td>
+</tr>
+<tr>
+<td>毛收益正 + TCA 超假设</td>
+<td>执行问题</td>
+<td>修交易</td>
+</tr>
+<tr>
+<td>对账不平 / 数据缺失</td>
+<td>工程事故</td>
+<td>冻结 → 修</td>
+</tr>
+<tr>
+<td>回撤在包络内 + 同族同跌 + L1 稳</td>
+<td>运气</td>
+<td>持有/小幅降权</td>
+</tr>
+<tr>
+<td>参数一抖就崩 + OOS≈0 + PBO 高</td>
+<td>过拟合</td>
+<td>退役</td>
+</tr>
+<tr>
+<td>规模上升 + alpha 下降 + 相关性上升</td>
+<td>容量/拥挤</td>
+<td>缩规模/降换手</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>9. 完整例子：三个月 −9% 的归因</h2>
+<blockquote>
+<p>示例（虚构数字，用于演示口径；不是本仓库回测结论）。</p>
+</blockquote>
+<p><strong>背景</strong>：趋势 CTA（ETF 多品种），10 万小资金，2026-08 ~ 2026-10，净收益 <strong>−9.0%</strong>。<br />
+同族 5 个 CTA 中位数 −7.1%；基准（60/40）−2.0%。</p>
+<h3>9.1 第一步：P&amp;L 桥</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align: right;">收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市场 beta（平均 β=0.35 × 市场 −8%）</td>
+<td style="text-align: right;">−2.8%</td>
+</tr>
+<tr>
+<td>动量因子（暴露 0.6 × 因子 −6%）</td>
+<td style="text-align: right;">−3.6%</td>
+</tr>
+<tr>
+<td>商品 carry</td>
+<td style="text-align: right;">−1.2%</td>
+</tr>
+<tr>
+<td>特异 alpha</td>
+<td style="text-align: right;"><strong>+0.8%</strong></td>
+</tr>
+<tr>
+<td>成本/滑点</td>
+<td style="text-align: right;">−1.3%</td>
+</tr>
+<tr>
+<td>执行偏差（延迟/未成交）</td>
+<td style="text-align: right;">−0.9%</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td style="text-align: right;"><strong>−9.0%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>第一结论</strong>：<strong>−7.6pp 来自因子暴露，不是选股</strong>；特异 alpha 还是正的。<br />
+所以"模型选的东西"没坏，是"它站的位置"被风格打了。</p>
+<h3>9.2 第二步：信号归因</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">期初</th>
+<th style="text-align: right;">期末</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IC20</td>
+<td style="text-align: right;">0.050</td>
+<td style="text-align: right;">0.030</td>
+<td>弱化但仍正</td>
+</tr>
+<tr>
+<td>单调性</td>
+<td style="text-align: right;">0.78</td>
+<td style="text-align: right;">0.62</td>
+<td>尚可</td>
+</tr>
+<tr>
+<td>命中率</td>
+<td style="text-align: right;">53%</td>
+<td style="text-align: right;">51%</td>
+<td>边际下降</td>
+</tr>
+<tr>
+<td>覆盖率</td>
+<td style="text-align: right;">96%</td>
+<td style="text-align: right;">95%</td>
+<td>正常</td>
+</tr>
+<tr>
+<td>多空价差（月）</td>
+<td style="text-align: right;">+0.9%</td>
+<td style="text-align: right;">+0.4%</td>
+<td>变薄</td>
+</tr>
+</tbody>
+</table>
+<p><strong>第二结论</strong>：信号<strong>弱化但未死</strong>。不属于"信号失效"。</p>
+<h3>9.3 第三步：状态归因</h3>
+<table>
+<thead>
+<tr>
+<th>状态</th>
+<th style="text-align: right;">月均收益</th>
+<th style="text-align: right;">天数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高波 + 低趋势（ADX&lt;20）</td>
+<td style="text-align: right;"><strong>−3.8%</strong></td>
+<td style="text-align: right;">38</td>
+</tr>
+<tr>
+<td>高波 + 高趋势</td>
+<td style="text-align: right;">+0.6%</td>
+<td style="text-align: right;">21</td>
+</tr>
+<tr>
+<td>低波</td>
+<td style="text-align: right;">+0.9%</td>
+<td style="text-align: right;">31</td>
+</tr>
+</tbody>
+</table>
+<p><strong>第三结论</strong>：亏损高度集中在"高波 + 震荡"。典型的<strong>趋势策略环境错配</strong>。</p>
+<h3>9.4 第四步：执行归因</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align: right;">实际</th>
+<th style="text-align: right;">回测假设</th>
+<th style="text-align: right;">差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单边滑点</td>
+<td style="text-align: right;">14bps</td>
+<td style="text-align: right;">5bps</td>
+<td style="text-align: right;">+9bps</td>
+</tr>
+<tr>
+<td>延迟成本</td>
+<td style="text-align: right;">4bps</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">+4bps</td>
+</tr>
+<tr>
+<td>未成交比例</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">2%</td>
+<td style="text-align: right;">+6pp</td>
+</tr>
+<tr>
+<td>往返成本合计</td>
+<td style="text-align: right;">31bps</td>
+<td style="text-align: right;">12bps</td>
+<td style="text-align: right;">+19bps</td>
+</tr>
+</tbody>
+</table>
+<p><strong>第四结论</strong>：执行确实恶化了，贡献约 −1.3~−2.2pp。<strong>可以修</strong>。</p>
+<h3>9.5 第五步：反事实</h3>
+<ul>
+<li>若加"ADX&lt;20 时权重减半"的规则，同期回撤约 −4.1%（<strong>样本内</strong>，需 OOS 验证）；</li>
+<li>同族中位数 −7.1%，本模型 −9.0%，特异差 −1.9pp，其中约 1.3pp 可由执行解释。</li>
+</ul>
+<h3>9.6 最终判断</h3>
+<pre><code class="language-text">主因：环境错配（高波震荡，趋势溢价为负）       ≈ 70%
+次因：执行恶化（滑点/延迟/未成交）             ≈ 20%
+信号：弱化但未死（IC 仍正、单调性尚可）         ≈ 10%
+结论：不是&quot;模型坏了&quot;，是&quot;天气不对 + 交易变差&quot;
+动作：
+  1. 权重 × 0.5（降权，不停用）
+  2. 修执行：拆单、改时段、限价放宽
+  3. 状态开关进入 OOS 验证（不是立刻上线）
+  4. 60 个交易日后复核；若 IC 跌破 0.01 且同族正常 → 升级为暂停
+</code></pre>
+<p><strong>注意</strong>：这份归因<strong>没有</strong>说"模型很好，继续满仓"。它说的是"别杀它，但也别满仓"。<br />
+归因的产物是<strong>校准后的动作</strong>，不是"洗白"或"定罪"。</p>
+<hr />
+<h2>10. 归因报告模板（一页）</h2>
+<pre><code class="language-markdown"># 归因报告 · &lt;model_id&gt; · &lt;区间&gt;
+
+## 1. 结论（三行以内）
+- 主因：
+- 次因：
+- 建议动作：
+
+## 2. P&amp;L 桥
+| 项目 | 收益 | 占总亏损 |
+
+## 3. 因子归因
+市场 / 行业 / 风格 / 特异；与基准、同族对比
+
+## 4. 信号健康
+IC 曲线、单调性、命中率、覆盖率、PSI
+
+## 5. 组合与执行
+暴露漂移、约束绑定、TCA（延迟/冲击/机会/费用）
+
+## 6. 状态切片
+按波动/趋势/离散度分组的收益
+
+## 7. 反事实
+影子 / 旧版本 / 同族 / 安慰剂
+
+## 8. 证据强度
+每条结论标：强 / 中 / 弱；缺什么数据
+
+## 9. 动作与复核日
+谁、做什么、什么时候、用什么标准验收
+</code></pre>
+<hr />
+<h2>11. 七个常见错误</h2>
+<ol>
+<li><strong>用毛收益归因</strong>：成本是最大的一项，不能省。</li>
+<li><strong>把残差当 alpha</strong>：残差里可能有未建模的因子、执行、数据错误。</li>
+<li><strong>归因模型本身有偏</strong>：因子定义、权重、行业分类都会影响结论；换一套口径复核。</li>
+<li><strong>多重共线性</strong>：动量、规模、流动性高度相关，别把同一笔亏损算三次。</li>
+<li><strong>窗口挑选</strong>：只挑"能解释亏损"的窗口；应该固定窗口 + 多窗口稳健性。</li>
+<li><strong>单期归因当长期结论</strong>：一个月的归因只能指导"这个月"，不能指导"退役"。</li>
+<li><strong>归因到"运气"就停止</strong>：运气也要量化（包络、p 值、同族），否则"运气"成了万能借口。</li>
+</ol>
+<hr />
+<h2>12. 本项目映射</h2>
+<table>
+<thead>
+<tr>
+<th>归因层</th>
+<th>仓库落点</th>
+<th>用法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>因子归因</td>
+<td><code>ai_invest/ai_trading_attribution/</code>（<code>attribution.py</code>、<code>model.py</code>）</td>
+<td>月度市场/行业/风格/特异分解</td>
+</tr>
+<tr>
+<td>引擎内归因</td>
+<td><code>engine/attribution.py</code>（Brinson/trade）、<code>factor_attribution.py</code>（因子/行业）、<code>attribution_org.py</code>（模型/员工/Shapley/reconcile）</td>
+<td>组合层、组织层、残差对账</td>
+</tr>
+<tr>
+<td>执行归因</td>
+<td><code>ai_trading_ops/tca.py</code>、<code>ai_prop_desk/tca.py</code></td>
+<td>延迟/冲击/机会/费用</td>
+</tr>
+<tr>
+<td>对账</td>
+<td><code>ai_trading_ops/reconcile.py</code>、<code>ai_prop_desk/reconcile.py</code></td>
+<td>先确认账对</td>
+</tr>
+<tr>
+<td>信号统计</td>
+<td><code>ai_trading_alpha_vs_luck/infer.py</code></td>
+<td>HAC、bootstrap、regime、因子残差</td>
+</tr>
+<tr>
+<td>成本/容量</td>
+<td><code>ai_prop_desk/capacity.py</code>、<code>stress.py</code></td>
+<td>规模弹性、压力情景</td>
+</tr>
+<tr>
+<td>净值/费用</td>
+<td><code>ai_fund_ops/daily_close.py</code>、<code>monthly_report.py</code></td>
+<td>口径统一的净值与费用</td>
+</tr>
+<tr>
+<td>负结果归档</td>
+<td><code>ai_quant_fund_know/05_evaluation/04</code></td>
+<td>归因结论写入"葬礼报告"</td>
+</tr>
+</tbody>
+</table>
+<p><strong>建议的最小闭环</strong>：</p>
+<pre><code class="language-text">每日：L0 对账 + TCA 落盘
+每周：滚动 IC/暴露/回撤包络
+每月：因子归因 + 状态切片 + 影子对比 → 一页报告
+每季：归因结论 vs 实际动作 → 校准（06）
+</code></pre>
+<hr />
+<h2>13. 三句话带走</h2>
+<ol>
+<li><strong>先做 P&amp;L 桥，再做因子归因，最后做信号归因</strong>：顺序反了会把执行问题算成模型问题。</li>
+<li><strong>至少两条独立证据才定罪</strong>：一条领先（IC/PSI）+ 一条结构（暴露/约束/TCA）。</li>
+<li><strong>归因的终点是动作和复核日</strong>，不是一张漂亮的瀑布图。</li>
+</ol>
+<blockquote>
+<p>下一章 <a href="19_model_ops_004.html">04</a>：当结论是"暂停"，怎么让模型在停用期继续"考试"。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="19_model_ops_002.html">← 02 · 监控体系：四层健康度与告警</a></span><span><a href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估 →</a></span></div></main>
+</div></body></html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>再平衡与动态配置 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="12_portfolio_index.html">12 · 组合管理</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<ul>
+<li><a href="12_portfolio_00.html">资产配置</a></li>
+<li><a class="cur" href="12_portfolio_01.html">再平衡与动态配置</a></li>
+<li><a href="12_portfolio_02.html">费用税务与摩擦</a></li>
+<li><a href="12_portfolio_03.html">生命周期与负债匹配</a></li>
+<li><a href="12_portfolio_04.html">组合复盘</a></li>
+</ul></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">12 · 组合管理　·　第 2/5 篇</div><h1>再平衡与动态配置</h1>
+<h2>1. 为什么要再平衡</h2>
+<p>不加再平衡，权重会随涨跌漂移：</p>
+<p><img alt="不再平衡的漂移：十年后权益权重从 60% 升到 70% 以上" src="charts/12_portfolio/portfolio_drift.png" /></p>
+<p><em>图 1　不再平衡的漂移：十年后权益权重从 60% 升到 70% 以上。60/40 组合不再平衡时，权益权重随美股上涨自然抬升。</em></p>
+<p>十年后，60/40 组合的权益权重可能升到 70% 以上——<strong>风险敞口悄悄变大</strong>，而你没有做任何决定。</p>
+<h2>2. 三种再平衡方式</h2>
+<table>
+<thead>
+<tr>
+<th>方式</th>
+<th>规则</th>
+<th>优点</th>
+<th>缺点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>日历</td>
+<td>每季度/每年</td>
+<td>简单、纪律</td>
+<td>可能错过时点</td>
+</tr>
+<tr>
+<td>阈值</td>
+<td>偏离 &gt; 5% 触发</td>
+<td>精准、成本低</td>
+<td>需要监控</td>
+</tr>
+<tr>
+<td>混合</td>
+<td>年度 + 阈值</td>
+<td>平衡</td>
+<td>复杂</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="再平衡：在震荡市里能带来额外收益，在单边市里是拖累" src="charts/12_portfolio/rebalance_effect.png" /></p>
+<p><em>图 2　再平衡：在震荡市里能带来额外收益，在单边市里是拖累。60/40 组合：不再平衡、年度再平衡、季度再平衡三条净值曲线。</em></p>
+<p>回测显示：</p>
+<ul>
+<li>震荡市中，再平衡能"高卖低买"，提高收益；</li>
+<li>单边市中，再平衡会拖累收益（过早卖出赢家）；</li>
+<li>差异通常在 0.5%–1.5%/年，取决于波动。</li>
+</ul>
+<h2>3. 再平衡的成本</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>再平衡成本</mtext><mo>&#x0003D;</mo><mtext>换手率</mtext><mo>&#x000D7;</mo><mtext>单边成本</mtext></mrow></math></div></p>
+<ul>
+<li>年度再平衡：换手约 10%–20%；</li>
+<li>季度再平衡：换手约 30%–50%；</li>
+<li>阈值再平衡：取决于波动。</li>
+</ul>
+<p>在高成本市场（如 A 股含印花税），<strong>阈值再平衡更优</strong>。</p>
+<h2>4. 趋势过滤</h2>
+<pre><code>价格 &gt; 200 日均线 → 持有
+价格 &lt; 200 日均线 → 减仓/空仓
+</code></pre>
+<p>效果：</p>
+<ul>
+<li>降低最大回撤（避开大熊市）；</li>
+<li>增加换手与假信号成本；</li>
+<li>在震荡市中表现差。</li>
+</ul>
+<p>这是"危机 alpha"的常见来源，但需要接受长期跑输的时期。</p>
+<h2>5. 波动率目标</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>w</mi><mi>t</mi></msub><mo>&#x0003D;</mo><mfrac><mrow><msub><mi>&#x003C3;</mi><mrow><mi>t</mi><mi>a</mi><mi>r</mi><mi>g</mi><mi>e</mi><mi>t</mi></mrow></msub></mrow><mrow><msub><mover accent="true"><mrow><mi>&#x003C3;</mi></mrow><mo>&#x0005E;</mo></mover><mi>t</mi></msub></mrow></mfrac></mrow></math></div></p>
+<p>当波动率上升时自动降杠杆，使组合风险恒定。</p>
+<p>优点：降低尾部风险、提高夏普。<br />
+缺点：波动率跳升时被迫减仓（可能卖在底部）。</p>
+<h2>6. 动态配置的边界</h2>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>有效性</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>估值偏离</td>
+<td>中长期有效</td>
+<td>可能长期无效</td>
+</tr>
+<tr>
+<td>动量/趋势</td>
+<td>中期有效</td>
+<td>震荡市亏损</td>
+</tr>
+<tr>
+<td>波动率目标</td>
+<td>降低回撤</td>
+<td>交易成本</td>
+</tr>
+<tr>
+<td>宏观周期</td>
+<td>依赖判断</td>
+<td>误判</td>
+</tr>
+</tbody>
+</table>
+<p><strong>动态配置的超额收益，通常小于战略配置的贡献</strong>。不要为了"优化"而频繁交易。</p>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 我的再平衡规则是什么？</li>
+<li>[ ] 上次再平衡是什么时候？</li>
+<li>[ ] 权重漂移了多少？</li>
+<li>[ ] 再平衡成本 vs 收益？</li>
+<li>[ ] 动态调整是否基于规则而非情绪？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="12_portfolio_00.html">资产配置</a> · <strong>下一篇</strong>：<a href="12_portfolio_02.html">费用税务与摩擦</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="12_portfolio_00.html">← 资产配置</a></span><span><a href="12_portfolio_02.html">费用税务与摩擦 →</a></span></div></main>
+</div></body></html>

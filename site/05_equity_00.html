@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>股票与市场结构 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="05_equity_index.html">05 · 股票</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<ul>
+<li><a class="cur" href="05_equity_00.html">股票与市场结构</a></li>
+<li><a href="05_equity_01.html">估值方法</a></li>
+<li><a href="05_equity_02.html">基本面分析</a></li>
+<li><a href="05_equity_03.html">行业与风格</a></li>
+<li><a href="05_equity_04.html">中国市场专题</a></li>
+<li><a href="05_equity_05.html">股息与股东回报</a></li>
+<li><a href="05_equity_06.html">行业领头羊：131 个行业里谁在赚钱</a></li>
+<li><a href="05_equity_07.html">龙头基本面与价量：五年 ROE、股价与回撤</a></li>
+<li><a href="05_equity_08.html">中国政策与行业：宽松不是万能钥匙</a></li>
+<li><a href="05_equity_09.html">美股龙头：AI 算力链与平台股</a></li>
+</ul></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">05 · 股票　·　第 1/10 篇</div><h1>股票与市场结构</h1>
+<h2>1. 股票是什么</h2>
+<p>股票是<strong>剩余索取权</strong>：企业在偿付所有债务后，剩余利润归股东。这个定义推出三个特征：</p>
+<ol>
+<li><strong>收益无上限，损失以本金为限</strong>（有限责任）；</li>
+<li><strong>排在债权人和员工之后</strong>（次级性）；</li>
+<li><strong>久期无限</strong>（没有到期日），因此对折现率极度敏感。</li>
+</ol>
+<p>股票的长期收益 ≈ 股息率 + 盈利增长 + 估值变化。三者中，前两项是"基本面"，第三项是"情绪与利率"。</p>
+<p><img alt="全球股市十四年：纳指领先，A 股与港股显著落后" src="charts/05_equity/global_index_perf.png" /></p>
+<p><em>图 1　全球股市十四年：纳指领先，A 股与港股显著落后。各指数以 2014-01-02 = 100 指数化；本币计价，未做汇率调整。</em></p>
+<h2>2. 全球市场的结构差异</h2>
+<table>
+<thead>
+<tr>
+<th>市场</th>
+<th>特征</th>
+<th>估值中枢</th>
+<th>主导资金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美国</td>
+<td>深度大、机构主导、回购活跃</td>
+<td>高（成长溢价）</td>
+<td>被动基金、养老金</td>
+</tr>
+<tr>
+<td>中国 A 股</td>
+<td>散户占比高、换手高、政策敏感</td>
+<td>中低</td>
+<td>公募、散户、北向</td>
+</tr>
+<tr>
+<td>港股</td>
+<td>外资主导、流动性折价</td>
+<td>低</td>
+<td>外资、南向</td>
+</tr>
+<tr>
+<td>日本</td>
+<td>改革驱动、公司治理改善</td>
+<td>中</td>
+<td>外资、央行 ETF</td>
+</tr>
+<tr>
+<td>印度</td>
+<td>高增长、高估值</td>
+<td>高</td>
+<td>本土机构</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>指数</th>
+<th>最新</th>
+<th>年化收益(%)</th>
+<th>年化波动(%)</th>
+<th>最大回撤(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>纳斯达克100</td>
+<td>24,509.76</td>
+<td>14.81</td>
+<td>21.03</td>
+<td>-36.40</td>
+</tr>
+<tr>
+<td>台湾加权</td>
+<td>40,092.11</td>
+<td>12.69</td>
+<td>18.11</td>
+<td>-31.63</td>
+</tr>
+<tr>
+<td>标普500</td>
+<td>7,416.59</td>
+<td>11.48</td>
+<td>17.24</td>
+<td>-33.92</td>
+</tr>
+<tr>
+<td>印度SENSEX</td>
+<td>82,630.77</td>
+<td>11.17</td>
+<td>16.00</td>
+<td>-38.07</td>
+</tr>
+<tr>
+<td>日经225</td>
+<td>59,061.50</td>
+<td>10.74</td>
+<td>21.73</td>
+<td>-31.80</td>
+</tr>
+<tr>
+<td>巴西IBOV</td>
+<td>169,295.41</td>
+<td>9.88</td>
+<td>23.65</td>
+<td>-46.82</td>
+</tr>
+<tr>
+<td>道琼斯</td>
+<td>51,608.17</td>
+<td>9.29</td>
+<td>16.81</td>
+<td>-37.09</td>
+</tr>
+<tr>
+<td>德国DAX</td>
+<td>26,598.64</td>
+<td>8.42</td>
+<td>18.73</td>
+<td>-38.78</td>
+</tr>
+<tr>
+<td>韩国KOSPI</td>
+<td>4,961.55</td>
+<td>7.45</td>
+<td>22.51</td>
+<td>-45.56</td>
+</tr>
+<tr>
+<td>欧洲斯托克50</td>
+<td>6,348.35</td>
+<td>5.83</td>
+<td>18.60</td>
+<td>-38.56</td>
+</tr>
+<tr>
+<td>英国富时100</td>
+<td>10,892.93</td>
+<td>3.83</td>
+<td>14.91</td>
+<td>-36.61</td>
+</tr>
+<tr>
+<td>恒生指数</td>
+<td>23,582.47</td>
+<td>0.08</td>
+<td>21.25</td>
+<td>-55.70</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　全球股指绩效。本币计价，价格指数。　<a href="data/equity_index_performance.csv">下载 CSV</a></em></p>
+<h2>3. 指数编制：规则决定表现</h2>
+<p>指数的三个关键设定：</p>
+<ol>
+<li><strong>样本空间</strong>：市值、流动性、行业代表性；</li>
+<li><strong>加权方式</strong>：市值加权 / 自由流通市值加权 / 等权 / 因子加权；</li>
+<li><strong>调整机制</strong>：定期调整（半年/季度）+ 缓冲区。</li>
+</ol>
+<p>影响：</p>
+<ul>
+<li>市值加权 → 大市值股票主导，指数越来越"集中"；</li>
+<li>等权 → 小盘效应更明显，但换手成本高；</li>
+<li>自由流通加权 → 剔除大股东持股，更反映实际可交易市值。</li>
+</ul>
+<p><strong>"指数涨了但我的股票没涨"</strong>，往往是因为指数被少数权重股拉动。</p>
+<h2>4. 一级市场：IPO 与再融资</h2>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>关键点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>定价</td>
+<td>询价/簿记，发行折价</td>
+</tr>
+<tr>
+<td>锁定期</td>
+<td>战略投资者 6–36 个月</td>
+</tr>
+<tr>
+<td>解禁</td>
+<td>解禁前后往往有抛压</td>
+</tr>
+<tr>
+<td>再融资</td>
+<td>定增、可转债、配股</td>
+</tr>
+</tbody>
+</table>
+<p>IPO 的"打新收益"来自一二级价差，但随着注册制推进，破发率上升，价差收敛。</p>
+<h2>5. 市场微观结构</h2>
+<ul>
+<li><strong>订单类型</strong>：市价单、限价单、冰山单；</li>
+<li><strong>撮合</strong>：连续竞价 + 集合竞价；</li>
+<li><strong>做市</strong>：科创板/北交所部分采用；</li>
+<li><strong>T+1</strong>：当日买入不能卖出，抑制日内投机但增加了隔夜风险。</li>
+</ul>
+<h2>6. 股票的分类维度</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>类别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市值</td>
+<td>大盘 / 中盘 / 小盘 / 微盘</td>
+</tr>
+<tr>
+<td>风格</td>
+<td>价值 / 成长 / 质量 / 动量 / 低波</td>
+</tr>
+<tr>
+<td>行业</td>
+<td>周期 / 防御 / 成长 / 金融</td>
+</tr>
+<tr>
+<td>属性</td>
+<td>国企 / 民企 / 外资</td>
+</tr>
+<tr>
+<td>交易</td>
+<td>主板 / 创业板 / 科创板 / 北交所</td>
+</tr>
+</tbody>
+</table>
+<p>同一个"股票"，在不同维度下是完全不同的资产。</p>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 这个指数的加权方式是什么？</li>
+<li>[ ] 前十大权重股占比多少？</li>
+<li>[ ] 市场的主导资金是谁？考核周期多长？</li>
+<li>[ ] 有无涨跌停/做空限制？</li>
+<li>[ ] 估值中枢与该市场的增长/利率是否匹配？</li>
+</ul>
+<hr />
+<p><strong>下一篇</strong>：<a href="05_equity_01.html">估值方法</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span></span><span><a href="05_equity_01.html">估值方法 →</a></span></div></main>
+</div></body></html>

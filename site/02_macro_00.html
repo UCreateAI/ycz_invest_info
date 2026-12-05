@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宏观分析框架 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="02_macro_index.html">02 · 宏观经济</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<ul>
+<li><a class="cur" href="02_macro_00.html">宏观分析框架</a></li>
+<li><a href="02_macro_01.html">增长与产出</a></li>
+<li><a href="02_macro_02.html">通胀</a></li>
+<li><a href="02_macro_03.html">就业与工资</a></li>
+<li><a href="02_macro_04.html">货币信用与政策</a></li>
+<li><a href="02_macro_05.html">财政与主权债务</a></li>
+<li><a href="02_macro_06.html">国际收支与汇率</a></li>
+<li><a href="02_macro_07.html">周期与拐点</a></li>
+<li><a href="02_macro_08.html">中美宏观对照：增长、通胀、政策与流动性</a></li>
+</ul></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">02 · 宏观经济　·　第 1/9 篇</div><h1>宏观分析框架</h1>
+<h2>1. 为什么先看宏观</h2>
+<p>单个公司的盈利，最终取决于三件事：</p>
+<pre><code>利润 = 收入 × 利润率
+收入 = 需求量 × 价格
+需求量 = f(收入增长、信贷条件、信心)
+价格   = f(通胀、竞争、汇率)
+</code></pre>
+<p>其中大部分变量由宏观决定。宏观不告诉你买什么，但决定<strong>该重仓还是该防守</strong>。</p>
+<h2>2. 四象限</h2>
+<p>把宏观拆成四个可观测的维度：</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>核心指标</th>
+<th>数据来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>增长</td>
+<td>实际 GDP、工业增加值、PMI、零售</td>
+<td><code>us_gdp</code> / <code>cn_growth</code> / <code>cn_pmi</code></td>
+</tr>
+<tr>
+<td>通胀</td>
+<td>CPI、核心 CPI、PPI、PCE</td>
+<td><code>us_cpi</code> / <code>cn_inflation</code></td>
+</tr>
+<tr>
+<td>政策</td>
+<td>政策利率、存款准备金率、财政赤字</td>
+<td><code>global_policy_rates</code> / <code>us_fiscal</code></td>
+</tr>
+<tr>
+<td>流动性</td>
+<td>M2、信用增速、央行资产负债表</td>
+<td><code>us_money</code> / <code>cn_money</code></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="宏观四象限：增长、通胀、政策与流动性的当前位置" src="charts/02_macro/macro_dashboard.png" /></p>
+<p><em>图 1　宏观四象限：增长、通胀、政策与流动性的当前位置。四个指标各取最新值与其 5 年分位，用于判断周期阶段。</em></p>
+<p>这张图的用法：<strong>看分位，不看绝对值</strong>。PMI 在 50 附近是常态；但如果它处于近五年 10% 分位，说明增长动能很弱。同理，政策利率在 5% 是高是低，取决于它在自身历史中的位置。</p>
+<h2>3. 四象限对应的资产含义</h2>
+<table>
+<thead>
+<tr>
+<th>增长</th>
+<th>通胀</th>
+<th>典型阶段</th>
+<th>占优资产</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>上行</td>
+<td>下行</td>
+<td>复苏</td>
+<td>股票（周期、金融）</td>
+</tr>
+<tr>
+<td>上行</td>
+<td>上行</td>
+<td>过热</td>
+<td>商品、通胀挂钩债</td>
+</tr>
+<tr>
+<td>下行</td>
+<td>上行</td>
+<td>滞胀</td>
+<td>现金、黄金、短债</td>
+</tr>
+<tr>
+<td>下行</td>
+<td>下行</td>
+<td>衰退</td>
+<td>长久期国债</td>
+</tr>
+</tbody>
+</table>
+<p>注意：<strong>这是统计倾向，不是定律</strong>。2022 年就是"增长下行 + 通胀上行"，但股债双杀，因为利率上升的速度超过了衰退预期的影响。</p>
+<h2>4. 自上而下的分析顺序</h2>
+<pre><code>1. 全球环境：美元、全球流动性、地缘风险
+2. 国内政策：货币 + 财政的方向与力度
+3. 信用条件：社融/信贷增速是否拐头
+4. 企业盈利：PPI、工业利润、产能利用率
+5. 估值：无风险利率 + 风险溢价
+6. 行业选择：景气度 × 估值 × 拥挤度
+7. 个股：基本面 × 治理 × 价格
+</code></pre>
+<p>顺序不能乱。跳过第 3 步直接选股，很容易在信用收缩期买入"看起来便宜"的周期股。</p>
+<h2>5. 中美对照</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>最新</th>
+<th>单位</th>
+<th>同比(%)</th>
+<th>变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>实际 GDP</td>
+<td>24,611.08</td>
+<td>十亿美元</td>
+<td>2.07</td>
+<td>—</td>
+</tr>
+<tr>
+<td>CPI</td>
+<td>337.48</td>
+<td>指数</td>
+<td>4.08</td>
+<td>—</td>
+</tr>
+<tr>
+<td>核心 CPI</td>
+<td>339.90</td>
+<td>指数</td>
+<td>2.87</td>
+<td>—</td>
+</tr>
+<tr>
+<td>失业率</td>
+<td>4.10</td>
+<td>%</td>
+<td>—</td>
+<td>-0.30</td>
+</tr>
+<tr>
+<td>非农就业</td>
+<td>159,293.00</td>
+<td>千人</td>
+<td>0.56</td>
+<td>—</td>
+</tr>
+<tr>
+<td>工业生产</td>
+<td>103.95</td>
+<td>指数</td>
+<td>2.25</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>23,413.90</td>
+<td>十亿美元</td>
+<td>5.71</td>
+<td>—</td>
+</tr>
+<tr>
+<td>消费者信心</td>
+<td>48.10</td>
+<td>指数</td>
+<td>—</td>
+<td>-7.00</td>
+</tr>
+<tr>
+<td>30 年按揭利率</td>
+<td>7.11</td>
+<td>%</td>
+<td>—</td>
+<td>0.87</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　美国宏观关键指标。最新值、一年前与同比/变化。　<a href="data/us_macro_snapshot.csv">下载 CSV</a></em></p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>最新</th>
+<th>单位</th>
+<th>一年前</th>
+<th>变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GDP 同比</td>
+<td>5.20</td>
+<td>%</td>
+<td>4.70</td>
+<td>0.50</td>
+</tr>
+<tr>
+<td>社零同比</td>
+<td>0.40</td>
+<td>%</td>
+<td>3.40</td>
+<td>-3.00</td>
+</tr>
+<tr>
+<td>固投同比</td>
+<td>-17.84</td>
+<td>%</td>
+<td>-9.32</td>
+<td>-8.52</td>
+</tr>
+<tr>
+<td>CPI 同比</td>
+<td>0.00</td>
+<td>%</td>
+<td>0.50</td>
+<td>-0.50</td>
+</tr>
+<tr>
+<td>PPI 同比</td>
+<td>5.70</td>
+<td>%</td>
+<td>-2.30</td>
+<td>8.00</td>
+</tr>
+<tr>
+<td>制造业 PMI</td>
+<td>49.30</td>
+<td>指数</td>
+<td>49.00</td>
+<td>0.30</td>
+</tr>
+<tr>
+<td>M2 同比</td>
+<td>7.10</td>
+<td>%</td>
+<td>8.20</td>
+<td>-1.10</td>
+</tr>
+<tr>
+<td>M1 同比</td>
+<td>4.40</td>
+<td>%</td>
+<td>6.20</td>
+<td>-1.80</td>
+</tr>
+<tr>
+<td>70 城新房同比</td>
+<td>100.05</td>
+<td>指数</td>
+<td>101.85</td>
+<td>-1.80</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 2　中国宏观关键指标。最新值、一年前与变化。　<a href="data/cn_macro_snapshot.csv">下载 CSV</a></em></p>
+<p>两套体系的差异：</p>
+<ul>
+<li><strong>美国</strong>：数据高频、市场化程度高，利率是核心变量；</li>
+<li><strong>中国</strong>：政策主导，信用（社融）比利率更重要，且存在"数据平滑"。</li>
+</ul>
+<p>因此在中国做宏观，<strong>看信用脉冲（新增社融/贷款的 12 个月滚动）比看利率更有效</strong>；在美国做宏观，<strong>看实际利率与就业</strong>更有效。</p>
+<h2>6. 一个常见的错误</h2>
+<p>把"宏观好"等同于"股市涨"。实际上股市定价的是<strong>预期差</strong>：</p>
+<ul>
+<li>宏观很好但低于预期 → 股市跌；</li>
+<li>宏观很差但好于预期 → 股市涨。</li>
+</ul>
+<p>所以宏观分析的目标不是"判断经济好坏"，而是"判断相对于市场预期，哪一边更可能超预期"。</p>
+<hr />
+<p><strong>下一篇</strong>：<a href="02_macro_01.html">增长与产出</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span></span><span><a href="02_macro_01.html">增长与产出 →</a></span></div></main>
+</div></body></html>

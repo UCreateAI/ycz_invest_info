@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>回测偏差与DSR · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="07_quant_index.html">07 · 量化投资</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<ul>
+<li><a href="07_quant_00.html">量化投资全景</a></li>
+<li><a href="07_quant_01.html">数据与PIT</a></li>
+<li><a href="07_quant_02.html">因子体系</a></li>
+<li><a href="07_quant_03.html">组合优化</a></li>
+<li><a class="cur" href="07_quant_04.html">回测偏差与DSR</a></li>
+<li><a href="07_quant_05.html">交易成本与容量</a></li>
+<li><a href="07_quant_06.html">机器学习与深度学习</a></li>
+<li><a href="07_quant_07.html">实盘运维与归因</a></li>
+</ul></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">07 · 量化投资　·　第 5/8 篇</div><h1>回测偏差与DSR</h1>
+<h2>1. 六种最常见的回测偏差</h2>
+<table>
+<thead>
+<tr>
+<th>偏差</th>
+<th>表现</th>
+<th>修正</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前视偏差</td>
+<td>用了未来数据</td>
+<td>PIT 对齐</td>
+</tr>
+<tr>
+<td>幸存者偏差</td>
+<td>只测活着的股票</td>
+<td>包含退市</td>
+</tr>
+<tr>
+<td>成本忽略</td>
+<td>无佣金、无冲击</td>
+<td>加入成本模型</td>
+</tr>
+<tr>
+<td>多重检验</td>
+<td>试了很多参数</td>
+<td>DSR、PBO</td>
+</tr>
+<tr>
+<td>数据挖掘</td>
+<td>在噪声中找到"规律"</td>
+<td>样本外检验</td>
+</tr>
+<tr>
+<td>执行偏差</td>
+<td>假设能按收盘价成交</td>
+<td>用 VWAP/次日开盘</td>
+</tr>
+</tbody>
+</table>
+<h2>2. 多重检验：最大的陷阱</h2>
+<p>假设你测试了 1000 个策略，每个策略都是纯噪声（真实夏普 = 0）。那么最大夏普的期望值会是多少？</p>
+<p><img alt="多重检验的代价：试 1000 个策略，最好看的夏普也多半是噪声" src="charts/07_quant/overfit_curve.png" /></p>
+<p><em>图 1　多重检验的代价：试 1000 个策略，最好看的夏普也多半是噪声。无真实 Alpha 时，N 次独立试验中最大夏普的期望值（年化）；模拟 2000 次。</em></p>
+<p>答案是：<strong>随试验次数上升而显著大于 0</strong>。这意味着：</p>
+<blockquote>
+<p>你看到的"夏普 1.5"，可能只是"试了 1000 次后的最大值"。</p>
+</blockquote>
+<h2>3. DSR：给夏普打折</h2>
+<p>Deflated Sharpe Ratio 的核心思想：<strong>先算出"零假设下最大夏普的期望"，再看你的夏普超出多少</strong>。</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>S</mi><msub><mi>R</mi><mn>0</mn></msub><mo>&#x02248;</mo><msqrt><mrow><mi>V</mi><mo stretchy="false">[</mo><mover accent="true"><mrow><mi>S</mi><mi>R</mi></mrow><mo>&#x0005E;</mo></mover><mo stretchy="false">]</mo></mrow></msqrt><mo>&#x000B7;</mo><mrow><mo stretchy="true" fence="true" form="prefix">&#x00028;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>&#x003B3;</mi><mo stretchy="false">&#x00029;</mo><msup><mi>Z</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mrow><mo stretchy="true" fence="true" form="prefix">[</mo><mn>1</mn><mo>&#x02212;</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>N</mi></mrow></mfrac><mo stretchy="true" fence="true" form="postfix">]</mo></mrow><mo>&#x0002B;</mo><mi>&#x003B3;</mi><msup><mi>Z</mi><mrow><mo>&#x02212;</mo><mn>1</mn></mrow></msup><mrow><mo stretchy="true" fence="true" form="prefix">[</mo><mn>1</mn><mo>&#x02212;</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>N</mi><mi>e</mi></mrow></mfrac><mo stretchy="true" fence="true" form="postfix">]</mo></mrow><mo stretchy="true" fence="true" form="postfix">&#x00029;</mo></mrow></mrow></math></div></p>
+<p>其中 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>N</mi></mrow></math> 为试验次数，<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>&#x003B3;</mi></mrow></math> 为欧拉常数。</p>
+<p>实务判断：</p>
+<ul>
+<li>DSR &gt; 0.95 → 有一定把握；</li>
+<li>DSR &lt; 0.9 → 大概率是噪声。</li>
+</ul>
+<h2>4. PBO：回测过拟合概率</h2>
+<p>把样本分成多个时间段，做"组合对称交叉验证"（CSCV）：</p>
+<ol>
+<li>把数据切成 S 块；</li>
+<li>枚举一半做训练、一半做检验；</li>
+<li>统计"训练最优策略在检验中排名后半"的比例。</li>
+</ol>
+<p>PBO &gt; 0.5 说明策略选择过程本身是过拟合的。</p>
+<h2>5. 成本让多少策略消失</h2>
+<p><img alt="换手率吃掉 Alpha：年换手 400% 时，2% 成本足以抹平超额" src="charts/07_quant/cost_sensitivity.png" /></p>
+<p><em>图 2　换手率吃掉 Alpha：年换手 400% 时，2% 成本足以抹平超额。毛 Alpha 5%、波动 6% 的假设下，不同换手与单边成本对应的净夏普。</em></p>
+<p>读法：毛 Alpha 5%、波动 6% 的假设下：</p>
+<ul>
+<li>年换手 100%、单边成本 0.1% → 净夏普约 0.8；</li>
+<li>年换手 400%、单边成本 0.2% → 净夏普接近 0；</li>
+<li>年换手 800%、单边成本 0.4% → 净夏普为负。</li>
+</ul>
+<p><strong>高换手策略对成本极度敏感</strong>，这是很多"高频 Alpha"无法实盘的原因。</p>
+<h2>6. 一个诚实的回测流程</h2>
+<pre><code>1. 写死策略规则（不看了结果再改）
+2. 用样本内数据调参（记录所有试验次数）
+3. 用样本外数据验证（一次性）
+4. 计算 DSR / PBO
+5. 加入成本与容量约束
+6. 模拟盘 3–6 个月
+7. 小资金实盘
+</code></pre>
+<p>第 1 步最难：人会不自觉地"看着结果改规则"。</p>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 数据是否 PIT 对齐？</li>
+<li>[ ] 是否包含退市/停牌样本？</li>
+<li>[ ] 成本模型是否现实？</li>
+<li>[ ] 一共试了多少个变体？</li>
+<li>[ ] 样本外表现如何？</li>
+<li>[ ] DSR 与 PBO 是多少？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="07_quant_03.html">组合优化</a> · <strong>下一篇</strong>：<a href="07_quant_05.html">交易成本与容量</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="07_quant_03.html">← 组合优化</a></span><span><a href="07_quant_05.html">交易成本与容量 →</a></span></div></main>
+</div></body></html>

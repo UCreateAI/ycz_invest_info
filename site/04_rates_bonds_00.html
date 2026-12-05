@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>债券基础 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<ul>
+<li><a class="cur" href="04_rates_bonds_00.html">债券基础</a></li>
+<li><a href="04_rates_bonds_01.html">收益率曲线</a></li>
+<li><a href="04_rates_bonds_02.html">久期凸性与利率风险</a></li>
+<li><a href="04_rates_bonds_03.html">信用利差与评级</a></li>
+<li><a href="04_rates_bonds_04.html">中国债券市场</a></li>
+<li><a href="04_rates_bonds_05.html">债券组合实务</a></li>
+<li><a href="04_rates_bonds_06.html">全球利率联动</a></li>
+</ul></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">04 · 利率与债券　·　第 1/7 篇</div><h1>债券基础</h1>
+<h2>1. 一张债券的全部信息</h2>
+<table>
+<thead>
+<tr>
+<th>要素</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>面值</td>
+<td>到期偿还的本金（通常 100）</td>
+</tr>
+<tr>
+<td>票息率</td>
+<td>每年支付的利息/面值</td>
+</tr>
+<tr>
+<td>期限</td>
+<td>到期时间</td>
+</tr>
+<tr>
+<td>付息频率</td>
+<td>年付/半年付/季付</td>
+</tr>
+<tr>
+<td>信用评级</td>
+<td>违约概率的代理</td>
+</tr>
+<tr>
+<td>嵌入条款</td>
+<td>可赎回、可回售、可转换</td>
+</tr>
+</tbody>
+</table>
+<h2>2. 定价：未来现金流的折现</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>P</mi><mo>&#x0003D;</mo><msubsup><mo>&#x02211;</mo><mrow><mi>t</mi><mo>&#x0003D;</mo><mn>1</mn></mrow><mrow><mi>T</mi></mrow></msubsup><mfrac><mrow><mi>C</mi></mrow><mrow><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>y</mi><msup><mo stretchy="false">&#x00029;</mo><mi>t</mi></msup></mrow></mfrac><mo>&#x0002B;</mo><mfrac><mrow><mi>F</mi></mrow><mrow><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>y</mi><msup><mo stretchy="false">&#x00029;</mo><mi>T</mi></msup></mrow></mfrac></mrow></math></div></p>
+<p>其中 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi></mrow></math> 为票息、<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>F</mi></mrow></math> 为面值、<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>y</mi></mrow></math> 为到期收益率（YTM）。</p>
+<p>三个直接结论：</p>
+<ol>
+<li><strong>价格与收益率反向</strong>：收益率上升，价格下跌；</li>
+<li><strong>期限越长，价格对收益率越敏感</strong>；</li>
+<li><strong>票息越低，久期越长</strong>（零息债久期等于期限）。</li>
+</ol>
+<h2>3. 到期收益率（YTM）的陷阱</h2>
+<p>YTM 假设：</p>
+<ul>
+<li>持有到期；</li>
+<li>所有票息按 YTM 再投资；</li>
+<li>不违约、不提前赎回。</li>
+</ul>
+<p>现实中这三条都可能不成立。因此：</p>
+<ul>
+<li><strong>持有期收益 ≠ YTM</strong>（再投资利率变化）；</li>
+<li><strong>可赎回债的 YTM 可能虚高</strong>（按赎回日计算的 YTC 更低）；</li>
+<li><strong>信用债的 YTM 含违约补偿</strong>，不是"无风险收益"。</li>
+</ul>
+<h2>4. 债券价格的敏感性</h2>
+<table>
+<thead>
+<tr>
+<th>期限(年)</th>
+<th>价格</th>
+<th>麦考利久期(年)</th>
+<th>修正久期</th>
+<th>凸性</th>
+<th>+1%利率价格变化(%)</th>
+<th>DV01(每百万)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.00</td>
+<td>100.00</td>
+<td>1.97</td>
+<td>1.91</td>
+<td>5.55</td>
+<td>-1.89</td>
+<td>191.35</td>
+</tr>
+<tr>
+<td>5.00</td>
+<td>100.00</td>
+<td>4.72</td>
+<td>4.58</td>
+<td>26.15</td>
+<td>-4.45</td>
+<td>457.97</td>
+</tr>
+<tr>
+<td>10.00</td>
+<td>100.00</td>
+<td>8.79</td>
+<td>8.53</td>
+<td>87.07</td>
+<td>-8.09</td>
+<td>853.02</td>
+</tr>
+<tr>
+<td>30.00</td>
+<td>100.00</td>
+<td>20.19</td>
+<td>19.60</td>
+<td>506.72</td>
+<td>-17.07</td>
+<td>1,960.04</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　久期与利率敏感性（示例）。票息 3%、到期收益率 3% 下的近似价格变化；仅用于理解数量级。　<a href="data/bond_duration_table.csv">下载 CSV</a></em></p>
+<p>读法（以 10 年期、票息 3% 为例）：</p>
+<ul>
+<li>修正久期约 8.5 → 收益率上升 1%，价格下跌约 8.5%；</li>
+<li>凸性为正 → 实际跌幅小于久期估计，涨幅大于久期估计。</li>
+</ul>
+<h2>5. 债券 ETF 的实际表现</h2>
+<p><img alt="债券的「总回报」差异巨大：长债在加息周期回撤最深" src="charts/04_rates_bonds/bond_total_return.png" /></p>
+<p><em>图 1　债券的「总回报」差异巨大：长债在加息周期回撤最深。ETF 价格指数化（未含票息），用于比较久期风险。</em></p>
+<p>注意：这是<strong>价格指数</strong>，不含票息。真实总回报 = 价格变化 + 票息收入。长久期国债在加息周期价格跌幅巨大，但票息会部分抵消。</p>
+<table>
+<thead>
+<tr>
+<th>品种</th>
+<th>年化收益(%)</th>
+<th>年化波动(%)</th>
+<th>最大回撤(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中国10年国债ETF(511260)</td>
+<td>3.43</td>
+<td>2.71</td>
+<td>-4.62</td>
+</tr>
+<tr>
+<td>中国国债ETF(511010)</td>
+<td>3.04</td>
+<td>2.40</td>
+<td>-4.92</td>
+</tr>
+<tr>
+<td>1-3Y 美国国债</td>
+<td>-0.43</td>
+<td>1.78</td>
+<td>-7.25</td>
+</tr>
+<tr>
+<td>美国投资级公司债</td>
+<td>-0.83</td>
+<td>8.10</td>
+<td>-29.37</td>
+</tr>
+<tr>
+<td>美国综合债</td>
+<td>-0.87</td>
+<td>5.09</td>
+<td>-23.37</td>
+</tr>
+<tr>
+<td>美国高收益债</td>
+<td>-1.49</td>
+<td>8.01</td>
+<td>-28.05</td>
+</tr>
+<tr>
+<td>7-10Y 美国国债</td>
+<td>-1.82</td>
+<td>6.79</td>
+<td>-27.74</td>
+</tr>
+<tr>
+<td>20Y+ 美国国债</td>
+<td>-4.40</td>
+<td>14.66</td>
+<td>-55.06</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 2　债券 ETF 绩效对比。价格指数口径，未含票息；久期越长，利率敏感度越高。　<a href="data/bond_performance.csv">下载 CSV</a></em></p>
+<h2>6. 债券的六种风险</h2>
+<table>
+<thead>
+<tr>
+<th>风险</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>利率风险</td>
+<td>收益率上升导致价格下跌</td>
+</tr>
+<tr>
+<td>信用风险</td>
+<td>发行人违约</td>
+</tr>
+<tr>
+<td>通胀风险</td>
+<td>实际购买力下降</td>
+</tr>
+<tr>
+<td>流动性风险</td>
+<td>卖不出去或折价卖出</td>
+</tr>
+<tr>
+<td>再投资风险</td>
+<td>票息再投资利率下降</td>
+</tr>
+<tr>
+<td>汇率风险</td>
+<td>外币债的本币折算损失</td>
+</tr>
+</tbody>
+</table>
+<p>其中<strong>利率风险与信用风险往往负相关</strong>（避险时资金流向国债），这是债券分散配置的理论基础。</p>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 看的是 YTM 还是 YTC（可赎回债）？</li>
+<li>[ ] 久期多长？收益率上行 100bp 会亏多少？</li>
+<li>[ ] 票息是固定还是浮动？</li>
+<li>[ ] 信用评级与利差是否匹配违约概率？</li>
+<li>[ ] 流动性如何？（日均成交、买卖价差）</li>
+</ul>
+<hr />
+<p><strong>下一篇</strong>：<a href="04_rates_bonds_01.html">收益率曲线</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span></span><span><a href="04_rates_bonds_01.html">收益率曲线 →</a></span></div></main>
+</div></body></html>

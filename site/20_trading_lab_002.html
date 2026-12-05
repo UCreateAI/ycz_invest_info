@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>01 · 榜单与口径：从 5,306 条到 TOP1000 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a class="cur" href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 3/21 篇　·　专题文库：ai_trading_strategy/01_榜单与口径_TOP1000.md</div><h1>01 · 榜单与口径：从 5,306 条到 TOP1000</h1>
+<blockquote>
+<p>一句话：<strong>榜单有两层——“分族去重 TOP100”看每族最强 1 条，“候选级 TOP1000”看所有变体。两层不能混读。</strong></p>
+</blockquote>
+<hr />
+<h2>1. 漏斗：5,306 → 2,622 → 279 族</h2>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th style="text-align: right;">剩余条数</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原始产物</td>
+<td style="text-align: right;"><strong>5,306</strong></td>
+<td><code>doc/backtest/**/*.csv</code> + <code>backfill_4y_metrics.json</code> 中同时含“年化 + Sharpe”的指标表</td>
+</tr>
+<tr>
+<td>剔除基准/对照</td>
+<td style="text-align: right;">5,039</td>
+<td>指数、ETF、买入持有、现金、随机对照等 267 条</td>
+</tr>
+<tr>
+<td>4 年口径合格</td>
+<td style="text-align: right;"><strong>3,574</strong></td>
+<td><code>years ∈ [3.5, 4.6]</code>；年数可由源文件/日期/月数/收益反推</td>
+</tr>
+<tr>
+<td>三层去重</td>
+<td style="text-align: right;"><strong>2,680</strong></td>
+<td>指纹去重 + 同族近似去重 + 分族去重</td>
+</tr>
+<tr>
+<td>硬门槛剔除</td>
+<td style="text-align: right;"><strong>2,622 / 279 族</strong></td>
+<td>58 条触发硬门槛（换手 &gt;400×、费用 &gt;100% 本金、年化 &gt;80%、DSR &lt;1e-6 且年化 &gt;20%、后见组合）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>注意</strong>：原始 TOP100 文档头部写的是 3,583 条（2026-11-26 快照）。本目录用 2026-12-01 重建口径，池子已随新产物增至 5,306 条。两套数字不要混用。</p>
+</blockquote>
+<hr />
+<h2>2. 口径定义</h2>
+<h3>2.1 4 年口径</h3>
+<pre><code class="language-text">years ∈ [3.5, 4.6]
+优先：源文件 years
+其次：days / 244；start ~ end
+再次：n_months / 12
+最后：ln(1 + 累计收益) / ln(1 + 年化)   ← 标注“样本长度反推”
+</code></pre>
+<ul>
+<li>年化取 <code>annualized_return / annual_return / cagr / ann</code>；</li>
+<li>累计、年化、费用、换手统一归一到 <strong>100 万本金</strong>；</li>
+<li>MDD 统一为负；PF = 盈利额 / |亏损额|，无亏损记 <code>∞</code>。</li>
+</ul>
+<h3>2.2 族（family）= 研究线 × 子族</h3>
+<table>
+<thead>
+<tr>
+<th>族类型</th>
+<th>拆法</th>
+<th>例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主题族</td>
+<td>主题型研究线按资产/产业主题拆</td>
+<td><code>产业周期交易法 · 内存/存储</code>、<code>美元挂钩资产 · 算力美元</code></td>
+</tr>
+<tr>
+<td>研究线×子族</td>
+<td>源文件自带方法族（<code>family</code>/<code>cat</code>）</td>
+<td><code>黄金主题 · 趋势</code>、<code>黄金主题 · 相对动量</code></td>
+</tr>
+<tr>
+<td>模型库族</td>
+<td>backfill 16 族 + 模型排名表跨文件合并</td>
+<td><code>宽域选股</code>、<code>股票ML(my_trading)</code>、<code>HybridDual</code></td>
+</tr>
+<tr>
+<td>研究线族</td>
+<td>无可用子族列 → 整条线 1 族</td>
+<td><code>中国分钟线</code>、<code>突变事件V2</code>、<code>拥挤度规避</code></td>
+</tr>
+</tbody>
+</table>
+<p>两条硬约束：</p>
+<ul>
+<li><strong>同族只留 1 条</strong>（分族榜）：族内所有模板/参数/改名版本折叠，只留年化最高；</li>
+<li><strong>不同研究线的同名子族算不同族</strong>：<code>黄金主题 · 趋势</code> 与 <code>石油与中国油链 · 趋势</code> 标的不同，视为两族。</li>
+</ul>
+<h3>2.3 三层去重</h3>
+<ol>
+<li><strong>指纹去重</strong>：<code>(累计, 年化, Sharpe, MDD, 盈利数, 亏损数)</code> 四舍五入相同 → 同一条净值曲线，留字段更全者；</li>
+<li><strong>同族近似去重</strong>：同族 + 同子族 + 累计差 ≤2pp + Sharpe 差 ≤0.05 + MDD 差 ≤3pp → 重跑/改名版本，合并补字段；</li>
+<li><strong>分族去重</strong>：每族只留年化最高 1 条 → 279 个族冠军。</li>
+</ol>
+<h3>2.4 可信度分级（简表）</h3>
+<table>
+<thead>
+<tr>
+<th>级别</th>
+<th>条件（全部满足）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A</strong></td>
+<td>Sharpe ≥1.2；DSR 缺失或 ≥0.5；年换手 ≤60×；4 年费用 ≤20% 本金</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td>Sharpe ≥0.7；年换手 ≤120×；4 年费用 ≤40% 本金；DSR 缺失或 ≥1e-3</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td>其余（保留但需复核）</td>
+</tr>
+<tr>
+<td><strong>硬剔除</strong></td>
+<td>年换手 &gt;400×；或 4 年费用 &gt;100% 本金；或年化 &gt;80%；或 DSR &lt;1e-6 且年化 &gt;20%；或后见/冠军组合</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>完整定义、为什么这样定、以及 A 级仍不够的原因，见 <a href="20_trading_lab_005.html">04_评估方法与准入门槛.md</a>。</p>
+</blockquote>
+<hr />
+<h2>3. TOP1000 分布</h2>
+<h3>3.1 按族类型</h3>
+<table>
+<thead>
+<tr>
+<th>族类型</th>
+<th style="text-align: right;">条数</th>
+<th style="text-align: right;">占比</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">B</th>
+<th style="text-align: right;">C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究线族</td>
+<td style="text-align: right;">651</td>
+<td style="text-align: right;">65%</td>
+<td style="text-align: right;">162</td>
+<td style="text-align: right;">279</td>
+<td style="text-align: right;">210</td>
+</tr>
+<tr>
+<td>研究线×子族</td>
+<td style="text-align: right;">126</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">44</td>
+</tr>
+<tr>
+<td>模型库族</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">45</td>
+</tr>
+<tr>
+<td>主题族</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">51</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>研究线族占 2/3，且 A 级最多——因为它们多是“单条研究线内部的参数选择”，样本更完整、成本口径更统一。<br />
+主题族 A 级只有 4 条，MDD 中位 −38.93%，是“高收益、高集中度”的重灾区。</p>
+</blockquote>
+<h3>3.2 按年化档（TOP1000 内部）</h3>
+<table>
+<thead>
+<tr>
+<th>年化档</th>
+<th style="text-align: right;">条数</th>
+<th style="text-align: right;">Sharpe中位</th>
+<th style="text-align: right;">MDD中位</th>
+<th style="text-align: right;">换手中位×</th>
+<th style="text-align: right;">费用/本金中位</th>
+<th style="text-align: right;">A 级</th>
+<th style="text-align: right;">A 占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>≥30%</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">1.29</td>
+<td style="text-align: right;"><strong>−28.54%</strong></td>
+<td style="text-align: right;">10.5</td>
+<td style="text-align: right;">8.46%</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">42%</td>
+</tr>
+<tr>
+<td>20%~30%</td>
+<td style="text-align: right;">148</td>
+<td style="text-align: right;">1.35</td>
+<td style="text-align: right;">−18.37%</td>
+<td style="text-align: right;">13.6</td>
+<td style="text-align: right;">5.90%</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">43%</td>
+</tr>
+<tr>
+<td>15%~20%</td>
+<td style="text-align: right;">157</td>
+<td style="text-align: right;">1.02</td>
+<td style="text-align: right;">−18.41%</td>
+<td style="text-align: right;">23.7</td>
+<td style="text-align: right;">6.00%</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">25%</td>
+</tr>
+<tr>
+<td>10%~15%</td>
+<td style="text-align: right;">297</td>
+<td style="text-align: right;">0.87</td>
+<td style="text-align: right;">−16.57%</td>
+<td style="text-align: right;">13.2</td>
+<td style="text-align: right;">4.37%</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>6.47%~10%</td>
+<td style="text-align: right;">338</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">−15.80%</td>
+<td style="text-align: right;">10.7</td>
+<td style="text-align: right;">3.17%</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>年化越高，A 级占比越高、Sharpe 越高，但换手和费用也越高；<strong>≥30% 档的 MDD 中位反而最深（−28.54%）</strong>。<br />
+年化 ≥20% 的 208 条（60+148）里，仍有 57% 是 B/C——<strong>高收益不等于高可信</strong>。</p>
+</blockquote>
+<h3>3.3 按交易画像</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">中位</th>
+<th style="text-align: right;">p10</th>
+<th style="text-align: right;">p90</th>
+<th>超阈值条数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交易笔数</td>
+<td style="text-align: right;">272</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1,883</td>
+<td>&lt;30 笔：243；&lt;10 笔：143</td>
+</tr>
+<tr>
+<td>平均持仓（日）</td>
+<td style="text-align: right;">39.6</td>
+<td style="text-align: right;">5.8</td>
+<td style="text-align: right;">295.8</td>
+<td>&lt;5 日：53（短持仓集中在分钟/事件族）</td>
+</tr>
+<tr>
+<td>年换手×</td>
+<td style="text-align: right;">13.2</td>
+<td style="text-align: right;">3.8</td>
+<td style="text-align: right;">54.0</td>
+<td>&gt;60×：57；&gt;120×：6</td>
+</tr>
+<tr>
+<td>4 年费用/本金</td>
+<td style="text-align: right;">4.95%</td>
+<td style="text-align: right;">1.07%</td>
+<td style="text-align: right;">30.69%</td>
+<td>&gt;30%：101；&gt;50%：45</td>
+</tr>
+<tr>
+<td>最大回撤</td>
+<td style="text-align: right;">−16.78%</td>
+<td style="text-align: right;">−40.34%</td>
+<td style="text-align: right;">−8.32%</td>
+<td>&lt;−40%：104；&lt;−50%：29</td>
+</tr>
+<tr>
+<td>Sharpe</td>
+<td style="text-align: right;">0.90</td>
+<td style="text-align: right;">0.50</td>
+<td style="text-align: right;">1.60</td>
+<td>&lt;0.5：94</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><code>n</code> 的口径：中位/分位基于<strong>有 <code>n</code> 字段的 968 条</strong>（含 16 条显式 <code>n=0</code>）；若只看 <code>n&gt;0</code> 的 952 条，中位为 <strong>292</strong>。阈值条数（&lt;30 / &lt;10）按 <strong>1,000 条全样本</strong>计，32 条缺失按 0 笔处理。<br />
+费用/换手分位基于有值条目（<code>feepct</code> 969 条、<code>turn</code> 675 条）；<code>n=0</code> 不是“没交易”，而是源文件没有逐笔记录（如买入持有、ETF 轮动只记调仓），这类条目的“笔数/胜率/PF”不可用。</p>
+</blockquote>
+<hr />
+<h2>4. 分族去重 TOP30</h2>
+<blockquote>
+<p>完整 100 条见 <a href="20_trading_lab_010.html"><code>data/top100_family_diverse.md</code></a>。下表只保留决策需要的列。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>族</th>
+<th>冠军</th>
+<th>年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th style="text-align: right;">笔数</th>
+<th style="text-align: right;">换手×</th>
+<th style="text-align: right;">费用/本金</th>
+<th>级别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>信息优势V4_止损分红杠杆</td>
+<td><code>L2</code></td>
+<td>+63.00%</td>
+<td style="text-align: right;">1.75</td>
+<td style="text-align: right;">−18.16%</td>
+<td style="text-align: right;">113</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>88.99%</strong></td>
+<td>C</td>
+</tr>
+<tr>
+<td>2</td>
+<td>美元挂钩资产 · 算力美元</td>
+<td>截面动量 Top40%</td>
+<td>+59.85%</td>
+<td style="text-align: right;">1.31</td>
+<td style="text-align: right;">−44.41%</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">77.3</td>
+<td style="text-align: right;">18.52%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>3</td>
+<td>美元挂钩资产 · 链上美元</td>
+<td>层次风险平价 HRP</td>
+<td>+53.08%</td>
+<td style="text-align: right;">1.00</td>
+<td style="text-align: right;"><strong>−57.86%</strong></td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">44.3</td>
+<td style="text-align: right;">14.15%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>4</td>
+<td>信息优势V7_资产扩展与风险预算</td>
+<td><code>L1.5</code></td>
+<td>+52.40%</td>
+<td style="text-align: right;">1.94</td>
+<td style="text-align: right;">−13.96%</td>
+<td style="text-align: right;">138</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>43.88%</strong></td>
+<td>C</td>
+</tr>
+<tr>
+<td>5</td>
+<td>信息优势V5_回购因子多资产</td>
+<td><code>L1.5</code></td>
+<td>+51.30%</td>
+<td style="text-align: right;">1.90</td>
+<td style="text-align: right;">−13.93%</td>
+<td style="text-align: right;">119</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>40.70%</strong></td>
+<td>C</td>
+</tr>
+<tr>
+<td>6</td>
+<td>产业周期交易法 · 内存/存储</td>
+<td>双均线20/60</td>
+<td>+47.78%</td>
+<td style="text-align: right;">1.16</td>
+<td style="text-align: right;">−48.68%</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">3.0</td>
+<td style="text-align: right;">1.92%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>7</td>
+<td>HybridDual</td>
+<td><code>HybridDual_H2_w60</code></td>
+<td>+46.90%</td>
+<td style="text-align: right;">1.63</td>
+<td style="text-align: right;">−24.78%</td>
+<td style="text-align: right;">167</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">2.22%</td>
+<td><strong>A</strong></td>
+</tr>
+<tr>
+<td>8</td>
+<td>美元挂钩资产 · 芯片美元</td>
+<td>截面动量 Top40%</td>
+<td>+42.73%</td>
+<td style="text-align: right;">1.11</td>
+<td style="text-align: right;">−38.44%</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">39.2</td>
+<td style="text-align: right;">9.39%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>9</td>
+<td>近端IPO行业增长</td>
+<td><code>ml_lgbm</code></td>
+<td>+42.69%</td>
+<td style="text-align: right;">1.07</td>
+<td style="text-align: right;">−35.62%</td>
+<td style="text-align: right;">396</td>
+<td style="text-align: right;">19.6</td>
+<td style="text-align: right;">22.53%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>10</td>
+<td>股票ML(my_trading)</td>
+<td><code>lgbm_w4_pit_v2_full_cd5</code></td>
+<td>+39.80%</td>
+<td style="text-align: right;">1.28</td>
+<td style="text-align: right;">−29.57%</td>
+<td style="text-align: right;">422</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">11.73%</td>
+<td><strong>A</strong></td>
+</tr>
+<tr>
+<td>11</td>
+<td>信息优势V6_分钟线执行与风控</td>
+<td><code>V6_IS4_EXEC</code></td>
+<td>+36.47%</td>
+<td style="text-align: right;"><strong>2.09</strong></td>
+<td style="text-align: right;"><strong>−9.36%</strong></td>
+<td style="text-align: right;">138</td>
+<td style="text-align: right;">8.9</td>
+<td style="text-align: right;">8.41%</td>
+<td><strong>A</strong></td>
+</tr>
+<tr>
+<td>12</td>
+<td>全球arXivAlpha</td>
+<td>Crypto 最小方差</td>
+<td>+32.67%</td>
+<td style="text-align: right;">0.88</td>
+<td style="text-align: right;">−51.63%</td>
+<td style="text-align: right;">338</td>
+<td style="text-align: right;">17.5</td>
+<td style="text-align: right;">13.07%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>13</td>
+<td>metrics_all</td>
+<td><code>alt_shipping_cycle</code></td>
+<td>+32.67%</td>
+<td style="text-align: right;">0.99</td>
+<td style="text-align: right;">−40.04%</td>
+<td style="text-align: right;">269</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">9.61%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>14</td>
+<td>信息优势V3_arXiv多模型多资产</td>
+<td><code>V3_SUE_VT15</code></td>
+<td>+30.11%</td>
+<td style="text-align: right;">1.88</td>
+<td style="text-align: right;">−9.70%</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">6.0</td>
+<td style="text-align: right;">5.54%</td>
+<td><strong>A</strong></td>
+</tr>
+<tr>
+<td>15</td>
+<td>全球资产分钟线</td>
+<td>g8 g7 + 30% 目标波动</td>
+<td>+29.80%</td>
+<td style="text-align: right;">0.99</td>
+<td style="text-align: right;">−37.84%</td>
+<td style="text-align: right;">1,172</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">32.81%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Top20组合</td>
+<td>Top10 去重组合</td>
+<td>+28.40%</td>
+<td style="text-align: right;">1.21</td>
+<td style="text-align: right;">−22.69%</td>
+<td style="text-align: right;">287</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">5.91%</td>
+<td><strong>A</strong></td>
+</tr>
+<tr>
+<td>17</td>
+<td>流动性与风险溢价 · 风险承担</td>
+<td>加密风险溢价（BTC/ETH 趋势 + 35% 波动目标）</td>
+<td>+27.90%</td>
+<td style="text-align: right;">0.98</td>
+<td style="text-align: right;">−24.83%</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">13.6</td>
+<td style="text-align: right;">8.69%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>18</td>
+<td>小微量化</td>
+<td>s1 满仓 + 中证1000 全额对冲</td>
+<td>+27.16%</td>
+<td style="text-align: right;">1.30</td>
+<td style="text-align: right;">−24.10%</td>
+<td style="text-align: right;">849</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">36.42%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>19</td>
+<td>统计模型</td>
+<td><code>tsmom_L60_run</code></td>
+<td>+26.43%</td>
+<td style="text-align: right;">1.42</td>
+<td style="text-align: right;">−18.41%</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">3.97%</td>
+<td><strong>A</strong></td>
+</tr>
+<tr>
+<td>20</td>
+<td>交易类型</td>
+<td>跨境 ETF T+0</td>
+<td>+25.31%</td>
+<td style="text-align: right;">1.25</td>
+<td style="text-align: right;">−17.06%</td>
+<td style="text-align: right;">695</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">22.96%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>21</td>
+<td>中国资产arXiv高盈利</td>
+<td>IC+LGBM 融合（Top5）</td>
+<td>+25.12%</td>
+<td style="text-align: right;">1.60</td>
+<td style="text-align: right;">−9.71%</td>
+<td style="text-align: right;">111</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">2.84%</td>
+<td><strong>A</strong></td>
+</tr>
+<tr>
+<td>22</td>
+<td>中国分钟线</td>
+<td>n7 HRP500 与 semi-HRP500 平均</td>
+<td>+24.88%</td>
+<td style="text-align: right;">1.49</td>
+<td style="text-align: right;">−12.75%</td>
+<td style="text-align: right;">1,419</td>
+<td style="text-align: right;">29.4</td>
+<td style="text-align: right;">26.08%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>23</td>
+<td>LLM小微盘</td>
+<td>LightGBM 截面 alpha</td>
+<td>+24.33%</td>
+<td style="text-align: right;">0.81</td>
+<td style="text-align: right;">−42.33%</td>
+<td style="text-align: right;">3,315</td>
+<td style="text-align: right;">120.3</td>
+<td style="text-align: right;">1.25%</td>
+<td>C</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Regime五状态策略矩阵</td>
+<td>多因子选股（20 只，月度）</td>
+<td>+24.12%</td>
+<td style="text-align: right;">1.06</td>
+<td style="text-align: right;">−28.43%</td>
+<td style="text-align: right;">960</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">22.52%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>25</td>
+<td>LightGBM月调(上证/深证)</td>
+<td><code>ew_bj</code></td>
+<td>+23.99%</td>
+<td style="text-align: right;">0.72</td>
+<td style="text-align: right;">−45.95%</td>
+<td style="text-align: right;">320</td>
+<td style="text-align: right;">2.0</td>
+<td style="text-align: right;">2.30%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>26</td>
+<td>黄金主题 · 趋势</td>
+<td>双均线 50/200</td>
+<td>+23.81%</td>
+<td style="text-align: right;">1.29</td>
+<td style="text-align: right;">−24.89%</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: right;">0.27%</td>
+<td><strong>A</strong></td>
+</tr>
+<tr>
+<td>27</td>
+<td>美元挂钩资产 · 黄金美元</td>
+<td>逆波动率风险平价</td>
+<td>+23.46%</td>
+<td style="text-align: right;">0.93</td>
+<td style="text-align: right;">−38.55%</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">7.7</td>
+<td style="text-align: right;">1.54%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>28</td>
+<td>全球资产</td>
+<td><code>ml_blend_3</code></td>
+<td>+23.10%</td>
+<td style="text-align: right;">1.39</td>
+<td style="text-align: right;">−16.42%</td>
+<td style="text-align: right;">545</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">14.29%</td>
+<td><strong>A</strong></td>
+</tr>
+<tr>
+<td>29</td>
+<td>黄金主题 · 相对动量</td>
+<td>黄金股/黄金轮动</td>
+<td>+22.57%</td>
+<td style="text-align: right;">0.99</td>
+<td style="text-align: right;">−38.75%</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">23.3</td>
+<td style="text-align: right;">8.34%</td>
+<td>B</td>
+</tr>
+<tr>
+<td>30</td>
+<td>A股散户_多资产_arXiv策略族_PIT4年回测</td>
+<td>黄金 ETF 200 日均线</td>
+<td>+22.37%</td>
+<td style="text-align: right;">1.19</td>
+<td style="text-align: right;">−30.45%</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">7.5</td>
+<td style="text-align: right;">1.39%</td>
+<td>B</td>
+</tr>
+</tbody>
+</table>
+<h3>4.1 这张表怎么读</h3>
+<ol>
+<li><strong>先看级别，再看年化</strong>：<code>L2</code> 63%、<code>L1.5</code> 52% 都是 C；<code>HybridDual</code> 46.9%、<code>V6_IS4_EXEC</code> 36.5% 是 A。</li>
+<li><strong>看笔数</strong>：<code>链上美元</code> 6 笔、<code>内存/存储</code> 6 笔、<code>黄金趋势</code> 1 笔——不是“交易策略”，是“配置策略”。它们的胜率/PF 没有统计意义。</li>
+<li><strong>看费用/本金</strong>：&gt;30% 的条目，4 年赚的钱很大一部分交给了融资/交易成本。</li>
+<li><strong>看 MDD</strong>：主题族 38–58% 的回撤，意味着 100 万账户要承受 38–58 万的浮亏；先问自己能不能拿住。</li>
+<li><strong>看族内中位</strong>：表里只有冠军；族内中位/最差见 <a href="20_trading_lab_008.html"><code>data/family_profile.md</code></a>。冠军与中位差 &gt;20pp 的族，冠军大概率是“挑出来的”。</li>
+</ol>
+<hr />
+<h2>5. 候选级 TOP1000 vs 分族 TOP100</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>分族 TOP100</th>
+<th>候选级 TOP1000</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单位</td>
+<td>每族 1 条冠军</td>
+<td>所有族内变体</td>
+</tr>
+<tr>
+<td>用途</td>
+<td>看“每族最强”</td>
+<td>看“分布/分化/尾部”</td>
+</tr>
+<tr>
+<td>偏差</td>
+<td>冠军偏差（每族取 max）</td>
+<td>变体重复（同族几十条）</td>
+</tr>
+<tr>
+<td>典型族</td>
+<td><code>信息优势V4</code> 只出现 <code>L2</code> 1 条</td>
+<td><code>信息优势V4</code> 出现 19 条（L2/L1.5/L1.2/MULTI/SUE…）</td>
+</tr>
+<tr>
+<td>结论</td>
+<td>适合做“候选清单”</td>
+<td>适合做“统计/归因”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>示例：信息优势V4 的族内谱系</strong></p>
+<table>
+<thead>
+<tr>
+<th>变体</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th style="text-align: right;">费用/本金</th>
+<th>级别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>L2</code></td>
+<td style="text-align: right;">+63.00%</td>
+<td style="text-align: right;">1.75</td>
+<td style="text-align: right;">−18.16%</td>
+<td style="text-align: right;">88.99%</td>
+<td>C</td>
+</tr>
+<tr>
+<td><code>L1.5</code></td>
+<td style="text-align: right;">+48.10%</td>
+<td style="text-align: right;">1.83</td>
+<td style="text-align: right;">−13.76%</td>
+<td style="text-align: right;">39.25%</td>
+<td>B</td>
+</tr>
+<tr>
+<td><code>L1.2</code></td>
+<td style="text-align: right;">+39.43%</td>
+<td style="text-align: right;">1.90</td>
+<td style="text-align: right;">−11.04%</td>
+<td style="text-align: right;">18.00%</td>
+<td>A</td>
+</tr>
+<tr>
+<td><code>V4_SUE_SL10</code></td>
+<td style="text-align: right;">+33.27%</td>
+<td style="text-align: right;">1.96</td>
+<td style="text-align: right;">−9.00%</td>
+<td style="text-align: right;">6.4%</td>
+<td>A</td>
+</tr>
+<tr>
+<td><code>V4_MULTI_70_25_5</code></td>
+<td style="text-align: right;">+26.92%</td>
+<td style="text-align: right;">2.15</td>
+<td style="text-align: right;">−6.59%</td>
+<td style="text-align: right;">5.85%</td>
+<td>A</td>
+</tr>
+<tr>
+<td><code>V4_MULTI_40_35_25</code></td>
+<td style="text-align: right;">+18.70%</td>
+<td style="text-align: right;">2.27</td>
+<td style="text-align: right;">−4.26%</td>
+<td style="text-align: right;">4.59%</td>
+<td>A</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>同一族里，年化最高的 <code>L2</code> 是 C，风险调整最好的 <code>MULTI_40_35_25</code> 是 A。</strong><br />
+如果只看榜单第 1 名，会得到“加杠杆最好”的结论；看族内谱系，才知道“去杠杆 + 多资产风险预算”才是稳健核心。</p>
+</blockquote>
+<hr />
+<h2>6. 读榜五条规则</h2>
+<ol>
+<li><strong>先分族，再看候选</strong>：同族变体高度相关，不能当独立样本。</li>
+<li><strong>先看 A/B/C，再看年化</strong>：C 级高年化优先怀疑成本/杠杆/选择偏差。</li>
+<li><strong>先看笔数与持仓，再看胜率/PF</strong>：&lt;30 笔的胜率没有意义。</li>
+<li><strong>先看费用/换手，再看净收益</strong>：费用/本金 &gt;30% 的条目，毛收益再高也要打折。</li>
+<li><strong>先看逐年/逐窗，再看 4 年 CAGR</strong>：单年主导的曲线，不能外推。</li>
+</ol>
+<hr />
+<h2>7. 与原 TOP100 文档的差异</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>原文档（2026-11-26）</th>
+<th>本目录（2026-12-01 重建）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原始条数</td>
+<td>3,583</td>
+<td><strong>5,306</strong></td>
+</tr>
+<tr>
+<td>剔除基准/对照</td>
+<td>149</td>
+<td><strong>267</strong></td>
+</tr>
+<tr>
+<td>4 年口径合格</td>
+<td>2,562</td>
+<td><strong>3,574</strong></td>
+</tr>
+<tr>
+<td>去重后</td>
+<td>1,985</td>
+<td><strong>2,680</strong></td>
+</tr>
+<tr>
+<td>族数</td>
+<td>254</td>
+<td><strong>279</strong></td>
+</tr>
+<tr>
+<td>硬剔除</td>
+<td>58</td>
+<td><strong>58</strong></td>
+</tr>
+<tr>
+<td>分族 TOP100 年化下限</td>
+<td>+10.64%</td>
+<td><strong>+12.34%</strong></td>
+</tr>
+<tr>
+<td>分族 TOP100 年化中位</td>
+<td>+16.43%</td>
+<td><strong>+19.31%</strong></td>
+</tr>
+<tr>
+<td>分族 TOP100 分级</td>
+<td>A 21 / B 51 / C 28</td>
+<td><strong>A 25 / B 50 / C 25</strong></td>
+</tr>
+</tbody>
+</table>
+<p>差异至少有两部分：① <strong>2026-11-26 之后新增/重跑的产物</strong>——按文件修改时间，kept+硬剔除中有约 <strong>685 条（26%）</strong> 来自 11-27 及以后的文件（信息优势 V3–V7、危机生存、分红另类收益等）；② <strong>扫描与去重口径不同</strong>——本目录把 <code>doc/backtest/**/*.csv</code> 里所有同时含“年化 + Sharpe”的指标行都计入原始池、之后再统一去重，而原文档的 3,583 是更早一版口径。因此两个漏斗<strong>不能逐项相减</strong>。引用数字时以本目录为准；需要原文档的历史快照时，去 <code>2026-11-26_年化盈利TOP100_分族去重_4年回测.md</code>。</p>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_001.html">← 00 · 总览与结论</a></span><span><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少 →</a></span></div></main>
+</div></body></html>

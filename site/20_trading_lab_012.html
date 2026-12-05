@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐年收益表（有 yearly 字段的条目） · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a class="cur" href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 13/21 篇　·　专题文库：ai_trading_strategy/data/yearly_returns.md</div><h1>逐年收益表（有 yearly 字段的条目）</h1>
+<blockquote>
+<p>覆盖：候选池 2622 条中仅 196 条落盘了逐年收益（其余只有 4 年聚合指标）。<br />
+快照：2026-12-01 11:48（不含 12:04 之后新增的 <code>lgbm11_20261201</code>）。<br />
+表内按 4 年年化降序取前 60 条；年交易额 ≈ 年换手 × 100 万（估算）。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>族</th>
+<th>策略</th>
+<th>4y年化</th>
+<th>2022</th>
+<th>2023</th>
+<th>2024</th>
+<th>2025</th>
+<th>2026</th>
+<th>正收益年数</th>
+<th>最差年</th>
+<th>年换手×</th>
+<th>估算年交易额(万)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H2_w60</td>
+<td>+46.90%</td>
+<td>+1.45%</td>
+<td>+3.76%</td>
+<td>+61.73%</td>
+<td>+85.89%</td>
+<td>+44.35%</td>
+<td>5</td>
+<td>+1.45%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_full_cd5</td>
+<td>+39.80%</td>
+<td>-6.51%</td>
+<td>-3.46%</td>
+<td>+41.78%</td>
+<td>+55.97%</td>
+<td>+89.11%</td>
+<td>3</td>
+<td>-6.51%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_full_cd5</td>
+<td>+39.62%</td>
+<td>-6.05%</td>
+<td>-3.46%</td>
+<td>+41.78%</td>
+<td>+55.97%</td>
+<td>+89.11%</td>
+<td>3</td>
+<td>-6.05%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_full_tp8sl8</td>
+<td>+36.91%</td>
+<td>-2.18%</td>
+<td>-6.74%</td>
+<td>+45.67%</td>
+<td>+48.23%</td>
+<td>+76.37%</td>
+<td>3</td>
+<td>-6.74%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_full_tp8sl8</td>
+<td>+36.75%</td>
+<td>-1.70%</td>
+<td>-6.74%</td>
+<td>+45.67%</td>
+<td>+48.23%</td>
+<td>+76.37%</td>
+<td>3</td>
+<td>-6.74%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H2_rgs_ma</td>
+<td>+35.98%</td>
+<td>+0.96%</td>
+<td>+1.02%</td>
+<td>+44.87%</td>
+<td>+59.93%</td>
+<td>+41.17%</td>
+<td>5</td>
+<td>+0.96%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H3_fullstack</td>
+<td>+33.40%</td>
+<td>+0.96%</td>
+<td>+3.96%</td>
+<td>+34.33%</td>
+<td>+56.94%</td>
+<td>+40.00%</td>
+<td>5</td>
+<td>+0.96%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_clip_static</td>
+<td>+31.92%</td>
+<td>+6.59%</td>
+<td>+33.44%</td>
+<td>+38.72%</td>
+<td>+115.76%</td>
+<td>-26.95%</td>
+<td>4</td>
+<td>-26.95%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_CTL_lgbm_v1</td>
+<td>+31.61%</td>
+<td>-5.02%</td>
+<td>+8.02%</td>
+<td>+54.16%</td>
+<td>+35.76%</td>
+<td>+37.83%</td>
+<td>4</td>
+<td>-5.02%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H2b_ma855</td>
+<td>+31.28%</td>
+<td>+0.96%</td>
+<td>+3.94%</td>
+<td>+43.49%</td>
+<td>+53.81%</td>
+<td>+25.20%</td>
+<td>5</td>
+<td>+0.96%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H2_w40</td>
+<td>+30.35%</td>
+<td>+2.37%</td>
+<td>-10.18%</td>
+<td>+35.73%</td>
+<td>+47.82%</td>
+<td>+53.45%</td>
+<td>4</td>
+<td>-10.18%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H2b_w60_iv</td>
+<td>+29.05%</td>
+<td>+2.09%</td>
+<td>+4.02%</td>
+<td>+54.09%</td>
+<td>+42.88%</td>
+<td>+16.51%</td>
+<td>5</td>
+<td>+2.09%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_CTL_aft</td>
+<td>+28.94%</td>
+<td>-1.79%</td>
+<td>-3.57%</td>
+<td>+60.85%</td>
+<td>+40.89%</td>
+<td>+26.22%</td>
+<td>3</td>
+<td>-3.57%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_full_cd1</td>
+<td>+28.91%</td>
+<td>+0.35%</td>
+<td>-9.53%</td>
+<td>+40.40%</td>
+<td>+68.56%</td>
+<td>+27.22%</td>
+<td>4</td>
+<td>-9.53%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_fullrun1_cd1</td>
+<td>+28.75%</td>
+<td>+0.84%</td>
+<td>-9.53%</td>
+<td>+40.40%</td>
+<td>+68.56%</td>
+<td>+27.22%</td>
+<td>4</td>
+<td>-9.53%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H2b_w60</td>
+<td>+28.31%</td>
+<td>+1.45%</td>
+<td>+6.76%</td>
+<td>+39.96%</td>
+<td>+59.32%</td>
+<td>+10.27%</td>
+<td>5</td>
+<td>+1.45%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_full_cd0</td>
+<td>+27.22%</td>
+<td>-1.91%</td>
+<td>-10.64%</td>
+<td>+26.62%</td>
+<td>+26.26%</td>
+<td>+85.14%</td>
+<td>3</td>
+<td>-10.64%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_full_cd0</td>
+<td>+27.07%</td>
+<td>-1.43%</td>
+<td>-10.64%</td>
+<td>+26.62%</td>
+<td>+26.26%</td>
+<td>+85.14%</td>
+<td>3</td>
+<td>-10.64%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H1_rgs</td>
+<td>+26.51%</td>
+<td>+1.95%</td>
+<td>+6.19%</td>
+<td>+25.07%</td>
+<td>+99.85%</td>
+<td>-8.03%</td>
+<td>4</td>
+<td>-8.03%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>统计模型</td>
+<td>tsmom_L60_run</td>
+<td>+26.43%</td>
+<td>+2.79%</td>
+<td>+14.59%</td>
+<td>+82.08%</td>
+<td>+12.23%</td>
+<td>+5.39%</td>
+<td>5</td>
+<td>+2.79%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>统计模型</td>
+<td>tsmom_L60_run</td>
+<td>+26.35%</td>
+<td>+3.04%</td>
+<td>+14.59%</td>
+<td>+82.08%</td>
+<td>+12.23%</td>
+<td>+5.39%</td>
+<td>5</td>
+<td>+3.04%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_CTL_lgbm</td>
+<td>+24.93%</td>
+<td>-5.02%</td>
+<td>+8.02%</td>
+<td>+33.20%</td>
+<td>+34.35%</td>
+<td>+30.99%</td>
+<td>4</td>
+<td>-5.02%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H0_full</td>
+<td>+24.32%</td>
+<td>+1.35%</td>
+<td>+7.24%</td>
+<td>+39.00%</td>
+<td>+76.95%</td>
+<td>-13.40%</td>
+<td>4</td>
+<td>-13.40%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H2b_w60_semi</td>
+<td>+23.84%</td>
+<td>+0.15%</td>
+<td>+5.65%</td>
+<td>+37.30%</td>
+<td>+42.22%</td>
+<td>+11.90%</td>
+<td>5</td>
+<td>+0.15%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_fullrun1_cd1_poscompare</td>
+<td>+23.43%</td>
+<td>+1.19%</td>
+<td>-7.45%</td>
+<td>+34.95%</td>
+<td>+52.66%</td>
+<td>+20.23%</td>
+<td>4</td>
+<td>-7.45%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_full</td>
+<td>+23.22%</td>
+<td>+2.76%</td>
+<td>-24.08%</td>
+<td>+49.77%</td>
+<td>+66.55%</td>
+<td>+17.39%</td>
+<td>4</td>
+<td>-24.08%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>全球资产</td>
+<td>ml_blend_3</td>
+<td>+23.10%</td>
+<td>-0.30%</td>
+<td>+17.44%</td>
+<td>+1.71%</td>
+<td>+23.53%</td>
+<td>+21.34%</td>
+<td>4</td>
+<td>-0.30%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>全球资产</td>
+<td>dual_mom_3</td>
+<td>+22.19%</td>
+<td>-1.73%</td>
+<td>+14.99%</td>
+<td>+12.93%</td>
+<td>+31.58%</td>
+<td>+35.71%</td>
+<td>4</td>
+<td>-1.73%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_fullpos80cd3_cd3</td>
+<td>+21.87%</td>
+<td>+2.03%</td>
+<td>-5.82%</td>
+<td>+34.88%</td>
+<td>+45.99%</td>
+<td>+15.66%</td>
+<td>4</td>
+<td>-5.82%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_fullpos80cd3_cd3</td>
+<td>+21.75%</td>
+<td>+2.42%</td>
+<td>-5.82%</td>
+<td>+34.88%</td>
+<td>+45.99%</td>
+<td>+15.66%</td>
+<td>4</td>
+<td>-5.82%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>统计模型</td>
+<td>tsmom_L20_run</td>
+<td>+20.78%</td>
+<td>+11.05%</td>
+<td>+7.73%</td>
+<td>+77.24%</td>
+<td>-7.99%</td>
+<td>+8.12%</td>
+<td>4</td>
+<td>-7.99%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>统计模型</td>
+<td>tsmom_L20_run</td>
+<td>+20.63%</td>
+<td>+11.59%</td>
+<td>+7.73%</td>
+<td>+77.24%</td>
+<td>-7.99%</td>
+<td>+8.12%</td>
+<td>4</td>
+<td>-7.99%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>全球资产</td>
+<td>ml_blend_9</td>
+<td>+20.28%</td>
+<td>+20.69%</td>
+<td>+7.03%</td>
+<td>-6.55%</td>
+<td>+5.50%</td>
+<td>-6.35%</td>
+<td>3</td>
+<td>-6.55%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>全球资产</td>
+<td>mom_lowvol_2</td>
+<td>+19.94%</td>
+<td>-0.66%</td>
+<td>+17.08%</td>
+<td>+14.14%</td>
+<td>+20.38%</td>
+<td>+32.12%</td>
+<td>4</td>
+<td>-0.66%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H2b_w60_erc</td>
+<td>+19.77%</td>
+<td>+0.65%</td>
+<td>+5.06%</td>
+<td>+31.52%</td>
+<td>+37.21%</td>
+<td>+6.03%</td>
+<td>5</td>
+<td>+0.65%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HybridDual</td>
+<td>HybridDual_H1_notrim</td>
+<td>+19.74%</td>
+<td>+1.35%</td>
+<td>+7.08%</td>
+<td>+24.49%</td>
+<td>+71.37%</td>
+<td>-13.92%</td>
+<td>4</td>
+<td>-13.92%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>MACD择时</td>
+<td>S3 指数择时(零轴)+个股共振Top8 [top8]</td>
+<td>+19.00%</td>
+<td>-2.81%</td>
+<td>-8.97%</td>
+<td>+44.93%</td>
+<td>+3.05%</td>
+<td>+51.69%</td>
+<td>3</td>
+<td>-8.97%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>中国资产因子</td>
+<td>stock_ep_value</td>
+<td>+18.77%</td>
+<td>+3.36%</td>
+<td>+22.43%</td>
+<td>+27.79%</td>
+<td>+10.96%</td>
+<td>+16.84%</td>
+<td>5</td>
+<td>+3.36%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>全球资产</td>
+<td>ml_blend_12</td>
+<td>+18.68%</td>
+<td>+2.89%</td>
+<td>+4.48%</td>
+<td>+8.65%</td>
+<td>+9.45%</td>
+<td>+11.06%</td>
+<td>5</td>
+<td>+2.89%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_v2_fullpos80_cd0</td>
+<td>+18.68%</td>
+<td>+2.76%</td>
+<td>-19.35%</td>
+<td>+41.27%</td>
+<td>+51.60%</td>
+<td>+10.95%</td>
+<td>4</td>
+<td>-19.35%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>宽域选股</td>
+<td>lgbm·score_weight·k50</td>
+<td>+18.21%</td>
+<td>-7.04%</td>
+<td>+7.37%</td>
+<td>+12.48%</td>
+<td>+24.47%</td>
+<td>+40.06%</td>
+<td>4</td>
+<td>-7.04%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>宽域选股</td>
+<td>gru·nco·k50</td>
+<td>+17.93%</td>
+<td>-4.21%</td>
+<td>+9.59%</td>
+<td>+23.17%</td>
+<td>+33.30%</td>
+<td>+12.46%</td>
+<td>4</td>
+<td>-4.21%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>宽域选股</td>
+<td>gru·hrp·k50</td>
+<td>+17.05%</td>
+<td>-4.21%</td>
+<td>+15.90%</td>
+<td>+11.47%</td>
+<td>+30.29%</td>
+<td>+16.69%</td>
+<td>4</td>
+<td>-4.21%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>宽域选股</td>
+<td>gru·mean_variance·k50</td>
+<td>+16.97%</td>
+<td>-4.02%</td>
+<td>+7.90%</td>
+<td>+11.16%</td>
+<td>+40.41%</td>
+<td>+16.06%</td>
+<td>4</td>
+<td>-4.02%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>aft_w4_pit_full_tp8sl8</td>
+<td>+16.83%</td>
+<td>+9.51%</td>
+<td>+0.32%</td>
+<td>+49.70%</td>
+<td>+21.50%</td>
+<td>-6.18%</td>
+<td>4</td>
+<td>-6.18%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_full_t7</td>
+<td>+16.79%</td>
+<td>+6.43%</td>
+<td>-11.86%</td>
+<td>+35.73%</td>
+<td>+33.47%</td>
+<td>+8.01%</td>
+<td>4</td>
+<td>-11.86%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>aft_w4_pit_full_alpha157</td>
+<td>+16.57%</td>
+<td>+11.14%</td>
+<td>-5.71%</td>
+<td>+53.25%</td>
+<td>+10.24%</td>
+<td>+4.99%</td>
+<td>4</td>
+<td>-5.71%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>股票ML(my_trading)</td>
+<td>lgbm_w4_pit_full_t7</td>
+<td>+16.49%</td>
+<td>+7.54%</td>
+<td>-11.86%</td>
+<td>+35.73%</td>
+<td>+33.47%</td>
+<td>+8.01%</td>
+<td>4</td>
+<td>-11.86%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>基金量价</td>
+<td>fund_lgbm_run</td>
+<td>+16.27%</td>
+<td>+0.39%</td>
+<td>-10.19%</td>
+<td>+41.05%</td>
+<td>+7.20%</td>
+<td>+31.77%</td>
+<td>4</td>
+<td>-10.19%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>宽域选股</td>
+<td>lgbm·min_variance·k50</td>
+<td>+16.21%</td>
+<td>-4.75%</td>
+<td>+8.64%</td>
+<td>+1.17%</td>
+<td>+29.68%</td>
+<td>+34.60%</td>
+<td>4</td>
+<td>-4.75%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>全球资产</td>
+<td>ridge_tpsl_1</td>
+<td>+15.81%</td>
+<td>-2.37%</td>
+<td>+4.00%</td>
+<td>-5.34%</td>
+<td>+17.81%</td>
+<td>+3.35%</td>
+<td>3</td>
+<td>-5.34%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>宽域选股</td>
+<td>ensemble·equal_weight·k50</td>
+<td>+15.68%</td>
+<td>-4.19%</td>
+<td>+13.73%</td>
+<td>+2.40%</td>
+<td>+41.52%</td>
+<td>+13.65%</td>
+<td>4</td>
+<td>-4.19%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Panel/Hierarchy</td>
+<td>hier_b35m_v1_resmlp_pool</td>
+<td>+15.66%</td>
+<td>-2.35%</td>
+<td>+4.15%</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>1</td>
+<td>-2.35%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>SOTA前沿</td>
+<td>ridge_top5_tpsl</td>
+<td>+15.64%</td>
+<td>+5.67%</td>
+<td>+4.89%</td>
+<td>+7.38%</td>
+<td>+26.65%</td>
+<td>+18.90%</td>
+<td>5</td>
+<td>+4.89%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>MACD择时</td>
+<td>S3 指数择时(零轴)+个股共振Top5</td>
+<td>+15.56%</td>
+<td>+2.72%</td>
+<td>-7.94%</td>
+<td>+49.73%</td>
+<td>-2.22%</td>
+<td>+28.76%</td>
+<td>3</td>
+<td>-7.94%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>宽域选股</td>
+<td>gru·equal_weight·k50</td>
+<td>+15.51%</td>
+<td>-4.06%</td>
+<td>+6.09%</td>
+<td>+6.54%</td>
+<td>+42.79%</td>
+<td>+15.20%</td>
+<td>4</td>
+<td>-4.06%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Panel/Hierarchy</td>
+<td>hier:hier_b35m_v1/resmlp_pool</td>
+<td>+15.51%</td>
+<td>-2.35%</td>
+<td>-2.23%</td>
+<td>+43.06%</td>
+<td>+17.18%</td>
+<td>+11.49%</td>
+<td>3</td>
+<td>-2.35%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>MACD择时</td>
+<td>S3 指数择时(零轴)+个股共振Top15 [top15]</td>
+<td>+15.38%</td>
+<td>-3.29%</td>
+<td>-8.82%</td>
+<td>+23.65%</td>
+<td>+20.29%</td>
+<td>+35.05%</td>
+<td>3</td>
+<td>-8.82%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>MACD择时</td>
+<td>S3 指数择时(零轴)+个股共振Top10 [top10]</td>
+<td>+15.16%</td>
+<td>-3.82%</td>
+<td>-9.46%</td>
+<td>+33.41%</td>
+<td>+12.12%</td>
+<td>+34.95%</td>
+<td>3</td>
+<td>-9.46%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>宽域选股</td>
+<td>lgbm·hrp·k50</td>
+<td>+15.12%</td>
+<td>-4.74%</td>
+<td>+6.61%</td>
+<td>+2.75%</td>
+<td>+26.40%</td>
+<td>+33.40%</td>
+<td>4</td>
+<td>-4.74%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_011.html">← 附：4 年回测逐窗（W1~W4）明细</a></span><span><a href="20_trading_lab_013.html">AI 量化失败经验库（总览） →</a></span></div></main>
+</div></body></html>

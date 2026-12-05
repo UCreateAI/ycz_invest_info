@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>32 最小盈利闭环：用一笔订单跑通平台 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<ul>
+<li><a href="24_future_wiki_000.html">万联 · AI 原生综合互联平台（UniversalConnect）</a></li>
+<li><a href="24_future_wiki_001.html">00 总论：为什么“连接”要重做</a></li>
+<li><a href="24_future_wiki_002.html">01 平台解剖：七个平台到底在连接什么</a></li>
+<li><a href="24_future_wiki_003.html">02 问题力学：创作者为什么越努力越不赚钱</a></li>
+<li><a href="24_future_wiki_004.html">03 核心思想：从“流量连接”到“意图连接”</a></li>
+<li><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么</a></li>
+<li><a href="24_future_wiki_006.html">05 供给侧：长尾、日常、高频、低频，怎么连成一张网</a></li>
+<li><a href="24_future_wiki_007.html">06 数据层：用户共享数据，怎么才不是“白送”</a></li>
+<li><a href="24_future_wiki_008.html">07 产能层：AI 调度、数字孪生与柔性制造</a></li>
+<li><a href="24_future_wiki_009.html">08 创作层：Agent 创作什么值钱，IP 怎么变成资产</a></li>
+<li><a href="24_future_wiki_010.html">09 结算层：消费者循环收益的真相</a></li>
+<li><a href="24_future_wiki_011.html">10 平台架构：六网一脑</a></li>
+<li><a href="24_future_wiki_012.html">11 冷启动与竞争：从哪个切口打，怎么打</a></li>
+<li><a href="24_future_wiki_013.html">12 度量与治理：怎么证明“更高效”，怎么不变成新地主</a></li>
+<li><a href="24_future_wiki_014.html">13 示例详解：十二个普通人的一天</a></li>
+<li><a href="24_future_wiki_015.html">14 质疑与回答：二十二个尖锐问题</a></li>
+<li><a href="24_future_wiki_016.html">15 路线图：2026 到 2035</a></li>
+<li><a href="24_future_wiki_017.html">16 数据源地图：制造、商品、创作，到底能拿到哪些数据</a></li>
+<li><a href="24_future_wiki_018.html">17 平台封锁：为什么巨头不给你“Agent 直连”</a></li>
+<li><a href="24_future_wiki_019.html">18 数据互联平台：采集、搜索、分析怎么真正落地</a></li>
+<li><a href="24_future_wiki_020.html">19 个人价值：Agent 如何把“我是谁”变成“可连接的资产”</a></li>
+<li><a href="24_future_wiki_021.html">20 个人价值关系网络：从“认识谁”到“谁愿意为你担保”</a></li>
+<li><a href="24_future_wiki_022.html">21 价值权力 51%：谁控制平台，谁承担后果</a></li>
+<li><a href="24_future_wiki_023.html">22 区块链利益分配：共同体账本怎么记、怎么分、怎么退出</a></li>
+<li><a href="24_future_wiki_024.html">23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></li>
+<li><a href="24_future_wiki_025.html">24 AI Agent 去中心互联：项目图谱与设计改进</a></li>
+<li><a href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</a></li>
+<li><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来”</a></li>
+<li><a href="24_future_wiki_028.html">27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</a></li>
+<li><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权</a></li>
+<li><a href="24_future_wiki_030.html">29 可计算商业数据底座：让 Agent 查得懂、算得出、用得起</a></li>
+<li><a href="24_future_wiki_031.html">30 数据引擎商业化：从信息平台到实时世界基座</a></li>
+<li><a href="24_future_wiki_032.html">31 个人创作节点：开机即在线，创作即数据</a></li>
+<li><a class="cur" href="24_future_wiki_033.html">32 最小盈利闭环：用一笔订单跑通平台</a></li>
+<li><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒</a></li>
+<li><a href="24_future_wiki_035.html">34 创作数据服务：游戏与短视频可行吗</a></li>
+<li><a href="24_future_wiki_036.html">智联环 · AI 智能循环互联体系（CivicLoop）</a></li>
+<li><a href="24_future_wiki_037.html">00 · 总论：为什么必须现在建这个平台</a></li>
+<li><a href="24_future_wiki_038.html">01 · 问题力学：生产力暴涨，为什么会走向生产关系对抗</a></li>
+<li><a href="24_future_wiki_039.html">02 · 核心思想：把“AI 增量”变成可循环的权利</a></li>
+<li><a href="24_future_wiki_040.html">03 · 平台架构：六层、四网、三池</a></li>
+<li><a href="24_future_wiki_041.html">04 · 规则宪法：十五条协议不变量</a></li>
+<li><a href="24_future_wiki_042.html">05 · 利益循环：钱的完整路径</a></li>
+<li><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户</a></li>
+<li><a href="24_future_wiki_044.html">07 · 顶部补贴底部：可持续的转移支付</a></li>
+<li><a href="24_future_wiki_045.html">08 · 使用手册：八类角色怎么用</a></li>
+<li><a href="24_future_wiki_046.html">09 · 权力结构：AI 权力如何分布、如何变换、如何制衡</a></li>
+<li><a href="24_future_wiki_047.html">10 · 进化路线：从创作平台到社会基础设施</a></li>
+<li><a href="24_future_wiki_048.html">11 · 风险、度量与验收：循环率仪表盘</a></li>
+<li><a href="24_future_wiki_049.html">12 · 示例详解：十二个普通人的账本</a></li>
+<li><a href="24_future_wiki_050.html">13 · 实施映射：ConnectHub 代码怎么改</a></li>
+<li><a href="24_future_wiki_051.html">14 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_052.html">智效网 · 数据驱动的知识工作生产力体系（DataDrivenWork）</a></li>
+<li><a href="24_future_wiki_053.html">00 · 总论：为什么“效率问题”变成了“数据与验证问题”</a></li>
+<li><a href="24_future_wiki_054.html">01 · 问题力学：知识工作的六个断点</a></li>
+<li><a href="24_future_wiki_055.html">02 · 核心思想：从“生成力”到“判断力”</a></li>
+<li><a href="24_future_wiki_056.html">03 · 效率公式：单位结论成本与复用率</a></li>
+<li><a href="24_future_wiki_057.html">04 · 平台架构：六层飞轮，一张网</a></li>
+<li><a href="24_future_wiki_058.html">05 · 数据底座：水厂、矿场与外脑</a></li>
+<li><a href="24_future_wiki_059.html">06 · 知识底座：事实、事件与记忆</a></li>
+<li><a href="24_future_wiki_060.html">07 · 验证底座：PIT、闸门与可证伪</a></li>
+<li><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生</a></li>
+<li><a href="24_future_wiki_062.html">09 · 互联协议：能力卡、协商与结算</a></li>
+<li><a href="24_future_wiki_063.html">10 · 商业互联：从流量生意到能力生意</a></li>
+<li><a href="24_future_wiki_064.html">11 · 投资互联：最严苛的压力测试</a></li>
+<li><a href="24_future_wiki_065.html">12 · 组织形态：一人公司与小微网络</a></li>
+<li><a href="24_future_wiki_066.html">13 · 度量体系：效率仪表盘</a></li>
+<li><a href="24_future_wiki_067.html">14 · 实施路线：从个人外脑到联邦网络</a></li>
+<li><a href="24_future_wiki_068.html">15 · 示例详解：十二个知识工作者的账本</a></li>
+<li><a href="24_future_wiki_069.html">16 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_070.html">AI 未来价值创造 · 总目录</a></li>
+<li><a href="24_future_wiki_071.html">00 · 总论：AI 时代真正的稀缺是需求</a></li>
+<li><a href="24_future_wiki_072.html">01 · 底层逻辑：智能成本崩塌后的五种迁移</a></li>
+<li><a href="24_future_wiki_073.html">02 · 需求创造：八种机制与判断公式</a></li>
+<li><a href="24_future_wiki_074.html">03 · 行业地图：24 个新需求赛道</a></li>
+<li><a href="24_future_wiki_075.html">04 · 商业模式：从卖工具到卖结果</a></li>
+<li><a href="24_future_wiki_076.html">05 · AI 原生组织：从金字塔到任务网络</a></li>
+<li><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界</a></li>
+<li><a href="24_future_wiki_078.html">07 · 护城河：模型商品化后，什么值钱</a></li>
+<li><a href="24_future_wiki_079.html">08 · 新巨头：九种可能形态</a></li>
+<li><a href="24_future_wiki_080.html">09 · 价值连接：平台、生态与 Agent 经济</a></li>
+<li><a href="24_future_wiki_081.html">10 · 实施路线图：企业、组织、个人、投资者</a></li>
+<li><a href="24_future_wiki_082.html">11 · 风险与反脆弱：价值创造的边界</a></li>
+<li><a href="24_future_wiki_083.html">12 · 案例库：50 个样本</a></li>
+<li><a href="24_future_wiki_084.html">13 · 工具包：需求真伪评分与商业模型</a></li>
+<li><a href="24_future_wiki_085.html">14 · 未来情景：2026 到 2035</a></li>
+<li><a href="24_future_wiki_086.html">15 · 参考与数据来源</a></li>
+<li><a href="24_future_wiki_087.html">16 · AI 能创造新的有价值的需求吗？证据、争论与判断</a></li>
+<li><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费</a></li>
+<li><a href="24_future_wiki_089.html">18 · 大裁员时代：AI 的效率红利如何变成普通人的收入与需求</a></li>
+<li><a href="24_future_wiki_090.html">19 · 小微组织生态：为什么 AI 时代需要更多“小而强”的组织</a></li>
+<li><a href="24_future_wiki_091.html">20 · 平台推荐、强强叠加与小微组织：AI 时代的新平台可能吗？</a></li>
+<li><a href="24_future_wiki_092.html">21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></li>
+<li><a href="24_future_wiki_093.html">22 · AI 危机的底层结构：为什么先受伤的是基层</a></li>
+<li><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地</a></li>
+<li><a href="24_future_wiki_095.html">24 · AI 时代的创作平台：游戏、短视频、短剧</a></li>
+<li><a href="24_future_wiki_096.html">AI 未来 · 名人观点库（notable）</a></li>
+<li><a href="24_future_wiki_097.html">00 · 共识地图：十二个判断</a></li>
+<li><a href="24_future_wiki_098.html">01 · 效率与就业：少人化不是终点</a></li>
+<li><a href="24_future_wiki_099.html">02 · 组织形态：从金字塔到智能体网络</a></li>
+<li><a href="24_future_wiki_100.html">03 · 新需求与行业地图：五道门与十二个赛道</a></li>
+<li><a href="24_future_wiki_101.html">04 · 新巨头：九种形态与价值捕获</a></li>
+<li><a href="24_future_wiki_102.html">05 · 金融与资本：生产力看多与估值看空</a></li>
+<li><a href="24_future_wiki_103.html">06 · 中国视角：大厂与创业者的组织实验</a></li>
+<li><a href="24_future_wiki_104.html">07 · 反方与实证：怀疑论者的证据</a></li>
+<li><a href="24_future_wiki_105.html">08 · 金句库：按主题索引</a></li>
+<li><a href="24_future_wiki_106.html">09 · 时间线：2023 到 2026 观点演化</a></li>
+<li><a href="24_future_wiki_107.html">10 · 方法与来源：证据分级与更新日志</a></li>
+<li><a href="24_future_wiki_108.html">11 · 观点对照矩阵：30 位人物 × 5 个问题</a></li>
+<li><a href="24_future_wiki_109.html">12 · 第二组声音：24 位 CEO、对冲基金经理、数学家与商业巨头</a></li>
+<li><a href="24_future_wiki_110.html">13 · 第三组声音：20 位行业精英的 AI 判断</a></li>
+<li><a href="24_future_wiki_111.html">人物档案 · 索引</a></li>
+<li><a href="24_future_wiki_112.html">李开复 · 创新工场董事长</a></li>
+<li><a href="24_future_wiki_113.html">梁文锋 · DeepSeek 创始人</a></li>
+<li><a href="24_future_wiki_114.html">马化腾 · 腾讯董事会主席兼 CEO</a></li>
+<li><a href="24_future_wiki_115.html">李彦宏 · 百度创始人</a></li>
+<li><a href="24_future_wiki_116.html">王兴 · 美团 CEO</a></li>
+<li><a href="24_future_wiki_117.html">吴泳铭 · 阿里巴巴 CEO</a></li>
+<li><a href="24_future_wiki_118.html">Bill Winters · Standard Chartered CEO</a></li>
+<li><a href="24_future_wiki_119.html">Brian Moynihan · Bank of America 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_120.html">David Solomon · Goldman Sachs CEO</a></li>
+<li><a href="24_future_wiki_121.html">Jamie Dimon · JPMorgan Chase CEO</a></li>
+<li><a href="24_future_wiki_122.html">Jane Fraser · Citigroup CEO</a></li>
+<li><a href="24_future_wiki_123.html">Ken Griffin · Citadel 创始人</a></li>
+<li><a href="24_future_wiki_124.html">Larry Fink · BlackRock CEO</a></li>
+<li><a href="24_future_wiki_125.html">Ray Dalio · Bridgewater 创始人</a></li>
+<li><a href="24_future_wiki_126.html">Ted Pick · Morgan Stanley 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_127.html">Bill Ackman · Pershing Square CEO</a></li>
+<li><a href="24_future_wiki_128.html">Cliff Asness · AQR 联合创始人</a></li>
+<li><a href="24_future_wiki_129.html">Dan Loeb · Third Point 创始人</a></li>
+<li><a href="24_future_wiki_130.html">Howard Marks · Oaktree 联合创始人</a></li>
+<li><a href="24_future_wiki_131.html">Stanley Druckenmiller · Duquesne Family Office</a></li>
+<li><a href="24_future_wiki_132.html">行业精英 · 索引</a></li>
+<li><a href="24_future_wiki_133.html">Adam Silver · NBA 总裁</a></li>
+<li><a href="24_future_wiki_134.html">Bernard Arnault · LVMH 董事长/CEO</a></li>
+<li><a href="24_future_wiki_135.html">Bob Iger · Disney 前 CEO</a></li>
+<li><a href="24_future_wiki_136.html">Brad Karp · Paul, Weiss 前主席</a></li>
+<li><a href="24_future_wiki_137.html">Dara Khosrowshahi · Uber CEO</a></li>
+<li><a href="24_future_wiki_138.html">Darren Woods · ExxonMobil 董事长/CEO</a></li>
+<li><a href="24_future_wiki_139.html">Doug McMillon · Walmart 前 CEO</a></li>
+<li><a href="24_future_wiki_140.html">Eric Topol · Scripps 心血管医生 / 数字医学</a></li>
+<li><a href="24_future_wiki_141.html">Jennifer Doudna · UC Berkeley / CRISPR 诺奖得主</a></li>
+<li><a href="24_future_wiki_142.html">John Ketchum · NextEra Energy CEO</a></li>
+<li><a href="24_future_wiki_143.html">John May · John Deere CEO</a></li>
+<li><a href="24_future_wiki_144.html">Jon Gray · Blackstone 总裁/COO</a></li>
+<li><a href="24_future_wiki_145.html">Kristalina Georgieva · IMF 总裁</a></li>
+<li><a href="24_future_wiki_146.html">Michael Crow · Arizona State University 校长</a></li>
+<li><a href="24_future_wiki_147.html">Palmer Luckey · Anduril 创始人</a></li>
+<li><a href="24_future_wiki_148.html">Robert Wachter · UCSF 内科主任</a></li>
+<li><a href="24_future_wiki_149.html">Roland Busch · Siemens CEO</a></li>
+<li><a href="24_future_wiki_150.html">Sal Khan · Khan Academy 创始人</a></li>
+<li><a href="24_future_wiki_151.html">Steve Hasker · Thomson Reuters CEO</a></li>
+<li><a href="24_future_wiki_152.html">Ted Sarandos · Netflix 联席 CEO</a></li>
+<li><a href="24_future_wiki_153.html">Garry Tan · Y Combinator CEO</a></li>
+<li><a href="24_future_wiki_154.html">Julie Sweet · Accenture CEO</a></li>
+<li><a href="24_future_wiki_155.html">Marc Andreessen · a16z 联合创始人</a></li>
+<li><a href="24_future_wiki_156.html">Peter Thiel · Founders Fund</a></li>
+<li><a href="24_future_wiki_157.html">Jeff Bezos · Amazon 创始人 / Prometheus 联合 CEO</a></li>
+<li><a href="24_future_wiki_158.html">Masayoshi Son · SoftBank 创始人/CEO</a></li>
+<li><a href="24_future_wiki_159.html">Stephen Schwarzman · Blackstone 董事长/CEO</a></li>
+<li><a href="24_future_wiki_160.html">Warren Buffett · Berkshire Hathaway 董事长</a></li>
+<li><a href="24_future_wiki_161.html">Alex Karp · Palantir CEO</a></li>
+<li><a href="24_future_wiki_162.html">Andy Jassy · Amazon CEO</a></li>
+<li><a href="24_future_wiki_163.html">Arvind Krishna · IBM CEO</a></li>
+<li><a href="24_future_wiki_164.html">Brian Chesky · Airbnb CEO</a></li>
+<li><a href="24_future_wiki_165.html">Dario Amodei · Anthropic CEO</a></li>
+<li><a href="24_future_wiki_166.html">Demis Hassabis · Google DeepMind CEO</a></li>
+<li><a href="24_future_wiki_167.html">Elon Musk · Tesla / SpaceX / xAI</a></li>
+<li><a href="24_future_wiki_168.html">Jensen Huang · Nvidia CEO</a></li>
+<li><a href="24_future_wiki_169.html">Larry Ellison · Oracle 联合创始人 / CTO / 董事长</a></li>
+<li><a href="24_future_wiki_170.html">Lisa Su · AMD CEO</a></li>
+<li><a href="24_future_wiki_171.html">Marc Benioff · Salesforce CEO</a></li>
+<li><a href="24_future_wiki_172.html">Mark Zuckerberg · Meta CEO</a></li>
+<li><a href="24_future_wiki_173.html">Patrick Collison · Stripe CEO</a></li>
+<li><a href="24_future_wiki_174.html">Sam Altman · OpenAI CEO</a></li>
+<li><a href="24_future_wiki_175.html">Satya Nadella · Microsoft CEO</a></li>
+<li><a href="24_future_wiki_176.html">Sundar Pichai · Google / Alphabet CEO</a></li>
+<li><a href="24_future_wiki_177.html">Tim Cook · Apple CEO（2026 年 9 月转任执行董事长）</a></li>
+<li><a href="24_future_wiki_178.html">Tobi Lütke · Shopify CEO</a></li>
+<li><a href="24_future_wiki_179.html">Bill Gates · Microsoft 创始人 / 慈善家</a></li>
+<li><a href="24_future_wiki_180.html">Cathy O&#x27;Neil · 数学家 / ORCAA 创始人</a></li>
+<li><a href="24_future_wiki_181.html">Daron Acemoglu · MIT 教授 / 诺贝尔经济学奖得主</a></li>
+<li><a href="24_future_wiki_182.html">Erik Brynjolfsson · Stanford 教授 / 数字经济学</a></li>
+<li><a href="24_future_wiki_183.html">Terence Tao · UCLA 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_184.html">Timothy Gowers · 剑桥大学 / Collège de France 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_185.html">Tyler Cowen · George Mason 大学教授 / Marginal Revolution</a></li>
+<li><a href="24_future_wiki_186.html">Yann LeCun · AMI Labs / 前 Meta 首席 AI 科学家</a></li>
+</ul></div></nav>
+<main><div class="meta">24 · AI 与未来　·　第 34/187 篇　·　专题文库：ai_future/connect_platform_universal/32_最小盈利闭环_一笔订单跑通平台.md</div><h1>32 最小盈利闭环：用一笔订单跑通平台</h1>
+<blockquote>
+<p><strong>一句话：不要先建平台，先跑通“一个买家 → 一个需求 → 三个报价 → 一笔托管订单 → 一次验收 → 一条数据回写”的闭环；这一圈转起来，平台才叫平台。</strong></p>
+<p>这一册给一个<strong>能落地、能赚钱、不一定去中心化</strong>的最小闭环：选一个品类，用最轻的工具，先收第一笔服务费，再谈数据和协议。</p>
+</blockquote>
+<hr />
+<h2>1. 先定标准：什么叫“最小盈利闭环”</h2>
+<h3>1.1 五个条件，缺一不可</h3>
+<table>
+<thead>
+<tr>
+<th>条件</th>
+<th>含义</th>
+<th>不满足会怎样</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>真实需求</strong></td>
+<td>有人现在就要解决，不是“教育市场”</td>
+<td>永远在等客户</td>
+</tr>
+<tr>
+<td><strong>可交付</strong></td>
+<td>供给方能做、能按时交</td>
+<td>收了钱交不了货</td>
+</tr>
+<tr>
+<td><strong>可收费</strong></td>
+<td>买家或供方愿意为“省事/省钱/拿单”付钱</td>
+<td>有流水没收入</td>
+</tr>
+<tr>
+<td><strong>可复购</strong></td>
+<td>同一买家会再来，或能转介绍</td>
+<td>永远拉新</td>
+</tr>
+<tr>
+<td><strong>可积累数据</strong></td>
+<td>每单沉淀价格、交期、质量</td>
+<td>做完还是不知道</td>
+</tr>
+</tbody>
+</table>
+<h3>1.2 一句话公式</h3>
+<blockquote>
+<p><strong>闭环 = 一个真实需求 × 一个可交付供给 × 一次可收费交易 × 一次可复用数据。</strong></p>
+</blockquote>
+<h3>1.3 最小闭环长什么样</h3>
+<pre><code class="language-text">买家提需求
+   ↓
+平台结构化 + 报价/核价
+   ↓
+匹配 3 家供给 + 报价/交期
+   ↓
+买家选一家 → 下单 → 托管付款
+   ↓
+供给生产 → 上传进度/质检
+   ↓
+交付验收 → 解付尾款
+   ↓
+评价 + 数据回写
+   ↓
+复购 / 转介绍
+</code></pre>
+<blockquote>
+<p><strong>这一圈里，钱要动、货要交、数据要留。</strong> 只停留在“展示/撮合”的，不是闭环。</p>
+</blockquote>
+<hr />
+<h2>2. 选切口：五个候选，打分</h2>
+<h3>2.1 评分表（5 分最好）</h3>
+<table>
+<thead>
+<tr>
+<th>切口</th>
+<th>需求刚性</th>
+<th>标准化</th>
+<th>供给密度</th>
+<th>履约容易</th>
+<th>数据价值</th>
+<th>收费能力</th>
+<th>实现容易</th>
+<th>总分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>包装印刷</strong></td>
+<td>5</td>
+<td>5</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>5</td>
+<td><strong>31</strong></td>
+</tr>
+<tr>
+<td>素材授权</td>
+<td>3</td>
+<td>4</td>
+<td>3</td>
+<td>5</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td>25</td>
+</tr>
+<tr>
+<td>CNC 加工</td>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+<td>2</td>
+<td>5</td>
+<td>4</td>
+<td>2</td>
+<td>23</td>
+</tr>
+<tr>
+<td>本地服务</td>
+<td>4</td>
+<td>2</td>
+<td>4</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>19</td>
+</tr>
+<tr>
+<td>宠物家具</td>
+<td>3</td>
+<td>2</td>
+<td>3</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>2</td>
+<td>18</td>
+</tr>
+</tbody>
+</table>
+<h3>2.2 为什么选“包装印刷”</h3>
+<table>
+<thead>
+<tr>
+<th>理由</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>需求高频</strong></td>
+<td>电商品牌每个月都要做盒子、标签、说明书</td>
+</tr>
+<tr>
+<td><strong>规格标准</strong></td>
+<td>尺寸、材质、工艺、数量，容易结构化</td>
+</tr>
+<tr>
+<td><strong>报价可公式化</strong></td>
+<td>面积 × 材质单价 + 印刷 + 后道 + 起订量</td>
+</tr>
+<tr>
+<td><strong>供给分散</strong></td>
+<td>大量中小厂，价格不透明，匹配有价值</td>
+</tr>
+<tr>
+<td><strong>履约可验</strong></td>
+<td>看样、质检、交期，标准清楚</td>
+</tr>
+<tr>
+<td><strong>数据值钱</strong></td>
+<td>价格指数、交期、良率，能卖给品牌和工厂</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>先做“包装印刷”的一个子类（如彩盒），不要做“所有印刷”。</strong></p>
+</blockquote>
+<h3>2.3 备选：什么情况下换切口</h3>
+<table>
+<thead>
+<tr>
+<th>情况</th>
+<th>换什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>你已有工厂资源</td>
+<td>CNC/钣金</td>
+</tr>
+<tr>
+<td>你已有品牌客户</td>
+<td>宠物家具/家居</td>
+</tr>
+<tr>
+<td>你已有创作者供给</td>
+<td>素材/模板授权</td>
+</tr>
+<tr>
+<td>你已有本地商户</td>
+<td>本地服务</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 闭环设计：七个环节</h2>
+<h3>3.1 一张表看清谁做什么、钱怎么走、数据留什么</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>环节</th>
+<th>谁做</th>
+<th>平台做什么</th>
+<th>数据</th>
+<th>钱</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>提需求</strong></td>
+<td>买家</td>
+<td>表单/对话结构化</td>
+<td>尺寸、材质、工艺、数量、交期、预算</td>
+<td>无</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>报价</strong></td>
+<td>平台</td>
+<td>公式估价 + 人工核价</td>
+<td>成本、报价、毛利</td>
+<td>无</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>匹配</strong></td>
+<td>平台</td>
+<td>选 3 家、发询价、收报价</td>
+<td>工厂能力、报价、交期</td>
+<td>无</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>下单</strong></td>
+<td>买家</td>
+<td>合同、托管、开票</td>
+<td>订单、合同、付款</td>
+<td>定金 30%</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>生产</strong></td>
+<td>工厂</td>
+<td>进度、质检、异常</td>
+<td>排产、良率、延期</td>
+<td>无</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>验收</strong></td>
+<td>买家</td>
+<td>验收单、争议处理</td>
+<td>验收、退货、赔付</td>
+<td>尾款 70%</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>复购</strong></td>
+<td>双方</td>
+<td>评价、推荐、订阅</td>
+<td>评价、复购、偏好</td>
+<td>服务费</td>
+</tr>
+</tbody>
+</table>
+<h3>3.2 一个具体例子：5 万个彩盒</h3>
+<p><strong>需求</strong>：20×15×8 cm，350g 白卡，四色印刷，覆哑膜，5 万个，12 天交付。</p>
+<p><strong>平台动作</strong>：</p>
+<ol>
+<li>表单结构化：尺寸、材质、工艺、数量、交期、 artwork；</li>
+<li>公式估价：材料 + 印刷 + 后道 + 版费 + 物流 ≈ ¥1.05–1.25/个；</li>
+<li>发询价给 3 家厂：</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>工厂</th>
+<th>单价</th>
+<th>交期</th>
+<th>起订</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>¥1.15</td>
+<td>10 天</td>
+<td>3 万</td>
+<td>做过同类</td>
+</tr>
+<tr>
+<td>B</td>
+<td>¥1.08</td>
+<td>14 天</td>
+<td>5 万</td>
+<td>便宜但慢</td>
+</tr>
+<tr>
+<td>C</td>
+<td>¥1.25</td>
+<td>8 天</td>
+<td>2 万</td>
+<td>快但贵</td>
+</tr>
+</tbody>
+</table>
+<ol start="4">
+<li>推荐 A（综合分最高）；</li>
+<li>买家下单：5 万 × ¥1.15 = ¥57,500；平台服务费 3% = ¥1,725；</li>
+<li>托管：定金 30% = ¥17,250；验收后尾款 70% = ¥40,250；</li>
+<li>数据回写：A 的实际交期、良率、投诉；该规格的价格指数。</li>
+</ol>
+<blockquote>
+<p><strong>这一单平台赚 ¥1,725，但留下了“A 厂能做、10 天、¥1.15”的数据。</strong></p>
+</blockquote>
+<hr />
+<h2>4. 最小系统：先用工具，不写大平台</h2>
+<h3>4.1 阶段 0：人工 + 现成工具（0–6 周）</h3>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>最小工具</th>
+<th>成本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>需求收集</td>
+<td>飞书/金数据/Tally 表单</td>
+<td>¥0–200/月</td>
+</tr>
+<tr>
+<td>供给库</td>
+<td>飞书多维表格/Excel</td>
+<td>¥0</td>
+</tr>
+<tr>
+<td>报价</td>
+<td>Excel 公式 + 人工核价</td>
+<td>¥0</td>
+</tr>
+<tr>
+<td>沟通</td>
+<td>微信/企微</td>
+<td>¥0</td>
+</tr>
+<tr>
+<td>合同</td>
+<td>电子签平台</td>
+<td>按份</td>
+</tr>
+<tr>
+<td>托管</td>
+<td>支付服务商/银行</td>
+<td>按笔</td>
+</tr>
+<tr>
+<td>交付</td>
+<td>网盘/企微</td>
+<td>¥0</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>目标不是“系统上线”，是“第一笔订单跑通”。</strong></p>
+</blockquote>
+<h3>4.2 阶段 1：半自动（6–12 周）</h3>
+<table>
+<thead>
+<tr>
+<th>模块</th>
+<th>做什么</th>
+<th>技术</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>需求解析</td>
+<td>表单/对话 → 结构化</td>
+<td>LLM + 规则</td>
+</tr>
+<tr>
+<td>报价引擎</td>
+<td>公式估价 + 历史校准</td>
+<td>Python/Excel</td>
+</tr>
+<tr>
+<td>供给匹配</td>
+<td>能力/产能/交期过滤</td>
+<td>Postgres</td>
+</tr>
+<tr>
+<td>订单看板</td>
+<td>状态、节点、异常</td>
+<td>低代码/Next.js</td>
+</tr>
+<tr>
+<td>数据看板</td>
+<td>价格指数、履约率</td>
+<td>Metabase</td>
+</tr>
+</tbody>
+</table>
+<h3>4.3 阶段 2：自动化（3–6 个月）</h3>
+<ul>
+<li>报价 API / MCP，让 Agent 直接询价；</li>
+<li>工厂端接单/排产/质检；</li>
+<li>自动对账、分账、开票；</li>
+<li>价格指数与选品报告。</li>
+</ul>
+<blockquote>
+<p><strong>不要在阶段 0 写“平台”。</strong> 先用工具验证有人付钱。</p>
+</blockquote>
+<hr />
+<h2>5. 数据资产：每一圈沉淀什么</h2>
+<h3>5.1 五类数据</h3>
+<table>
+<thead>
+<tr>
+<th>数据</th>
+<th>来源</th>
+<th>用途</th>
+<th>复利</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>产品库</strong></td>
+<td>需求 + 报价</td>
+<td>快速估价、选品</td>
+<td>越高越准</td>
+</tr>
+<tr>
+<td><strong>工厂能力</strong></td>
+<td>入驻 + 订单</td>
+<td>匹配、推荐</td>
+<td>越高越准</td>
+</tr>
+<tr>
+<td><strong>价格指数</strong></td>
+<td>成交价</td>
+<td>报价、采购、投资</td>
+<td>越用越值钱</td>
+</tr>
+<tr>
+<td><strong>履约记录</strong></td>
+<td>交付/质检</td>
+<td>评分、风控</td>
+<td>越跑越可信</td>
+</tr>
+<tr>
+<td><strong>需求信号</strong></td>
+<td>询价/复购</td>
+<td>预测、选品</td>
+<td>越用越早</td>
+</tr>
+</tbody>
+</table>
+<h3>5.2 数据飞轮</h3>
+<pre><code class="language-text">更多订单 → 更准的价格/交期 → 更好的匹配 → 更高成交
+   ↑                                      │
+   └──────── 更多供给/买家 ←──────────────┘
+</code></pre>
+<blockquote>
+<p><strong>数据不是“副产品”，是第二收入曲线。</strong></p>
+</blockquote>
+<h3>5.3 数据从第一天就要带“五件套”</h3>
+<ul>
+<li>来源（谁报的、哪一单）；</li>
+<li>时间（报价/成交/交付）；</li>
+<li>许可（能不能对外用）；</li>
+<li>置信度（样本量）；</li>
+<li>版本（价格/规格变更）。</li>
+</ul>
+<blockquote>
+<p><strong>没有五件套的数据，不能拿去做指数，也不能卖给客户。</strong></p>
+</blockquote>
+<hr />
+<h2>6. 收费设计：谁付、何时付、付多少</h2>
+<h3>6.1 五个收费点</h3>
+<table>
+<thead>
+<tr>
+<th>收费</th>
+<th>谁付</th>
+<th>何时</th>
+<th>定价（示意）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>交易服务费</strong></td>
+<td>买家或工厂</td>
+<td>成交</td>
+<td>3%（1%–5%）</td>
+</tr>
+<tr>
+<td><strong>供应商会员</strong></td>
+<td>工厂</td>
+<td>月/年</td>
+<td>¥999–2,999/月</td>
+</tr>
+<tr>
+<td><strong>数据订阅</strong></td>
+<td>品牌/工厂</td>
+<td>月/年</td>
+<td>¥499–1,999/月</td>
+</tr>
+<tr>
+<td><strong>质检/物流</strong></td>
+<td>买家</td>
+<td>按单</td>
+<td>成本 + 10–20%</td>
+</tr>
+<tr>
+<td><strong>金融导流</strong></td>
+<td>合作机构</td>
+<td>成交</td>
+<td>佣金（需持牌）</td>
+</tr>
+</tbody>
+</table>
+<h3>6.2 免费与收费的边界</h3>
+<table>
+<thead>
+<tr>
+<th>免费</th>
+<th>收费</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发布需求</td>
+<td>优先匹配</td>
+</tr>
+<tr>
+<td>看 3 家报价</td>
+<td>看全部/历史价</td>
+</tr>
+<tr>
+<td>基础订单跟踪</td>
+<td>数据看板/API</td>
+</tr>
+<tr>
+<td>基础评价</td>
+<td>深度履约报告</td>
+</tr>
+<tr>
+<td>首单服务费减免</td>
+<td>后续服务费</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>免费给“第一次体验”，收费给“规模、速度、确定性”。</strong></p>
+</blockquote>
+<h3>6.3 定价锚点</h3>
+<ul>
+<li>买家：省下的时间/差价 &gt; 服务费；</li>
+<li>工厂：多接一单的毛利 &gt; 会员费；</li>
+<li>数据客户：一个决策的价值 &gt; 订阅费。</li>
+</ul>
+<blockquote>
+<p><strong>不要按“数据条数”定价，按“决策价值”定价。</strong></p>
+</blockquote>
+<hr />
+<h2>7. 盈利算例：100 单/月</h2>
+<h3>7.1 收入</h3>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>假设</th>
+<th>月收入</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交易服务费</td>
+<td>100 单 × ¥20,000 × 3%</td>
+<td>¥60,000</td>
+</tr>
+<tr>
+<td>供应商会员</td>
+<td>50 家 × ¥1,500</td>
+<td>¥75,000</td>
+</tr>
+<tr>
+<td>数据订阅</td>
+<td>20 家 × ¥999</td>
+<td>¥19,980</td>
+</tr>
+<tr>
+<td>质检/物流</td>
+<td>20 单 × ¥500</td>
+<td>¥10,000</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td></td>
+<td><strong>¥164,980</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>7.2 成本</h3>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>月成本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>运营/客服 2 人</td>
+<td>¥30,000</td>
+</tr>
+<tr>
+<td>销售 1 人</td>
+<td>¥15,000</td>
+</tr>
+<tr>
+<td>云/工具</td>
+<td>¥5,000</td>
+</tr>
+<tr>
+<td>质检/差旅</td>
+<td>¥10,000</td>
+</tr>
+<tr>
+<td>市场</td>
+<td>¥10,000</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td><strong>¥70,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>7.3 结果</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>月收入</td>
+<td>¥164,980</td>
+</tr>
+<tr>
+<td>月成本</td>
+<td>¥70,000</td>
+</tr>
+<tr>
+<td>月毛利</td>
+<td>¥94,980</td>
+</tr>
+<tr>
+<td>毛利率</td>
+<td>≈ 58%</td>
+</tr>
+<tr>
+<td>盈亏平衡</td>
+<td>约 55 单/月 或 30 家会员</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>这是示意，不是承诺。</strong> 真实数字取决于品类、客单价、履约成本。</p>
+</blockquote>
+<h3>7.4 敏感性</h3>
+<table>
+<thead>
+<tr>
+<th>变量</th>
+<th>变化</th>
+<th>影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>客单价</td>
+<td>−30%</td>
+<td>服务费 −30%</td>
+</tr>
+<tr>
+<td>成交率</td>
+<td>20% → 12%</td>
+<td>单量 −40%</td>
+</tr>
+<tr>
+<td>跳单率</td>
+<td>10% → 25%</td>
+<td>服务费 −15%</td>
+</tr>
+<tr>
+<td>会员续费</td>
+<td>80% → 60%</td>
+<td>会员收入 −25%</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>最危险的不是单少，是“跳单”和“低续费”。</strong></p>
+</blockquote>
+<hr />
+<h2>8. 冷启动：90 天</h2>
+<table>
+<thead>
+<tr>
+<th>周</th>
+<th>动作</th>
+<th>目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–2</td>
+<td>选子类（彩盒）、访谈 10 个买家、20 家工厂</td>
+<td>确认需求与价格带</td>
+</tr>
+<tr>
+<td>3–4</td>
+<td>建供给库、报价模板、表单</td>
+<td>20 家工厂可询价</td>
+</tr>
+<tr>
+<td>5–6</td>
+<td>找 10 个买家免费试单</td>
+<td>3 个真实需求</td>
+</tr>
+<tr>
+<td>7–8</td>
+<td>跑通首单：报价→托管→交付→验收</td>
+<td>第一笔服务费</td>
+</tr>
+<tr>
+<td>9–10</td>
+<td>复盘、定价、签 10 家会员</td>
+<td>会员收入</td>
+</tr>
+<tr>
+<td>11–12</td>
+<td>数据看板、复购、转介绍</td>
+<td>月 20 单</td>
+</tr>
+</tbody>
+</table>
+<p><strong>90 天验收：</strong></p>
+<ul>
+<li>[ ] 20 家工厂、10 个买家</li>
+<li>[ ] 首单完整跑通（含托管/验收）</li>
+<li>[ ] 服务费到账</li>
+<li>[ ] 10 家付费会员</li>
+<li>[ ] 价格/交期数据可查</li>
+<li>[ ] 复购或转介绍 ≥ 1</li>
+</ul>
+<blockquote>
+<p><strong>90 天做不到“首单 + 收费”，就换切口，不要换愿景。</strong></p>
+</blockquote>
+<hr />
+<h2>9. 关键指标</h2>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>指标</th>
+<th>目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>漏斗</strong></td>
+<td>询价 → 报价</td>
+<td>≥ 80%</td>
+</tr>
+<tr>
+<td><strong>漏斗</strong></td>
+<td>报价 → 成交</td>
+<td>≥ 20%</td>
+</tr>
+<tr>
+<td><strong>收入</strong></td>
+<td>服务费率</td>
+<td>3%–5%</td>
+</tr>
+<tr>
+<td><strong>收入</strong></td>
+<td>会员续费率</td>
+<td>≥ 80%</td>
+</tr>
+<tr>
+<td><strong>履约</strong></td>
+<td>准时交付</td>
+<td>≥ 95%</td>
+</tr>
+<tr>
+<td><strong>履约</strong></td>
+<td>争议率</td>
+<td>≤ 2%</td>
+</tr>
+<tr>
+<td><strong>留存</strong></td>
+<td>6 个月复购</td>
+<td>≥ 30%</td>
+</tr>
+<tr>
+<td><strong>效率</strong></td>
+<td>CAC 回收</td>
+<td>&lt; 6 个月</td>
+</tr>
+<tr>
+<td><strong>数据</strong></td>
+<td>五件套覆盖率</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>不要用 GMV 当北极星。</strong> 用“成交单数 × 服务费 × 复购”。</p>
+</blockquote>
+<hr />
+<h2>10. 为什么先不做去中心化</h2>
+<h3>10.1 三个现实</h3>
+<table>
+<thead>
+<tr>
+<th>现实</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>买家不关心</strong></td>
+<td>他们关心的是“便宜、准时、有人负责”</td>
+</tr>
+<tr>
+<td><strong>成本更高</strong></td>
+<td>链上结算、跨链、钱包，增加摩擦</td>
+</tr>
+<tr>
+<td><strong>责任更难</strong></td>
+<td>出问题谁赔？平台还是合约？</td>
+</tr>
+</tbody>
+</table>
+<h3>10.2 什么时候再加</h3>
+<table>
+<thead>
+<tr>
+<th>条件</th>
+<th>加什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>跨组织分账复杂</td>
+<td>链上分账/托管</td>
+</tr>
+<tr>
+<td>需要外部审计</td>
+<td>哈希存证/Merkle 锚定</td>
+</tr>
+<tr>
+<td>跨 Hub 结算</td>
+<td>轻客户端/跨 Hub 协议</td>
+</tr>
+<tr>
+<td>多方版权分账</td>
+<td>许可合约/版税分账</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>先中心化跑通，再按需去中心化。</strong> 这是 26 册“链启用门槛”的具体应用。</p>
+</blockquote>
+<hr />
+<h2>11. 风险与反模式</h2>
+<h3>11.1 风险</h3>
+<table>
+<thead>
+<tr>
+<th>风险</th>
+<th>表现</th>
+<th>应对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>跳单</strong></td>
+<td>买卖双方私下成交</td>
+<td>托管、合同、会员权益</td>
+</tr>
+<tr>
+<td><strong>报价错</strong></td>
+<td>报低亏、报高丢单</td>
+<td>公式 + 历史校准 + 人工复核</td>
+</tr>
+<tr>
+<td><strong>质量/交期</strong></td>
+<td>延期、次品</td>
+<td>质检、赔付、黑名单</td>
+</tr>
+<tr>
+<td><strong>现金流</strong></td>
+<td>垫资、账期</td>
+<td>定金、托管、控账期</td>
+</tr>
+<tr>
+<td><strong>合规</strong></td>
+<td>支付/发票/合同</td>
+<td>持牌合作、电子签</td>
+</tr>
+<tr>
+<td><strong>供给密度</strong></td>
+<td>报价少、交期长</td>
+<td>先做一个产业带</td>
+</tr>
+</tbody>
+</table>
+<h3>11.2 反模式</h3>
+<table>
+<thead>
+<tr>
+<th>反模式</th>
+<th>为什么坏</th>
+<th>替代</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>先写大平台</strong></td>
+<td>半年没订单</td>
+<td>表单 + 人工先跑</td>
+</tr>
+<tr>
+<td><strong>一上来多品类</strong></td>
+<td>供给/数据都不够</td>
+<td>一个子类</td>
+</tr>
+<tr>
+<td><strong>免费换规模</strong></td>
+<td>停补贴就死</td>
+<td>首单免费，后续收费</td>
+</tr>
+<tr>
+<td><strong>只撮合不托管</strong></td>
+<td>跳单、纠纷</td>
+<td>托管 + 验收</td>
+</tr>
+<tr>
+<td><strong>只看 GMV</strong></td>
+<td>刷单、亏损</td>
+<td>服务费 + 复购</td>
+</tr>
+<tr>
+<td><strong>数据不记录</strong></td>
+<td>做完没积累</td>
+<td>五件套</td>
+</tr>
+<tr>
+<td><strong>过早去中心化</strong></td>
+<td>成本高、体验差</td>
+<td>先中心化</td>
+</tr>
+<tr>
+<td><strong>承诺最低价</strong></td>
+<td>供给反弹、质量下降</td>
+<td>承诺“可比较 + 可追责”</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>12. 与现有册子的关系</h2>
+<table>
+<thead>
+<tr>
+<th>册</th>
+<th>关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="24_future_wiki_028.html">27 机构信息层</a></td>
+<td>供给库的机构卡</td>
+</tr>
+<tr>
+<td><a href="24_future_wiki_030.html">29 数据底座</a></td>
+<td>产品库、价格指数、五件套</td>
+</tr>
+<tr>
+<td><a href="24_future_wiki_031.html">30 商业化</a></td>
+<td>收入结构与单位经济</td>
+</tr>
+<tr>
+<td><a href="24_future_wiki_032.html">31 个人创作节点</a></td>
+<td>未来可接入个人供给</td>
+</tr>
+<tr>
+<td><a href="24_future_wiki_027.html">26 可行改进</a></td>
+<td>链启用门槛、三账、仲裁</td>
+</tr>
+<tr>
+<td><a href="24_future_wiki_013.html">12 度量与治理</a></td>
+<td>指标与不变量</td>
+</tr>
+<tr>
+<td><a href="24_future_wiki_016.html">15 路线图</a></td>
+<td>P0 的具体化</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>13. 一句话总结</h2>
+<blockquote>
+<p><strong>最小盈利闭环，不是“做一个平台”，而是“让一笔订单走完：需求、报价、匹配、托管、交付、验收、数据回写”。</strong></p>
+<p><strong>先赚第一笔服务费，再谈第二品类、第二城市、第二曲线。</strong></p>
+<p><strong>中心化跑通，数据沉淀，按需去中心化。</strong></p>
+</blockquote>
+<hr />
+<h2>14. 诚实边界</h2>
+<ul>
+<li>文中价格、费率、成本均为示意，不是承诺；</li>
+<li>包装印刷的报价受材料、工艺、地区影响，需本地校准；</li>
+<li>托管、支付、发票、质检需合规合作；</li>
+<li>跳单是撮合平台的结构性风险，需用托管与权益设计对冲；</li>
+<li>本册不构成法律、税务或投资意见。</li>
+</ul>
+<hr />
+<blockquote>
+<p>返回：<a href="24_future_wiki_000.html">README</a> ｜ 关联：<a href="24_future_wiki_028.html">27 机构信息层</a> · <a href="24_future_wiki_030.html">29 数据底座</a> · <a href="24_future_wiki_031.html">30 商业化</a> · <a href="24_future_wiki_032.html">31 个人创作节点</a> · <a href="24_future_wiki_027.html">26 可行改进</a> · <a href="24_future_wiki_013.html">12 度量与治理</a> · <a href="24_future_wiki_016.html">15 路线图</a> · <a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台</a> · <a href="24_future_wiki_035.html">34 创作数据服务</a></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="24_future_wiki_032.html">← 31 个人创作节点：开机即在线，创作即数据</a></span><span><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒 →</a></span></div></main>
+</div></body></html>

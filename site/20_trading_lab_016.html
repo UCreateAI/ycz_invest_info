@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>03 · 交易成本与容量陷阱 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a class="cur" href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 17/21 篇　·　专题文库：ai_trading_fail_exp/doc/03_交易成本与容量陷阱.md</div><h1>03 · 交易成本与容量陷阱</h1>
+<blockquote>
+<p><strong>一句话</strong>：成本不是回测里的一个参数，而是 <strong>策略能否存在的一阶约束</strong>。<br />
+<strong>本仓库最刺眼的一组数</strong>：<code>prod_base</code> 从 0bp 到 50bp，年化 <code>27.22% → −1.35%</code>；微盘周频基线的交易费用是 <strong>本金的 94.3%</strong>；同一策略 100 万→2,000 万，年化 <code>+19.5% → +0.7%</code>。<br />
+<strong>结论</strong>：<strong>先算成本，再谈 alpha。</strong></p>
+</blockquote>
+<hr />
+<h2>1. 成本的四层结构</h2>
+<table>
+<thead>
+<tr>
+<th>层级</th>
+<th>内容</th>
+<th>本仓库实测/设定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>显性费用</strong></td>
+<td>佣金、印花税、过户费</td>
+<td>A 股卖出印花税 5bp；ETF 免印花税；佣金有最低 5 元/笔（小资金杀手）</td>
+</tr>
+<tr>
+<td><strong>价差/滑点</strong></td>
+<td>买卖价差、盘口冲击</td>
+<td>常见 5~20bp/边；本仓库多数回测“滑点几乎为 0”，是最乐观口径</td>
+</tr>
+<tr>
+<td><strong>冲击成本</strong></td>
+<td>大单对价格的推动</td>
+<td>约 ∝ √(Q/ADV)；本仓库部分引擎用平方根冲击</td>
+</tr>
+<tr>
+<td><strong>容量约束</strong></td>
+<td>买不到、卖不掉、整手、涨跌停</td>
+<td><code>volume_cap</code> = 近 5 日均量 × 比例（默认 10%）；整手 100 股；涨跌停/停牌</td>
+</tr>
+</tbody>
+</table>
+<p><strong>成本公式（本仓库常用口径）</strong>：</p>
+<pre><code class="language-text">额外成本 = (买入成交额 + 卖出成交额) × bps / 10000
+cost_t   = Σ_i |w_{i,t-1} − w_{i,t-2}| × cost_bps / 10000
+</code></pre>
+<blockquote>
+<p>注意：这是 <strong>线性成本近似</strong>，不包含冲击随规模上升、保证金占用、融券费用、容量约束。<br />
+真实成本模型至少要有：<strong>佣金（含最低）+ 印花税 + 过户费 + 半价差 + 平方根冲击 + 参与率上限</strong>。</p>
+</blockquote>
+<hr />
+<h2>2. 成本敏感度：从“能赚”到“归零”有多远</h2>
+<h3>2.1 A 股生产闭环（LGBM Top5）</h3>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">0bp</th>
+<th style="text-align: right;">5bp</th>
+<th style="text-align: right;">10bp</th>
+<th style="text-align: right;">20bp</th>
+<th style="text-align: right;">30bp</th>
+<th style="text-align: right;">50bp</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>prod_base</code> 年化</td>
+<td style="text-align: right;"><strong>27.22%</strong></td>
+<td style="text-align: right;">23.53%</td>
+<td style="text-align: right;">20.49%</td>
+<td style="text-align: right;">14.62%</td>
+<td style="text-align: right;">9.04%</td>
+<td style="text-align: right;"><strong>−1.35%</strong></td>
+</tr>
+<tr>
+<td><code>prod_base</code> Sharpe</td>
+<td style="text-align: right;">0.939</td>
+<td style="text-align: right;">0.843</td>
+<td style="text-align: right;">0.761</td>
+<td style="text-align: right;">0.598</td>
+<td style="text-align: right;">0.434</td>
+<td style="text-align: right;">0.108</td>
+</tr>
+<tr>
+<td><code>prod_base</code> MDD</td>
+<td style="text-align: right;">−37.71%</td>
+<td style="text-align: right;">−40.13%</td>
+<td style="text-align: right;">−41.43%</td>
+<td style="text-align: right;">−43.93%</td>
+<td style="text-align: right;">−46.33%</td>
+<td style="text-align: right;">−50.82%</td>
+</tr>
+<tr>
+<td><code>prod_ema_deup10</code> 年化</td>
+<td style="text-align: right;">20.47%</td>
+<td style="text-align: right;">19.53%</td>
+<td style="text-align: right;">18.76%</td>
+<td style="text-align: right;">17.22%</td>
+<td style="text-align: right;">15.70%</td>
+<td style="text-align: right;"><strong>12.72%</strong></td>
+</tr>
+<tr>
+<td><code>prod_ema_deup10</code> Sharpe</td>
+<td style="text-align: right;">1.317</td>
+<td style="text-align: right;">1.266</td>
+<td style="text-align: right;">1.223</td>
+<td style="text-align: right;">1.137</td>
+<td style="text-align: right;">1.051</td>
+<td style="text-align: right;">0.876</td>
+</tr>
+</tbody>
+</table>
+<p><strong>读法</strong>：<br />
+- <code>prod_base</code> 的盈亏平衡额外成本约 <strong>50bp/边</strong>；但它是“交易更频繁、持仓更短”的版本，10bp 就明显掉收益。<br />
+- <code>prod_ema_deup10</code> 在 0~50bp 内 <strong>未转负</strong>，Sharpe 始终 &gt;0.87——<strong>不是收益更高，而是成本容忍度更高</strong>。<br />
+- 这才是“可实盘”的关键指标：<strong>不是 0 成本下谁最赚，而是 20~30bp 下谁还活着。</strong></p>
+<h3>2.2 CTALoop 多策略（3bp 默认）</h3>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">3bp</th>
+<th style="text-align: right;">5bp</th>
+<th style="text-align: right;">10bp</th>
+<th style="text-align: right;">20bp</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>regime_ensemble</code></td>
+<td style="text-align: right;">+8.95</td>
+<td style="text-align: right;">+8.36</td>
+<td style="text-align: right;">+6.90</td>
+<td style="text-align: right;"><strong>+4.02</strong></td>
+<td>10bps 后 Sharpe 仍 &gt;0.3，成本容忍强</td>
+</tr>
+<tr>
+<td><code>cross_asset</code></td>
+<td style="text-align: right;">+7.08</td>
+<td style="text-align: right;">+6.27</td>
+<td style="text-align: right;">+4.27</td>
+<td style="text-align: right;"><strong>+0.37</strong></td>
+<td>20bps 接近失效</td>
+</tr>
+<tr>
+<td><code>xsec_reversal</code></td>
+<td style="text-align: right;">+5.43</td>
+<td style="text-align: right;">+5.04</td>
+<td style="text-align: right;">+4.07</td>
+<td style="text-align: right;">+2.17</td>
+<td>中等</td>
+</tr>
+<tr>
+<td><code>xsec_lgbm</code></td>
+<td style="text-align: right;">+3.74</td>
+<td style="text-align: right;">+3.02</td>
+<td style="text-align: right;">+1.24</td>
+<td style="text-align: right;"><strong>−2.22</strong></td>
+<td>20bps 转负</td>
+</tr>
+<tr>
+<td><code>deep_seq</code></td>
+<td style="text-align: right;">+2.08</td>
+<td style="text-align: right;">+1.70</td>
+<td style="text-align: right;">+0.74</td>
+<td style="text-align: right;"><strong>−1.15</strong></td>
+<td>20bps 转负</td>
+</tr>
+<tr>
+<td><code>tsmom_cta</code></td>
+<td style="text-align: right;">−5.00</td>
+<td style="text-align: right;">−6.60</td>
+<td style="text-align: right;">−10.50</td>
+<td style="text-align: right;">−17.82</td>
+<td>本来为负，成本雪上加霜</td>
+</tr>
+</tbody>
+</table>
+<p><strong>判断规则</strong>：</p>
+<blockquote>
+<p>若某模型在 <strong>10bps 下 Sharpe 仍 &gt;0.3</strong>，说明对成本有较强容忍度；<br />
+若 <strong>5bps 下就转负</strong>，说明收益主要来自高换手，实盘不可靠。</p>
+</blockquote>
+<h3>2.3 黄金策略（1.5x / 2x 成本）</h3>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align: right;">基准 Sharpe</th>
+<th style="text-align: right;">2x</th>
+<th style="text-align: right;">费用/本金</th>
+<th style="text-align: right;">订单数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>S54 TSMOM_120_VolScaled</code></td>
+<td style="text-align: right;">1.46</td>
+<td style="text-align: right;">1.45</td>
+<td style="text-align: right;">1.27%</td>
+<td style="text-align: right;">70</td>
+</tr>
+<tr>
+<td><code>S21 VolTarget_12</code></td>
+<td style="text-align: right;">1.42</td>
+<td style="text-align: right;">1.40</td>
+<td style="text-align: right;">1.73%</td>
+<td style="text-align: right;">118</td>
+</tr>
+<tr>
+<td><code>S04 MA50_200</code></td>
+<td style="text-align: right;">1.29</td>
+<td style="text-align: right;">1.29</td>
+<td style="text-align: right;">0.27%</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td><code>S17 RSI2_Reversion</code></td>
+<td style="text-align: right;">0.46</td>
+<td style="text-align: right;"><strong>0.06</strong></td>
+<td style="text-align: right;"><strong>21.19%</strong></td>
+<td style="text-align: right;">226</td>
+</tr>
+<tr>
+<td><code>S29 Pair_ETF_Futures</code></td>
+<td style="text-align: right;">−0.31</td>
+<td style="text-align: right;"><strong>−0.69</strong></td>
+<td style="text-align: right;">5.71%</td>
+<td style="text-align: right;">196</td>
+</tr>
+<tr>
+<td><code>S20 TurnOfMonth</code></td>
+<td style="text-align: right;">−0.12</td>
+<td style="text-align: right;"><strong>−0.37</strong></td>
+<td style="text-align: right;">7.07%</td>
+<td style="text-align: right;">93</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：低换手的趋势/波动率策略几乎不受成本影响；高换手的 RSI2/配对/月末效应在 2 倍成本下显著恶化。</p>
+<hr />
+<h2>3. 换手：最容易被低估的杀手</h2>
+<h3>3.1 换手与费用的真实量级</h3>
+<table>
+<thead>
+<tr>
+<th>策略/组合</th>
+<th style="text-align: right;">年化换手</th>
+<th style="text-align: right;">费用/本金</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ML4T_way1_日频</code></td>
+<td style="text-align: right;"><strong>143~198×/年</strong></td>
+<td style="text-align: right;">—</td>
+<td>年化 −12.3%，税费吃光 alpha</td>
+</tr>
+<tr>
+<td>微盘周频基线（C1）</td>
+<td style="text-align: right;">112×/年</td>
+<td style="text-align: right;"><strong>94.3%</strong></td>
+<td>累计 +80.1%，但费用 188.6 万 / 本金 200 万</td>
+</tr>
+<tr>
+<td><code>my_trading</code> LGBM cd5</td>
+<td style="text-align: right;">26~30×/年</td>
+<td style="text-align: right;">11.68%</td>
+<td>年化 +39.6%，但成本敏感</td>
+</tr>
+<tr>
+<td><code>prod_base</code></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">2.79%</td>
+<td>4 年 414 笔</td>
+</tr>
+<tr>
+<td><code>prod_ema_deup10</code></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">0.73%</td>
+<td>4 年 119 笔</td>
+</tr>
+<tr>
+<td><code>frontier_PCA残差多头</code></td>
+<td style="text-align: right;"><strong>18~45×/年</strong></td>
+<td style="text-align: right;">—</td>
+<td>年化 +0.8%，收益被换手吃掉</td>
+</tr>
+<tr>
+<td><code>CTA02_xsec_lgbm</code></td>
+<td style="text-align: right;">需 <strong>280× → 周度</strong></td>
+<td style="text-align: right;">—</td>
+<td>否则成本吃光 alpha</td>
+</tr>
+<tr>
+<td>黄金 <code>S17 RSI2</code></td>
+<td style="text-align: right;">226 单</td>
+<td style="text-align: right;"><strong>21.19%</strong></td>
+<td>2x 成本后 Sharpe 0.46 → 0.06</td>
+</tr>
+</tbody>
+</table>
+<h3>3.2 降换手四件套（实测有效）</h3>
+<p>对 7 个“盈利好但换手高”的策略，<strong>信号完全不动，只改执行层</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>机制</th>
+<th>参数</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>留存</strong>（retention）</td>
+<td>min_hold = 1~3 个调仓周期</td>
+<td>跌出组合先留几期再卖，砍掉“卖了又买回”的来回</td>
+</tr>
+<tr>
+<td><strong>交易带宽</strong></td>
+<td>band = 2%~3% 净值</td>
+<td>单只权重变动小于带宽不交易；碎仓不建</td>
+</tr>
+<tr>
+<td><strong>部分调整</strong></td>
+<td>λ = 0.5~0.6</td>
+<td>新目标只走一半多，把大额换仓拆成两次</td>
+</tr>
+<tr>
+<td><strong>降频</strong></td>
+<td>周/日 → 月/周</td>
+<td>信号越慢越扛成本；快信号毛利常被成本吃光</td>
+</tr>
+<tr>
+<td><strong>碎单阈值</strong></td>
+<td>2% 净值</td>
+<td>低于成本阈值的微调不做</td>
+</tr>
+</tbody>
+</table>
+<p><strong>汇总效果</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">原策略</th>
+<th style="text-align: right;">降换手</th>
+<th style="text-align: right;">变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>平均年化换手</td>
+<td style="text-align: right;">34.08×</td>
+<td style="text-align: right;"><strong>10.33×</strong></td>
+<td style="text-align: right;"><strong>−70%</strong></td>
+</tr>
+<tr>
+<td>平均费用/本金</td>
+<td style="text-align: right;">13.27%</td>
+<td style="text-align: right;"><strong>5.19%</strong></td>
+<td style="text-align: right;"><strong>−8.08pp</strong></td>
+</tr>
+<tr>
+<td>平均累计收益</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>+3.2pp</strong></td>
+</tr>
+<tr>
+<td>Sharpe 更高的策略</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>4/7</strong></td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>回撤更小的策略</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>6/7</strong></td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最大赢家</strong>：<code>simons_reversal</code> 累计 <strong>+38.1% → +94.0%</strong>，费用 <strong>16.04% → 2.22%</strong>。<br />
+<strong>有代价</strong>：<code>high_52w</code> −39.1pp、<code>dennis_turtles</code> −24.1pp（趋势策略的低频不等于可降频）。<br />
+<strong>救不活</strong>：<code>minervini_sepa</code> 降换手后仍 −38.9%。<strong>降换手只能放大好策略，救不了坏策略。</strong></p>
+<h3>3.3 降频 vs 择时 vs 规模（六项改进）</h3>
+<table>
+<thead>
+<tr>
+<th>改进</th>
+<th style="text-align: right;">Δ年化</th>
+<th style="text-align: right;">ΔSharpe</th>
+<th style="text-align: right;">ΔMDD</th>
+<th style="text-align: right;">Δ费用/本金</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1 降频（周→月 + 10 日持有）</td>
+<td style="text-align: right;">−2.1%</td>
+<td style="text-align: right;">+0.06</td>
+<td style="text-align: right;">+3.1%</td>
+<td style="text-align: right;"><strong>−69.9%</strong></td>
+<td>唯一同时改善收益质量与费用的措施</td>
+</tr>
+<tr>
+<td>R2 宽度择时</td>
+<td style="text-align: right;">+1.6%</td>
+<td style="text-align: right;"><strong>+0.26</strong></td>
+<td style="text-align: right;"><strong>+18.9%</strong></td>
+<td style="text-align: right;">−36.1%</td>
+<td>本样本效果最好，但阈值有人工成分</td>
+</tr>
+<tr>
+<td>R3 控制规模（2000 万→200 万）</td>
+<td style="text-align: right;">+15.9%</td>
+<td style="text-align: right;">+0.46</td>
+<td style="text-align: right;">+3.1%</td>
+<td style="text-align: right;">−35.3%</td>
+<td>规模是策略的一部分</td>
+</tr>
+<tr>
+<td>R4 控制单笔冲击（5%/30只/5% → 3%/40只/2%）</td>
+<td style="text-align: right;">+1.3%</td>
+<td style="text-align: right;">+0.04</td>
+<td style="text-align: right;">+2.4%</td>
+<td style="text-align: right;">−6.4%</td>
+<td>单笔更便宜，但交易更碎，净效果小幅</td>
+</tr>
+<tr>
+<td>R5 个股 8% 止损 → 不设止损</td>
+<td style="text-align: right;"><strong>+5.6%</strong></td>
+<td style="text-align: right;">+0.14</td>
+<td style="text-align: right;">−3.5%</td>
+<td style="text-align: right;">+8.3%</td>
+<td>个股止损不划算</td>
+</tr>
+<tr>
+<td>R6 降低同一篮子风险（C1 60% + 低波 C5 40%）</td>
+<td style="text-align: right;">−2.3%</td>
+<td style="text-align: right;">+0.04</td>
+<td style="text-align: right;"><strong>+8.2%</strong></td>
+<td style="text-align: right;">−31.7%</td>
+<td>比个股止损更高效的回撤管理</td>
+</tr>
+</tbody>
+</table>
+<p><strong>三句话</strong>：<br />
+1. <strong>降频是唯一同时改善收益质量与费用的措施</strong>（费用 94.3% → 24.5%，Sharpe 0.64 → 0.70，年化只降 2.1%）。<br />
+2. 宽度择时效果最好，但它是 regime 规则，阈值有人工成分，样本外只验证了一次。<br />
+3. 回撤管理优先用 <strong>仓位/分散</strong>，而不是个股止损。</p>
+<hr />
+<h2>4. 规模：同一策略的“容量悬崖”</h2>
+<h3>4.1 微盘反转（同一分数、同一规则，只改本金）</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">本金</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th style="text-align: right;">费用/本金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">100 万</td>
+<td style="text-align: right;"><strong>+19.5%</strong></td>
+<td style="text-align: right;">0.72</td>
+<td style="text-align: right;">−38.1%</td>
+<td style="text-align: right;">85.2%</td>
+</tr>
+<tr>
+<td style="text-align: right;">200 万（基线）</td>
+<td style="text-align: right;">+16.5%</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">−38.9%</td>
+<td style="text-align: right;">94.3%</td>
+</tr>
+<tr>
+<td style="text-align: right;">500 万</td>
+<td style="text-align: right;">+11.5%</td>
+<td style="text-align: right;">0.50</td>
+<td style="text-align: right;">−39.9%</td>
+<td style="text-align: right;">108.4%</td>
+</tr>
+<tr>
+<td style="text-align: right;">2,000 万</td>
+<td style="text-align: right;"><strong>+0.7%</strong></td>
+<td style="text-align: right;">0.18</td>
+<td style="text-align: right;">−41.9%</td>
+<td style="text-align: right;"><strong>129.6%</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>资金 20 倍，年化从 +19.5% 掉到 +0.7%。这不是策略变差，是冲击成本。</strong><br />
+费用/本金超过 100% 意味着：交易摩擦已经超过本金规模。</p>
+</blockquote>
+<h3>4.2 可转债 T+0 的容量曲线</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">本金</th>
+<th style="text-align: right;">年化（5% 参与率）</th>
+<th style="text-align: right;">平均仓位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">100 万</td>
+<td style="text-align: right;">11.95%</td>
+<td style="text-align: right;">67.95%</td>
+</tr>
+<tr>
+<td style="text-align: right;">500 万</td>
+<td style="text-align: right;">10.63%</td>
+<td style="text-align: right;">52.34%</td>
+</tr>
+<tr>
+<td style="text-align: right;">1,000 万</td>
+<td style="text-align: right;"><strong>8.16%</strong></td>
+<td style="text-align: right;">38.39%</td>
+</tr>
+<tr>
+<td style="text-align: right;">2,000 万</td>
+<td style="text-align: right;">5.43%</td>
+<td style="text-align: right;">24.88%</td>
+</tr>
+<tr>
+<td style="text-align: right;">5,000 万</td>
+<td style="text-align: right;">3.47%</td>
+<td style="text-align: right;">11.67%</td>
+</tr>
+<tr>
+<td style="text-align: right;">1 亿</td>
+<td style="text-align: right;"><strong>2.57%</strong></td>
+<td style="text-align: right;">5.98%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>1,000 万以内几乎无衰减，2,000 万开始明显，1 亿只剩个位数。</strong><br />
+容量不是“以后再说”的问题，它决定了策略的资金上限和商业模型。</p>
+<h3>4.3 成交量约束的真实效果</h3>
+<table>
+<thead>
+<tr>
+<th>账户</th>
+<th style="text-align: right;">削减次数</th>
+<th style="text-align: right;">削减金额</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 万（当前实盘口径）</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0 元</td>
+<td>与基线<strong>完全相同</strong>（−69.98% / Sharpe −1.09 / MDD 73.51%）</td>
+</tr>
+<tr>
+<td>5 亿（压力测试）</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;"><strong>6.31 亿元</strong></td>
+<td>年化 −68.46% → −68.06%，Sharpe −0.85 → −0.87</td>
+</tr>
+</tbody>
+</table>
+<p><strong>两个结论</strong>：<br />
+1. 小资金（10 万）在 CSI300 池上<strong>不存在流动性幻觉</strong>——单笔约 3.5 万元，远低于成分股日均成交额的 10%。约束作为安全网常驻，零影响。<br />
+2. 5 亿账户削减 6.3 亿超额买入后，亏损策略的年化反而略好（少接了流动性差的刀）——<strong>约束方向正确，但盈利策略下会限制建仓速度</strong>。</p>
+<h3>4.4 小资金的“整手/最低佣金”陷阱</h3>
+<ul>
+<li>全 A 等权 8bp 在 <strong>100 万本金下不可实现</strong>：整手需 <strong>654 万元</strong>，最小佣金 <strong>2.65%/边</strong>。</li>
+<li>指数 5bp 接近真实；但“小资金 + 宽池 + 等权”会被整手和最低佣金吃掉。</li>
+<li>结论：<strong>小资金不要做“宽池等权”</strong>；要么集中（TopK），要么用 ETF。</li>
+</ul>
+<hr />
+<h2>5. 成本感知的策略设计原则</h2>
+<h3>5.1 先定频率，再定信号</h3>
+<pre><code class="language-text">策略年化 ≈ 平均仓位 × 标的年化 + 择时 alpha − 成本
+成本 ≈ 年化换手 × (单边成本 bps) / 10000
+</code></pre>
+<ul>
+<li>若信号半衰期是 2~4 周（微盘反转），周频换手会把大部分收益交给成本；<strong>月频 + 持有期</strong>更合理。</li>
+<li>若信号半衰期是 1~2 天（日内反转），必须有极低的单边成本（做市/返佣）才成立；普通账户不要碰。</li>
+</ul>
+<h3>5.2 把“换手正则”写进目标函数</h3>
+<ul>
+<li>组合优化里加 <code>λ · turnover</code>，而不是事后惩罚；</li>
+<li>用 <strong>交易带宽/部分调整/留存</strong> 把“信号变化”变成“平滑调仓”；</li>
+<li>对 ML 分数做 EMA/rank 平滑，降低排名抖动带来的换手。</li>
+</ul>
+<h3>5.3 成本压力测试是准入门槛，不是可选项</h3>
+<p>建议标准：</p>
+<table>
+<thead>
+<tr>
+<th>检查</th>
+<th>通过标准</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20bps 后 Sharpe</td>
+<td>≥ 0.5 × 原 Sharpe，且 &gt;0</td>
+</tr>
+<tr>
+<td>20bps 后年化</td>
+<td>仍为正</td>
+</tr>
+<tr>
+<td>50bps 后</td>
+<td>至少不崩溃（能说清盈亏平衡点）</td>
+</tr>
+<tr>
+<td>换手</td>
+<td>与信号半衰期匹配；不出现“日频 100×+”</td>
+</tr>
+<tr>
+<td>规模</td>
+<td>在目标资金下，费用/本金 &lt; 10%~15%；容量曲线可解释</td>
+</tr>
+<tr>
+<td>冲击</td>
+<td>单笔 ≤ 5%~10% ADV；大资金有拆单/参与率上限</td>
+</tr>
+</tbody>
+</table>
+<h3>5.4 不要把“低换手”当万能药</h3>
+<ul>
+<li><code>high_52w</code> 降换手 −39.1pp、<code>dennis_turtles</code> −24.1pp：<strong>降换手可能砍掉收益来源</strong>。</li>
+<li><code>minervini_sepa</code> 降换手后仍亏：<strong>坏策略救不活</strong>。</li>
+<li>正确顺序：<strong>先证明信号有效 → 再估计半衰期 → 再选执行频率 → 最后做成本优化</strong>。</li>
+</ul>
+<hr />
+<h2>6. 成本/容量检查清单</h2>
+<h3>6.1 回测阶段</h3>
+<ul>
+<li>[ ] 成本模型包含：佣金（含最低）、印花税、过户费、半价差、冲击、参与率上限？</li>
+<li>[ ] 成本是 <strong>按成交额</strong> 扣，而不是“按收益率拍一个数”？</li>
+<li>[ ] 是否做了 0/5/10/20/30/50bp 的敏感度表？</li>
+<li>[ ] 是否报告 <strong>盈亏平衡成本</strong>（年化转负的 bps）？</li>
+<li>[ ] 是否报告 <strong>费用/本金</strong>、<strong>年化换手</strong>、<strong>平均持仓天数</strong>？</li>
+<li>[ ] 是否报告 <strong>不同本金</strong>（100 万/500 万/2000 万/1 亿）的容量曲线？</li>
+<li>[ ] 涨跌停/停牌/一字板/整手/最低佣金是否生效？</li>
+<li>[ ] <code>volume_cap</code> 是否真的被传入引擎（曾因漏传 <code>vol5_lookup</code> 永不触发）？</li>
+</ul>
+<h3>6.2 上线阶段</h3>
+<ul>
+<li>[ ] 目标资金下的单笔金额 ≤ 5%~10% ADV？</li>
+<li>[ ] 是否有拆单（TWAP/VWAP）与参与率上限？</li>
+<li>[ ] 是否监控“实际成交价 vs 回测价”的滑点偏差？</li>
+<li>[ ] 是否设置“换手/费用超预算”告警？</li>
+<li>[ ] 规模翻倍时，是否重新跑容量曲线，而不是线性外推收益？</li>
+</ul>
+<hr />
+<h2>7. 证据索引</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>原始文档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>prod_base</code> 0→50bp、<code>ema_deup10</code> 成本容忍</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-17_A股生产闭环_成本压力测试.md</code></td>
+</tr>
+<tr>
+<td>生产口径 4 年费用/笔数</td>
+<td><code>ai_invest/ai_trading/doc/backtest/00_总表_4年_生产口径.md</code></td>
+</tr>
+<tr>
+<td>CTALoop 3/5/10/20bps</td>
+<td><code>ai_invest/ai_trading/ai_model/CTALoop/output/COST_SENSITIVITY.md</code></td>
+</tr>
+<tr>
+<td>黄金 1.5x/2x 成本</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-21_黄金_06_稳健性与成本压力.md</code></td>
+</tr>
+<tr>
+<td>微盘 94.3% 费用、规模悬崖、止损/分散对比</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_改进措施_六项_4年回测.md</code></td>
+</tr>
+<tr>
+<td>降换手四件套、7 策略对照</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_降换手改造_高换手策略_4年回测.md</code></td>
+</tr>
+<tr>
+<td>可转债 T0 成交额修复与容量</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-20_ai_trade_types_可转债T0_成交额口径修复.md</code></td>
+</tr>
+<tr>
+<td>成交量约束 A/B、5 亿削减 6.31 亿</td>
+<td><code>ai_invest/doc/todo/P0-2_成交量约束撮合_对比报告.md</code></td>
+</tr>
+<tr>
+<td>整手/最低佣金</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_市场宽度_15_口径修复_退市股补齐.md</code></td>
+</tr>
+<tr>
+<td>高换手反例</td>
+<td><code>ai_invest/ai_trading/doc/models_eval/08_模型排名总榜.md</code> 第六/七节</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_015.html">← 02 · PIT 与前视泄漏错误档案</a></span><span><a href="20_trading_lab_017.html">04 · 模型运气与多重检验 →</a></span></div></main>
+</div></body></html>

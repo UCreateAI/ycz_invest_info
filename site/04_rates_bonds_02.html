@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>久期凸性与利率风险 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<ul>
+<li><a href="04_rates_bonds_00.html">债券基础</a></li>
+<li><a href="04_rates_bonds_01.html">收益率曲线</a></li>
+<li><a class="cur" href="04_rates_bonds_02.html">久期凸性与利率风险</a></li>
+<li><a href="04_rates_bonds_03.html">信用利差与评级</a></li>
+<li><a href="04_rates_bonds_04.html">中国债券市场</a></li>
+<li><a href="04_rates_bonds_05.html">债券组合实务</a></li>
+<li><a href="04_rates_bonds_06.html">全球利率联动</a></li>
+</ul></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">04 · 利率与债券　·　第 3/7 篇</div><h1>久期凸性与利率风险</h1>
+<h2>1. 久期是"加权平均回款时间"</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>D</mi><mrow><mi>M</mi><mi>a</mi><mi>c</mi></mrow></msub><mo>&#x0003D;</mo><mfrac><mrow><msub><mo>&#x02211;</mo><mrow><mi>t</mi></mrow></msub><mi>t</mi><mo>&#x000B7;</mo><mfrac><mrow><msub><mi>C</mi><mi>t</mi></msub></mrow><mrow><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>y</mi><msup><mo stretchy="false">&#x00029;</mo><mi>t</mi></msup></mrow></mfrac></mrow><mrow><mi>P</mi></mrow></mfrac></mrow></math></div></p>
+<p>它有三个含义：</p>
+<ol>
+<li><strong>时间</strong>：现金流的加权平均到期时间；</li>
+<li><strong>弹性</strong>：收益率变动 1% 时，价格反向变动约 D%；</li>
+<li><strong>风险</strong>：久期越长，利率风险越大。</li>
+</ol>
+<p>修正久期： <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>D</mi><mrow><mi>m</mi><mi>o</mi><mi>d</mi></mrow></msub><mo>&#x0003D;</mo><msub><mi>D</mi><mrow><mi>M</mi><mi>a</mi><mi>c</mi></mrow></msub><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>y</mi><mo>&#x0002F;</mo><mi>f</mi><mo stretchy="false">&#x00029;</mo></mrow></math>。</p>
+<h2>2. 凸性：二阶修正</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mfrac><mrow><mi>&#x00394;</mi><mi>P</mi></mrow><mrow><mi>P</mi></mrow></mfrac><mo>&#x02248;</mo><mo>&#x02212;</mo><msub><mi>D</mi><mrow><mi>m</mi><mi>o</mi><mi>d</mi></mrow></msub><mo>&#x000B7;</mo><mi>&#x00394;</mi><mi>y</mi><mo>&#x0002B;</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>C</mi><mo>&#x000B7;</mo><mo stretchy="false">&#x00028;</mo><mi>&#x00394;</mi><mi>y</mi><msup><mo stretchy="false">&#x00029;</mo><mn>2</mn></msup></mrow></math></div></p>
+<p>凸性为正时：</p>
+<ul>
+<li>利率下降，价格上涨<strong>多于</strong>久期估计；</li>
+<li>利率上升，价格下跌<strong>少于</strong>久期估计。</li>
+</ul>
+<p>所以凸性是"对投资者有利"的非对称性——但市场会为此定价（低收益率）。</p>
+<table>
+<thead>
+<tr>
+<th>期限(年)</th>
+<th>价格</th>
+<th>麦考利久期(年)</th>
+<th>修正久期</th>
+<th>凸性</th>
+<th>+1%利率价格变化(%)</th>
+<th>DV01(每百万)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.00</td>
+<td>100.00</td>
+<td>1.97</td>
+<td>1.91</td>
+<td>5.55</td>
+<td>-1.89</td>
+<td>191.35</td>
+</tr>
+<tr>
+<td>5.00</td>
+<td>100.00</td>
+<td>4.72</td>
+<td>4.58</td>
+<td>26.15</td>
+<td>-4.45</td>
+<td>457.97</td>
+</tr>
+<tr>
+<td>10.00</td>
+<td>100.00</td>
+<td>8.79</td>
+<td>8.53</td>
+<td>87.07</td>
+<td>-8.09</td>
+<td>853.02</td>
+</tr>
+<tr>
+<td>30.00</td>
+<td>100.00</td>
+<td>20.19</td>
+<td>19.60</td>
+<td>506.72</td>
+<td>-17.07</td>
+<td>1,960.04</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　久期与利率敏感性（示例）。票息 3%、到期收益率 3% 下的近似价格变化；仅用于理解数量级。　<a href="data/bond_duration_table.csv">下载 CSV</a></em></p>
+<h2>3. 实证：长债的"安全资产"幻觉</h2>
+<p><img alt="债券的「总回报」差异巨大：长债在加息周期回撤最深" src="charts/04_rates_bonds/bond_total_return.png" /></p>
+<p><em>图 1　债券的「总回报」差异巨大：长债在加息周期回撤最深。ETF 价格指数化（未含票息），用于比较久期风险。</em></p>
+<p>2022 年，TLT（20 年以上美债 ETF）从高点回撤超过 50%，跌幅甚至超过标普500。原因是：</p>
+<ul>
+<li>久期约 17 年；</li>
+<li>收益率从 1.5% 升到 4%+；</li>
+<li>价格变化 ≈ −17 × 2.5% ≈ −42%（凸性略作修正），叠加后续利率继续上行，累计回撤更深。</li>
+</ul>
+<p>这打破了"债券=安全"的直觉：<strong>债券安全的前提是持有到期且不违约</strong>，中途卖出时它和股票一样是价格风险资产。</p>
+<p>-55.1 是本库样本内 TLT 的最大回撤（价格口径，未含票息）；-38.5 是 2014 年以来截至最新的累计价格变化。</p>
+<h2>4. DV01：交易员的语言</h2>
+<p>DV01 = 收益率变动 1 个基点（0.01%）时，头寸的美元价值变化。</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>D</mi><mi>V</mi><mn>01</mn><mo>&#x0003D;</mo><msub><mi>D</mi><mrow><mi>m</mi><mi>o</mi><mi>d</mi></mrow></msub><mo>&#x000D7;</mo><mi>P</mi><mo>&#x000D7;</mo><mn>0.0001</mn></mrow></math></div></p>
+<p>用途：</p>
+<ul>
+<li><strong>头寸规模换算</strong>：不同债券按 DV01 配比，才能做到久期中性；</li>
+<li><strong>风险限额</strong>：组合 DV01 决定利率上行 10bp 亏多少钱。</li>
+</ul>
+<h2>5. 免疫策略</h2>
+<p>目标：让资产与负债的久期匹配，使利率变化对净值的影响相互抵消。</p>
+<pre><code>资产久期 = 负债久期
+资产凸性 ≥ 负债凸性
+</code></pre>
+<p>实践中的应用：</p>
+<ul>
+<li>保险公司匹配保单负债；</li>
+<li>养老金匹配退休支出；</li>
+<li>银行匹配存款久期。</li>
+</ul>
+<p>局限：久期会随时间漂移，需要<strong>动态再平衡</strong>。</p>
+<h2>6. 骑乘收益（Roll-down）</h2>
+<p>当曲线陡峭时，持有较短期限的债券，随着时间推移，"滚动"到更低的收益率位置，获得资本利得。</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>骑乘收益</mtext><mo>&#x02248;</mo><mtext>斜率</mtext><mo>&#x000D7;</mo><mtext>持有时间</mtext></mrow></math></div></p>
+<p>条件：曲线保持陡峭，且利率不大幅上行。</p>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 久期是麦考利还是修正？口径是否一致？</li>
+<li>[ ] 是否考虑了凸性？（大幅利率变动时）</li>
+<li>[ ] 组合 DV01 是多少？</li>
+<li>[ ] 资产与负债久期是否匹配？</li>
+<li>[ ] 骑乘收益是否依赖曲线形态不变？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="04_rates_bonds_01.html">收益率曲线</a> · <strong>下一篇</strong>：<a href="04_rates_bonds_03.html">信用利差与评级</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="04_rates_bonds_01.html">← 收益率曲线</a></span><span><a href="04_rates_bonds_03.html">信用利差与评级 →</a></span></div></main>
+</div></body></html>

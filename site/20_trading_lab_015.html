@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>02 · PIT 与前视泄漏错误档案 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a class="cur" href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 16/21 篇　·　专题文库：ai_trading_fail_exp/doc/02_PIT与前视泄漏错误档案.md</div><h1>02 · PIT 与前视泄漏错误档案</h1>
+<blockquote>
+<p><strong>一句话</strong>：PIT 不是“数据带日期”，而是 <strong>“在决策时点，这条数据在物理上是否已经存在”</strong>。<br />
+<strong>本仓库最贵的教训</strong>：一个故意泄密的预言机可以做出 Sharpe 35，并且完全通过 DSR（紧缩夏普）和 PBO（回测过拟合概率）检验——<strong>统计修正替代不了结构防线</strong>。<br />
+<strong>适用范围</strong>：训练、回测、模拟盘、实盘选股全链路。</p>
+</blockquote>
+<hr />
+<h2>1. 为什么 PIT 是第一红线</h2>
+<p>量化里最常见的三个自欺：</p>
+<ol>
+<li><strong>用 <code>report_period</code> 对齐财务</strong>：2024 年报（期末 2024-12-31）实际 2025-04-28 才公告。用 12-31 对齐 = 提前 4 个月知道业绩。<strong>回测 Sharpe 从 1.2 掉到 0.3，往往就是这个。</strong></li>
+<li><strong>用今天的指数成分股回溯历史</strong>：2026 年的沪深 300 名单去选 2018 年的股票，等于“只买后来涨得好的”，是幸存者偏差的极端形式。</li>
+<li><strong>用前复权价做特征</strong>：前复权锚定今天的价格，2020 年的复权价里含有 2025 年的分红/拆股信息。</li>
+</ol>
+<hr />
+<h2>2. 四时间戳模型（数据层的硬约束）</h2>
+<p>每条事实（日线除外）在逻辑上带四个时间：</p>
+<table>
+<thead>
+<tr>
+<th>时间戳</th>
+<th>列名</th>
+<th>含义</th>
+<th>例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>事件时间</strong></td>
+<td><code>report_period</code> / <code>trade_date</code> / <code>obs_date</code> / <code>ex_date</code></td>
+<td>事实描述的是哪个时点/期间</td>
+<td>财报期末 <code>2024-12-31</code></td>
+</tr>
+<tr>
+<td><strong>知识时间</strong></td>
+<td><code>publish_date</code>（+ <code>announce_at</code>）</td>
+<td>该事实首次对外公开的时间</td>
+<td>公告日 <code>2025-04-28</code></td>
+</tr>
+<tr>
+<td><strong>可消费时间</strong></td>
+<td><code>available_at</code></td>
+<td>系统内允许下游使用的时间（= 知识时间 + 传输/发布延迟，取保守值）</td>
+<td><code>2025-04-28T23:59:59+08:00</code></td>
+</tr>
+<tr>
+<td><strong>入库时间</strong></td>
+<td><code>ingested_at</code></td>
+<td>本行写入本库的时间（血缘用，<strong>不参与 PIT 判断</strong>）</td>
+<td><code>2026-11-18T18:03:11+08:00</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>唯一合法取数方式</strong>：</p>
+<pre><code class="language-python"># 内部等价于 WHERE trade_date &lt;= as_of AND available_at &lt;= as_of
+rows = hub.bars(codes, start, end, as_of=&quot;2024-06-28&quot;)
+</code></pre>
+<p><code>as_of=None</code> 时取 <code>now()</code>，但必须写一条 <code>meta_audit(action='implicit_as_of')</code>，方便事后审计“这次研究用的是实时数据还是历史快照”。</p>
+<h3>2.1 日线</h3>
+<table>
+<thead>
+<tr>
+<th>市场</th>
+<th>收盘（当地）</th>
+<th><code>available_at</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cn</td>
+<td>15:00</td>
+<td>15:30</td>
+</tr>
+<tr>
+<td>hk</td>
+<td>16:00</td>
+<td>16:30</td>
+</tr>
+<tr>
+<td>us</td>
+<td>16:00 ET</td>
+<td>16:30 ET</td>
+</tr>
+<tr>
+<td>crypto</td>
+<td>24/7</td>
+<td>K 线结束时刻（UTC）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>常见错误</strong>：把 <code>trade_date</code> 当 <code>available_at</code>，然后用当日收盘价在当日开盘买入。<br />
+正确做法：显式 <code>available_at</code> 过滤，让这种错误变成 <strong>“查不到数据”</strong>，而不是 <strong>“查到了错数据”</strong>。<br />
+<strong>禁止用 <code>pre_close</code> 反推当日收盘</strong>——那是未来信息。</p>
+<h3>2.2 财务</h3>
+<pre><code class="language-text">available_at =
+    announce_at                         若源给出精确时间
+  | publish_date + 23:59:59(当地)       若只有日期（绝大多数 A 股源）
+
+tradable_from = first_trading_day_strictly_after(available_at)
+</code></pre>
+<p>即：<strong>4/28 晚间公告 → 4/29 才能交易</strong>。<br />
+保守默认：<strong>财务标签对齐一律用 T+1</strong>，不看 <code>announce_at</code>。A 股公告时间字段质量参差，宁可少赚一天。</p>
+<h3>2.3 宏观/另类</h3>
+<pre><code class="language-text">available_at = obs_date + release_lag
+</code></pre>
+<p><code>release_lag</code> 优先级：源发布日历（FRED/BLS）→ 人工登记 <code>pit_lag_days</code> → 按频率兜底。</p>
+<table>
+<thead>
+<tr>
+<th>freq</th>
+<th style="text-align: right;">默认 <code>pit_lag_days</code></th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D</td>
+<td style="text-align: right;">1</td>
+<td>日频宏观多为 T+1 发布</td>
+</tr>
+<tr>
+<td>W</td>
+<td style="text-align: right;">4</td>
+<td></td>
+</tr>
+<tr>
+<td>M</td>
+<td style="text-align: right;">20</td>
+<td>中国 CPI 约次月 9 日、社融约 10-15 日，取 20 保守</td>
+</tr>
+<tr>
+<td>Q</td>
+<td style="text-align: right;">45</td>
+<td>GDP 初步核算约季后 20 日，取 45 保守</td>
+</tr>
+<tr>
+<td>A</td>
+<td style="text-align: right;">120</td>
+<td>年度数据（含修订）常滞后 4 个月</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>诚实标注</strong>：用 <code>pit_lag_days</code> 推出的 <code>available_at</code>，<code>quality</code> 必须为 <code>derived</code>，并记一条 P2 提示。<strong>禁止伪装成 <code>official</code>。</strong></p>
+</blockquote>
+<hr />
+<h2>3. 十二类真实泄漏/口径事故</h2>
+<blockquote>
+<p>每一类都对应本仓库一次实际事故或实测偏差。数字是“错误版本 → 修复版本”。</p>
+</blockquote>
+<h3>3.1 报告期对齐财务（时间穿越）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>财务因子 IC 异常高，回测 Sharpe 远高于同类</td>
+</tr>
+<tr>
+<td>根因</td>
+<td>用 <code>report_period</code> 而非 <code>publish_date</code> 对齐</td>
+</tr>
+<tr>
+<td>修复</td>
+<td><code>merge_asof</code> on <code>publish_date</code>，容差 400 天；TTM 拼装校验历史报告公告先后</td>
+</tr>
+<tr>
+<td>防线</td>
+<td>PIT 哨兵 L1/L2：把 <code>publish_cutoff</code> 改成“永不过期”，测试必须失败</td>
+</tr>
+</tbody>
+</table>
+<p><strong>血泪量级</strong>：设计文档原话——<strong>“回测 Sharpe 从 1.2 掉到 0.3 往往就是这个。”</strong></p>
+<h3>3.2 静态指数成分股（幸存者偏差）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>所有窗口都赚钱，尤其牛市窗口</td>
+</tr>
+<tr>
+<td>根因</td>
+<td>用“今天的成分股”回测历史</td>
+</tr>
+<tr>
+<td>实测偏差</td>
+<td>静态池等权 <strong>虚增 +9.3pp/年</strong>（W1 +8.5 / W2 +13.9 / W3 +14.0 / W4 +1.0）</td>
+</tr>
+<tr>
+<td>附带影响</td>
+<td>IC 也虚高：静态池 IC 0.046 vs PIT 0.075（<strong>PIT 高 61%</strong>——说明池口径对信号质量影响是真实且系统性的）</td>
+</tr>
+<tr>
+<td>修复</td>
+<td>baostock PIT 成分史（csi300：830 股 × 830 区间）+ 训练/回测两侧成员过滤成对出现</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键纪律</strong>：PIT 必须是 <strong>训练侧 + 回测侧成对</strong>，只修一侧等于没修。</p>
+<h3>3.3 前复权价（复权因子穿越）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>图表、特征、回测同时“看见未来”</td>
+</tr>
+<tr>
+<td>根因</td>
+<td>用今天的复权因子回填历史</td>
+</tr>
+<tr>
+<td>危险点</td>
+<td>复权是<strong>隐式全局状态</strong>，图表/特征/回测各自调用 <code>qfq</code>，可能用了未来除权事件</td>
+</tr>
+<tr>
+<td>修复</td>
+<td><code>adjustmentContextId</code> + <code>adjustmentHash</code> + <code>corporateActionIds</code> 写入每笔交易的 PIT 证据单</td>
+</tr>
+<tr>
+<td>补充</td>
+<td>原始价 = <code>close / 复权因子</code>；每股基本面是未复权口径，用原值价对齐才无失真</td>
+</tr>
+</tbody>
+</table>
+<p><strong>衍生事故：数据快照漂移。</strong><br />
+<code>H2b_w60</code> 的 W4 在不同数据快照下为 <strong>+5.4% vs 发布 +43.2%（−37.8pp）</strong>，同因是 qfq 复权修订累积。集中持仓（Top5）对个股复权因子修订极度敏感——<strong>一只重仓股的除权处理变化，就能改变整条止损/止盈路径</strong>。</p>
+<blockquote>
+<p>结论：<strong>跨数据快照比较绝对收益无意义，只比同快照内的相对结论。</strong></p>
+</blockquote>
+<h3>3.4 缺失值填 0 + TopK（静默买入代码表前 5 只）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>回测稳定赚钱，但持仓与因子完全无关</td>
+</tr>
+<tr>
+<td>根因</td>
+<td>北向数据 2024-08 后全 0；缺失值填 0 后参与排序，TopK 静默选中代码表前 5 只</td>
+</tr>
+<tr>
+<td>后果</td>
+<td>原模型 <code>+84%</code> 有两层水分：① 前 2.15 年用了不含成分约束的 300 只池，<strong>35.4% 的交易不是当日 csi300 成分</strong>；② 2024-08 后变成代码表前 5 只的 beta</td>
+</tr>
+<tr>
+<td>严格 PIT 后</td>
+<td><code>reform_nb_guard</code> 断供后空仓 <strong>517 天（49.24%）</strong>，4 年 <strong>+13.21% / Sharpe 0.21 / 回撤 21.52%</strong></td>
+</tr>
+<tr>
+<td>教训</td>
+<td><strong>缺失值 0 + TopK = 静默买入代码表前 5 只。回测会赚钱，但你根本不知道自己在买什么。</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>修复</strong>：<br />
+- 缺失值不得参与排序（置 NaN / −inf，并在候选池中剔除）；<br />
+- 数据断供必须触发 <strong>空仓/降仓</strong>，而不是用旧值或 0 填充；<br />
+- 回测报告必须输出 <strong>“候选池有效数量 / 被填值比例 / 数据断供天数”</strong>。</p>
+<h3>3.5 成交额单位错 100 倍（风控全部失效）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>池内日成交额中位数 66.7 亿元（真实应为千万级）</td>
+</tr>
+<tr>
+<td>根因</td>
+<td>转债 <code>volume</code> 单位是“张”（面值 100 元/张），<code>close</code> 也是每张报价，<code>close × volume</code> 已经是元；旧代码又乘了 100</td>
+</tr>
+<tr>
+<td>后果</td>
+<td><code>volume_cap</code> 被放大 100 倍 → <strong>完全失效</strong>；<code>--min-amount 5e6</code> <strong>形同虚设</strong>；容量分析“100 亿本金也不衰减”</td>
+</tr>
+<tr>
+<td>修复后</td>
+<td>累计 61.39% → 55.29%（−6.10%）；Sharpe 1.66 → 1.59；最大回撤 −4.56% → −4.94%</td>
+</tr>
+<tr>
+<td>防线</td>
+<td>单测断言 <code>amount / (close × volume) == 1</code></td>
+</tr>
+</tbody>
+</table>
+<h3>3.6 业绩报表“最新公告日期”不能用于 PIT</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据源</td>
+<td>akshare <code>stock_yjbb_em</code></td>
+</tr>
+<tr>
+<td>陷阱</td>
+<td>“最新公告日期”列 ≈ <strong>最新一次公告</strong>（中位晚约 1 年），不可用于 PIT</td>
+</tr>
+<tr>
+<td>修复</td>
+<td>统一用 <strong>法定披露截止日</strong> 兜底：Q1→4/30，中报→8/31，三季报→10/31，年报→次年 4/30</td>
+</tr>
+<tr>
+<td>补充</td>
+<td>资产负债表 <code>stock_zcfz_em</code> 的原始公告日实测 2024Q1 有 97.1% ≤ 法定期限，<strong>PIT 可用</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>3.7 TTM 拼装引用未来报告</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>公式</td>
+<td>TTM = 上年年报 − 上年同期累计 + 本期累计</td>
+</tr>
+<tr>
+<td>陷阱</td>
+<td>被引用的历史报告，其公告日可能 <strong>晚于</strong> 当前报告公告日（更正/重述）</td>
+</tr>
+<tr>
+<td>修复</td>
+<td>不满足 <code>历史公告日 ≤ 当前公告日</code> 即置 NaN——<strong>不满足即缺，不伪造</strong></td>
+</tr>
+<tr>
+<td>补充</td>
+<td>SUE 的滚动标准差只用过去，<code>shift(1)</code></td>
+</tr>
+</tbody>
+</table>
+<h3>3.8 DRL 环境的一日前视</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>SOTA DRL 桥接初版 <code>+153.69% / Sharpe 1.56</code></td>
+</tr>
+<tr>
+<td>根因</td>
+<td><code>env.step()</code> 之后才读候选，构成 <strong>一日前视</strong></td>
+</tr>
+<tr>
+<td>修复后</td>
+<td><code>+68.69% / 年化 +14.04% / Sharpe 0.87</code></td>
+</tr>
+<tr>
+<td>教训</td>
+<td><strong>强化学习环境是前视高发区</strong>：reward、next_state、候选池、成交价，每一个都可能偷偷用了 <code>t+1</code></td>
+</tr>
+</tbody>
+</table>
+<h3>3.9 “选择偏差”也是 PIT 的一种（搜索时点泄漏）</h3>
+<p>这类泄漏不是“用了未来数据”，而是 <strong>“用了全样本结果来决定参数/权重”</strong>。</p>
+<table>
+<thead>
+<tr>
+<th>案例</th>
+<th style="text-align: right;">默认/全样本结果</th>
+<th style="text-align: right;">严格 PIT/样本外结果</th>
+<th style="text-align: right;">衰减</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CTALoop 07 反转权重</td>
+<td style="text-align: right;">Sharpe <strong>0.559</strong></td>
+<td style="text-align: right;">Sharpe <strong>0.26</strong></td>
+<td style="text-align: right;">−54%</td>
+</tr>
+<tr>
+<td>CTALoop 08 配对参数</td>
+<td style="text-align: right;">Sharpe 0.481</td>
+<td style="text-align: right;">Sharpe 0.45</td>
+<td style="text-align: right;">−6%（但回撤变大）</td>
+</tr>
+<tr>
+<td><code>j7_ens</code> 样本内 2022-11~2026-10</td>
+<td style="text-align: right;">年化 <strong>20.2%</strong> / Sharpe 1.37</td>
+<td style="text-align: right;">样本外 2016-01~2022-10：<strong>6.0% / 0.58</strong></td>
+<td style="text-align: right;">年化 −70%</td>
+</tr>
+<tr>
+<td>配对“挑最显著”</td>
+<td style="text-align: right;">每窗重选最显著 12 对</td>
+<td style="text-align: right;">固定老关系反而更好</td>
+<td style="text-align: right;">挑显著 = 挑过拟合</td>
+</tr>
+</tbody>
+</table>
+<p><strong>判断规则</strong>：</p>
+<blockquote>
+<p>只要参数、权重、阈值、特征集、模型结构中的任何一项，是 <strong>看过测试段/全样本结果后</strong> 定下来的，这个结果就不是纯样本外，Sharpe 应视为 <strong>上偏</strong>。</p>
+</blockquote>
+<h3>3.10 缓存混版（代码/数据版本泄漏）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td>GNN 守门员“一级真赢”<code>+203.9%</code></td>
+</tr>
+<tr>
+<td>根因</td>
+<td><code>score_cache_path("gnn", ...)</code> 不含架构 tag，同名缓存被后续版本覆盖；四窗缓存实为三代混血</td>
+</tr>
+<tr>
+<td>干净复跑</td>
+<td><strong>+90.3%</strong></td>
+</tr>
+<tr>
+<td>具体</td>
+<td>W2 用 v1 代码缓存：首轮 +39.6%（+12.9pp）→ 干净 −3.8%（−30.5pp）；W3 首轮 +76.6% → 干净 +48.3%</td>
+</tr>
+<tr>
+<td>修复</td>
+<td>缓存名带架构指纹；新增“缓存 mtime 与 bundle mtime ±120s 自动比对”；旧缓存备份</td>
+</tr>
+</tbody>
+</table>
+<p><strong>通用规则</strong>：</p>
+<blockquote>
+<p><strong>落盘产物必须绑定数据快照版本 + 代码版本 + 特征版本。</strong><br />
+任何“重跑只训缺失部分”的优化，都必须先证明缓存来源一致，否则就是在混合不同宇宙的数据。</p>
+</blockquote>
+<h3>3.11 幸存者偏差不总是“高估收益”</h3>
+<p>这是一个反直觉但重要的发现：</p>
+<table>
+<thead>
+<tr>
+<th>池</th>
+<th>策略</th>
+<th style="text-align: right;">SURV 年化</th>
+<th style="text-align: right;">PIT 年化</th>
+<th style="text-align: right;">差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>matched（17 存活 vs 25 含 8 终止）</td>
+<td>EW</td>
+<td style="text-align: right;">+10.92%</td>
+<td style="text-align: right;">+9.38%</td>
+<td style="text-align: right;"><strong>−1.55pp</strong>（高估）</td>
+</tr>
+<tr>
+<td>宽基（175 vs 182）</td>
+<td>EW</td>
+<td style="text-align: right;">+8.44%</td>
+<td style="text-align: right;">+8.20%</td>
+<td style="text-align: right;">−0.24pp</td>
+</tr>
+<tr>
+<td>全池（495 vs 508）</td>
+<td><code>RIDGE_RANK</code></td>
+<td style="text-align: right;">+9.18%</td>
+<td style="text-align: right;">+11.99%</td>
+<td style="text-align: right;"><strong>+2.81pp</strong>（低估）</td>
+</tr>
+<tr>
+<td>全池</td>
+<td><code>LGBM_RANK</code></td>
+<td style="text-align: right;">+5.43%</td>
+<td style="text-align: right;">+1.78%</td>
+<td style="text-align: right;"><strong>−3.65pp</strong>（高估）</td>
+</tr>
+<tr>
+<td>固定 7 槽位</td>
+<td><code>REV5</code></td>
+<td style="text-align: right;">+3.71%</td>
+<td style="text-align: right;">+6.22%</td>
+<td style="text-align: right;"><strong>+2.51pp</strong>（低估）</td>
+</tr>
+<tr>
+<td>固定 7 槽位</td>
+<td><code>HET_ENSEMBLE</code></td>
+<td style="text-align: right;">+4.82%</td>
+<td style="text-align: right;">+3.93%</td>
+<td style="text-align: right;">−0.89pp</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：</p>
+<blockquote>
+<p>不能假定“生存者偏差一定高估收益”。<strong>必须把未存续标的放回 PIT 池实测，偏差方向由策略决定。</strong><br />
+短样本的偏差方向也不能外推到长样本（2022-2026 vs 2017-2026 的差甚至反号）。</p>
+</blockquote>
+<h3>3.12 退市股缺失（系统性删除负收益）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>症状</td>
+<td><code>instruments/all.txt</code> 里 2022–2025 年退市股票 <strong>一只都没有</strong>（5,597 只全是“今天还活着”的）</td>
+</tr>
+<tr>
+<td>真相</td>
+<td>本地其实已有 265 只退市股回填数据（2022: 43 / 2023: 45 / 2024: 52 / 2025: 30 / 更早 95）</td>
+</tr>
+<tr>
+<td>退市前表现</td>
+<td>最后 60 个交易日：平均 <strong>−34.9%</strong>、中位数 <strong>−41.2%</strong>、跌超 20% 占 62%</td>
+</tr>
+<tr>
+<td>修复后</td>
+<td>全 A 等权 4 年 <strong>+28.01% → +24.51%</strong>（年化 6.63% → 5.86%，<strong>−0.77pp/年</strong>）</td>
+</tr>
+<tr>
+<td>排名影响</td>
+<td>信号驱动策略变化远大于基准：S10 −6.6pp、S30 −4.8pp、S31 −4.7pp；榜首由 S30 换成 S26</td>
+</tr>
+<tr>
+<td>教训</td>
+<td><strong>退市不是“慢慢消失”，而是摘牌前连续跌停。把它们排除在样本外，等于系统性删除了一段大幅负收益。</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>4. 十类 PIT 哨兵（一票否决）</h2>
+<blockquote>
+<p>形式：<strong>每个用例都必须能“在实现被破坏时失败”</strong>。因此每个用例包含：<br />
+① 正确实现通过；② <code>monkeypatch</code> 破坏实现后必须失败。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>哨兵</th>
+<th>破坏方式（必须失败）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1</td>
+<td>财务 <code>publish_cutoff</code></td>
+<td>改成“永不过期”</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>财报 <code>available_at</code></td>
+<td>改成按 <code>report_period</code></td>
+</tr>
+<tr>
+<td>L3</td>
+<td>日线盘中可见性</td>
+<td>让盘中能查到当天日线</td>
+</tr>
+<tr>
+<td>L4</td>
+<td>成分股区间</td>
+<td>忽略 <code>start/end</code>，用静态名单</td>
+</tr>
+<tr>
+<td>L5</td>
+<td>复权因子</td>
+<td>用全样本因子回填历史</td>
+</tr>
+<tr>
+<td>L6</td>
+<td>退市/停牌</td>
+<td>让退市后仍有价格</td>
+</tr>
+<tr>
+<td>L7</td>
+<td>市场可用性滞后</td>
+<td>忽略 <code>MARKET_AVAILABILITY_LAG</code></td>
+</tr>
+<tr>
+<td>L8</td>
+<td>特征对齐</td>
+<td>让特征看到标签窗口</td>
+</tr>
+<tr>
+<td>L9</td>
+<td>预处理标准化</td>
+<td>用全样本均值/方差</td>
+</tr>
+<tr>
+<td>L10</td>
+<td>训练/验证切分</td>
+<td>允许 purge 区间重叠</td>
+</tr>
+</tbody>
+</table>
+<p><strong>实现状态</strong>：<code>ai_invest/ai_trading_data/tests/test_pit_sentinel.py</code> 已落地 L1~L10 共 10 个用例 + 2 个元测试。</p>
+<blockquote>
+<p>元测试：把 <code>publish_cutoff</code> 改成“永不过期”、把 <code>visible_date</code> 改成“忽略盘中”，哨兵均必须失败。</p>
+</blockquote>
+<p><strong>强制机制</strong>：<br />
+- PIT 哨兵 <strong>一票否决</strong>，不过不放行；<br />
+- 每个数据集必须有 fixture + 契约测试；<br />
+- 禁止联网测试混入 CI（<code>@pytest.mark.network</code> 默认 skip）。</p>
+<hr />
+<h2>5. 交易级 PIT 证据单（PitAttestation）</h2>
+<p>分支级 PIT 只能保证“大方向不看未来”；<strong>每一笔模型交易都必须带一张可复核的 PIT 证据单</strong>。</p>
+<pre><code class="language-text">每笔订单 → PitAttestation → 撮合 → 成交
+每笔成交 → Receipt 永久保存 → 重放/审计可逐笔复核
+</code></pre>
+<p><strong>红线</strong>：没有 <code>PitAttestation</code> 或校验失败 → <strong>不允许生成订单/成交（deny-closed）</strong>。</p>
+<p>关键字段：</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>字段</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>决策时点</td>
+<td><code>asOfUtc</code>、<code>decisionTs</code>、<code>execTs</code>、<code>dataCutoffUtc</code></td>
+</tr>
+<tr>
+<td>数据视图</td>
+<td><code>datasetEpoch</code>、<code>viewKey</code>、<code>viewManifestHash</code>、<code>dataAccessLogIds</code>、<code>accessDeniedCount</code>（必须为 0）</td>
+</tr>
+<tr>
+<td>模型</td>
+<td><code>modelId</code>、<code>modelVersion</code>、<code>modelArtifactHash</code>、<code>modelTrainedAt</code>、<code>modelTrainEnd</code>、<code>modelTestEnd</code></td>
+</tr>
+<tr>
+<td>特征</td>
+<td><code>featureSet</code>、<code>featureHash</code></td>
+</tr>
+<tr>
+<td>复权/费用</td>
+<td><code>adjustmentContextId</code>、<code>adjustmentHash</code>、<code>corporateActionIds</code>、<code>feeScheduleId</code></td>
+</tr>
+<tr>
+<td>价格</td>
+<td><code>priceSource</code>（segment/bar/day_open/prev_close/stale）、<code>priceQuality</code>、<code>priceSnapshotHash</code></td>
+</tr>
+<tr>
+<td>校验</td>
+<td><code>checks</code>、<code>verdict</code>（pass/fail）、<code>failCodes</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>为什么需要它</strong>：<br />
+1. 报告说“无泄漏”，但某笔成交用的是哪份数据/哪个复权上下文/哪个模型版本，无法逐笔证明；<br />
+2. 复权是隐式全局状态，分支标记发现不了；<br />
+3. 成交后数据更新/复权因子重算，没有证据快照就无法判断当时是否合规。</p>
+<hr />
+<h2>6. PIT 代码评审清单</h2>
+<h3>6.1 数据层</h3>
+<ul>
+<li>[ ] 对齐键是 <code>publish_date</code> / <code>available_at</code>，不是 <code>report_period</code> / <code>trade_date</code>？</li>
+<li>[ ] 财务用 T+1 保守对齐？</li>
+<li>[ ] 宏观有 <code>release_lag</code>，且 <code>quality=derived</code> 被标注？</li>
+<li>[ ] 复权因子是否<strong>只用 ≤ 决策日</strong>的除权事件？</li>
+<li>[ ] 成分池是“一股票多区间”PIT 文件，且训练/回测两侧成对过滤？</li>
+<li>[ ] 退市/停牌/ST 是否在池内，且在其真实存续期内参与？</li>
+<li>[ ] 缺失值是 NaN 并剔除，还是填 0 后参与排序？（<strong>填 0 是事故源</strong>）</li>
+<li>[ ] 单位（张/股/元/万元/亿元）是否有断言？</li>
+</ul>
+<h3>6.2 特征/标签层</h3>
+<ul>
+<li>[ ] 所有特征 <code>≤</code> 信号日？</li>
+<li>[ ] 标签窗口与特征窗口之间是否有 purge（至少等于标签 horizon）？</li>
+<li>[ ] 标准化/归一化是否只用训练段统计量？</li>
+<li>[ ] 截面 rank / 中性化是否在<strong>当日截面</strong>内完成，没有跨日泄漏？</li>
+<li>[ ] TTM / 同比 / 滚动标准差是否只引用过去？</li>
+</ul>
+<h3>6.3 训练/回测层</h3>
+<ul>
+<li>[ ] 训练、验证、测试严格分段，早停只看验证段？</li>
+<li>[ ] 参数/权重/阈值是否在测试段之前定死？有没有“事后挑”？</li>
+<li>[ ] 回测执行价是否是 <strong>T+1 开盘/收盘</strong>，而不是信号日收盘？</li>
+<li>[ ] 涨跌停、停牌、一字板、成交量约束是否生效？</li>
+<li>[ ] 缓存是否绑定代码/数据/特征版本？</li>
+<li>[ ] 回测结果是否记录了 <strong>试验次数</strong>（用于 DSR/PBO）？</li>
+</ul>
+<h3>6.4 报告层</h3>
+<ul>
+<li>[ ] 是否披露“数据断供天数 / 填值比例 / 有效候选数”？</li>
+<li>[ ] 是否同时报告 <strong>样本内与样本外</strong>、<strong>成本前后</strong>、<strong>不同窗口</strong>？</li>
+<li>[ ] 是否报告 <strong>MDD 的 bootstrap 分布</strong>，而不只是点估计？</li>
+<li>[ ] 是否说明“哪些结论是事后选择的”？</li>
+</ul>
+<hr />
+<h2>7. 六条硬规则</h2>
+<ol>
+<li>
+<p><strong>PIT 是结构问题，不是统计问题。</strong><br />
+   一个故意泄密的预言机能做出 Sharpe 35，并通过 DSR/PBO。<strong>先修数据管道，再谈显著性。</strong></p>
+</li>
+<li>
+<p><strong>训练侧和回测侧必须成对 PIT。</strong><br />
+   只修一侧 = 没修。静态池虚增 9.3pp/年就是“两侧不一致”的代价。</p>
+</li>
+<li>
+<p><strong>缺失值绝不填 0 参与排序。</strong><br />
+   缺失应导致“不买/空仓/降仓”，而不是“买代码表前 5 只”。</p>
+</li>
+<li>
+<p><strong>任何落盘产物必须绑定版本。</strong><br />
+   数据快照、复权版本、代码版本、特征版本、缓存指纹，缺一不可。</p>
+</li>
+<li>
+<p><strong>选择偏差要当泄漏处理。</strong><br />
+   看过全样本再定参数/权重，Sharpe 必须打折；能 walk-forward 就不要“事后最优”。</p>
+</li>
+<li>
+<p><strong>把“看不见什么”写成测试。</strong><br />
+   数据系统的测试重点不是“函数返回什么”，而是 <strong>“在什么时点、看不到什么”</strong>。</p>
+</li>
+</ol>
+<hr />
+<h2>8. 证据索引</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>原始文档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>四时间戳、<code>available_at</code> 规则、10 类泄漏清单</td>
+<td><code>ai_invest/ai_trading_data/design/06_PIT与时区语义.md</code></td>
+</tr>
+<tr>
+<td>10 个 PIT 哨兵、元测试</td>
+<td><code>ai_invest/ai_trading_data/design/17_测试与PIT哨兵.md</code></td>
+</tr>
+<tr>
+<td>交易级 PIT 证据单</td>
+<td><code>ai_invest/ai_trading_sim/design/14_交易级PIT校验与模拟期复权重算.md</code></td>
+</tr>
+<tr>
+<td>静态池虚增 9.3pp/年、IC 差 61%</td>
+<td><code>ai_invest/doc/14_训练回测系统链路与PIT无幸存者偏差评估_2026-11-06.md</code></td>
+</tr>
+<tr>
+<td>北向缺失填 0、+84%→+13.21%</td>
+<td><code>ai_invest/ai_trading/doc/backtest/14_北向资金模型改造_4年回测_2026-11-16.md</code></td>
+</tr>
+<tr>
+<td>成交额×100</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-20_ai_trade_types_可转债T0_成交额口径修复.md</code></td>
+</tr>
+<tr>
+<td>退市股补齐、−0.77pp/年</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_市场宽度_15_口径修复_退市股补齐.md</code></td>
+</tr>
+<tr>
+<td>生存者偏差方向不定</td>
+<td><code>2026-11-23_中国ETF全球资产_生存者偏差修正_PIT全ETF池.md</code>、<code>..._长样本2017-2026.md</code></td>
+</tr>
+<tr>
+<td>CSI 三池 PIT 构建陷阱</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-09_PIT池构建说明.md</code></td>
+</tr>
+<tr>
+<td>基本面 PIT 口径</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-11_基本面量价01_数据与PIT口径.md</code></td>
+</tr>
+<tr>
+<td>DRL 一日前视</td>
+<td><code>ai_invest/ai_trading/doc/models_eval/08_模型排名总榜.md</code> 数据更正记录</td>
+</tr>
+<tr>
+<td>CTALoop 选择偏差</td>
+<td><code>ai_invest/ai_trading/ai_model/CTALoop/output/PIT_AUDIT.md</code></td>
+</tr>
+<tr>
+<td>R9 缓存混版</td>
+<td><code>ai_invest/ai_trading/doc/backtest/02_LGBM定名单_GNN守门员_实验报告.md</code></td>
+</tr>
+<tr>
+<td>快照漂移 −37.8pp</td>
+<td><code>ai_invest/doc/research/trading/01_Top5权重模式消融_诚实负结果.md</code> 第四节</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_014.html">← 01 · 失败模型档案：收益与逻辑</a></span><span><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱 →</a></span></div></main>
+</div></body></html>

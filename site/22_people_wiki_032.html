@@ -1,0 +1,2137 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>卡拉曼深度版：用“安全边际 + 现金期权”做绝对收益 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<ul>
+<li><a href="22_people_wiki_000.html">金融投资名人堂 · 他们怎么赚钱，以及你能学到什么</a></li>
+<li><a href="22_people_wiki_001.html">赚钱的底层逻辑：所有大师共享的七个公式</a></li>
+<li><a href="22_people_wiki_002.html">沃伦·巴菲特 Warren Buffett</a></li>
+<li><a href="22_people_wiki_003.html">价值投资谱系：格雷厄姆、费雪、芒格</a></li>
+<li><a href="22_people_wiki_004.html">成长股双雄：彼得·林奇与威廉·欧奈尔</a></li>
+<li><a href="22_people_wiki_005.html">逆向与困境三巨头：邓普顿、马克斯、卡拉曼</a></li>
+<li><a href="22_people_wiki_006.html">宏观三巨头：索罗斯、德鲁肯米勒、罗伯逊</a></li>
+<li><a href="22_people_wiki_007.html">瑞·达里奥与桥水：把宏观做成机器</a></li>
+<li><a href="22_people_wiki_008.html">交易大师：利弗莫尔、巴鲁克、PTJ、科夫纳</a></li>
+<li><a href="22_people_wiki_009.html">吉姆·西蒙斯与文艺复兴：用数学收割市场</a></li>
+<li><a href="22_people_wiki_010.html">多经理平台三巨头：格里芬、英格兰德、科恩</a></li>
+<li><a href="22_people_wiki_011.html">量化学院派：AQR、Two Sigma、D.E. Shaw、Man Group</a></li>
+<li><a href="22_people_wiki_012.html">做市商：Jane Street、SIG、Virtu、Optiver</a></li>
+<li><a href="22_people_wiki_013.html">资管巨头：贝莱德、先锋、富达、资本集团</a></li>
+<li><a href="22_people_wiki_014.html">另类资管：黑石、KKR、凯雷、Apollo</a></li>
+<li><a href="22_people_wiki_015.html">其他传奇：泰珀、阿克曼、伊坎、辛格、查诺斯</a></li>
+<li><a href="22_people_wiki_016.html">中国金融名人：张磊、沈南鹏、葛卫东、梁文锋</a></li>
+<li><a href="22_people_wiki_017.html">组织建设：如何建立一家真正赚钱的投资组织</a></li>
+<li><a href="22_people_wiki_018.html">失败案例：大师翻车录</a></li>
+<li><a href="22_people_wiki_019.html">可操作手册：普通人怎么用大师的方法</a></li>
+<li><a href="22_people_wiki_020.html">深度版（20 页级）· 说明与批次计划</a></li>
+<li><a href="22_people_wiki_021.html">巴菲特深度版：从 1 万美元到 1 万亿美元的复利机器</a></li>
+<li><a href="22_people_wiki_022.html">索罗斯深度版：反身性、泡沫与“下重手”</a></li>
+<li><a href="22_people_wiki_023.html">西蒙斯深度版：用数学把市场变成提款机</a></li>
+<li><a href="22_people_wiki_024.html">达里奥深度版：把宏观做成一台机器</a></li>
+<li><a href="22_people_wiki_025.html">格雷厄姆深度版：安全边际的发明者</a></li>
+<li><a href="22_people_wiki_026.html">费雪深度版：用“闲聊法”找到十年十倍股</a></li>
+<li><a href="22_people_wiki_027.html">芒格深度版：用多元思维模型做“少而重”的决策</a></li>
+<li><a href="22_people_wiki_028.html">林奇深度版：用生活常识战胜华尔街</a></li>
+<li><a href="22_people_wiki_029.html">欧奈尔深度版：CAN SLIM 与“止损是信仰”</a></li>
+<li><a href="22_people_wiki_030.html">邓普顿深度版：在全球最悲观的地方买最便宜的东西</a></li>
+<li><a href="22_people_wiki_031.html">马克斯深度版：用“周期 + 第二层思维”做不对称下注</a></li>
+<li><a class="cur" href="22_people_wiki_032.html">卡拉曼深度版：用“安全边际 + 现金期权”做绝对收益</a></li>
+<li><a href="22_people_wiki_033.html">德鲁肯米勒深度版：把“流动性 + 集中 + 止损”做到极致</a></li>
+<li><a href="22_people_wiki_034.html">罗伯逊深度版：用“多空对冲 + 深度研究”打造老虎基金</a></li>
+<li><a href="22_people_wiki_035.html">利弗莫尔深度版：趋势、关键点与“活着”的教训</a></li>
+<li><a href="22_people_wiki_036.html">巴鲁克深度版：先活下来，再谈赚钱</a></li>
+<li><a href="22_people_wiki_037.html">保罗·都铎·琼斯（PTJ）深度版：防守第一，赔率第二，预测第三</a></li>
+<li><a href="22_people_wiki_038.html">科夫纳深度版：把“风险管理”变成第一能力</a></li>
+<li><a href="22_people_wiki_039.html">格里芬深度版：多策略平台如何把“个人天才”变成“组织能力”</a></li>
+<li><a href="22_people_wiki_040.html">英格兰德深度版：pod 模式的发明者</a></li>
+<li><a href="22_people_wiki_041.html">科恩深度版：信息、速度与“合规的边界”</a></li>
+<li><a href="22_people_wiki_042.html">Asness 深度版：因子投资与“价值 + 动量”的组合</a></li>
+<li><a href="22_people_wiki_043.html">D.E. Shaw 深度版：用计算机科学重写投资</a></li>
+<li><a href="22_people_wiki_044.html">Two Sigma 深度版：用“数据科学”做资产管理</a></li>
+<li><a href="22_people_wiki_045.html">Jane Street 深度版：做市、ETF 套利与“没有客户”的生意</a></li>
+<li><a href="22_people_wiki_046.html">SIG（海纳国际）深度版：期权做市与“概率思维”</a></li>
+<li><a href="22_people_wiki_047.html">Virtu 深度版：高频做市的“概率机器”</a></li>
+<li><a href="22_people_wiki_048.html">Optiver 深度版：欧洲期权做市的“工程师文化”</a></li>
+<li><a href="22_people_wiki_049.html">Fink 深度版：从债券交易员到“全球资管之王”</a></li>
+<li><a href="22_people_wiki_050.html">Bogle 深度版：用“低成本指数”改变一代人</a></li>
+<li><a href="22_people_wiki_051.html">富达（Fidelity）深度版：主动管理、渠道与“家族企业”的长期主义</a></li>
+<li><a href="22_people_wiki_052.html">资本集团（Capital Group）深度版：多经理制与“长期主义”的胜利</a></li>
+<li><a href="22_people_wiki_053.html">施瓦茨曼（Blackstone）深度版：把 PE 做成“永久资本”机器</a></li>
+<li><a href="22_people_wiki_054.html">KKR 深度版：杠杆收购（LBO）的发明者与进化</a></li>
+<li><a href="22_people_wiki_055.html">凯雷（Carlyle）深度版：政治资源、行业专长与“PE 的华盛顿路线”</a></li>
+<li><a href="22_people_wiki_056.html">Apollo 深度版：信贷、保险与“永久资本”的飞轮</a></li>
+<li><a href="22_people_wiki_057.html">泰珀深度版：在“最恐慌”时买“被错杀”的资产</a></li>
+<li><a href="22_people_wiki_058.html">阿克曼深度版：激进投资、集中持仓与“对冲尾部”</a></li>
+<li><a href="22_people_wiki_059.html">伊坎深度版：企业狙击手、股东积极主义与“价值释放”</a></li>
+<li><a href="22_people_wiki_060.html">辛格（Paul Singer）深度版：困境债、法律战与“不对称赔率”</a></li>
+<li><a href="22_people_wiki_061.html">查诺斯深度版：做空、会计侦探与“泡沫识别”</a></li>
+<li><a href="22_people_wiki_062.html">张磊深度版：长期主义、产业赋能与“把 PE 做成研究机构”</a></li>
+<li><a href="22_people_wiki_063.html">沈南鹏深度版：赛道、时机与“投人”的工业化</a></li>
+<li><a href="22_people_wiki_064.html">葛卫东深度版：期货、趋势与“混沌中的概率”</a></li>
+<li><a href="22_people_wiki_065.html">梁文锋深度版：量化、AI 与“用工程能力做研究”</a></li>
+<li><a href="22_people_wiki_066.html">裘国根深度版：价值投资在中国、“逆向 + 集中 + 长期”</a></li>
+<li><a href="22_people_wiki_067.html">但斌深度版：长期持有、消费龙头与“时间的玫瑰”</a></li>
+</ul></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">22 · 投资人物志　·　第 33/68 篇　·　专题文库：financial_celebrities/deep_dive/12_卡拉曼.md</div><h1>卡拉曼深度版：用“安全边际 + 现金期权”做绝对收益</h1>
+<blockquote>
+<p><strong>一句话定位</strong>：卡拉曼不追求“跑赢指数”，他追求“<strong>绝对不亏钱</strong>”。他用<strong>深度价值 + 特殊情形 + 大量现金</strong>，在市场给机会时下重手，在没机会时安静等待。<br />
+他赚的钱 = 深度折价 × 特殊情形 × 现金期权 × 耐心 − 价值陷阱 − 机会成本 − 费用。</p>
+</blockquote>
+<p><a href="22_people_wiki_020.html">← 返回深度版索引</a> · <a href="22_people_wiki_005.html">速览版</a> · <a href="22_people_wiki_001.html">底层逻辑</a></p>
+<hr />
+<h2>0. 导读：为什么卡拉曼是“最像巴菲特早期”的人</h2>
+<p>卡拉曼的 Baupost Group 是过去 40 年最成功的对冲基金之一。他的特点：</p>
+<ol>
+<li><strong>绝对收益</strong>：不跟指数比，只求“不亏钱”。</li>
+<li><strong>深度价值</strong>：只在“价格远低于价值”时买。</li>
+<li><strong>特殊情形</strong>：分拆、破产、重组、套利。</li>
+<li><strong>大量现金</strong>：没机会时持有 20%–50% 现金。</li>
+<li><strong>长期</strong>：持有几年，等价值修复。</li>
+</ol>
+<p><strong>这篇想回答四个问题</strong>：</p>
+<ul>
+<li>他的钱到底从哪来？（深度折价 + 特殊情形 + 现金期权，见 §2）</li>
+<li>“安全边际”怎么算才算“够”？（见 §5）</li>
+<li>现金到底值多少钱？（见 §5.4）</li>
+<li>普通人能学哪三样？（见 §15）</li>
+</ul>
+<blockquote>
+<p><strong>一句话</strong>：卡拉曼说，“<strong>风险不是波动，是永久性损失。</strong>”</p>
+</blockquote>
+<hr />
+<h2>1. 时代与生平：从康奈尔到 Baupost</h2>
+<h3>1.1 早年：纽约少年与哈佛（1957–1982）</h3>
+<ul>
+<li>1957 年 5 月 21 日生于美国纽约，犹太家庭。</li>
+<li>康奈尔大学经济学本科（1979）。</li>
+<li>毕业后在 <strong>Mutual Shares</strong>（Max Heine / Michael Price 的价值基金）做分析师——这段经历让他学到“<strong>买被抛弃的、复杂的、别人不愿碰的资产</strong>”。</li>
+<li>哈佛商学院 MBA（1982）。</li>
+</ul>
+<h3>1.2 职业生涯：从 2,700 万美元起步</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>事件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1982</td>
+<td>创立 Baupost Group，初始资金约 2,700 万美元</td>
+</tr>
+<tr>
+<td>1980s</td>
+<td>深度价值 + 特殊情形（分拆/破产）</td>
+</tr>
+<tr>
+<td>1991</td>
+<td>出版《安全边际》（Margin of Safety）</td>
+</tr>
+<tr>
+<td>1990s</td>
+<td>不良债、破产重组</td>
+</tr>
+<tr>
+<td>2008</td>
+<td>危机中部署大量现金</td>
+</tr>
+<tr>
+<td>2010s</td>
+<td>信贷、房地产、能源</td>
+</tr>
+<tr>
+<td>2020s</td>
+<td>高现金 + 谨慎</td>
+</tr>
+</tbody>
+</table>
+<h3>1.3 业绩与规模</h3>
+<ul>
+<li>Baupost 1983–2020s 年化约 <strong>15%–20%</strong>（公开口径，波动大；具体数字未完全公开）。</li>
+<li>管理规模峰值约 <strong>300 亿美元</strong>（公开报道量级）。</li>
+<li>长期跑赢标普，且<strong>回撤明显更小</strong>——这是他最值钱的地方。</li>
+</ul>
+<blockquote>
+<p><strong>注意</strong>：卡拉曼极度低调，几乎不接受采访，也不公开业绩。所有数字都是“公开报道口径”或“外部估算”。</p>
+</blockquote>
+<h3>1.4 关键：现金不是“闲置”</h3>
+<ul>
+<li>卡拉曼经常持有 <strong>20%–50% 现金</strong>。</li>
+<li>现金不是“没有收益”，而是“<strong>危机时的期权</strong>”。</li>
+<li>2008 年、2020 年，现金让他能“在别人恐慌时买”。</li>
+</ul>
+<h3>1.5 时代背景：为什么“绝对收益”在 1980s 后兴起</h3>
+<table>
+<thead>
+<tr>
+<th>条件</th>
+<th>现实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>机构资金</td>
+<td>养老金/捐赠基金要“稳定回报”</td>
+</tr>
+<tr>
+<td>两次大危机</td>
+<td>1987、2000、2008 教会人“回撤很痛”</td>
+</tr>
+<tr>
+<td>对冲基金</td>
+<td>收费高，必须“绝对收益”</td>
+</tr>
+<tr>
+<td>低利率</td>
+<td>现金拖累变小（1980s 后）</td>
+</tr>
+<tr>
+<td>复杂资产</td>
+<td>分拆/破产/结构化产品增多</td>
+</tr>
+</tbody>
+</table>
+<p><strong>启示</strong>：卡拉曼的方法，是“<strong>在一个复杂资产增多、机构追求绝对收益</strong>的时代，用专业能力做“低回撤复利”。这和“跑赢指数”是两种完全不同的目标。</p>
+<h3>1.6 他的研究方式</h3>
+<ul>
+<li>极度低调，几乎不路演、不接受采访。</li>
+<li>团队小而精，重点是“<strong>读文件</strong>”：招股书、破产法院文件、债券契约、重组方案。</li>
+<li>他有一句大意如此的话：<strong>“我们的优势，是愿意读别人不愿读的东西。”</strong></li>
+</ul>
+<p><strong>启示</strong>：<strong>“复杂”本身就是护城河</strong>——因为大多数人没耐心读完 300 页的契约。</p>
+<h3>1.7 起步：2,700 万美元与“家族资金”</h3>
+<ul>
+<li>Baupost 的名字来自“<strong>Baupost</strong>”家族集团（初始主要出资人）。</li>
+<li>1982 年起步时，规模约 2,700 万美元。</li>
+<li>早期没有“明星光环”，靠“<strong>一个个特殊情形</strong>”积累业绩。</li>
+</ul>
+<p><strong>启示</strong>：<strong>小资金的优势是“可以做一些别人看不上的小机会”</strong>。等规模大了，这些机会就装不下了。</p>
+<hr />
+<h2>2. 他到底赚哪笔钱：收益分解</h2>
+<pre><code class="language-text">卡拉曼收益 =
+    深度折价（价格 &lt;&lt; 价值）
+  + 特殊情形（分拆/破产/重组/套利）
+  + 现金期权（危机时买）
+  + 长期修复
+  − 价值陷阱
+  − 机会成本（现金拖累）
+  − 费用
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>收益来源</th>
+<th>说明</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>深度折价</td>
+<td>价格 &lt; 价值 50%+</td>
+<td>深度价值</td>
+</tr>
+<tr>
+<td>特殊情形</td>
+<td>分拆/破产/重组</td>
+<td>复杂事件</td>
+</tr>
+<tr>
+<td>现金期权</td>
+<td>危机时买</td>
+<td>2008</td>
+</tr>
+<tr>
+<td>长期</td>
+<td>等修复</td>
+<td>多年持有</td>
+</tr>
+<tr>
+<td>对冲</td>
+<td>部分对冲</td>
+<td>降低回撤</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：卡拉曼赚的是“<strong>深度折价 + 特殊情形 + 现金期权</strong>”的钱，不是“成长”或“高频”的钱。</p>
+<h3>2.1 “绝对收益”的数学：少亏比多赚重要</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th style="text-align: right;">组合 A（高波动）</th>
+<th style="text-align: right;">组合 B（低波动）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 1 年</td>
+<td style="text-align: right;">+30%</td>
+<td style="text-align: right;">+12%</td>
+</tr>
+<tr>
+<td>第 2 年</td>
+<td style="text-align: right;">−25%</td>
+<td style="text-align: right;">+10%</td>
+</tr>
+<tr>
+<td>第 3 年</td>
+<td style="text-align: right;">+30%</td>
+<td style="text-align: right;">+12%</td>
+</tr>
+<tr>
+<td>3 年累计</td>
+<td style="text-align: right;"><strong>+26.75%</strong></td>
+<td style="text-align: right;"><strong>+38.0%</strong></td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-text">A：1.30 × 0.75 × 1.30 = 1.2675
+B：1.12 × 1.10 × 1.12 = 1.3798
+</code></pre>
+<p><strong>结论</strong>：<strong>A 每年“看起来更猛”，但 3 年下来输给 B</strong>。这就是“绝对收益”的核心：<strong>避免大回撤，让复利不中断</strong>。</p>
+<h3>2.2 三种“折价”</h3>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>来源</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资产折价</td>
+<td>市值 &lt; 净资产/清算价值</td>
+<td>资产是假的</td>
+</tr>
+<tr>
+<td>现金流折价</td>
+<td>低估值、高自由现金流</td>
+<td>现金流不可持续</td>
+</tr>
+<tr>
+<td>事件折价</td>
+<td>分拆/破产/重组被错杀</td>
+<td>事件失败</td>
+</tr>
+</tbody>
+</table>
+<p><strong>卡拉曼偏爱第三种</strong>：因为“<strong>事件折价</strong>”往往有“<strong>催化剂</strong>”，不用干等。</p>
+<h3>2.3 现金的“期权价值”</h3>
+<pre><code class="language-text">现金的价值 = 期权价值 − 机会成本
+期权价值：危机时能以极低价格买入
+机会成本：牛市里少赚的钱
+</code></pre>
+<p><strong>算例（示意）</strong>：持有 30% 现金，市场先跌 40%，再涨 67%。</p>
+<table>
+<thead>
+<tr>
+<th>组合</th>
+<th style="text-align: right;">跌 40% 后</th>
+<th style="text-align: right;">部署现金后</th>
+<th style="text-align: right;">涨 67% 后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>满仓</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
+<td>70% 股票 + 30% 现金</td>
+<td style="text-align: right;">42 + 30 = 72</td>
+<td style="text-align: right;">42 + 50 = 92（现金按 6 折买）</td>
+<td style="text-align: right;"><strong>153</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>现金在危机中的“购买力放大”，足以抵消牛市中的拖累</strong>——但前提是“<strong>你真的敢在恐慌时买</strong>”。</p>
+<h3>2.4 他为什么不跟指数比</h3>
+<table>
+<thead>
+<tr>
+<th>目标</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>相对收益（跑赢指数）</td>
+<td>牛市必须满仓，回撤大</td>
+</tr>
+<tr>
+<td>绝对收益（不亏钱）</td>
+<td>可以空仓/持现金，回撤小</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键</strong>：<strong>目标不同，策略完全不同</strong>。</p>
+<ul>
+<li>相对收益：<strong>你不能“空仓”，因为空仓会跑输</strong>；</li>
+<li>绝对收益：<strong>你可以“空仓”，因为不亏就是赢</strong>。</li>
+</ul>
+<p><strong>这解释了他为什么能“拿着 50% 现金等两年”</strong>：他的客户不是“每年考核排名”的公募，而是“追求长期复利”的机构/家族。</p>
+<h3>2.5 收益来源的“大致占比”</h3>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th style="text-align: right;">大致占比（示意）</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>深度价值/折价修复</td>
+<td style="text-align: right;">40%</td>
+<td>核心</td>
+</tr>
+<tr>
+<td>特殊情形</td>
+<td style="text-align: right;">30%</td>
+<td>高赔率</td>
+</tr>
+<tr>
+<td>危机买入</td>
+<td style="text-align: right;">20%</td>
+<td>周期性</td>
+</tr>
+<tr>
+<td>对冲/其他</td>
+<td style="text-align: right;">10%</td>
+<td>降低波动</td>
+</tr>
+</tbody>
+</table>
+<p><strong>注意</strong>：这是“长期平均”的粗略拆分，单一年份可能完全不同（例如 2009 年“危机买入”占比极高）。</p>
+<p><strong>含义</strong>：<strong>他的收益不是“每年稳定 15%”，而是“多数年份 10%–15%，危机年份 25%+”</strong>。这就是“绝对收益”的真实分布。</p>
+<hr />
+<h2>3. 核心方法论：安全边际 + 绝对收益</h2>
+<h3>3.1 安全边际</h3>
+<pre><code class="language-text">买入条件：价格 &lt; 内在价值 × 50%（或更低）
+</code></pre>
+<ul>
+<li>内在价值是区间，不是点。</li>
+<li>要求“明显便宜”，不是“合理”。</li>
+<li>安全边际来自：资产、现金流、催化剂、分散。</li>
+</ul>
+<h3>3.2 绝对收益</h3>
+<ul>
+<li>不跟指数比，只求“不亏钱”。</li>
+<li>熊市少亏，牛市跟得上。</li>
+<li>长期复利 &gt; 短期排名。</li>
+</ul>
+<h3>3.3 特殊情形</h3>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>说明</th>
+<th>机会</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>分拆</td>
+<td>母公司分拆子公司</td>
+<td>被忽视/错杀</td>
+</tr>
+<tr>
+<td>破产</td>
+<td>重组/清算</td>
+<td>深度折价</td>
+</tr>
+<tr>
+<td>并购套利</td>
+<td>合并价差</td>
+<td>低风险</td>
+</tr>
+<tr>
+<td>重组</td>
+<td>债务/资产重组</td>
+<td>复杂定价</td>
+</tr>
+<tr>
+<td>配股/要约</td>
+<td>条款差</td>
+<td>套利</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键</strong>：特殊情形需要<strong>法律/财务/行业</strong>知识，普通人难复制。</p>
+<h3>3.4 现金期权</h3>
+<ul>
+<li>没机会时持有大量现金。</li>
+<li>现金不是“闲置”，是“<strong>等待机会的权利</strong>”。</li>
+<li>危机时，现金让你能“买别人被迫卖的东西”。</li>
+</ul>
+<h3>3.5 风险控制</h3>
+<ul>
+<li>不用高杠杆。</li>
+<li>分散行业/资产。</li>
+<li>部分对冲。</li>
+<li>留现金。</li>
+</ul>
+<h3>3.6 他的“三个不为”</h3>
+<table>
+<thead>
+<tr>
+<th>不为</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不为“排名”冒险</td>
+<td>绝对收益不跟指数比</td>
+</tr>
+<tr>
+<td>不为“规模”降标准</td>
+<td>没机会就不投</td>
+</tr>
+<tr>
+<td>不为“错过”追高</td>
+<td>错过不亏钱，追高才亏</td>
+</tr>
+</tbody>
+</table>
+<p><strong>这三条，是他“低回撤”的真正来源</strong>：不是“选得准”，是“<strong>不强迫自己出手</strong>”。</p>
+<h3>3.7 安全边际的四个来源</h3>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>说明</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资产折价</td>
+<td>市值 &lt; 清算价值</td>
+<td>破产/破净</td>
+</tr>
+<tr>
+<td>现金流折价</td>
+<td>自由现金流收益率高</td>
+<td>成熟企业</td>
+</tr>
+<tr>
+<td>事件折价</td>
+<td>分拆/重组被错杀</td>
+<td>特殊情形</td>
+</tr>
+<tr>
+<td>时间折价</td>
+<td>市场不愿等</td>
+<td>长期项目</td>
+</tr>
+</tbody>
+</table>
+<p><strong>卡拉曼最看重第一和第三</strong>：因为“资产”和“事件”比“成长”更可验证。</p>
+<p><strong>但四种折价都可能造假</strong>：</p>
+<ul>
+<li>资产折价 → 资产是假的；</li>
+<li>现金流折价 → 现金流不可持续；</li>
+<li>事件折价 → 事件失败；</li>
+<li>时间折价 → 时间太长，回报被摊薄。</li>
+</ul>
+<p><strong>所以他要“折扣 50%”</strong>：<strong>用巨大的折扣，覆盖“造假/失败/延迟”的风险</strong>。</p>
+<h3>3.8 深度价值的三个陷阱</h3>
+<table>
+<thead>
+<tr>
+<th>陷阱</th>
+<th>表现</th>
+<th>对策</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资产陷阱</td>
+<td>账面资产不值钱</td>
+<td>用“清算折扣”算</td>
+</tr>
+<tr>
+<td>周期陷阱</td>
+<td>低 PE 是盈利顶部</td>
+<td>看“正常化盈利”</td>
+</tr>
+<tr>
+<td>时间陷阱</td>
+<td>折价多年不修复</td>
+<td>要求“催化剂”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>算例（示意）</strong>：某周期股，当前 PE 5（看起来便宜），但盈利处于历史顶部。</p>
+<pre><code class="language-text">当前 EPS 10，PE 5 → 股价 50
+若盈利回落到 3，PE 回到 15 → 股价 45（不涨）
+若盈利回落到 1，PE 15 → 股价 15（−70%）
+</code></pre>
+<p><strong>结论</strong>：<strong>周期股的“低 PE”，往往是“最贵”的时候</strong>。这就是“周期陷阱”。</p>
+<hr />
+<h2>4. 决策流程：从筛选到卖出</h2>
+<pre><code class="language-text">1. 找机会：深度折价/特殊情形
+2. 估值：内在价值区间，要求 50% 折扣
+3. 排除：价值陷阱/永久性破坏
+4. 催化剂：什么会让价值释放？
+5. 仓位：赔率越高越大，但不押全部
+6. 买入：分批，不抄底
+7. 持有：等修复/催化剂
+8. 卖出：价值实现/逻辑破坏
+9. 现金：没机会时持有
+</code></pre>
+<h3>4.1 买入</h3>
+<ul>
+<li>只在“明显便宜”时买。</li>
+<li>分批，不抄底。</li>
+<li>选“有催化剂”的。</li>
+</ul>
+<h3>4.2 加仓</h3>
+<ul>
+<li>逻辑没变、价格更低时加。</li>
+<li>不加“逻辑已破坏”的。</li>
+</ul>
+<h3>4.3 卖出</h3>
+<ul>
+<li>价值实现（价格接近内在价值）。</li>
+<li>逻辑破坏。</li>
+<li>找到更好的机会。</li>
+</ul>
+<h3>4.4 仓位</h3>
+<ul>
+<li>赔率越高，仓位越大。</li>
+<li>但不押全部、不用高杠杆。</li>
+<li>留现金。</li>
+</ul>
+<h3>4.5 “没有机会”也是一种决策</h3>
+<p>卡拉曼说过大意如此的话：<strong>“如果找不到便宜的东西，那就什么都不做。”</strong></p>
+<table>
+<thead>
+<tr>
+<th>市场状态</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>便宜货多</td>
+<td>积极买入</td>
+</tr>
+<tr>
+<td>一般</td>
+<td>持有 + 等待</td>
+</tr>
+<tr>
+<td>贵</td>
+<td>提高现金，减少仓位</td>
+</tr>
+<tr>
+<td>极贵</td>
+<td>高现金，甚至对冲</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最难的不是“买”，是“什么都不做”</strong>。因为客户会问“你为什么不满仓”，同行会炫耀“我又赚了多少”。</p>
+<hr />
+<h2>5. 估值：安全边际、清算与特殊情形</h2>
+<h3>5.1 三情景安全边际</h3>
+<p><strong>设定</strong>：某公司内在价值区间 80–120 元，现价 45 元。</p>
+<table>
+<thead>
+<tr>
+<th>情景</th>
+<th style="text-align: right;">内在价值</th>
+<th style="text-align: right;">折扣率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>乐观</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">62.5%</td>
+</tr>
+<tr>
+<td>中性</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">55%</td>
+</tr>
+<tr>
+<td>悲观</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">43.75%</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-text">即使按“最悲观”的内在价值算，折扣仍有 43.75%
+</code></pre>
+<p><strong>结论</strong>：<strong>安全边际要用“最坏假设”来算</strong>。如果“最坏假设”下折扣不够，就不是“深度价值”。</p>
+<h3>5.2 清算价值算例</h3>
+<pre><code class="language-text">清算价值 = 资产可变现值 − 负债 − 清算费用
+</code></pre>
+<p><strong>算例（示意）</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align: right;">账面</th>
+<th style="text-align: right;">可变现折扣</th>
+<th style="text-align: right;">变现值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>现金</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>应收</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">70%</td>
+<td style="text-align: right;">21</td>
+</tr>
+<tr>
+<td>存货</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;">12.5</td>
+</tr>
+<tr>
+<td>固定资产</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">40%</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td style="text-align: right;">125</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>73.5</strong></td>
+</tr>
+<tr>
+<td>负债</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr>
+<td><strong>净清算价值</strong></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>33.5</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>账面净资产 85，清算价值只有 33.5</strong>。这就是“资产折价”的风险——<strong>报表上的资产，变现时要打折</strong>。</p>
+<h3>5.3 分拆套利算例</h3>
+<p><strong>设定</strong>：母公司股价 50 元，宣布分拆子公司（每股对应 0.5 股子公司）。</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align: right;">分拆前</th>
+<th style="text-align: right;">分拆后（市场定价）</th>
+<th style="text-align: right;">合理价值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>母公司</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">40（不含子公司）</td>
+</tr>
+<tr>
+<td>子公司</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>合计</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">60</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：分拆后“合计 44 元”，比合理价值 60 元低 27%。<strong>原因</strong>：分拆后子公司被“强制卖出”（指数基金不能持有），价格被压低。</p>
+<p><strong>操作</strong>：买入母公司/子公司，等“强制卖出”结束，价格修复。</p>
+<h3>5.4 破产清偿顺序算例</h3>
+<table>
+<thead>
+<tr>
+<th>层级</th>
+<th style="text-align: right;">金额</th>
+<th style="text-align: right;">清偿</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资产</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>有抵押债</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">60（100%）</td>
+</tr>
+<tr>
+<td>无抵押债</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">40（80%）</td>
+</tr>
+<tr>
+<td>股权</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>“买债券”不等于“安全”</strong>——清偿顺序决定回收率。<strong>买股票”在破产时通常归零</strong>。</p>
+<h3>5.5 现金的“期权定价”（简化）</h3>
+<pre><code class="language-text">现金期权价值 ≈ 危机概率 × 危机时的折价幅度 × 可部署比例
+</code></pre>
+<p><strong>算例（示意）</strong>：危机概率 20%，危机时资产跌 40%，现金占比 30%。</p>
+<pre><code class="language-text">期望收益增强 ≈ 0.2 × 40% × 30% = 2.4%/年
+机会成本 ≈ 牛市里现金少赚 8% × 30% = 2.4%/年
+</code></pre>
+<p><strong>结论</strong>：<strong>长期看，两者大致抵消</strong>。现金的真正价值，不是“算出来的收益”，而是“<strong>让你在危机时不被强制卖出、还能加仓</strong>”。</p>
+<h3>5.6 一个完整的“破产股权”算例</h3>
+<p><strong>设定</strong>：某公司破产，资产清算后 100，有抵押债 60，无抵押债 50，股权 0。但你判断“重组后”公司值 150。</p>
+<table>
+<thead>
+<tr>
+<th>情景</th>
+<th style="text-align: right;">概率</th>
+<th style="text-align: right;">重组后价值</th>
+<th style="text-align: right;">股权价值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>重组成功</td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">150 − 110 = 40</td>
+</tr>
+<tr>
+<td>重组平庸</td>
+<td style="text-align: right;">30%</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>清算</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>当前股权价格 8 元（假设 1 亿股，市值 8 亿）</strong>：</p>
+<pre><code class="language-text">期望股权价值 = 0.5 × 40 + 0.3 × 0 + 0.2 × 0 = 20 元
+期望回报 = 20/8 − 1 = +150%
+</code></pre>
+<p><strong>看起来很好，但</strong>：</p>
+<ol>
+<li>50% 的概率“归零”；</li>
+<li>重组可能拖 2–3 年；</li>
+<li>股权可能被“大幅稀释”。</li>
+</ol>
+<p><strong>结论</strong>：<strong>破产股权是“高赔率 + 高归零率”的游戏</strong>。卡拉曼会做，是因为他“<strong>懂法律 + 能参与谈判 + 能分散</strong>”。</p>
+<p><strong>普通人</strong>：<strong>不要碰</strong>。你既没有法律团队，也没有“信息优势”。</p>
+<h3>5.7 特殊情形的“回报分布”</h3>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th style="text-align: right;">胜率（示意）</th>
+<th style="text-align: right;">平均回报</th>
+<th style="text-align: right;">失败损失</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>并购套利</td>
+<td style="text-align: right;">85%</td>
+<td style="text-align: right;">+8%</td>
+<td style="text-align: right;">−25%</td>
+</tr>
+<tr>
+<td>分拆</td>
+<td style="text-align: right;">70%</td>
+<td style="text-align: right;">+30%</td>
+<td style="text-align: right;">−30%</td>
+</tr>
+<tr>
+<td>破产重组</td>
+<td style="text-align: right;">55%</td>
+<td style="text-align: right;">+60%</td>
+<td style="text-align: right;">−70%</td>
+</tr>
+<tr>
+<td>清算</td>
+<td style="text-align: right;">60%</td>
+<td style="text-align: right;">+40%</td>
+<td style="text-align: right;">−50%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>胜率越低，赔率越高</strong>。并购套利“稳但薄”，破产重组“险但厚”。</p>
+<p><strong>卡拉曼的组合</strong>：<strong>多种特殊情形混合</strong>，用“并购套利”稳定现金流，用“破产重组”拉高收益。</p>
+<p><strong>对普通人的含义</strong>：<strong>你只能做“并购套利”里最简单的那类（且要分散）</strong>，复杂的不要碰。</p>
+<hr />
+<h2>6. 检查清单（25 问）</h2>
+<h3>折价与价值</h3>
+<ul>
+<li>[ ] 价格是否“明显便宜”（折价 50%+）？</li>
+<li>[ ] 内在价值是多少？区间多大？</li>
+<li>[ ] 用“最坏假设”算，折扣还够吗？</li>
+<li>[ ] 资产是“真的”吗？变现要打几折？</li>
+<li>[ ] 现金流可持续吗？</li>
+</ul>
+<h3>风险</h3>
+<ul>
+<li>[ ] 有没有“永久性破坏”？</li>
+<li>[ ] 负债结构安全吗？会资不抵债吗？</li>
+<li>[ ] 有没有诉讼/监管/治理风险？</li>
+<li>[ ] 我有没有用杠杆/短期钱？</li>
+<li>[ ] 如果跌 30%，我敢加仓吗？</li>
+</ul>
+<h3>催化剂</h3>
+<ul>
+<li>[ ] 催化剂是什么？（分拆/重组/出售/回购）</li>
+<li>[ ] 催化剂什么时候发生？</li>
+<li>[ ] 如果催化剂不发生，我还愿意持有吗？</li>
+<li>[ ] 管理层有没有动力释放价值？</li>
+</ul>
+<h3>组合与纪律</h3>
+<ul>
+<li>[ ] 我分散了吗？单只占比多少？</li>
+<li>[ ] 我有没有留现金？</li>
+<li>[ ] 我能不能持有 3–5 年？</li>
+<li>[ ] 我是不是因为“便宜”就买，没看质量？</li>
+<li>[ ] 我是不是因为“别人都在买”才买？</li>
+<li>[ ] 我有没有写“卖出条件”？</li>
+</ul>
+<hr />
+<h2>7. 经典案例 A：2008 年危机买入</h2>
+<h3>7.1 背景</h3>
+<ul>
+<li>2008 年金融危机，信贷市场冻结，资产暴跌。</li>
+<li>人人恐慌，卖家不计价格。</li>
+<li>很多基金被赎回，被迫卖出。</li>
+</ul>
+<h3>7.2 操作</h3>
+<ul>
+<li>Baupost 用现金大举买入不良债/房地产/信贷资产。</li>
+<li>卡拉曼判断：<strong>很多资产只是流动性问题，不是偿债能力问题</strong>。</li>
+<li>分批买入，不追求“买在最低”。</li>
+</ul>
+<h3>7.3 结果</h3>
+<ul>
+<li>2009–2010 年，资产反弹，Baupost 获利丰厚。</li>
+</ul>
+<h3>7.4 教训</h3>
+<blockquote>
+<p><strong>“现金是危机期权。”</strong> 没机会时持有现金，危机时才有子弹。</p>
+</blockquote>
+<h3>7.5 为什么他能“有钱买”</h3>
+<table>
+<thead>
+<tr>
+<th>准备</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>长期现金</td>
+<td>平时就留 20%–50%</td>
+</tr>
+<tr>
+<td>封闭结构</td>
+<td>资金不会被赎回</td>
+</tr>
+<tr>
+<td>专业团队</td>
+<td>信用/法律/重组能力</td>
+</tr>
+<tr>
+<td>心理</td>
+<td>习惯“在恐慌中下单”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>和马克斯的对比</strong>：马克斯是“<strong>提前募资</strong>”，卡拉曼是“<strong>平时留现金</strong>”。本质一样：<strong>危机时，钱比观点重要</strong>。</p>
+<h3>7.6 2008 年的“分批部署”算例</h3>
+<p>假设你有 100 亿，现金 40 亿，计划分 4 批部署：</p>
+<table>
+<thead>
+<tr>
+<th>批次</th>
+<th>时点</th>
+<th style="text-align: right;">价格水平</th>
+<th style="text-align: right;">投入</th>
+<th style="text-align: right;">买到“面值”</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2008.9</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">10 亿</td>
+<td style="text-align: right;">12.5 亿</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2008.10</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">10 亿</td>
+<td style="text-align: right;">15.4 亿</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2008.12</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">10 亿</td>
+<td style="text-align: right;">20 亿</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2009.3</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">10 亿</td>
+<td style="text-align: right;">22.2 亿</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td></td>
+<td style="text-align: right;"><strong>平均 57</strong></td>
+<td style="text-align: right;"><strong>40 亿</strong></td>
+<td style="text-align: right;"><strong>70.1 亿</strong></td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-text">平均买入价 ≈ 40 / 70.1 ≈ 0.57（即 57 折）
+若价格修复到 90：70.1 × 0.9 = 63 亿 → 40 亿变 63 亿（+58%）
+</code></pre>
+<p><strong>关键</strong>：<strong>分批让你“不会买在最高”，也不会“错过底部”</strong>。代价是“平均成本不是最低”。</p>
+<p><strong>结论</strong>：<strong>分批不是为了“最优”，是为了“不犯大错”</strong>。</p>
+<hr />
+<h2>8. 经典案例 B：破产重组</h2>
+<h3>8.1 背景</h3>
+<ul>
+<li>卡拉曼擅长“破产/重组”特殊情形。</li>
+<li>买入被抛弃的债务/股权，参与重组。</li>
+</ul>
+<h3>8.2 操作</h3>
+<ul>
+<li>深度研究法律/财务/资产。</li>
+<li>买入“折价 + 有 catalyst”的。</li>
+<li>参与重组/谈判。</li>
+</ul>
+<h3>8.3 结果</h3>
+<ul>
+<li>多次获利，成为 Baupost 的核心策略。</li>
+</ul>
+<h3>8.4 教训</h3>
+<blockquote>
+<p><strong>“特殊情形需要专业能力，但赔率高。”</strong></p>
+</blockquote>
+<h3>8.5 破产投资的“三个关键”</h3>
+<table>
+<thead>
+<tr>
+<th>关键</th>
+<th>问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>清偿顺序</td>
+<td>我排第几？前面有多少债？</td>
+</tr>
+<tr>
+<td>资产价值</td>
+<td>清算能卖多少钱？</td>
+</tr>
+<tr>
+<td>重组方案</td>
+<td>谁会拿到股权？稀释多少？</td>
+</tr>
+</tbody>
+</table>
+<p><strong>普通人最容易犯的错</strong>：<strong>只看“价格低”，不看“清偿顺序”</strong>。结果“便宜”的债，回收率只有 10%。</p>
+<hr />
+<h2>9. 经典案例 C：分拆/套利</h2>
+<h3>9.1 背景</h3>
+<ul>
+<li>分拆/并购套利，条款差。</li>
+<li>市场忽视/错杀。</li>
+</ul>
+<h3>9.2 操作</h3>
+<ul>
+<li>研究条款、时间、风险。</li>
+<li>买入“折价 + 低风险”的。</li>
+</ul>
+<h3>9.3 结果</h3>
+<ul>
+<li>稳定获利，降低组合波动。</li>
+</ul>
+<h3>9.4 教训</h3>
+<blockquote>
+<p><strong>“套利的核心是条款差 + 风险控制。”</strong></p>
+</blockquote>
+<h3>9.5 并购套利的算例</h3>
+<p><strong>设定</strong>：A 公司宣布以“0.5 股 + 10 元现金”收购 B，B 当前股价 25 元，A 股价 40 元。</p>
+<pre><code class="language-text">理论对价 = 0.5 × 40 + 10 = 30 元
+B 现价 25 元 → 价差 5 元（20%）
+</code></pre>
+<p><strong>风险</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>风险</th>
+<th>影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交易失败</td>
+<td>B 跌回 18 元（−28%）</td>
+</tr>
+<tr>
+<td>时间延长</td>
+<td>年化收益下降</td>
+</tr>
+<tr>
+<td>监管否决</td>
+<td>交易终止</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>20% 的价差，对应 28% 的下行</strong>——赔率并不好。只有当“成功概率 &gt; 60%”时才值得做。</p>
+<h3>9.6 分拆的“持有期”</h3>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>时间</th>
+<th>价格特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>宣布分拆</td>
+<td>T0</td>
+<td>母公司上涨</td>
+</tr>
+<tr>
+<td>分拆完成</td>
+<td>T0 + 3–12 个月</td>
+<td>子公司被“强制卖出”，价格压低</td>
+</tr>
+<tr>
+<td>强制卖出结束</td>
+<td>T0 + 3–6 个月</td>
+<td>价格开始修复</td>
+</tr>
+<tr>
+<td>价值修复</td>
+<td>T0 + 1–3 年</td>
+<td>估值回归</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>分拆套利需要“耐心 1–3 年”</strong>，不是“几天”。</p>
+<p><strong>风险</strong>：分拆后“子公司没人研究”，可能长期低估——<strong>这就是“催化剂”的重要性</strong>。</p>
+<h3>9.7 套利的“年化收益”陷阱</h3>
+<pre><code class="language-text">年化 = (1 + 价差) ^ (365 / 持有天数) − 1
+</code></pre>
+<p><strong>算例（示意）</strong>：价差 10%，预计 6 个月完成。</p>
+<pre><code class="language-text">年化 = 1.10^2 − 1 = 21%
+</code></pre>
+<p><strong>但如果拖到 18 个月</strong>：</p>
+<pre><code class="language-text">年化 = 1.10^(2/3) − 1 ≈ 6.5%
+</code></pre>
+<p><strong>结论</strong>：<strong>套利最怕“时间延长”</strong>。所以要看“监管审批进度 + 融资条件 + 股东投票”。</p>
+<hr />
+<h2>10. 失败案例（至少 5 个）</h2>
+<h3>10.1 价值陷阱</h3>
+<ul>
+<li>有些“便宜”资产真的会归零。</li>
+<li>卡拉曼也踩过雷，但分散/风控降低了影响。</li>
+<li><strong>教训</strong>：便宜不等于安全。</li>
+</ul>
+<h3>10.2 现金拖累</h3>
+<ul>
+<li>大量现金在牛市跑输。</li>
+<li>客户可能不理解。</li>
+<li><strong>教训</strong>：绝对收益需要长期资金 + 沟通。</li>
+</ul>
+<h3>10.3 特殊情形的复杂性</h3>
+<ul>
+<li>需要法律/财务/行业知识。</li>
+<li>普通人难复制。</li>
+<li><strong>教训</strong>：不懂不做。</li>
+</ul>
+<h3>10.4 规模拖累</h3>
+<ul>
+<li>规模大了，机会变少。</li>
+<li>小资金反而灵活。</li>
+<li><strong>教训</strong>：规模是收益的敌人。</li>
+</ul>
+<h3>10.5 能源/周期判断失误</h3>
+<ul>
+<li>公开报道显示，Baupost 在 2010s 的部分能源投资遭遇亏损。</li>
+<li>原因：油价下跌、杠杆、周期性误判。</li>
+<li><strong>教训</strong>：<strong>“便宜”在周期品里，可能是“盈利顶部”的假象</strong>。</li>
+</ul>
+<h3>10.6 失败案例的共性</h3>
+<table>
+<thead>
+<tr>
+<th>共性</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>便宜≠安全</td>
+<td>价值会继续毁灭</td>
+</tr>
+<tr>
+<td>周期误判</td>
+<td>低价可能是顶部</td>
+</tr>
+<tr>
+<td>现金拖累</td>
+<td>牛市跑输</td>
+</tr>
+<tr>
+<td>专业门槛</td>
+<td>复杂资产难懂</td>
+</tr>
+<tr>
+<td>规模</td>
+<td>大资金机会少</td>
+</tr>
+</tbody>
+</table>
+<h3>10.7 一个“失败复盘”的框架</h3>
+<p>卡拉曼说过大意如此的话：<strong>“我们也会犯错，关键是‘错的时候亏得少’。”</strong></p>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>我当初的假设是什么？</td>
+<td>找出“错在哪”</td>
+</tr>
+<tr>
+<td>哪个假设被证伪？</td>
+<td>区分“运气”和“判断”</td>
+</tr>
+<tr>
+<td>最大亏损是多少？</td>
+<td>检查“仓位是否过大”</td>
+</tr>
+<tr>
+<td>如果重来，我会怎么做？</td>
+<td>写成规则</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键</strong>：<strong>复盘不是“自责”，是“更新规则”</strong>。没有规则更新的复盘，只是“情绪发泄”。</p>
+<hr />
+<h2>11. 操作手法：他到底怎么下单</h2>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>做法</th>
+<th>普通人能学吗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>找机会</td>
+<td>深度折价/特殊情形</td>
+<td>部分能</td>
+</tr>
+<tr>
+<td>估值</td>
+<td>内在价值/安全边际</td>
+<td>能</td>
+</tr>
+<tr>
+<td>买入</td>
+<td>明显便宜、分批</td>
+<td>能</td>
+</tr>
+<tr>
+<td>仓位</td>
+<td>赔率越高越大</td>
+<td>谨慎</td>
+</tr>
+<tr>
+<td>持有</td>
+<td>等修复/催化剂</td>
+<td>能</td>
+</tr>
+<tr>
+<td>卖出</td>
+<td>价值实现/逻辑破坏</td>
+<td>能</td>
+</tr>
+<tr>
+<td>现金</td>
+<td>没机会时持有</td>
+<td>能</td>
+</tr>
+<tr>
+<td>杠杆</td>
+<td>低/不用</td>
+<td>能</td>
+</tr>
+</tbody>
+</table>
+<h3>11.1 买入</h3>
+<ul>
+<li>只在“明显便宜”时买。</li>
+<li>分批，不抄底。</li>
+<li>选“有催化剂”的。</li>
+</ul>
+<h3>11.2 加仓</h3>
+<ul>
+<li>逻辑没变、价格更低时加。</li>
+<li>不加“逻辑已破坏”的。</li>
+</ul>
+<h3>11.3 卖出</h3>
+<ul>
+<li>价值实现。</li>
+<li>逻辑破坏。</li>
+<li>更好机会。</li>
+</ul>
+<h3>11.4 仓位</h3>
+<ul>
+<li>赔率越高，仓位越大。</li>
+<li>不押全部、不用高杠杆。</li>
+<li>留现金。</li>
+</ul>
+<h3>11.5 他的“不为清单”</h3>
+<table>
+<thead>
+<tr>
+<th>不做</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不做空</td>
+<td>风险无限</td>
+</tr>
+<tr>
+<td>不用杠杆</td>
+<td>会被强平</td>
+</tr>
+<tr>
+<td>不买“看不懂的复杂结构”</td>
+<td>定价错误可能反向</td>
+</tr>
+<tr>
+<td>不为了“满仓”而降标准</td>
+<td>没机会就不投</td>
+</tr>
+<tr>
+<td>不追热点</td>
+<td>热点已经定价</td>
+</tr>
+</tbody>
+</table>
+<h3>11.6 卖出之后的心态</h3>
+<table>
+<thead>
+<tr>
+<th>情形</th>
+<th>错误反应</th>
+<th>正确反应</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>卖出后大涨</td>
+<td>“卖早了”</td>
+<td>赚到“该赚的”就够了</td>
+</tr>
+<tr>
+<td>卖出后大跌</td>
+<td>“卖对了”</td>
+<td>别把运气当能力</td>
+</tr>
+<tr>
+<td>买入后继续跌</td>
+<td>“抄早了”</td>
+<td>分批就是为此准备</td>
+</tr>
+<tr>
+<td>错过机会</td>
+<td>“我该满仓”</td>
+<td>错过不亏钱</td>
+</tr>
+</tbody>
+</table>
+<p><strong>核心</strong>：<strong>评价“规则”，不评价“单次结果”</strong>。因为单次结果里，运气的成分太大；只有规则，才是你能重复的东西。</p>
+<hr />
+<h2>12. 组织与商业模式：Baupost 的启示</h2>
+<table>
+<thead>
+<tr>
+<th>设计</th>
+<th>做法</th>
+<th>启示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>绝对收益</td>
+<td>不跟指数</td>
+<td>长期资金</td>
+</tr>
+<tr>
+<td>深度价值</td>
+<td>明显便宜</td>
+<td>安全边际</td>
+</tr>
+<tr>
+<td>特殊情形</td>
+<td>专业能力</td>
+<td>高赔率</td>
+</tr>
+<tr>
+<td>现金</td>
+<td>20%–50%</td>
+<td>危机期权</td>
+</tr>
+<tr>
+<td>低杠杆</td>
+<td>风控</td>
+<td>不死</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键</strong>：Baupost 的护城河是“<strong>深度研究 + 特殊情形能力 + 长期资金</strong>”，不是“预测”。</p>
+<h3>12.1 为什么“绝对收益”需要“长期资金”</h3>
+<table>
+<thead>
+<tr>
+<th>资金类型</th>
+<th>能否承受“牛市跑输”</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>公募（排名压力）</td>
+<td>难</td>
+</tr>
+<tr>
+<td>对冲基金（季度赎回）</td>
+<td>中</td>
+</tr>
+<tr>
+<td>封闭基金/家族资金</td>
+<td>能</td>
+</tr>
+</tbody>
+</table>
+<p><strong>卡拉曼的选择</strong>：<strong>长期/封闭资金</strong>，因为“绝对收益”必然有“跑输”的年份。</p>
+<p><strong>启示</strong>：<strong>你的资金结构，决定了你的策略</strong>。用“每年要考核”的钱做“绝对收益”，注定失败。</p>
+<h3>12.2 他的“低调”也是一种策略</h3>
+<ul>
+<li>几乎不接受采访，不公开持仓。</li>
+<li>理由：<strong>避免“被迫表态”和“短期压力”</strong>。</li>
+<li><strong>启示</strong>：<strong>少说，才能多做</strong>。公开预测会让你“为了面子而死扛”。</li>
+</ul>
+<h3>12.3 收费与结构</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>行业常见</th>
+<th>Baupost（公开口径）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>管理费</td>
+<td>1%–2%</td>
+<td>较低/灵活</td>
+</tr>
+<tr>
+<td>业绩报酬</td>
+<td>20%</td>
+<td>有门槛（hurdle）</td>
+</tr>
+<tr>
+<td>赎回</td>
+<td>季度/年度</td>
+<td>长期/受限</td>
+</tr>
+<tr>
+<td>杠杆</td>
+<td>常见</td>
+<td>几乎不用</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键</strong>：<strong>低杠杆 + 长期资金 + 门槛收益</strong>，让他能“<strong>不追热点、不赌短期</strong>”。</p>
+<p><strong>启示</strong>：<strong>收费结构决定行为</strong>。高管理费 → 追求规模；高业绩报酬无门槛 → 追求高风险；有门槛 + 长期锁定 → 追求绝对收益。</p>
+<hr />
+<h2>13. 他的进化史：从“深度价值”到“复杂资产”</h2>
+<table>
+<thead>
+<tr>
+<th>时期</th>
+<th>方法</th>
+<th>关键变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1982–1990</td>
+<td>深度价值/分拆</td>
+<td>学会“买被抛弃的”</td>
+</tr>
+<tr>
+<td>1990–2000</td>
+<td>破产/重组</td>
+<td>建立“复杂资产”能力</td>
+</tr>
+<tr>
+<td>2000–2008</td>
+<td>信贷/房地产</td>
+<td>扩展能力圈</td>
+</tr>
+<tr>
+<td>2008–2015</td>
+<td>危机买入</td>
+<td>现金期权兑现</td>
+</tr>
+<tr>
+<td>2015–</td>
+<td>高现金/谨慎</td>
+<td>估值高，机会少</td>
+</tr>
+</tbody>
+</table>
+<p><strong>核心没变</strong>：<strong>安全边际 + 绝对收益 + 现金</strong>。</p>
+<p><strong>变化的是</strong>：从“股票”到“复杂资产”，从“小资金”到“大平台”。</p>
+<h3>13.1 他晚年最担心的三件事</h3>
+<p>公开访谈/致股东信中，卡拉曼反复提到（意译）：</p>
+<ol>
+<li><strong>估值过高</strong>：低利率把资产价格推得太高，未来回报低；</li>
+<li><strong>美联储干预</strong>：市场“被扭曲”，风险定价失真；</li>
+<li><strong>投资者行为</strong>：追涨杀跌、杠杆、短期主义。</li>
+</ol>
+<p><strong>他的建议不是“买什么”，而是“</strong>留现金、降预期、别用杠杆**”。</p>
+<h3>13.2 他给年轻人的建议</h3>
+<p>公开演讲中，卡拉曼给过一些建议（意译）：</p>
+<table>
+<thead>
+<tr>
+<th>建议</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>读“难读的东西”</td>
+<td>破产文件、契约、招股书</td>
+</tr>
+<tr>
+<td>不要怕“没事做”</td>
+<td>没机会就等</td>
+</tr>
+<tr>
+<td>别用杠杆</td>
+<td>会被迫卖出</td>
+</tr>
+<tr>
+<td>别跟别人比</td>
+<td>绝对收益是自己的事</td>
+</tr>
+<tr>
+<td>承认“不知道”</td>
+<td>留安全边际</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最反直觉的一条</strong>：<strong>“不要怕‘看起来懒’”</strong>。在别人忙着交易时，他在读文件、等机会。</p>
+<hr />
+<h2>14. 争议、误解与局限</h2>
+<table>
+<thead>
+<tr>
+<th>争议/误解</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>卡拉曼只买便宜货</td>
+<td>他也看质量/催化剂，只是要求“明显便宜”</td>
+</tr>
+<tr>
+<td>卡拉曼永远满仓</td>
+<td>他经常持有大量现金</td>
+</tr>
+<tr>
+<td>卡拉曼的方法普通人能复制</td>
+<td>部分能，但特殊情形需要专业</td>
+</tr>
+<tr>
+<td>绝对收益=不亏</td>
+<td>也会亏，只是长期少亏</td>
+</tr>
+<tr>
+<td>卡拉曼没有失败</td>
+<td>他也踩雷，只是风控好</td>
+</tr>
+<tr>
+<td>现金=浪费</td>
+<td>现金是“危机期权”</td>
+</tr>
+</tbody>
+</table>
+<h3>局限</h3>
+<ol>
+<li><strong>价值陷阱</strong>：便宜可能更便宜。</li>
+<li><strong>现金拖累</strong>：牛市跑输。</li>
+<li><strong>专业门槛</strong>：特殊情形难复制。</li>
+<li><strong>规模拖累</strong>。</li>
+<li><strong>短期跑输</strong>：需要耐心。</li>
+<li><strong>“绝对收益”难验证</strong>：没有公开业绩，外部只能估算。</li>
+</ol>
+<h3>14.1 他和巴菲特、马克斯的区别</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>卡拉曼</th>
+<th>巴菲特</th>
+<th>马克斯</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>目标</td>
+<td>绝对收益/低回撤</td>
+<td>长期复利</td>
+<td>周期/信用</td>
+</tr>
+<tr>
+<td>现金</td>
+<td>20%–50%</td>
+<td>常留大量</td>
+<td>中</td>
+</tr>
+<tr>
+<td>资产</td>
+<td>复杂/特殊情形</td>
+<td>优质公司</td>
+<td>信用/不良债</td>
+</tr>
+<tr>
+<td>杠杆</td>
+<td>几乎不用</td>
+<td>浮存金</td>
+<td>低</td>
+</tr>
+<tr>
+<td>规模</td>
+<td>300 亿美元</td>
+<td>1 万亿美元</td>
+<td>1,900 亿美元</td>
+</tr>
+</tbody>
+</table>
+<p><strong>一句话</strong>：<strong>卡拉曼是“最保守的激进者”</strong>——他用“极度保守”的方式（现金、折价、不用杠杆），去赚“极度激进”的收益（特殊情形）。</p>
+<h3>14.1.1 他和格雷厄姆的异同</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>格雷厄姆</th>
+<th>卡拉曼</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>折价</td>
+<td>资产折价（NCAV）</td>
+<td>资产/事件/现金流</td>
+</tr>
+<tr>
+<td>分散</td>
+<td>30 只</td>
+<td>10–20 只（更集中）</td>
+</tr>
+<tr>
+<td>特殊情形</td>
+<td>套利</td>
+<td>破产/重组/分拆</td>
+</tr>
+<tr>
+<td>现金</td>
+<td>股债 25/75</td>
+<td>20%–50%</td>
+</tr>
+<tr>
+<td>杠杆</td>
+<td>早期用过，吃过亏</td>
+<td>几乎不用</td>
+</tr>
+</tbody>
+</table>
+<p><strong>相同</strong>：<strong>都相信“安全边际”和“市场先生”</strong>。<br />
+<strong>不同</strong>：<strong>格雷厄姆更“量化、分散”，卡拉曼更“深度、集中、复杂”</strong>。</p>
+<p><strong>结论</strong>：<strong>卡拉曼是“格雷厄姆的升级版”</strong>——把“便宜”从“资产”扩展到“事件/复杂结构”。</p>
+<h3>14.2 在 A 股/港股，卡拉曼方法怎么用</h3>
+<table>
+<thead>
+<tr>
+<th>做法</th>
+<th>A 股/港股适配</th>
+<th>注意</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>深度折价</td>
+<td>可用</td>
+<td>但“破净”可能是陷阱</td>
+</tr>
+<tr>
+<td>特殊情形</td>
+<td>部分可用</td>
+<td>重组/分拆/要约</td>
+</tr>
+<tr>
+<td>高现金</td>
+<td>可用</td>
+<td>但会跑输牛市</td>
+</tr>
+<tr>
+<td>不用杠杆</td>
+<td>必须</td>
+<td>两融/质押风险</td>
+</tr>
+<tr>
+<td>绝对收益</td>
+<td>难</td>
+<td>公募/私募都有排名压力</td>
+</tr>
+</tbody>
+</table>
+<p><strong>三个 A 股特有的坑</strong>：</p>
+<ol>
+<li><strong>“重组”不确定性高</strong>：停牌/失败/稀释。</li>
+<li><strong>“破净”不清算</strong>：国有资产/壳价值，折价可能永远不修复。</li>
+<li><strong>“要约收购”套利</strong>：T+1、税率、时间成本。</li>
+</ol>
+<hr />
+<h2>15. 普通人可操作版</h2>
+<h3>15.1 学什么</h3>
+<ol>
+<li><strong>安全边际</strong>：只在“明显便宜”时买。</li>
+<li><strong>绝对收益</strong>：不跟指数比，求不亏。</li>
+<li><strong>现金期权</strong>：没机会时持有现金。</li>
+<li><strong>分散</strong>：行业/资产分散。</li>
+<li><strong>长期</strong>：等价值修复。</li>
+<li><strong>谦卑</strong>：承认会错，留安全边际。</li>
+</ol>
+<h3>15.2 不要学什么</h3>
+<ul>
+<li><strong>高杠杆</strong>：卡拉曼不用。</li>
+<li><strong>特殊情形</strong>：需要专业能力。</li>
+<li><strong>抄底单一资产</strong>：分散。</li>
+<li><strong>追热点</strong>：深度价值是“没人要”的时候买。</li>
+</ul>
+<h3>15.3 一个“卡拉曼式”检查清单</h3>
+<ul>
+<li>[ ] 价格是否“明显便宜”（折价 50%+）？</li>
+<li>[ ] 内在价值是多少？区间多大？</li>
+<li>[ ] 有没有“永久性破坏”？</li>
+<li>[ ] 催化剂是什么？</li>
+<li>[ ] 赔率多少？错了亏多少？</li>
+<li>[ ] 我分散了吗？</li>
+<li>[ ] 我有没有留现金？</li>
+<li>[ ] 我有没有用杠杆/短期钱？</li>
+<li>[ ] 我能不能持有 3–5 年？</li>
+<li>[ ] 如果跌 30%，我敢加仓吗？</li>
+</ul>
+<h3>15.4 分资金规模的方案</h3>
+<p><strong>A. 资金 &lt; 50 万人民币</strong></p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心</td>
+<td>宽基指数（50%–60%）</td>
+</tr>
+<tr>
+<td>卫星</td>
+<td>低估值/高股息（20%–30%）</td>
+</tr>
+<tr>
+<td>现金</td>
+<td>10%–20%</td>
+</tr>
+<tr>
+<td>目标</td>
+<td>学会“不亏大钱”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. 资金 50 万–500 万</strong></p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>宽基</td>
+<td>40%–50%</td>
+</tr>
+<tr>
+<td>深度价值</td>
+<td>20%–30%（8–12 只）</td>
+</tr>
+<tr>
+<td>债券/现金</td>
+<td>20%–30%</td>
+</tr>
+<tr>
+<td>风控</td>
+<td>单只 ≤10%，单行业 ≤30%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. 资金 &gt; 500 万</strong></p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多资产</td>
+<td>股/债/另类</td>
+</tr>
+<tr>
+<td>特殊情形</td>
+<td>通过专业基金参与</td>
+</tr>
+<tr>
+<td>现金</td>
+<td>15%–25%</td>
+</tr>
+<tr>
+<td>治理</td>
+<td>年度复盘、压力测试</td>
+</tr>
+</tbody>
+</table>
+<h3>15.5 一个简化组合（示意）</h3>
+<table>
+<thead>
+<tr>
+<th>资产</th>
+<th style="text-align: right;">比例</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>宽基指数</td>
+<td style="text-align: right;">40%</td>
+<td>核心</td>
+</tr>
+<tr>
+<td>深度价值/特殊情形</td>
+<td style="text-align: right;">30%</td>
+<td>折价</td>
+</tr>
+<tr>
+<td>债券/现金</td>
+<td style="text-align: right;">30%</td>
+<td>安全垫/期权</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>这不是投资建议，只是演示“深度价值 + 现金”的思路。</p>
+</blockquote>
+<h3>15.6 三个最容易犯的错</h3>
+<table>
+<thead>
+<tr>
+<th>错误</th>
+<th>后果</th>
+<th>纠正</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>把“便宜”当“安全”</td>
+<td>踩价值陷阱</td>
+<td>先看“清算价值/现金流”</td>
+</tr>
+<tr>
+<td>把“现金”当“浪费”</td>
+<td>危机时没子弹</td>
+<td>把现金当“保险”</td>
+</tr>
+<tr>
+<td>把“绝对收益”当“每年正收益”</td>
+<td>一旦亏损就慌</td>
+<td>看 3–5 年滚动回报</td>
+</tr>
+</tbody>
+</table>
+<h3>15.7 一个“现金纪律”模板</h3>
+<pre><code class="language-text">现金比例 = 基础现金（10%） + 估值调整（0–30%）
+估值分位 &lt;30%：现金 5%–10%
+估值分位 30%–70%：现金 10%–20%
+估值分位 &gt;70%：现金 20%–40%
+</code></pre>
+<p><strong>作用</strong>：<strong>把“感觉贵”变成“机械规则”</strong>。你不会因为“怕错过”而满仓，也不会因为“恐慌”而清仓。</p>
+<h3>15.8 A 股实操：三个“可以用”的卡拉曼工具</h3>
+<table>
+<thead>
+<tr>
+<th>工具</th>
+<th>怎么用</th>
+<th>注意</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>安全边际表</td>
+<td>每只股票算“悲观/中性/乐观”三档</td>
+<td>悲观档折扣 ≥40% 才看</td>
+</tr>
+<tr>
+<td>现金纪律</td>
+<td>估值越贵，现金越多</td>
+<td>机械执行，不看情绪</td>
+</tr>
+<tr>
+<td>事件清单</td>
+<td>追踪分拆/重组/要约</td>
+<td>只做“看得懂”的</td>
+</tr>
+<tr>
+<td>分批买入</td>
+<td>分 3–4 批，不一次满仓</td>
+<td>留 20% 现金</td>
+</tr>
+<tr>
+<td>不杠杆</td>
+<td>不用两融/质押</td>
+<td>避免强平</td>
+</tr>
+</tbody>
+</table>
+<p><strong>一个具体流程</strong>：</p>
+<ol>
+<li>每季度更新“估值分位”，决定现金比例；</li>
+<li>在“低估行业”里找“破净/高股息/现金流健康”的 10 只；</li>
+<li>用“悲观假设”算折扣，≥40% 才进候选；</li>
+<li>分 3 批买入，单只 ≤10%；</li>
+<li>写下“什么情况下卖”（价值实现/逻辑破坏）。</li>
+</ol>
+<p><strong>一条纪律</strong>：<strong>宁可错过，不可做错</strong>。因为“错过”只是少赚，“做错”是本金永久损失。</p>
+<hr />
+<h2>16. 关键金句（30 条）</h2>
+<ol>
+<li>风险不是波动，是永久性损失。</li>
+<li>安全边际是投资的中心。</li>
+<li>只在“明显便宜”时买。</li>
+<li>现金是危机期权。</li>
+<li>绝对收益，不跟指数比。</li>
+<li>特殊情形需要专业能力。</li>
+<li>便宜不等于安全。</li>
+<li>不要用杠杆。</li>
+<li>分散，因为你不可能每次都看对。</li>
+<li>长期持有，等价值修复。</li>
+<li>谦卑，是投资者的美德。</li>
+<li>不要预测市场，要准备。</li>
+<li>机会成本是最大的成本。</li>
+<li>规模是收益的敌人。</li>
+<li>价值陷阱：便宜可能更便宜。</li>
+<li>催化剂让价值释放。</li>
+<li>不要因为“涨多了”就卖。</li>
+<li>不要因为“跌了”就买。</li>
+<li>活着，才有复利。</li>
+<li>投资是一场马拉松。</li>
+<li>找不到便宜的东西，就什么都不做。</li>
+<li>你不能在“被迫卖出”的时候，做一个好买家。</li>
+<li>价值投资 = 逆向的性格 + 计算器。</li>
+<li>现金让你在别人恐慌时，还能说“我要”。</li>
+<li>少亏，是复利的第一条规则。</li>
+<li>复杂的交易，往往藏着简单的风险。</li>
+<li>你的组合应该让你“睡得着”。</li>
+<li>不要为了“满仓”而降低标准。</li>
+<li>时间是好生意的朋友，是杠杆的敌人。</li>
+<li>最后活下来的，不是最聪明的，是最不冒险的。</li>
+</ol>
+<hr />
+<h2>17. 延伸阅读</h2>
+<ul>
+<li>《安全边际》（Margin of Safety，1991；已绝版，二手价极高）</li>
+<li>Baupost 致股东信（公开部分）</li>
+<li>卡拉曼访谈/演讲（极少，但每次都有信息量）</li>
+<li>深度价值/特殊情形经典案例</li>
+</ul>
+<hr />
+<h2>18. 一页纸总结</h2>
+<blockquote>
+<p>如果只能记一句话：<strong>他用“极度保守”的方式（现金、折价、不用杠杆），去赚“极度挑剔”的收益（特殊情形）。</strong></p>
+</blockquote>
+<ol>
+<li><strong>安全边际</strong>：价格 &lt; 价值 50%+。</li>
+<li><strong>绝对收益</strong>：不跟指数比，求不亏。</li>
+<li><strong>特殊情形</strong>：分拆/破产/重组/套利。</li>
+<li><strong>现金期权</strong>：没机会时持有现金。</li>
+<li><strong>分散</strong>：行业/资产分散。</li>
+<li><strong>风险</strong>：价值陷阱、现金拖累、专业门槛。</li>
+<li><strong>普通人</strong>：学安全边际和现金管理，别高杠杆，别碰不懂的特殊情形。</li>
+<li><strong>数学</strong>：少亏比多赚重要，因为回撤是非对称的。</li>
+<li><strong>一句话</strong>：<strong>“现金不是闲置，是你在危机里唯一还能用的‘选择权’。”</strong></li>
+<li><strong>第一步</strong>：给自己定一条“现金纪律”——估值越贵，现金越多，机械执行。</li>
+<li><strong>最重要的一句</strong>：<strong>“投资不是‘比谁赚得多’，是‘比谁活得久’。”</strong></li>
+<li><strong>自测</strong>：如果明天市场跌 40%，你有现金买吗？没有，就说明你现在“太满”了。</li>
+<li><strong>顺序</strong>：<strong>先想“怎么不亏”，再想“怎么赚”</strong>——顺序反了，钱就没了。</li>
+<li><strong>复利</strong>：<strong>不中断的 12%，胜过“三年翻倍、一年归零”的 30%。</strong> 这是所有“绝对收益”策略的底层信仰，也是它最难被长期坚持下来的根本原因之一。</li>
+<li><strong>提醒</strong>：<strong>这套方法最大的敌人不是市场，而是“你忍不住想满仓”的那种冲动。</strong></li>
+</ol>
+<hr />
+<blockquote>
+<p><strong>数据说明</strong>：本文业绩、案例来自公开资料、公司披露与权威研究，部分数字为量级估算或“公开报道口径”，口径不完全一致；算例为示意，非真实投资记录。本文不构成投资建议。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="22_people_wiki_031.html">← 马克斯深度版：用“周期 + 第二层思维”做不对称下注</a></span><span><a href="22_people_wiki_033.html">德鲁肯米勒深度版：把“流动性 + 集中 + 止损”做到极致 →</a></span></div></main>
+</div></body></html>

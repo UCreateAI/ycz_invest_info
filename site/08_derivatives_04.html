@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对冲与套利 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="08_derivatives_index.html">08 · 衍生品</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<ul>
+<li><a href="08_derivatives_00.html">衍生品全景</a></li>
+<li><a href="08_derivatives_01.html">期货与基差</a></li>
+<li><a href="08_derivatives_02.html">期权与Greeks</a></li>
+<li><a href="08_derivatives_03.html">波动率交易</a></li>
+<li><a class="cur" href="08_derivatives_04.html">对冲与套利</a></li>
+</ul></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">08 · 衍生品　·　第 5/5 篇</div><h1>对冲与套利</h1>
+<h2>1. 套保比率</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mi>h</mi><mo>&#x0002A;</mo></msup><mo>&#x0003D;</mo><mi>&#x003C1;</mi><mfrac><mrow><msub><mi>&#x003C3;</mi><mi>S</mi></msub></mrow><mrow><msub><mi>&#x003C3;</mi><mi>F</mi></msub></mrow></mfrac></mrow></math></div></p>
+<p>其中 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>&#x003C1;</mi></mrow></math> 为现货与期货的相关系数，<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>&#x003C3;</mi></mrow></math> 为波动率。</p>
+<p>含义：</p>
+<ul>
+<li>相关系数越低，需要的期货越多（但效果越差）；</li>
+<li>完全相关且同波动 → 1:1 对冲。</li>
+</ul>
+<h2>2. 对冲效果</h2>
+<p><img alt="股债对冲：70/30 组合的回撤显著小于纯股票，代价是牛市弹性" src="charts/08_derivatives/hedge_effect.png" /></p>
+<p><em>图 1　股债对冲：70/30 组合的回撤显著小于纯股票，代价是牛市弹性。标普500 与长期美债按 70/30 月度再平衡。</em></p>
+<p>70% 股票 + 30% 长债的组合：</p>
+<ul>
+<li>波动显著低于纯股票；</li>
+<li>最大回撤更小；</li>
+<li>但牛市中弹性不足。</li>
+</ul>
+<p>对冲不是"消除风险"，而是<strong>用确定的成本换取更小的不确定性</strong>。</p>
+<h2>3. 基差风险</h2>
+<p>套保无法完全消除风险，因为：</p>
+<ul>
+<li>现货与期货不完全相关（基差风险）；</li>
+<li>期货需要展期（展期风险）；</li>
+<li>极端行情下基差可能剧烈波动。</li>
+</ul>
+<p>2020 年 3 月，原油期货与现货的基差扩大到历史极值，套保者损失惨重。</p>
+<h2>4. 套利的三种类型</h2>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>逻辑</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>期现套利</td>
+<td>期货与现货价差</td>
+<td>交割、资金成本</td>
+</tr>
+<tr>
+<td>跨期套利</td>
+<td>不同月份价差</td>
+<td>展期、库存</td>
+</tr>
+<tr>
+<td>跨品种套利</td>
+<td>相关品种价差</td>
+<td>相关性变化</td>
+</tr>
+</tbody>
+</table>
+<p>套利机会通常存在于：</p>
+<ul>
+<li>流动性差的品种；</li>
+<li>制度性摩擦（涨跌停、限仓）；</li>
+<li>市场分割（内外盘、A/H）。</li>
+</ul>
+<h2>5. 统计套利</h2>
+<p>不依赖无风险套利，而是赌<strong>价差回归</strong>：</p>
+<pre><code>1. 找到历史上相关的资产对（如两只银行股）
+2. 计算价差的 z 值
+3. z &gt; 2 做空价差，z &lt; -2 做多价差
+4. 价差回归时平仓
+</code></pre>
+<p>风险：</p>
+<ul>
+<li>相关性破裂（结构性变化）；</li>
+<li>价差持续扩大（"这次不一样"）；</li>
+<li>流动性枯竭时无法平仓。</li>
+</ul>
+<p>LTCM 的失败就是统计套利的经典教训：杠杆 + 小概率事件 = 灾难。</p>
+<h2>6. 对冲基金的常见做法</h2>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th>对冲方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股票多空</td>
+<td>多好公司、空差公司</td>
+</tr>
+<tr>
+<td>市场中性</td>
+<td>对冲 Beta</td>
+</tr>
+<tr>
+<td>可转债套利</td>
+<td>多转债、空正股</td>
+</tr>
+<tr>
+<td>并购套利</td>
+<td>多被收购方、空收购方</td>
+</tr>
+<tr>
+<td>波动率套利</td>
+<td>对冲 Delta，交易 Vega</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 套保比率是怎么算的？</li>
+<li>[ ] 基差风险有多大？</li>
+<li>[ ] 套利机会是否真实（含成本后）？</li>
+<li>[ ] 相关性是否稳定？</li>
+<li>[ ] 极端情况下能否平仓？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="08_derivatives_03.html">波动率交易</a> · <strong>下一篇</strong>：<a href="09_commodities_alts_00.html">商品与另类全景</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="08_derivatives_03.html">← 波动率交易</a></span><span></span></div></main>
+</div></body></html>

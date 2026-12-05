@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>07-00 · 四周模拟营：用 1000 万虚拟资金跑一遍基金全流程 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<ul>
+<li><a href="17_quant_wiki_000.html">AI 量化对冲基金知识库</a></li>
+<li><a href="17_quant_wiki_001.html">00 · 学习地图与能力模型</a></li>
+<li><a href="17_quant_wiki_002.html">01-00 · 量化对冲基金到底是什么</a></li>
+<li><a href="17_quant_wiki_003.html">01-01 · 全球资产 × 策略家族一张图</a></li>
+<li><a href="17_quant_wiki_004.html">01-02 · 模型家族地图：从线性回归到 LLM Agent</a></li>
+<li><a href="17_quant_wiki_005.html">01-03 · 从想法到实盘的十二道闸门</a></li>
+<li><a href="17_quant_wiki_006.html">01-04 · 知识图谱与术语表</a></li>
+<li><a href="17_quant_wiki_007.html">02-00 · 全球宏观四象限：增长、通胀、利率、流动性</a></li>
+<li><a href="17_quant_wiki_008.html">02-01 · 国家、地缘政治、行业轮动与产业链</a></li>
+<li><a href="17_quant_wiki_009.html">02-02 · 九类资产适用手册</a></li>
+<li><a href="17_quant_wiki_010.html">02-03 · 跨资产相关性、Regime 与危机传导</a></li>
+<li><a href="17_quant_wiki_011.html">02-04 · 全球数据地图与宏观案例复盘</a></li>
+<li><a href="17_quant_wiki_012.html">03-00 · 策略选择决策树 + 多因子选股</a></li>
+<li><a href="17_quant_wiki_013.html">03-01 · 趋势跟踪、时序动量与 CTA</a></li>
+<li><a href="17_quant_wiki_014.html">03-02 · 统计套利：配对、协整、OU 与 PCA</a></li>
+<li><a href="17_quant_wiki_015.html">03-03 · 事件驱动、文本信号、期权波动率与尾部</a></li>
+<li><a href="17_quant_wiki_016.html">03-04 · 做市、高频与订单簿</a></li>
+<li><a href="17_quant_wiki_017.html">03-05 · 机器学习、深度学习、强化学习与 LLM Agent</a></li>
+<li><a href="17_quant_wiki_018.html">03-06 · 策略适用性矩阵与负结果博物馆</a></li>
+<li><a href="17_quant_wiki_019.html">04-00 · 资产配置第一性原理、仓位与凯利</a></li>
+<li><a href="17_quant_wiki_020.html">04-01 · 组合优化 20 法：从均值方差到 HRP</a></li>
+<li><a href="17_quant_wiki_021.html">04-02 · 17 种风险度量、回撤控制与熔断</a></li>
+<li><a href="17_quant_wiki_022.html">04-03 · 压力测试、尾部风险、交易成本与容量</a></li>
+<li><a href="17_quant_wiki_023.html">04-04 · 组合层真实案例复盘</a></li>
+<li><a href="17_quant_wiki_024.html">05-00 · 评估总纲与收益/风险指标</a></li>
+<li><a href="17_quant_wiki_025.html">05-01 · 回测偏差、PIT 与前视审计</a></li>
+<li><a href="17_quant_wiki_026.html">05-02 · DSR、PBO 与多重检验：怎么判断“不是运气”</a></li>
+<li><a href="17_quant_wiki_027.html">05-03 · 稳健性三件套、准入评级、晋级与归因</a></li>
+<li><a href="17_quant_wiki_028.html">05-04 · 负结果的价值、模型葬礼与退役流程</a></li>
+<li><a href="17_quant_wiki_029.html">06-00 · AI 原生基金：组织、五闭环、权限与自治</a></li>
+<li><a href="17_quant_wiki_030.html">06-01 · 七层架构与接口契约</a></li>
+<li><a href="17_quant_wiki_031.html">06-02 · Agent 角色手册与多智能体协作模式</a></li>
+<li><a href="17_quant_wiki_032.html">06-03 · Prompt、记忆、工具、评测与重放</a></li>
+<li><a href="17_quant_wiki_033.html">06-04 · 数据工程、特征商店、因子工厂、模型工厂</a></li>
+<li><a href="17_quant_wiki_034.html">06-05 · 执行 OMS、监控运维、合规审计</a></li>
+<li><a href="17_quant_wiki_035.html">06-06 · AI Worker 时代的人机分工与 90 天落地路线</a></li>
+<li><a class="cur" href="17_quant_wiki_036.html">07-00 · 四周模拟营：用 1000 万虚拟资金跑一遍基金全流程</a></li>
+<li><a href="17_quant_wiki_037.html">07-01 · 第 1 周：看懂一个策略</a></li>
+<li><a href="17_quant_wiki_038.html">07-02 · 第 2 周：跑通一次可复现回测</a></li>
+<li><a href="17_quant_wiki_039.html">07-03 · 第 3 周：组合构建与风控</a></li>
+<li><a href="17_quant_wiki_040.html">07-04 · 第 4 周：投委会答辩</a></li>
+<li><a href="17_quant_wiki_041.html">07-05 · 基金一日运行 + 危机周演习</a></li>
+<li><a href="17_quant_wiki_042.html">07-06 · 能力自评表与下一步</a></li>
+<li><a href="17_quant_wiki_043.html">08-00 · 项目全景：每个目录在基金里的位置</a></li>
+<li><a href="17_quant_wiki_044.html">08-01 · 数据、模型、策略资产清单</a></li>
+<li><a href="17_quant_wiki_045.html">08-02 · 关键回测结果索引（真实数字）</a></li>
+<li><a href="17_quant_wiki_046.html">08-03 · 运行手册、复现路径与已知坑</a></li>
+<li><a href="17_quant_wiki_047.html">09-00 · 文献地图与 30 篇必读</a></li>
+<li><a href="17_quant_wiki_048.html">09-01 · arXiv 检索、下载与精读模板</a></li>
+<li><a href="17_quant_wiki_049.html">09-02 · 经典书单、课程、数据源与工具</a></li>
+<li><a href="17_quant_wiki_050.html">10-00 · 公式与指标速查</a></li>
+<li><a href="17_quant_wiki_051.html">10-01 · 检查清单合集（可打印）</a></li>
+<li><a href="17_quant_wiki_052.html">10-02 · 面试题、模板与演练</a></li>
+<li><a href="17_quant_wiki_053.html">11-00 · 自上而下总框架：从全球宏观到基金组合</a></li>
+<li><a href="17_quant_wiki_054.html">11-01 · 全球增长与通胀：nowcast、surprise 与 regime 打分</a></li>
+<li><a href="17_quant_wiki_055.html">11-02 · 利率、收益率曲线与流动性：资产的“重力”</a></li>
+<li><a href="17_quant_wiki_056.html">11-03 · 汇率、资本流动与全球美元周期</a></li>
+<li><a href="17_quant_wiki_057.html">11-04 · 国家筛选：六张表、打分卡与可交易性</a></li>
+<li><a href="17_quant_wiki_058.html">11-05 · 行业轮动与产业链：从景气到瓶颈</a></li>
+<li><a href="17_quant_wiki_059.html">11-06 · 地缘政治事件图谱：从新闻到仓位</a></li>
+<li><a href="17_quant_wiki_060.html">11-07 · 战略配置 SAA 与战术偏离 TAA：从观点到权重</a></li>
+<li><a href="17_quant_wiki_061.html">11-08 · Regime 与策略匹配：什么市场用什么策略</a></li>
+<li><a href="17_quant_wiki_062.html">11-09 · 自上而下组合案例：从 2026 全球判断到 1000 万组合</a></li>
+<li><a href="17_quant_wiki_063.html">11-10 · 自上而下检查清单、数据字典与决策日志</a></li>
+<li><a href="17_quant_wiki_064.html">12-00 · 自下而上总框架：从数据/代码到基金</a></li>
+<li><a href="17_quant_wiki_065.html">12-01 · 数据管线实战：market.db、PIT 与数据证书</a></li>
+<li><a href="17_quant_wiki_066.html">12-02 · 因子研究实战：从表达式到 IC 报告</a></li>
+<li><a href="17_quant_wiki_067.html">12-03 · 模型训练实战：LightGBM、标签、走前验证与模型注册</a></li>
+<li><a href="17_quant_wiki_068.html">12-04 · 回测引擎实战：撮合、费用、T+1 与对账</a></li>
+<li><a href="17_quant_wiki_069.html">12-05 · 组合优化实战：从信号到权重与约束</a></li>
+<li><a href="17_quant_wiki_070.html">12-06 · 风险引擎实战：限额、预检、熔断与压力测试</a></li>
+<li><a href="17_quant_wiki_071.html">12-07 · 执行 OMS 实战：订单生命周期、切片与对账</a></li>
+<li><a href="17_quant_wiki_072.html">12-08 · Agent 编排实战：FundCycle、DAG、调度器与工具权限</a></li>
+<li><a href="17_quant_wiki_073.html">12-09 · 基金模拟实战：组织、多模型、资本分配与赛季</a></li>
+<li><a href="17_quant_wiki_074.html">12-10 · 从模型到基金：一个模型的“成人礼”</a></li>
+<li><a href="17_quant_wiki_075.html">12-11 · 自下而上检查清单：代码、复现、测试与发布</a></li>
+<li><a href="17_quant_wiki_076.html">13-00 · 盈利策略与模型实战榜（先读这页）</a></li>
+<li><a href="17_quant_wiki_077.html">13-01 · 资产实战手册：每类资产到底怎么赚钱</a></li>
+<li><a href="17_quant_wiki_078.html">13-02 · 策略卡：18 个值得先研究的盈利策略</a></li>
+<li><a href="17_quant_wiki_079.html">13-03 · 模型卡：从线性回归到 LLM Agent，哪些模型真的能赚钱</a></li>
+<li><a href="17_quant_wiki_080.html">13-04 · 组合配方：为什么“拼起来”比“选最强”更赚钱</a></li>
+<li><a href="17_quant_wiki_081.html">13-05 · 风险与失败手册：先想清楚怎么亏，再想怎么赚</a></li>
+<li><a href="17_quant_wiki_082.html">13-06 · 运行手册：从回测到模拟盘，怎么跑、怎么复现</a></li>
+<li><a href="17_quant_wiki_083.html">13-07 · 数字审计：同一策略为什么会有三个收益？</a></li>
+<li><a href="17_quant_wiki_084.html">14 · 自有资金量化闭环</a></li>
+<li><a href="17_quant_wiki_085.html">14-00 · 自有资金闭环：定义、六环与七个常见错误</a></li>
+<li><a href="17_quant_wiki_086.html">14-01 · 资金分层、生存线与回撤承受力</a></li>
+<li><a href="17_quant_wiki_087.html">14-02 · 账户、券商与权限：自有资金的基础设施</a></li>
+<li><a href="17_quant_wiki_088.html">14-03 · 现金、流动性与资金效率</a></li>
+<li><a href="17_quant_wiki_089.html">14-04 · 杠杆、融资与资金成本</a></li>
+<li><a href="17_quant_wiki_090.html">14-05 · 税务、成本基准与盈亏台账</a></li>
+<li><a href="17_quant_wiki_091.html">14-06 · 绩效衡量：TWR、MWR 与机会成本</a></li>
+<li><a href="17_quant_wiki_092.html">14-07 · 个人风控与心理：人是最脆弱的环节</a></li>
+<li><a href="17_quant_wiki_093.html">14-08 · 小资金执行：成本、时点与故障处理</a></li>
+<li><a href="17_quant_wiki_094.html">14-09 · 法律边界：自有资金 vs 代客理财</a></li>
+<li><a href="17_quant_wiki_095.html">14-10 · 日常运行手册与复盘节奏</a></li>
+<li><a href="17_quant_wiki_096.html">14-11 · 从自有资金到家族办公室 / 私募基金</a></li>
+<li><a href="17_quant_wiki_097.html">14-12 · 知识缺口清单与补齐路线</a></li>
+<li><a href="17_quant_wiki_098.html">14-13 · 一页纸速查（打印版）</a></li>
+<li><a href="17_quant_wiki_099.html">14 · 模板使用说明</a></li>
+<li><a href="17_quant_wiki_100.html">月度报告模板（YYYY-MM）</a></li>
+</ul></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">17 · 量化基金知识库　·　第 37/101 篇　·　专题文库：ai_quant_fund_know/07_simulation/00_four_week_bootcamp.md</div><h1>07-00 · 四周模拟营：用 1000 万虚拟资金跑一遍基金全流程</h1>
+<blockquote>
+<p>目标：<strong>不只看书，而是用本项目真实数据/模型，模拟一只小型量化对冲基金从研究到投委会的全流程。</strong><br />
+你扮演：基金经理 + 研究员 + 风控 + 投委会主席（一个人分饰多角，但按角色分离做决策）。<br />
+最终产出：一份可答辩的基金方案 + 一套可复现的证据链。</p>
+</blockquote>
+<hr />
+<h2>1. 模拟设定</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>设定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>初始资金</td>
+<td>1000 万人民币（虚拟）</td>
+</tr>
+<tr>
+<td>市场</td>
+<td>A 股 + ETF + 债券/商品（可用本项目数据）</td>
+</tr>
+<tr>
+<td>基准</td>
+<td>沪深 300</td>
+</tr>
+<tr>
+<td>目标</td>
+<td>年化 8–12%，MDD ≤15%，Sharpe ≥1.0</td>
+</tr>
+<tr>
+<td>周期</td>
+<td>4 周（每周 5–10 小时）</td>
+</tr>
+<tr>
+<td>数据</td>
+<td>本项目 <code>ai_trading_sim/data/market.db</code>、<code>ai_data_miner</code>、qlib bin</td>
+</tr>
+<tr>
+<td>工具</td>
+<td>Python/pandas/qlib/本项目脚本</td>
+</tr>
+<tr>
+<td>输出</td>
+<td>策略卡、回测报告、组合方案、风险报告、投委会材料</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. 四周路线</h2>
+<table>
+<thead>
+<tr>
+<th>周</th>
+<th>主题</th>
+<th>关键任务</th>
+<th>产出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>看懂一个策略</td>
+<td>选一个策略，拆解收益/风险/失效</td>
+<td>策略卡</td>
+</tr>
+<tr>
+<td>2</td>
+<td>跑通一次回测</td>
+<td>复现/改造一个回测，查 PIT/成本</td>
+<td>回测报告</td>
+</tr>
+<tr>
+<td>3</td>
+<td>组合与风控</td>
+<td>3–5 个策略组合，风险预算/熔断</td>
+<td>组合方案 + 风险报告</td>
+</tr>
+<tr>
+<td>4</td>
+<td>投委会答辩</td>
+<td>汇总证据，回答质疑，给 A/B/C</td>
+<td>投委会材料</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 评分标准（100 分）</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th style="text-align: right;">分值</th>
+<th>评分点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据/PIT</td>
+<td style="text-align: right;">15</td>
+<td>是否 PIT、是否查前视/幸存者</td>
+</tr>
+<tr>
+<td>策略逻辑</td>
+<td style="text-align: right;">15</td>
+<td>收益来源、谁在亏、失效条件</td>
+</tr>
+<tr>
+<td>回测口径</td>
+<td style="text-align: right;">20</td>
+<td>T+1/成本/涨跌停/停牌/成交量</td>
+</tr>
+<tr>
+<td>稳健性</td>
+<td style="text-align: right;">15</td>
+<td>分窗/参数/滑点/种子</td>
+</tr>
+<tr>
+<td>统计审计</td>
+<td style="text-align: right;">10</td>
+<td>trials_n/DSR/PBO</td>
+</tr>
+<tr>
+<td>组合/风控</td>
+<td style="text-align: right;">15</td>
+<td>相关性/仓位/熔断/压力</td>
+</tr>
+<tr>
+<td>表达/答辩</td>
+<td style="text-align: right;">10</td>
+<td>清晰、诚实、能回答质疑</td>
+</tr>
+</tbody>
+</table>
+<p><strong>及格线</strong>：60；<strong>优秀</strong>：85+。<br />
+<strong>一票否决</strong>：发现前视/编造数据/无法复现/无风控。</p>
+<hr />
+<h2>4. 每周交付模板</h2>
+<h3>4.1 第 1 周：策略卡</h3>
+<pre><code class="language-markdown"># 策略卡：&lt;名称&gt;
+## 1. 一句话
+## 2. 收益来源（beta/风格/α/执行）
+## 3. 谁在亏钱/为什么持续
+## 4. 数据与 PIT
+## 5. 规则（信号/入场/出场/仓位）
+## 6. 成本/容量
+## 7. 失效条件
+## 8. 本项目/论文证据
+## 9. 我的疑问
+</code></pre>
+<h3>4.2 第 2 周：回测报告</h3>
+<pre><code class="language-markdown"># 回测报告：&lt;策略&gt;
+## 1. 口径（区间/池/成本/执行）
+## 2. 结果（累计/年化/Sharpe/MDD/换手）
+## 3. 分窗/分年
+## 4. 交易统计（笔数/胜率/PF/单笔占比）
+## 5. PIT/前视审计
+## 6. 成本敏感性（0/10/20bps）
+## 7. 参数邻档
+## 8. 结论（可用/观察/淘汰）
+</code></pre>
+<h3>4.3 第 3 周：组合方案</h3>
+<pre><code class="language-markdown"># 组合方案：&lt;名称&gt;
+## 1. 目标（收益/风险/回撤）
+## 2. 资产/策略与权重
+## 3. 风险预算/相关性
+## 4. 再平衡/成本
+## 5. 熔断/压力测试
+## 6. 预期表现（不是承诺）
+## 7. 失效条件
+</code></pre>
+<h3>4.4 第 4 周：投委会材料</h3>
+<pre><code class="language-markdown"># 投委会：&lt;基金/策略&gt;
+## 1. 一句话
+## 2. 收益来源
+## 3. 数据/PIT
+## 4. 回测/稳健性/统计
+## 5. 组合/风险/容量
+## 6. 失败条件/熔断
+## 7. 晋级计划
+## 8. 结论：A/B/C + 条件
+## 9. 反方观点（必须写）
+</code></pre>
+<hr />
+<h2>5. 角色分离（一人分饰，但要换帽子）</h2>
+<table>
+<thead>
+<tr>
+<th>角色</th>
+<th>你要问的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究员</td>
+<td>这个策略为什么赚钱？</td>
+</tr>
+<tr>
+<td>数据工程师</td>
+<td>数据 PIT 吗？覆盖够吗？</td>
+</tr>
+<tr>
+<td>回测工程师</td>
+<td>成本/撮合/约束对吗？</td>
+</tr>
+<tr>
+<td>批评者</td>
+<td>这可能只是运气/过拟合吗？</td>
+</tr>
+<tr>
+<td>风控</td>
+<td>最坏情况会怎样？</td>
+</tr>
+<tr>
+<td>基金经理</td>
+<td>配多少钱？和现有策略相关吗？</td>
+</tr>
+<tr>
+<td>投委会主席</td>
+<td>证据够吗？该 A/B/C？</td>
+</tr>
+</tbody>
+</table>
+<p><strong>规则</strong>：每个角色至少写 3 个问题，不能只用一个视角。</p>
+<hr />
+<h2>6. 可用工具/脚本</h2>
+<table>
+<thead>
+<tr>
+<th>任务</th>
+<th>路径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 股 PIT 数据</td>
+<td><code>ai_invest/ai_trading_sim/data/market.db</code></td>
+</tr>
+<tr>
+<td>全球宏观数据</td>
+<td><code>ai_invest/ai_data_miner/</code></td>
+</tr>
+<tr>
+<td>多因子回测</td>
+<td><code>ai_invest/ai_trading_quant/run_quant_strategies.py</code></td>
+</tr>
+<tr>
+<td>多因子 10 策略</td>
+<td><code>ai_invest/ai_trading_factors/run_all.py</code></td>
+</tr>
+<tr>
+<td>历史基金 28 策略</td>
+<td><code>ai_invest/ai_history_fund/run_all.py</code></td>
+</tr>
+<tr>
+<td>20 种组合方法</td>
+<td><code>ai_invest/ai_trading/ai_model_trading_method/common/runner.py</code></td>
+</tr>
+<tr>
+<td>模型准入/组合</td>
+<td><code>ai_invest/ai_trading/portfolio/</code></td>
+</tr>
+<tr>
+<td>全球资产回测</td>
+<td><code>ai_invest/ai_trading/ai_models_global/run_global.py</code></td>
+</tr>
+<tr>
+<td>模拟基金</td>
+<td><code>ai_invest/ai_trading_sim/</code></td>
+</tr>
+<tr>
+<td>论文</td>
+<td><code>ai_invest/ai_trading_agents/design/papers/</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. 成功标准</h2>
+<ol>
+<li>你能用一句话说清策略赚什么钱；</li>
+<li>你能指出至少 3 个失效条件；</li>
+<li>你的回测能复现（同数据/同配置）；</li>
+<li>你查过 PIT/前视/幸存者；</li>
+<li>你扣了成本，做了分窗/参数/滑点；</li>
+<li>你知道组合的相关性/容量/风险；</li>
+<li>你能回答“为什么不是运气”；</li>
+<li>你敢给 C（如果证据不够）。</li>
+</ol>
+<hr />
+<h2>8. 下一步</h2>
+<ul>
+<li>第 1 周：去 <a href="17_quant_wiki_037.html">07_simulation/01_week1_understand_strategy.md</a></li>
+<li>第 2 周：去 <a href="17_quant_wiki_038.html">07_simulation/02_week2_run_backtest.md</a></li>
+<li>第 3 周：去 <a href="17_quant_wiki_039.html">07_simulation/03_week3_portfolio_risk.md</a></li>
+<li>第 4 周：去 <a href="17_quant_wiki_040.html">07_simulation/04_week4_investment_committee.md</a></li>
+</ul>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="17_quant_wiki_035.html">← 06-06 · AI Worker 时代的人机分工与 90 天落地路线</a></span><span><a href="17_quant_wiki_037.html">07-01 · 第 1 周：看懂一个策略 →</a></span></div></main>
+</div></body></html>

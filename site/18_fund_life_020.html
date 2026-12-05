@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>19 · 与 aiinvest 系统的映射 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<ul>
+<li><a href="18_fund_life_000.html">AI 量化对冲基金 · 全生命周期操作手册</a></li>
+<li><a href="18_fund_life_001.html">00 · 总览：一只量化对冲基金的一生</a></li>
+<li><a href="18_fund_life_002.html">01 · 创立：从 0 到第一只产品</a></li>
+<li><a href="18_fund_life_003.html">02 · 团队与分工：谁干什么</a></li>
+<li><a href="18_fund_life_004.html">03 · 研究：从想法到因子到模型</a></li>
+<li><a href="18_fund_life_005.html">04 · 回测：从可信回测到样本外</a></li>
+<li><a href="18_fund_life_006.html">05 · 策略上线：从模拟到实盘</a></li>
+<li><a href="18_fund_life_007.html">06 · 募资：从自有资金到 LP</a></li>
+<li><a href="18_fund_life_008.html">07 · 交易执行：从信号到成交</a></li>
+<li><a href="18_fund_life_009.html">08 · 风险管理：中台怎么管</a></li>
+<li><a href="18_fund_life_010.html">09 · 资金管理：现金与流动性</a></li>
+<li><a href="18_fund_life_011.html">10 · 仓位管理：从单笔到组合</a></li>
+<li><a href="18_fund_life_012.html">11 · 盈利模式：钱到底从哪来</a></li>
+<li><a href="18_fund_life_013.html">12 · 规模化：从 1 亿到 10 亿的坎</a></li>
+<li><a href="18_fund_life_014.html">13 · 基金运营：后台与合规</a></li>
+<li><a href="18_fund_life_015.html">14 · 闭环：一年四季的运营节奏</a></li>
+<li><a href="18_fund_life_016.html">15 · 案例：星火量化三年账本</a></li>
+<li><a href="18_fund_life_017.html">16 · 失败与红线：怎么死掉的</a></li>
+<li><a href="18_fund_life_018.html">17 · 指标与仪表盘：每天看什么</a></li>
+<li><a href="18_fund_life_019.html">18 · 落地清单：90 天与 365 天</a></li>
+<li><a class="cur" href="18_fund_life_020.html">19 · 与 aiinvest 系统的映射</a></li>
+<li><a href="18_fund_life_021.html">20 · AI 驱动：人机分工与 Agent 体系</a></li>
+<li><a href="18_fund_life_022.html">附录 A · 术语表</a></li>
+</ul></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">18 · 量化基金的一生　·　第 21/23 篇　·　专题文库：ai_quant_fund_lifetime/19_与ai_invest系统的映射.md</div><h1>19 · 与 ai_invest 系统的映射</h1>
+<blockquote>
+<p>这一篇讲<strong>书里的每个动作，对应仓库里的哪段代码；哪些已有、哪些还缺</strong>。<br />
+目的：让手册能"落地"，而不是停留在 PPT。</p>
+</blockquote>
+<hr />
+<h2>1. 一张能力矩阵</h2>
+<table>
+<thead>
+<tr>
+<th>基金环节</th>
+<th>仓库位置</th>
+<th>状态</th>
+<th>缺口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据接入/清洗</td>
+<td><code>ai_trading_data/atd/</code>、<code>ai_data_miner/</code></td>
+<td>✅ 强</td>
+<td>分钟/tick 覆盖、双源校验</td>
+</tr>
+<tr>
+<td>数据治理/血缘</td>
+<td><code>engine/{lineage,quality,data_certificate,data_audit}.py</code></td>
+<td>✅ 中上</td>
+<td>SLA 看板</td>
+</tr>
+<tr>
+<td>PIT/复权/成分</td>
+<td><code>engine/{pit,adjustment,membership,global_membership}.py</code></td>
+<td>✅ 强</td>
+<td>更长官方历史</td>
+</tr>
+<tr>
+<td>因子库</td>
+<td><code>ai_trading/ai_factors/</code>、<code>ai_trading_quant/</code></td>
+<td>✅ 强</td>
+<td>因子平台化/衰减监控</td>
+</tr>
+<tr>
+<td>模型训练/注册</td>
+<td><code>engine/{model_registry,model_card,training,inference}.py</code>、<code>ai_trading/ai_model/</code></td>
+<td>✅ 强</td>
+<td>实验管理/一键复现</td>
+</tr>
+<tr>
+<td>回测</td>
+<td><code>ai_trading_quant/</code>、<code>engine/{simulator,matching,intraday,l3}.py</code></td>
+<td>🟡 强但碎片</td>
+<td><strong>统一核心引擎</strong></td>
+</tr>
+<tr>
+<td>组合优化</td>
+<td><code>ai_trading/ai_model_trading_method/</code></td>
+<td>🟡 研究可用</td>
+<td><strong>生产级优化器</strong></td>
+</tr>
+<tr>
+<td>风控限额</td>
+<td><code>engine/{risk,pre_trade_risk}.py</code>、<code>org_charter.py</code></td>
+<td>✅ 核心</td>
+<td>Barra/压力测试</td>
+</tr>
+<tr>
+<td>风险归因</td>
+<td><code>engine/{attribution,factor_attribution,attribution_risk}.py</code></td>
+<td>✅ 中上</td>
+<td>风险模型</td>
+</tr>
+<tr>
+<td>执行/OMS/TCA</td>
+<td><code>ai_trading_ops/{oms,tca,reconcile}.py</code>、<code>engine/{orders,lifecycle}.py</code></td>
+<td>🟡 最小可用</td>
+<td>算法单/真实券商</td>
+</tr>
+<tr>
+<td>模拟盘/影子</td>
+<td><code>ai_trading_sim/{engine,ui,ui/desktop}</code>、<code>engine/shadow.py</code></td>
+<td>✅ 强</td>
+<td>真实行情接入</td>
+</tr>
+<tr>
+<td>实盘</td>
+<td><code>ai_trading/live_trading_app/</code>、<code>engine/broker_gateway.py</code>（Mock）</td>
+<td>🔴 半自动</td>
+<td><strong>真实券商网关</strong></td>
+</tr>
+<tr>
+<td>评估/准入</td>
+<td><code>engine/{statistics,multiple_testing,evaluation}.py</code>、<code>ai_trading_ops/{trials,holdout}.py</code></td>
+<td>✅ 强</td>
+<td>真正启用 holdout</td>
+</tr>
+<tr>
+<td>组织/治理</td>
+<td><code>engine/aqo*.py</code>、<code>design/ai_quant_org/</code></td>
+<td>✅ 框架</td>
+<td>UI/审批中心</td>
+</tr>
+<tr>
+<td>报告</td>
+<td><code>engine/{report,report_html,report_compare}.py</code></td>
+<td>✅ 强</td>
+<td>投资人版模板</td>
+</tr>
+<tr>
+<td><strong>基金会计/份额</strong></td>
+<td><code>ai_fund_ops/{ledger,valuation,transfer_agent}.py</code></td>
+<td>🟡 骨架</td>
+<td>总账/估值/TA 已可跑，缺托管对账/多份额类别</td>
+</tr>
+<tr>
+<td><strong>费用计提</strong></td>
+<td><code>ai_fund_ops/fees.py</code></td>
+<td>🟡 骨架</td>
+<td>管理费/托管费/业绩报酬/高水位已实现</td>
+</tr>
+<tr>
+<td><strong>合规/适当性</strong></td>
+<td><code>ai_trading_projects/quant_bridge_mvp/app/compliance.py</code></td>
+<td>🔴 原型</td>
+<td><strong>KYC/AML/双录</strong></td>
+</tr>
+<tr>
+<td><strong>披露/投资者门户</strong></td>
+<td><code>quant_bridge_mvp/</code></td>
+<td>🔴 弱</td>
+<td><strong>月报/季报/门户</strong></td>
+</tr>
+<tr>
+<td><strong>生产调度/监控</strong></td>
+<td><code>atd/scheduler.py</code>、<code>agent_scheduler.py</code>、<code>alerts.py</code></td>
+<td>🟡 部分</td>
+<td><strong>交易日 DAG + 监控</strong></td>
+</tr>
+<tr>
+<td><strong>容量/冲击模型</strong></td>
+<td>—</td>
+<td>❌ 缺</td>
+<td><strong>容量曲线</strong></td>
+</tr>
+<tr>
+<td>募资/IR</td>
+<td><code>ai_trading_projects/design/</code>、<code>quant_bridge_mvp/</code></td>
+<td>🟡 设计+原型</td>
+<td>生产化</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. 按生命周期的映射</h2>
+<h3>2.1 创立（第 01 章）</h3>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>仓库支持</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>团队/组织设计</td>
+<td><code>design/ai_quant_org/02_量化组织模型与生命周期.md</code></td>
+</tr>
+<tr>
+<td>产品条款/合规</td>
+<td><code>ai_trading_projects/design/08_合规风控与安全.md</code></td>
+</tr>
+<tr>
+<td>主体/系统架构</td>
+<td><code>ai_trading_sim/design/02_总体架构与技术选型.md</code></td>
+</tr>
+</tbody>
+</table>
+<h3>2.2 研究（第 03 章）</h3>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>仓库支持</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>因子库</td>
+<td><code>ai_trading/ai_factors/</code>（Alpha101/GTJA191/style/ta）</td>
+</tr>
+<tr>
+<td>因子评估</td>
+<td><code>ai_factors/eval_ic.py</code>、<code>ai_trading_quant/factor_ic.py</code></td>
+</tr>
+<tr>
+<td>模型训练</td>
+<td><code>ai_trading/ai_model/</code>、<code>engine/training.py</code></td>
+</tr>
+<tr>
+<td>模型注册/卡片</td>
+<td><code>engine/model_registry.py</code>、<code>model_card.py</code></td>
+</tr>
+<tr>
+<td>试验账本</td>
+<td><code>ai_trading_ops/trials.py</code></td>
+</tr>
+<tr>
+<td>Agent 研究</td>
+<td><code>design/ai_quant_org/05_研究进化与模型策略闭环.md</code></td>
+</tr>
+</tbody>
+</table>
+<h3>2.3 回测（第 04 章）</h3>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>仓库支持</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PIT/复权</td>
+<td><code>engine/pit.py</code>、<code>adjustment.py</code></td>
+</tr>
+<tr>
+<td>撮合</td>
+<td><code>engine/matching.py</code>、<code>intraday.py</code>、<code>l3.py</code></td>
+</tr>
+<tr>
+<td>回测驱动</td>
+<td><code>ai_trading_quant/run_quant_strategies.py</code>、<code>engine/simulator.py</code></td>
+</tr>
+<tr>
+<td>统计检验</td>
+<td><code>engine/statistics.py</code>、<code>multiple_testing.py</code></td>
+</tr>
+<tr>
+<td>holdout</td>
+<td><code>ai_trading_ops/holdout.py</code></td>
+</tr>
+<tr>
+<td>对账/TCA</td>
+<td><code>ai_trading_ops/reconcile.py</code>、<code>tca.py</code></td>
+</tr>
+</tbody>
+</table>
+<h3>2.4 实盘（第 05、07 章）</h3>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>仓库支持</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>模拟盘</td>
+<td><code>ai_trading_sim/ui/</code>（12 面板）、<code>engine/simulator.py</code></td>
+</tr>
+<tr>
+<td>影子交易</td>
+<td><code>engine/shadow.py</code>、<code>realtime.py</code></td>
+</tr>
+<tr>
+<td>订单/生命周期</td>
+<td><code>engine/orders.py</code>、<code>lifecycle.py</code></td>
+</tr>
+<tr>
+<td>券商通道</td>
+<td><code>engine/channels.py</code>、<code>broker_gateway.py</code>（Mock，需接真实）</td>
+</tr>
+<tr>
+<td>OMS</td>
+<td><code>ai_trading_ops/oms.py</code></td>
+</tr>
+<tr>
+<td>实盘半自动</td>
+<td><code>ai_trading/live_trading_app/</code></td>
+</tr>
+</tbody>
+</table>
+<h3>2.5 风控（第 08 章）</h3>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>仓库支持</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>限额</td>
+<td><code>engine/risk.py</code>、<code>pre_trade_risk.py</code></td>
+</tr>
+<tr>
+<td>风险偏好</td>
+<td><code>engine/org_charter.py</code></td>
+</tr>
+<tr>
+<td>暴露</td>
+<td><code>engine/factor_model.py</code>（轻量）</td>
+</tr>
+<tr>
+<td>风险归因</td>
+<td><code>engine/attribution_risk.py</code></td>
+</tr>
+<tr>
+<td>风险预算</td>
+<td><code>engine/capital_alloc.py</code></td>
+</tr>
+<tr>
+<td>熔断</td>
+<td><code>engine/kill_switch.py</code>、<code>live_gate.py</code></td>
+</tr>
+<tr>
+<td>对账</td>
+<td><code>ai_trading_ops/reconcile.py</code>、<code>engine/reconcile.py</code></td>
+</tr>
+</tbody>
+</table>
+<h3>2.6 资金/仓位（第 09、10 章）</h3>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>仓库支持</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>账户/NAV</td>
+<td><code>engine/account.py</code>、<code>multi_asset.py</code></td>
+</tr>
+<tr>
+<td>费用</td>
+<td><code>engine/fees.py</code></td>
+</tr>
+<tr>
+<td>汇率/交收</td>
+<td><code>engine/fx.py</code>、<code>settlement.py</code></td>
+</tr>
+<tr>
+<td>组合约束</td>
+<td><code>engine/portfolio_policy.py</code></td>
+</tr>
+<tr>
+<td>再平衡</td>
+<td><code>engine/rebalance.py</code></td>
+</tr>
+<tr>
+<td>仓位方法</td>
+<td><code>ai_trading/ai_model_trading_method/</code></td>
+</tr>
+</tbody>
+</table>
+<h3>2.7 运营/合规（第 13 章）</h3>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>仓库支持</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>合规原型</td>
+<td><code>quant_bridge_mvp/app/compliance.py</code></td>
+</tr>
+<tr>
+<td>审计/留痕</td>
+<td><code>engine/aqo_store.py</code>（哈希链）、<code>lineage.py</code></td>
+</tr>
+<tr>
+<td>报告</td>
+<td><code>engine/report.py</code>、<code>report_html.py</code></td>
+</tr>
+<tr>
+<td><strong>会计/份额/费用</strong></td>
+<td>🟡 <code>ai_fund_ops/</code> 骨架已落地（记账/估值/TA/费用/日终/批量/对账/SQLite/月报，83 个测试）</td>
+</tr>
+</tbody>
+</table>
+<h3>2.8 闭环/指标（第 14、17 章）</h3>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>仓库支持</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>指标</td>
+<td><code>engine/metrics.py</code></td>
+</tr>
+<tr>
+<td>归因</td>
+<td><code>engine/attribution*.py</code></td>
+</tr>
+<tr>
+<td>评分卡</td>
+<td><code>engine/scorecard.py</code></td>
+</tr>
+<tr>
+<td>组织闭环</td>
+<td><code>engine/org_loop.py</code>、<code>league.py</code></td>
+</tr>
+<tr>
+<td>报告</td>
+<td><code>engine/report*.py</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 还需要新建/补齐的系统</h2>
+<table>
+<thead>
+<tr>
+<th>系统</th>
+<th>目录</th>
+<th>状态</th>
+<th>最小功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基金会计/总账</td>
+<td><code>ai_invest/ai_fund_ops/</code></td>
+<td>🟡 骨架</td>
+<td>复式记账、科目、试算平衡</td>
+</tr>
+<tr>
+<td>估值/净值</td>
+<td><code>ai_invest/ai_fund_ops/valuation.py</code></td>
+<td>🟡 骨架</td>
+<td>持仓估值、NAV、单位净值</td>
+</tr>
+<tr>
+<td>份额登记（TA）</td>
+<td><code>ai_invest/ai_fund_ops/transfer_agent.py</code></td>
+<td>🟡 骨架</td>
+<td>申赎、分红、转让、锁定期</td>
+</tr>
+<tr>
+<td>费用计提</td>
+<td><code>ai_invest/ai_fund_ops/fees.py</code></td>
+<td>🟡 骨架</td>
+<td>管理费/托管费/业绩报酬/高水位</td>
+</tr>
+<tr>
+<td>日终结算</td>
+<td><code>ai_invest/ai_fund_ops/daily_close.py</code></td>
+<td>🟡 骨架</td>
+<td>估值→费用→净值→分录</td>
+</tr>
+<tr>
+<td>批量日终</td>
+<td><code>ai_invest/ai_fund_ops/batch.py</code></td>
+<td>🟡 骨架</td>
+<td>逐日滚动/累计费用/高水位</td>
+</tr>
+<tr>
+<td>托管对账</td>
+<td><code>ai_invest/ai_fund_ops/reconcile.py</code></td>
+<td>🟡 骨架</td>
+<td>逐字段/逐持仓差异</td>
+</tr>
+<tr>
+<td>托管文件导入</td>
+<td><code>ai_invest/ai_fund_ops/custodian.py</code></td>
+<td>🟡 骨架</td>
+<td>CSV 汇总/持仓 + 字段别名</td>
+</tr>
+<tr>
+<td>持久化</td>
+<td><code>ai_invest/ai_fund_ops/sqlite_store.py</code></td>
+<td>🟡 骨架</td>
+<td>SQLite 分录/份额/文档</td>
+</tr>
+<tr>
+<td>月报/季报</td>
+<td><code>ai_invest/ai_fund_ops/monthly_report.py</code></td>
+<td>🟡 骨架</td>
+<td>收益/波动/回撤/归因模板</td>
+</tr>
+<tr>
+<td>合规中台</td>
+<td><code>ai_invest/ai_compliance/</code></td>
+<td>❌ 待建</td>
+<td>KYC/适当性/AML/投资限制</td>
+</tr>
+<tr>
+<td>实盘执行</td>
+<td><code>ai_invest/ai_execution/</code></td>
+<td>❌ 待建</td>
+<td>券商适配器/算法单/冲击</td>
+</tr>
+<tr>
+<td>风险中台</td>
+<td><code>ai_invest/ai_risk_center/</code></td>
+<td>❌ 待建</td>
+<td>Barra/协方差/压力测试</td>
+</tr>
+<tr>
+<td>调度监控</td>
+<td><code>ai_invest/ai_platform_ops/</code></td>
+<td>❌ 待建</td>
+<td>交易日 DAG/告警</td>
+</tr>
+<tr>
+<td>实验管理</td>
+<td><code>ai_invest/ai_platform_ops/</code></td>
+<td>❌ 待建</td>
+<td>数据版本/复现/模型仓库</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><code>ai_fund_ops</code> 是<strong>口径正确的骨架</strong>，不是生产级系统；边界见其 README 第 7 节。<br />
+详细缺口分析见本书 README 与 <code>ai_invest/ai_trading_doc/11_薄弱点诊断与改进路线图.md</code>。</p>
+</blockquote>
+<hr />
+<h2>4. 一条最小可运行链路（命令级）</h2>
+<pre><code class="language-powershell"># 1. 环境
+cd ai_invest\ai_trading_sim
+$env:PYTHONIOENCODING='utf-8'
+
+# 2. 单模型日线模拟
+python -m engine.cli simulate --input sim.json --out result.json --md result.md
+
+# 3. 多模型基金模拟（含项目/分支）
+python -m engine.cli fund-run --input fund.json --root projects/demo --out out.json
+
+# 4. CN 日线闭环（同步→审计→模拟→归因→报告）
+python -m engine.cli cn-loop --input cn.json --out cn_result.json
+
+# 5. P0 自检（holdout/trials/OMS/对账/TCA）
+cd ..\ai_trading_ops
+python run_p0.py --sid mf_blend --account 1000000
+</code></pre>
+<p><strong>说明</strong>：具体参数以各目录 README 为准；<code>sim.json</code>/<code>fund.json</code>/<code>cn.json</code> 需要按 schema 填写。</p>
+<hr />
+<h2>5. 从"模拟"到"真实基金"还差什么</h2>
+<pre><code class="language-text">模拟盘（已有）
+  │
+  ├─ 真实券商网关（缺）
+  ├─ 基金会计/TA（🟡 骨架已落地 ai_fund_ops）
+  ├─ 合规/适当性（原型）
+  ├─ 容量/冲击模型（缺）
+  ├─ 生产调度/监控（部分）
+  └─ 投资人披露/门户（弱）
+  ▼
+真实基金（目标）
+</code></pre>
+<p><strong>优先级</strong>（与第 18 章一致）：</p>
+<table>
+<thead>
+<tr>
+<th>优先级</th>
+<th>系统</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P0</td>
+<td>统一回测引擎、holdout、真实券商、前置风控、容量模型</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>基金会计/TA/费用、合规/AML、Barra/压力测试、生产调度</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>投资者门户、税务、异常交易监控、灾备</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>6. 一页纸总结</h2>
+<pre><code class="language-text">ai_invest 已有的：
+  数据 + PIT + 因子 + 模型 + 回测 + 模拟 + 归因 + 组织
+
+ai_invest 还缺的：
+  基金后台（会计/份额/费用）
+  + 合规中台（KYC/适当性/AML）
+  + 真实执行（券商/算法单/冲击）
+  + 风险中台（Barra/压力测试）
+  + 生产运维（调度/监控/灾备）
+</code></pre>
+<blockquote>
+<p><strong>把"研究平台"变成"基金"，差的不是策略，是后台、合规和执行。</strong></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="18_fund_life_019.html">← 18 · 落地清单：90 天与 365 天</a></span><span><a href="18_fund_life_021.html">20 · AI 驱动：人机分工与 Agent 体系 →</a></span></div></main>
+</div></body></html>

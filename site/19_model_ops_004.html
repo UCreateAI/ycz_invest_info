@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04 · 停机不停评：影子账本与暂停期评估 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="19_model_ops_index.html">19 · 模型运维</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<ul>
+<li><a href="19_model_ops_000.html">AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></li>
+<li><a href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></li>
+<li><a href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警</a></li>
+<li><a href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></li>
+<li><a class="cur" href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估</a></li>
+<li><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></li>
+<li><a href="19_model_ops_006.html">06 · 选择能力：怎么知道&quot;我会不会选模型</a></li>
+<li><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著</a></li>
+<li><a href="19_model_ops_008.html">08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></li>
+<li><a href="19_model_ops_009.html">09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></li>
+<li><a href="19_model_ops_010.html">10 · 模板与清单：直接抄</a></li>
+<li><a href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法</a></li>
+<li><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天</a></li>
+<li><a href="19_model_ops_013.html">13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据</a></li>
+</ul></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">19 · 模型运维　·　第 5/14 篇　·　专题文库：ai_model_ops/04_停机不停评_影子账本.md</div><h1>04 · 停机不停评：影子账本与暂停期评估</h1>
+<blockquote>
+<p>一句话：<strong>停掉的是资金，不是观测。</strong><br />
+模型可以没有仓位，但不能没有"考卷"；否则你永远不知道它是死了，还是在放暑假。</p>
+</blockquote>
+<hr />
+<h2>0. 先把"完整评估"拆开</h2>
+<p>很多人以为"停了就没法评估了"，其实只有<strong>一小部分</strong>评估需要真钱：</p>
+<table>
+<thead>
+<tr>
+<th>评估维度</th>
+<th>需要真钱？</th>
+<th>停用期能不能做</th>
+<th>怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>预测力（IC/命中率/校准）</td>
+<td>❌</td>
+<td>✅ 100%</td>
+<td>冻结模型，用新数据继续打分</td>
+</tr>
+<tr>
+<td>稳定性（regime/子样本/参数）</td>
+<td>❌</td>
+<td>✅ 100%</td>
+<td>历史切片 + 新数据</td>
+</tr>
+<tr>
+<td>结构假设（逻辑还成立吗）</td>
+<td>❌</td>
+<td>✅ 100%</td>
+<td>查规则/成本/可得性</td>
+</tr>
+<tr>
+<td>组合构建（约束/权重/换手）</td>
+<td>❌</td>
+<td>✅ ~90%</td>
+<td>纸面组合 + 真实约束</td>
+</tr>
+<tr>
+<td>成本（佣金/滑点/税费）</td>
+<td>⚠️ 部分</td>
+<td>✅ ~80%</td>
+<td>用 TCA 校准的成本模型</td>
+</tr>
+<tr>
+<td>冲击成本/容量</td>
+<td>✅</td>
+<td>❌</td>
+<td>必须小资金实测</td>
+</tr>
+<tr>
+<td>借券/做空可行性</td>
+<td>✅</td>
+<td>❌</td>
+<td>必须真实账户</td>
+</tr>
+<tr>
+<td>运维/心理/执行力</td>
+<td>✅</td>
+<td>❌</td>
+<td>必须真实流程</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：</p>
+<pre><code class="language-text">停用期可以完成 80%~90% 的评估；
+剩下 10%~20%（冲击/容量/借券/运维）必须靠&quot;小资金试用期&quot;补，
+而不是靠&quot;重新全仓上线&quot;补。
+</code></pre>
+<p>所以正确姿势不是"停了就等"，而是：</p>
+<pre><code class="language-text">暂停 → 冻结版本 → 影子继续跑 → 离线评估 90% → 小资金试用补 10% → 再决定
+</code></pre>
+<hr />
+<h2>1. 影子账本是什么</h2>
+<p><strong>影子账本（shadow book / ghost book）</strong>：用一个虚拟账户，按模型的真实规则逐日生成信号、<br />
+模拟成交、记录持仓和净值，但<strong>不占用真实资金</strong>。</p>
+<p>它解决三个问题：</p>
+<ol>
+<li><strong>反事实</strong>：如果没停，今天会怎样？</li>
+<li><strong>可比性</strong>：新旧模型在同一段时间、同一成本下谁更好？</li>
+<li><strong>连续性</strong>：停用期的数据不断档，复活时不用"从零开始"。</li>
+</ol>
+<h3>1.1 影子 ≠ 回测</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>回测</th>
+<th>影子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据</td>
+<td>历史</td>
+<td><strong>每天新增的真实数据</strong></td>
+</tr>
+<tr>
+<td>参数</td>
+<td>可调</td>
+<td><strong>冻结，不许动</strong></td>
+</tr>
+<tr>
+<td>成本</td>
+<td>假设</td>
+<td><strong>用 TCA 校准</strong></td>
+</tr>
+<tr>
+<td>目的</td>
+<td>找 alpha</td>
+<td><strong>验证 alpha 还在不在</strong></td>
+</tr>
+<tr>
+<td>偏差</td>
+<td>过拟合/前视</td>
+<td>执行假设偏差</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>影子是"向前看的回测"，也是"没有钱的实盘"。<br />
+它最大的价值是：<strong>你没法用它挑参数</strong>（因为参数已冻结），所以它相对干净。</p>
+</blockquote>
+<hr />
+<h2>2. 三种影子，各管一件事</h2>
+<h3>2.1 冻结影子（frozen shadow）——管" incumbent 死没死"</h3>
+<ul>
+<li>对象：你刚刚停掉的那个模型；</li>
+<li>规则：完全冻结（模型文件、参数、universe、调仓日、成本假设）；</li>
+<li>目的：判断它是"环境不适"还是"真死"。</li>
+</ul>
+<h3>2.2 候选影子（candidate shadow）——管"挑战者行不行"</h3>
+<ul>
+<li>对象：你想换上的新模型；</li>
+<li>规则：与 incumbent 同期、同数据、同成本、同约束；</li>
+<li>目的：给出<strong>配对差</strong>（新 − 旧），这是 05 的核心数据。</li>
+</ul>
+<h3>2.3 反事实影子（counterfactual shadow）——管"如果当时改了规则会怎样"</h3>
+<ul>
+<li>对象：同一模型的变体（例如"加 ADX 过滤""降换手""加行业约束"）；</li>
+<li>规则：一次只改一个变量；</li>
+<li>目的：验证"修补方案"是否真的有效，而不是拍脑袋。</li>
+</ul>
+<blockquote>
+<p><strong>纪律</strong>：反事实影子是"研究"，不是"实盘"。它的结果必须经过样本外验证，<br />
+不能因为"影子里好看"就直接上线。否则你只是把过拟合从回测搬到了影子。</p>
+</blockquote>
+<hr />
+<h2>3. 影子账本的工程规格（必须写进 manifest）</h2>
+<pre><code class="language-json">{
+  &quot;shadow_id&quot;: &quot;sm_tsmom_l60@v3.2&quot;,
+  &quot;model_artifact_hash&quot;: &quot;sha256:...&quot;,
+  &quot;config_hash&quot;: &quot;sha256:...&quot;,
+  &quot;code_commit&quot;: &quot;git:...&quot;,
+  &quot;data_policy&quot;: {
+    &quot;source&quot;: &quot;pit_snapshot&quot;,
+    &quot;as_of&quot;: &quot;2026-08-15&quot;,
+    &quot;universe&quot;: &quot;csi300_pit&quot;,
+    &quot;adjust&quot;: &quot;post&quot;
+  },
+  &quot;execution_model&quot;: {
+    &quot;fill&quot;: &quot;next_open&quot;,
+    &quot;slippage_bps&quot;: 8,
+    &quot;commission_bps&quot;: 2.5,
+    &quot;stamp_tax_bps&quot;: 5,
+    &quot;tca_calibrated_on&quot;: &quot;2026-07-01..2026-08-14&quot;
+  },
+  &quot;reference_account&quot;: 100000,
+  &quot;frozen_at&quot;: &quot;2026-08-15T18:00:00+08:00&quot;,
+  &quot;frozen_by&quot;: &quot;risk&quot;,
+  &quot;review_dates&quot;: [&quot;2026-09-15&quot;, &quot;2026-10-15&quot;, &quot;2026-11-15&quot;]
+}
+</code></pre>
+<h3>3.1 六条硬规则</h3>
+<ol>
+<li><strong>冻结后不许改参数</strong>。要改 → 新版本、新 shadow_id、重新计时。</li>
+<li><strong>数据快照要可复现</strong>。记录 as_of、universe、复权方式。</li>
+<li><strong>成本模型要版本化</strong>。用最近 60 天 TCA 校准，而不是回测里的 5bps。</li>
+<li><strong>必须逐日生成"would-be orders"</strong>，不能只记一个净值。</li>
+<li><strong>参考账户固定</strong>（如 10 万），否则规模变化会污染比较。</li>
+<li><strong>影子与实盘同一天对齐</strong>。停用前的实盘、停用后的影子，要能拼成一条连续曲线。</li>
+</ol>
+<h3>3.2 目录结构建议</h3>
+<pre><code class="language-text">state/shadow/&lt;model_id&gt;/&lt;version&gt;/
+├─ manifest.json
+├─ signals/2026-08-18.parquet      # 每日分数
+├─ orders/2026-08-18.json          # 假设下单
+├─ fills/2026-08-18.json           # 模拟成交
+├─ positions.csv                   # 逐日持仓
+├─ nav.csv                         # 逐日净值
+├─ metrics_daily.json              # IC/换手/成本/暴露
+└─ review/2026-09-15.md            # 复核记录
+</code></pre>
+<hr />
+<h2>4. 停用期评估套餐：四张成绩单</h2>
+<h3>4.1 预测成绩单（最重要，且不需要钱）</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>窗口</th>
+<th>通过线（示例）</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IC20 均值</td>
+<td>停用后 40 日</td>
+<td>≥ 0.02</td>
+<td>恢复预测力</td>
+</tr>
+<tr>
+<td>ICIR20</td>
+<td>40 日</td>
+<td>≥ 0.3</td>
+<td>稳定性</td>
+</tr>
+<tr>
+<td>单调性</td>
+<td>40 日</td>
+<td>≥ 0.5</td>
+<td>结构还在</td>
+</tr>
+<tr>
+<td>命中率</td>
+<td>40 日</td>
+<td>≥ 0.52</td>
+<td>边际有效</td>
+</tr>
+<tr>
+<td>max PSI</td>
+<td>当前</td>
+<td>≤ 0.25</td>
+<td>输入回到域内</td>
+</tr>
+<tr>
+<td>覆盖率</td>
+<td>当前</td>
+<td>≥ 90%</td>
+<td>没有"填 0"污染</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>这张成绩单回答：<strong>模型还看不看得懂市场？</strong><br />
+它是停用期唯一能"100% 离线"拿到的强证据。</p>
+</blockquote>
+<h3>4.2 经济成绩单（纸面，但要用真实成本）</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>窗口</th>
+<th>通过线（示例）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>影子净收益</td>
+<td>60 日</td>
+<td>&gt; 0</td>
+</tr>
+<tr>
+<td>影子 Sharpe（年化）</td>
+<td>60 日</td>
+<td>≥ 0.5</td>
+</tr>
+<tr>
+<td>相对同族超额</td>
+<td>60 日</td>
+<td>≥ 0</td>
+</tr>
+<tr>
+<td>相对基准超额</td>
+<td>60 日</td>
+<td>≥ 0</td>
+</tr>
+<tr>
+<td>换手</td>
+<td>60 日</td>
+<td>≤ 模型卡 1.2×</td>
+</tr>
+<tr>
+<td>成本/毛收益</td>
+<td>60 日</td>
+<td>≤ 40%</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>注意：60 日 Sharpe 的统计误差极大（07 会算），所以它只能当"方向性证据"，<br />
+不能单独作为复活依据。要配合预测成绩单和结构成绩单。</p>
+</blockquote>
+<h3>4.3 稳健成绩单（防"刚好这段时间行"）</h3>
+<table>
+<thead>
+<tr>
+<th>检查</th>
+<th>方法</th>
+<th>通过线</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>子区间稳定</td>
+<td>停用期切成 3 段，每段净收益</td>
+<td>≥2/3 段 &gt; 0</td>
+</tr>
+<tr>
+<td>状态覆盖</td>
+<td>按波动/趋势分组</td>
+<td>不出现"只在一种状态赚"</td>
+</tr>
+<tr>
+<td>参数扰动</td>
+<td>±20% 参数重跑</td>
+<td>绩效保留 ≥ 0.5</td>
+</tr>
+<tr>
+<td>安慰剂</td>
+<td>随机打分/随机权重</td>
+<td>模型显著优于安慰剂</td>
+</tr>
+<tr>
+<td>多重检验</td>
+<td>把停用期算进总试验数</td>
+<td>DSR 仍 ≥ 门槛</td>
+</tr>
+</tbody>
+</table>
+<h3>4.4 结构成绩单（逻辑还成立吗）</h3>
+<p>这一层最容易被忽略，但对"制度型死亡"最关键：</p>
+<ul>
+<li>策略依赖的<strong>溢价</strong>还在吗？（动量、carry、反转、流动性溢价）</li>
+<li>交易前提还在吗？（能融券吗？借券费多少？涨跌停/停牌？T+1？）</li>
+<li>成本结构变了吗？（印花税、佣金、冲击）</li>
+<li>数据还能拿到吗？（字段、频率、授权）</li>
+<li>市场微结构变了吗？（最小报价单位、集合竞价、程序化报备）</li>
+</ul>
+<blockquote>
+<p>如果结构假设已经死了，前面的成绩单再好看也没用——<br />
+那只是"在旧规则的历史里好看"。</p>
+</blockquote>
+<hr />
+<h2>5. 对照组：没有比较就没有判断</h2>
+<p>影子净值本身没有意义，必须和"谁"比。</p>
+<table>
+<thead>
+<tr>
+<th>对照组</th>
+<th>作用</th>
+<th>怎么构造</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>自身历史</strong></td>
+<td>现在比过去差多少</td>
+<td>同 regime 下的历史分位</td>
+</tr>
+<tr>
+<td><strong>同族</strong></td>
+<td>是它坏了还是大家都坏了</td>
+<td>3~10 个同风格模型/ETF</td>
+</tr>
+<tr>
+<td><strong>基准</strong></td>
+<td>有没有 alpha</td>
+<td>同风格指数/60-40</td>
+</tr>
+<tr>
+<td><strong>安慰剂</strong></td>
+<td>是不是噪音</td>
+<td>随机选股/随机权重 500 次</td>
+</tr>
+<tr>
+<td><strong>菜单</strong></td>
+<td>它是不是"最不坏"</td>
+<td>同期所有候选（06 用）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>判断矩阵</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>影子 vs 同族</th>
+<th>影子 vs 基准</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>跑赢</td>
+<td>跑赢</td>
+<td>可能是真恢复（仍需显著性）</td>
+</tr>
+<tr>
+<td>跑赢</td>
+<td>跑输</td>
+<td>只是"没那么差"，不是 alpha</td>
+</tr>
+<tr>
+<td>跑输</td>
+<td>跑赢</td>
+<td>同族更强，考虑换人</td>
+</tr>
+<tr>
+<td>跑输</td>
+<td>跑输</td>
+<td>环境或真坏，继续观察/退役</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>6. 复活门槛：把"我觉得可以了"变成"它达到了"</h2>
+<h3>6.1 预注册的复活清单（示例）</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>证据</th>
+<th>阈值</th>
+<th>权重</th>
+<th>谁验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>IC20 恢复</td>
+<td>≥0.02 连续 40 日</td>
+<td>高</td>
+<td>研究</td>
+</tr>
+<tr>
+<td>2</td>
+<td>PSI 回到域内</td>
+<td>≤0.25</td>
+<td>中</td>
+<td>研究</td>
+</tr>
+<tr>
+<td>3</td>
+<td>影子净收益</td>
+<td>60 日 &gt; 0</td>
+<td>高</td>
+<td>组合</td>
+</tr>
+<tr>
+<td>4</td>
+<td>影子超额（vs 同族）</td>
+<td>≥0</td>
+<td>高</td>
+<td>组合</td>
+</tr>
+<tr>
+<td>5</td>
+<td>结构假设</td>
+<td>全部通过</td>
+<td>一票否决</td>
+<td>研究/风控</td>
+</tr>
+<tr>
+<td>6</td>
+<td>L0 事故</td>
+<td>近 20 日无</td>
+<td>一票否决</td>
+<td>交易</td>
+</tr>
+<tr>
+<td>7</td>
+<td>稳健性</td>
+<td>≥2/3 子区间为正</td>
+<td>中</td>
+<td>研究</td>
+</tr>
+<tr>
+<td>8</td>
+<td>未偷看 holdout</td>
+<td>记录可查</td>
+<td>一票否决</td>
+<td>风控</td>
+</tr>
+</tbody>
+</table>
+<p><strong>规则</strong>：</p>
+<ul>
+<li>1/3/4 至少两项达标；</li>
+<li>5/6/8 任一失败 → 不复活；</li>
+<li>达标后<strong>不是全仓回去</strong>，而是进入"小资金试用期"（L1）；</li>
+<li>试用期 20%~30% 目标仓位，30~60 天，预设失败线。</li>
+</ul>
+<h3>6.2 试用期的失败线（事前写）</h3>
+<pre><code class="language-text">若出现以下任一，立即回到暂停：
+- 实盘与影子偏离 &gt; 2pp（执行问题）
+- IC20 &lt; 0.02 连续 10 日
+- 回撤 &gt; 影子包络 P95
+- 出现 L0 事故
+</code></pre>
+<blockquote>
+<p>试用期的目的不是赚钱，是<strong>用真钱买"冲击成本/容量/运维"这三张成绩单</strong>。<br />
+所以仓位要小到"亏了不心疼"，但大到"能测出滑点"。</p>
+</blockquote>
+<hr />
+<h2>7. 什么时候可以确认"真坏"（退役）</h2>
+<p>退役需要<strong>三条同时成立</strong>，缺一条都只能"暂停"：</p>
+<pre><code class="language-text">① 信号死：IC/单调性/命中率持续失效（领先指标）
+② 影子死：停用期净收益 ≤ 0，且跑输同族/基准（经济证据）
+③ 结构因：能指出一个不可逆的原因（漂移/过拟合/规则变/容量死）
+</code></pre>
+<h3>7.1 三条确认路径</h3>
+<table>
+<thead>
+<tr>
+<th>路径</th>
+<th>证据</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>漂移型</td>
+<td>PSI 高 + IC 掉 + 重训无效</td>
+<td>特征分布变了，模型在域外</td>
+</tr>
+<tr>
+<td>过拟合型</td>
+<td>OOS≈0 + 参数针尖 + PBO 高</td>
+<td>回测 20%，样本外 6%</td>
+</tr>
+<tr>
+<td>结构型</td>
+<td>规则变更 + 成本台阶 + 逻辑不成立</td>
+<td>融券费 8%→61%</td>
+</tr>
+</tbody>
+</table>
+<h3>7.2 暂停不能无限期</h3>
+<p><strong>僵尸模型</strong>是组织里最贵的资产：它不赚钱、不产出、还占着注意力和预算。</p>
+<p>规则：</p>
+<ul>
+<li>暂停默认 <strong>90 天</strong>；</li>
+<li>到期必须三选一：<strong>复活（试用）/ 继续观察（最多再 90 天，需理由）/ 退役</strong>；</li>
+<li>连续两次"继续观察"仍无结论 → 默认退役（可以重新研究，但不能挂着）。</li>
+</ul>
+<hr />
+<h2>8. 时间结构：决策窗 vs 确认窗（防止双重 dipping）</h2>
+<p>这是停用期评估最容易被忽略的统计纪律。</p>
+<pre><code class="language-text">|&lt;-------- 决策窗 --------&gt;|&lt;-------- 确认窗 --------&gt;|
+        (你看到的数据)            (用来验证的数据)
+        T0 之前                   T0 之后
+</code></pre>
+<ul>
+<li><strong>决策窗</strong>：你用来判断"要停"的数据；</li>
+<li><strong>确认窗</strong>：停用后新产生的数据，用来验证"停得对不对/能不能复活"；</li>
+<li>两者<strong>不能重叠</strong>，中间最好留 5~10 个交易日的 <strong>embargo（隔离期）</strong>，防止信息泄漏。</li>
+</ul>
+<p><strong>违规示例</strong>：</p>
+<ul>
+<li>你用 8~10 月的下跌决定停用；</li>
+<li>然后又用 8~10 月的数据回测"加 ADX 过滤后收益 +5%"；</li>
+<li>再说"你看，加了过滤就好了"。</li>
+</ul>
+<p>→ 这不是验证，这是<strong>在同一段数据上拟合了两次</strong>。</p>
+<p><strong>正确做法</strong>：</p>
+<ul>
+<li>修补方案只能在<strong>确认窗</strong>（甚至更晚）上验证；</li>
+<li>或者用 holdout（<code>ai_trading_ops/holdout.py</code>）一次性解锁，并记录审批人。</li>
+</ul>
+<hr />
+<h2>9. 例子：停 3 个月，影子给出三种结论</h2>
+<blockquote>
+<p>示例（虚构数字）。模型 B（ML 选股），2026-08-15 暂停，暂停时净值 −7.8%。</p>
+</blockquote>
+<h3>场景 A：真坏</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">停用后 60 日</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>影子净收益</td>
+<td style="text-align: right;"><strong>−5.2%</strong></td>
+</tr>
+<tr>
+<td>IC20</td>
+<td style="text-align: right;">0.004</td>
+</tr>
+<tr>
+<td>max PSI</td>
+<td style="text-align: right;">0.41</td>
+</tr>
+<tr>
+<td>同族</td>
+<td style="text-align: right;">+1.8%</td>
+</tr>
+<tr>
+<td>结构</td>
+<td style="text-align: right;">特征 <code>turnover_20d</code> 分布永久改变</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：信号死 + 影子死 + 漂移因 → <strong>退役</strong>。<br />
+<strong>动作</strong>：写葬礼报告，归档版本，提取可复用组件（数据管道/回测框架），不再救。</p>
+<h3>场景 B：假恢复</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">停用后 60 日</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>影子净收益</td>
+<td style="text-align: right;">+1.1%</td>
+</tr>
+<tr>
+<td>IC20</td>
+<td style="text-align: right;">0.038</td>
+</tr>
+<tr>
+<td>同族</td>
+<td style="text-align: right;">+2.9%</td>
+</tr>
+<tr>
+<td>基准</td>
+<td style="text-align: right;">+3.5%</td>
+</tr>
+<tr>
+<td>影子 vs 基准</td>
+<td style="text-align: right;"><strong>−2.4%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：影子赚钱只是市场涨；相对基准为负，alpha 没回来。<br />
+<strong>动作</strong>：不复活；继续观察一个周期；若下期仍跑输 → 退役或换人。</p>
+<h3>场景 C：可能恢复（但仍需试用）</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">停用后 60 日</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>影子净收益</td>
+<td style="text-align: right;">+4.8%</td>
+</tr>
+<tr>
+<td>IC20</td>
+<td style="text-align: right;">0.052</td>
+</tr>
+<tr>
+<td>同族</td>
+<td style="text-align: right;">+2.1%</td>
+</tr>
+<tr>
+<td>基准</td>
+<td style="text-align: right;">+2.7%</td>
+</tr>
+<tr>
+<td>影子 vs 基准</td>
+<td style="text-align: right;"><strong>+2.1%</strong></td>
+</tr>
+<tr>
+<td>子区间</td>
+<td style="text-align: right;">3/3 段为正</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：信号恢复 + 相对超额为正 + 稳健性通过 → <strong>可以复活，但只给小资金</strong>。<br />
+<strong>动作</strong>：20% 目标仓位，30 天试用；预设失败线；试用通过再谈加到 50%。</p>
+<blockquote>
+<p>注意场景 C 里，<strong>"影子 +4.8%"本身不是理由</strong>，"相对基准 +2.1% + 信号恢复 + 稳健"才是。<br />
+只看绝对收益，你会把 beta 当成 alpha。</p>
+</blockquote>
+<hr />
+<h2>10. 八个常见错误</h2>
+<ol>
+<li><strong>停了就关掉所有脚本</strong> → 数据断档，复活时无法比较。</li>
+<li><strong>影子用 0 成本</strong> → 纸面永远比实盘好看，结论必然乐观。</li>
+<li><strong>停用期改参数</strong> → 污染时间序列，等于换了一个模型。</li>
+<li><strong>用影子绝对收益判断</strong> → 牛市里垃圾模型也赚钱。</li>
+<li><strong>把"市场反弹"当"模型复活"</strong> → 反事实缺失的经典误判。</li>
+<li><strong>无限期暂停</strong> → 僵尸模型占资源，团队失去判断力。</li>
+<li><strong>复活就全仓</strong> → 跳过了"冲击/容量/运维"的实测。</li>
+<li><strong>用决策窗数据验证复活</strong> → 双重 dipping，必然过拟合。</li>
+</ol>
+<hr />
+<h2>11. 本项目映射</h2>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>落点</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>四种运行模式</td>
+<td><code>ai_invest/ai_trading_sim</code>（historical / paper_forward / shadow_live / live）</td>
+<td><code>shadow_live</code> 直接作为冻结影子容器</td>
+</tr>
+<tr>
+<td>影子账户</td>
+<td><code>engine/shadow.py</code>（<code>ShadowAccount.fill</code> 记 decision_price/fill_price/slippage/latency/fee）</td>
+<td>逐笔模拟成交</td>
+</tr>
+<tr>
+<td>实时影子</td>
+<td><code>engine/realtime.py</code>（<code>RealtimeFrontier.shadow_tick</code>）</td>
+<td>防未来数据 + shadow_live</td>
+</tr>
+<tr>
+<td>上线闸门</td>
+<td><code>engine/live_gate.py</code>（paper≥60 天、shadow≥20 天、11 项检查）</td>
+<td>引擎最低 shadow≥20 天；本文建议暂停模型至少 60 天再评审</td>
+</tr>
+<tr>
+<td>模型护照</td>
+<td><code>engine/model_binding.py</code>（<code>ModelPassport</code>）</td>
+<td>冻结版本与绑定关系</td>
+</tr>
+<tr>
+<td>纸面台账</td>
+<td><code>ai_trading/my_trading/predict/paper_trade_ledger.py</code></td>
+<td>"假设完全按清单执行"的逐日台账，可直接对比回测/实盘</td>
+</tr>
+<tr>
+<td>纸面券商</td>
+<td><code>ai_prop_desk/broker.py</code>（PaperBroker）</td>
+<td>模拟成交、拒单、T+1</td>
+</tr>
+<tr>
+<td>成本校准</td>
+<td><code>ai_prop_desk/tca.py</code>、<code>ai_trading_ops/tca.py</code></td>
+<td>用最近 60 天校准影子成本</td>
+</tr>
+<tr>
+<td>容量/冲击</td>
+<td><code>ai_prop_desk/capacity.py</code></td>
+<td>试用期重点验证</td>
+</tr>
+<tr>
+<td>真样本外</td>
+<td><code>ai_trading_ops/holdout.py</code></td>
+<td>复活验证不许偷看 holdout</td>
+</tr>
+<tr>
+<td>试验登记</td>
+<td><code>ai_trading_ops/trials.py</code></td>
+<td>把影子/变体试验也计入 N，防止多重检验</td>
+</tr>
+<tr>
+<td>净值/对账</td>
+<td><code>ai_fund_ops/daily_close.py</code>、<code>reconcile.py</code></td>
+<td>影子账户也可走同一套估值口径</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最小实现路径</strong>：</p>
+<pre><code class="language-text">第 1 周：给暂停模型建 shadow 目录 + manifest + 每日信号落盘
+第 2 周：接 PaperBroker 模拟成交 + 成本模型（TCA 校准）
+第 3 周：接四张成绩单（预测/经济/稳健/结构）
+第 4 周：写第一次复核报告，设复活门槛
+</code></pre>
+<hr />
+<h2>12. 三句话带走</h2>
+<ol>
+<li><strong>停用期不是空白期</strong>：80%~90% 的评估不需要真钱，只有冲击/容量/借券需要。</li>
+<li><strong>影子必须冻结、同成本、有对照</strong>：否则它只是一个更好看的回测。</li>
+<li><strong>复活要有门槛和试用期</strong>，退役要有三条证据；两者都不能靠"感觉"。</li>
+</ol>
+<blockquote>
+<p>下一章 <a href="19_model_ops_005.html">05</a>：当你决定"换一个"，怎么把"模型能力"从"换的运气"里拆出来。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="19_model_ops_003.html">← 03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></span><span><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来 →</a></span></div></main>
+</div></body></html>

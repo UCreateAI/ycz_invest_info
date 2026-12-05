@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>14-04 · 杠杆、融资与资金成本 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<ul>
+<li><a href="17_quant_wiki_000.html">AI 量化对冲基金知识库</a></li>
+<li><a href="17_quant_wiki_001.html">00 · 学习地图与能力模型</a></li>
+<li><a href="17_quant_wiki_002.html">01-00 · 量化对冲基金到底是什么</a></li>
+<li><a href="17_quant_wiki_003.html">01-01 · 全球资产 × 策略家族一张图</a></li>
+<li><a href="17_quant_wiki_004.html">01-02 · 模型家族地图：从线性回归到 LLM Agent</a></li>
+<li><a href="17_quant_wiki_005.html">01-03 · 从想法到实盘的十二道闸门</a></li>
+<li><a href="17_quant_wiki_006.html">01-04 · 知识图谱与术语表</a></li>
+<li><a href="17_quant_wiki_007.html">02-00 · 全球宏观四象限：增长、通胀、利率、流动性</a></li>
+<li><a href="17_quant_wiki_008.html">02-01 · 国家、地缘政治、行业轮动与产业链</a></li>
+<li><a href="17_quant_wiki_009.html">02-02 · 九类资产适用手册</a></li>
+<li><a href="17_quant_wiki_010.html">02-03 · 跨资产相关性、Regime 与危机传导</a></li>
+<li><a href="17_quant_wiki_011.html">02-04 · 全球数据地图与宏观案例复盘</a></li>
+<li><a href="17_quant_wiki_012.html">03-00 · 策略选择决策树 + 多因子选股</a></li>
+<li><a href="17_quant_wiki_013.html">03-01 · 趋势跟踪、时序动量与 CTA</a></li>
+<li><a href="17_quant_wiki_014.html">03-02 · 统计套利：配对、协整、OU 与 PCA</a></li>
+<li><a href="17_quant_wiki_015.html">03-03 · 事件驱动、文本信号、期权波动率与尾部</a></li>
+<li><a href="17_quant_wiki_016.html">03-04 · 做市、高频与订单簿</a></li>
+<li><a href="17_quant_wiki_017.html">03-05 · 机器学习、深度学习、强化学习与 LLM Agent</a></li>
+<li><a href="17_quant_wiki_018.html">03-06 · 策略适用性矩阵与负结果博物馆</a></li>
+<li><a href="17_quant_wiki_019.html">04-00 · 资产配置第一性原理、仓位与凯利</a></li>
+<li><a href="17_quant_wiki_020.html">04-01 · 组合优化 20 法：从均值方差到 HRP</a></li>
+<li><a href="17_quant_wiki_021.html">04-02 · 17 种风险度量、回撤控制与熔断</a></li>
+<li><a href="17_quant_wiki_022.html">04-03 · 压力测试、尾部风险、交易成本与容量</a></li>
+<li><a href="17_quant_wiki_023.html">04-04 · 组合层真实案例复盘</a></li>
+<li><a href="17_quant_wiki_024.html">05-00 · 评估总纲与收益/风险指标</a></li>
+<li><a href="17_quant_wiki_025.html">05-01 · 回测偏差、PIT 与前视审计</a></li>
+<li><a href="17_quant_wiki_026.html">05-02 · DSR、PBO 与多重检验：怎么判断“不是运气”</a></li>
+<li><a href="17_quant_wiki_027.html">05-03 · 稳健性三件套、准入评级、晋级与归因</a></li>
+<li><a href="17_quant_wiki_028.html">05-04 · 负结果的价值、模型葬礼与退役流程</a></li>
+<li><a href="17_quant_wiki_029.html">06-00 · AI 原生基金：组织、五闭环、权限与自治</a></li>
+<li><a href="17_quant_wiki_030.html">06-01 · 七层架构与接口契约</a></li>
+<li><a href="17_quant_wiki_031.html">06-02 · Agent 角色手册与多智能体协作模式</a></li>
+<li><a href="17_quant_wiki_032.html">06-03 · Prompt、记忆、工具、评测与重放</a></li>
+<li><a href="17_quant_wiki_033.html">06-04 · 数据工程、特征商店、因子工厂、模型工厂</a></li>
+<li><a href="17_quant_wiki_034.html">06-05 · 执行 OMS、监控运维、合规审计</a></li>
+<li><a href="17_quant_wiki_035.html">06-06 · AI Worker 时代的人机分工与 90 天落地路线</a></li>
+<li><a href="17_quant_wiki_036.html">07-00 · 四周模拟营：用 1000 万虚拟资金跑一遍基金全流程</a></li>
+<li><a href="17_quant_wiki_037.html">07-01 · 第 1 周：看懂一个策略</a></li>
+<li><a href="17_quant_wiki_038.html">07-02 · 第 2 周：跑通一次可复现回测</a></li>
+<li><a href="17_quant_wiki_039.html">07-03 · 第 3 周：组合构建与风控</a></li>
+<li><a href="17_quant_wiki_040.html">07-04 · 第 4 周：投委会答辩</a></li>
+<li><a href="17_quant_wiki_041.html">07-05 · 基金一日运行 + 危机周演习</a></li>
+<li><a href="17_quant_wiki_042.html">07-06 · 能力自评表与下一步</a></li>
+<li><a href="17_quant_wiki_043.html">08-00 · 项目全景：每个目录在基金里的位置</a></li>
+<li><a href="17_quant_wiki_044.html">08-01 · 数据、模型、策略资产清单</a></li>
+<li><a href="17_quant_wiki_045.html">08-02 · 关键回测结果索引（真实数字）</a></li>
+<li><a href="17_quant_wiki_046.html">08-03 · 运行手册、复现路径与已知坑</a></li>
+<li><a href="17_quant_wiki_047.html">09-00 · 文献地图与 30 篇必读</a></li>
+<li><a href="17_quant_wiki_048.html">09-01 · arXiv 检索、下载与精读模板</a></li>
+<li><a href="17_quant_wiki_049.html">09-02 · 经典书单、课程、数据源与工具</a></li>
+<li><a href="17_quant_wiki_050.html">10-00 · 公式与指标速查</a></li>
+<li><a href="17_quant_wiki_051.html">10-01 · 检查清单合集（可打印）</a></li>
+<li><a href="17_quant_wiki_052.html">10-02 · 面试题、模板与演练</a></li>
+<li><a href="17_quant_wiki_053.html">11-00 · 自上而下总框架：从全球宏观到基金组合</a></li>
+<li><a href="17_quant_wiki_054.html">11-01 · 全球增长与通胀：nowcast、surprise 与 regime 打分</a></li>
+<li><a href="17_quant_wiki_055.html">11-02 · 利率、收益率曲线与流动性：资产的“重力”</a></li>
+<li><a href="17_quant_wiki_056.html">11-03 · 汇率、资本流动与全球美元周期</a></li>
+<li><a href="17_quant_wiki_057.html">11-04 · 国家筛选：六张表、打分卡与可交易性</a></li>
+<li><a href="17_quant_wiki_058.html">11-05 · 行业轮动与产业链：从景气到瓶颈</a></li>
+<li><a href="17_quant_wiki_059.html">11-06 · 地缘政治事件图谱：从新闻到仓位</a></li>
+<li><a href="17_quant_wiki_060.html">11-07 · 战略配置 SAA 与战术偏离 TAA：从观点到权重</a></li>
+<li><a href="17_quant_wiki_061.html">11-08 · Regime 与策略匹配：什么市场用什么策略</a></li>
+<li><a href="17_quant_wiki_062.html">11-09 · 自上而下组合案例：从 2026 全球判断到 1000 万组合</a></li>
+<li><a href="17_quant_wiki_063.html">11-10 · 自上而下检查清单、数据字典与决策日志</a></li>
+<li><a href="17_quant_wiki_064.html">12-00 · 自下而上总框架：从数据/代码到基金</a></li>
+<li><a href="17_quant_wiki_065.html">12-01 · 数据管线实战：market.db、PIT 与数据证书</a></li>
+<li><a href="17_quant_wiki_066.html">12-02 · 因子研究实战：从表达式到 IC 报告</a></li>
+<li><a href="17_quant_wiki_067.html">12-03 · 模型训练实战：LightGBM、标签、走前验证与模型注册</a></li>
+<li><a href="17_quant_wiki_068.html">12-04 · 回测引擎实战：撮合、费用、T+1 与对账</a></li>
+<li><a href="17_quant_wiki_069.html">12-05 · 组合优化实战：从信号到权重与约束</a></li>
+<li><a href="17_quant_wiki_070.html">12-06 · 风险引擎实战：限额、预检、熔断与压力测试</a></li>
+<li><a href="17_quant_wiki_071.html">12-07 · 执行 OMS 实战：订单生命周期、切片与对账</a></li>
+<li><a href="17_quant_wiki_072.html">12-08 · Agent 编排实战：FundCycle、DAG、调度器与工具权限</a></li>
+<li><a href="17_quant_wiki_073.html">12-09 · 基金模拟实战：组织、多模型、资本分配与赛季</a></li>
+<li><a href="17_quant_wiki_074.html">12-10 · 从模型到基金：一个模型的“成人礼”</a></li>
+<li><a href="17_quant_wiki_075.html">12-11 · 自下而上检查清单：代码、复现、测试与发布</a></li>
+<li><a href="17_quant_wiki_076.html">13-00 · 盈利策略与模型实战榜（先读这页）</a></li>
+<li><a href="17_quant_wiki_077.html">13-01 · 资产实战手册：每类资产到底怎么赚钱</a></li>
+<li><a href="17_quant_wiki_078.html">13-02 · 策略卡：18 个值得先研究的盈利策略</a></li>
+<li><a href="17_quant_wiki_079.html">13-03 · 模型卡：从线性回归到 LLM Agent，哪些模型真的能赚钱</a></li>
+<li><a href="17_quant_wiki_080.html">13-04 · 组合配方：为什么“拼起来”比“选最强”更赚钱</a></li>
+<li><a href="17_quant_wiki_081.html">13-05 · 风险与失败手册：先想清楚怎么亏，再想怎么赚</a></li>
+<li><a href="17_quant_wiki_082.html">13-06 · 运行手册：从回测到模拟盘，怎么跑、怎么复现</a></li>
+<li><a href="17_quant_wiki_083.html">13-07 · 数字审计：同一策略为什么会有三个收益？</a></li>
+<li><a href="17_quant_wiki_084.html">14 · 自有资金量化闭环</a></li>
+<li><a href="17_quant_wiki_085.html">14-00 · 自有资金闭环：定义、六环与七个常见错误</a></li>
+<li><a href="17_quant_wiki_086.html">14-01 · 资金分层、生存线与回撤承受力</a></li>
+<li><a href="17_quant_wiki_087.html">14-02 · 账户、券商与权限：自有资金的基础设施</a></li>
+<li><a href="17_quant_wiki_088.html">14-03 · 现金、流动性与资金效率</a></li>
+<li><a class="cur" href="17_quant_wiki_089.html">14-04 · 杠杆、融资与资金成本</a></li>
+<li><a href="17_quant_wiki_090.html">14-05 · 税务、成本基准与盈亏台账</a></li>
+<li><a href="17_quant_wiki_091.html">14-06 · 绩效衡量：TWR、MWR 与机会成本</a></li>
+<li><a href="17_quant_wiki_092.html">14-07 · 个人风控与心理：人是最脆弱的环节</a></li>
+<li><a href="17_quant_wiki_093.html">14-08 · 小资金执行：成本、时点与故障处理</a></li>
+<li><a href="17_quant_wiki_094.html">14-09 · 法律边界：自有资金 vs 代客理财</a></li>
+<li><a href="17_quant_wiki_095.html">14-10 · 日常运行手册与复盘节奏</a></li>
+<li><a href="17_quant_wiki_096.html">14-11 · 从自有资金到家族办公室 / 私募基金</a></li>
+<li><a href="17_quant_wiki_097.html">14-12 · 知识缺口清单与补齐路线</a></li>
+<li><a href="17_quant_wiki_098.html">14-13 · 一页纸速查（打印版）</a></li>
+<li><a href="17_quant_wiki_099.html">14 · 模板使用说明</a></li>
+<li><a href="17_quant_wiki_100.html">月度报告模板（YYYY-MM）</a></li>
+</ul></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">17 · 量化基金知识库　·　第 90/101 篇　·　专题文库：ai_quant_fund_know/14_own_capital/04_leverage_financing_cost.md</div><h1>14-04 · 杠杆、融资与资金成本</h1>
+<blockquote>
+<p>这一章讲最危险的东西：<strong>借钱投资。</strong><br />
+自有资金加杠杆，放大的是收益，也是<strong>错误和情绪</strong>。</p>
+</blockquote>
+<hr />
+<h2>1. 杠杆从哪里来</h2>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th style="text-align: right;">杠杆倍数</th>
+<th>成本</th>
+<th>风险</th>
+<th>合规</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两融（融资买入）</td>
+<td style="text-align: right;">约 1.0–2.0x</td>
+<td>年化 5%–8%</td>
+<td>追保、强平</td>
+<td>✅ 合规</td>
+</tr>
+<tr>
+<td>融券卖出</td>
+<td style="text-align: right;">视券源</td>
+<td>费率+利息</td>
+<td>逼空、无券可还</td>
+<td>✅ 合规</td>
+</tr>
+<tr>
+<td>股指期货</td>
+<td style="text-align: right;">约 5–10x</td>
+<td>保证金+手续费</td>
+<td>逐日盯市、强平</td>
+<td>✅ 合规</td>
+</tr>
+<tr>
+<td>商品期货</td>
+<td style="text-align: right;">约 5–15x</td>
+<td>保证金+手续费</td>
+<td>强平、隔夜跳空</td>
+<td>✅ 合规</td>
+</tr>
+<tr>
+<td>期权卖方</td>
+<td style="text-align: right;">视保证金</td>
+<td>保证金</td>
+<td>理论无限风险</td>
+<td>✅ 需权限</td>
+</tr>
+<tr>
+<td>股票质押</td>
+<td style="text-align: right;">视折扣</td>
+<td>利息</td>
+<td>平仓、控制权</td>
+<td>✅ 合规</td>
+</tr>
+<tr>
+<td>场外配资</td>
+<td style="text-align: right;">1–10x</td>
+<td>高息</td>
+<td>强平、跑路</td>
+<td>❌ <strong>违法</strong></td>
+</tr>
+<tr>
+<td>消费贷/信用贷炒股</td>
+<td style="text-align: right;">视额度</td>
+<td>高息</td>
+<td>抽贷、违约</td>
+<td>❌ <strong>违规</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>只讨论前六种合规杠杆；后两种不要碰。</p>
+</blockquote>
+<hr />
+<h2>2. 两融：维持担保比例是生命线</h2>
+<h3>2.1 核心公式</h3>
+<pre><code class="language-text">维持担保比例 = (现金 + 证券市值) / (融资买入金额 + 融券市值 + 利息费用)
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>比例</th>
+<th>含义</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&gt; 300%</td>
+<td>安全</td>
+<td>可提取部分担保物</td>
+</tr>
+<tr>
+<td>150%</td>
+<td>警戒线</td>
+<td>券商提醒，需关注</td>
+</tr>
+<tr>
+<td><strong>130%</strong></td>
+<td><strong>平仓线</strong></td>
+<td>不补仓/不还款 → 强制平仓</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>具体比例以券商合同为准，不同券商略有差异。</p>
+</blockquote>
+<h3>2.2 例子：100 万本金，融资 80 万</h3>
+<pre><code class="language-text">买入市值 = 180 万
+负债 = 80 万（忽略利息）
+初始维持担保比例 = 180 / 80 = 225%
+</code></pre>
+<p>跌多少触发平仓？</p>
+<pre><code class="language-text">180 × (1 − x) / 80 = 1.30
+1 − x = 1.30 × 80 / 180 = 0.5778
+x ≈ 42.2%
+</code></pre>
+<blockquote>
+<p>标的跌 <strong>42%</strong> 才会平仓。看起来安全，但注意：<strong>这是在不计利息、不止损、券商不调高比例的前提下。</strong></p>
+</blockquote>
+<h3>2.3 例子：2 倍杠杆（本金 100 万 + 融资 100 万）</h3>
+<pre><code class="language-text">买入市值 = 200 万，负债 = 100 万
+平仓线：200 × (1 − x) / 100 = 1.30
+1 − x = 0.65 → x = 35%
+</code></pre>
+<blockquote>
+<p>2 倍杠杆下，标的跌 <strong>35%</strong> 就爆仓。而 A 股单年跌 35% 并不罕见。</p>
+</blockquote>
+<h3>2.4 融资成本对收益的侵蚀</h3>
+<pre><code class="language-text">融资 80 万 × 年化 6% = 4.8 万/年
+相对 100 万本金 = 4.8% 的固定拖累
+</code></pre>
+<p>也就是说：<strong>加杠杆后，策略必须先赚 4.8% 才追平不加杠杆的收益。</strong></p>
+<hr />
+<h2>3. 期货与期权：保证金与逐日盯市</h2>
+<h3>3.1 期货</h3>
+<pre><code class="language-text">保证金率 10% → 10 倍杠杆
+100 万保证金，可买 1000 万合约
+标的跌 10% → 亏 100 万 → 保证金归零 → 强平
+</code></pre>
+<ul>
+<li>期货<strong>每日无负债结算</strong>，盈利可提、亏损要补；</li>
+<li>隔夜跳空可能直接击穿保证金；</li>
+<li>主力合约换月有基差成本。</li>
+</ul>
+<h3>3.2 期权卖方</h3>
+<ul>
+<li>卖方收权利金，但承担<strong>被行权义务</strong>；</li>
+<li>裸卖看涨理论亏损无限；</li>
+<li>保证金会随波动率上升而提高，可能在最不利时被追保。</li>
+</ul>
+<blockquote>
+<p>期权卖方是"捡钢镚"策略：长期小赚，一次大亏。自有资金尤其要控制仓位。</p>
+</blockquote>
+<hr />
+<h2>4. 杠杆的数学陷阱：波动拖累</h2>
+<h3>4.1 例子：2 倍杠杆在震荡市</h3>
+<p>标的两个周期：+10%、−10%</p>
+<pre><code class="language-text">不加杠杆：1.10 × 0.90 = 0.99 → −1%
+2 倍杠杆：1.20 × 0.80 = 0.96 → −4%
+</code></pre>
+<p>标的"回到原点"，杠杆者却亏了 4%。</p>
+<h3>4.2 结论</h3>
+<table>
+<thead>
+<tr>
+<th>市场</th>
+<th>杠杆效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单边上涨</td>
+<td>放大收益</td>
+</tr>
+<tr>
+<td>单边下跌</td>
+<td>放大亏损</td>
+</tr>
+<tr>
+<td><strong>震荡</strong></td>
+<td><strong>波动拖累，越杠杆越亏</strong></td>
+</tr>
+<tr>
+<td>高波动</td>
+<td>拖累更严重</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>杠杆适合"高胜率、低波动、方向明确"的策略，不适合"高波动、频繁交易"的策略。</p>
+</blockquote>
+<hr />
+<h2>5. 杠杆使用规则（建议写死）</h2>
+<table>
+<thead>
+<tr>
+<th>规则</th>
+<th style="text-align: right;">建议值</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总杠杆上限</td>
+<td style="text-align: right;">≤ 1.2x（保守）/ ≤ 1.5x（进取）</td>
+<td>含两融+期货+期权保证金</td>
+</tr>
+<tr>
+<td>单策略杠杆</td>
+<td style="text-align: right;">≤ 1.0x</td>
+<td>不加杠杆</td>
+</tr>
+<tr>
+<td>融资利率上限</td>
+<td style="text-align: right;">≤ 6%</td>
+<td>高于此不借</td>
+</tr>
+<tr>
+<td>维持担保比例预警</td>
+<td style="text-align: right;">180%</td>
+<td>低于此主动降杠杆</td>
+</tr>
+<tr>
+<td>单日亏损熔断</td>
+<td style="text-align: right;">总资金 2%</td>
+<td>触发即停</td>
+</tr>
+<tr>
+<td>压力测试</td>
+<td style="text-align: right;">标的 −20%/−30%</td>
+<td>必须能存活</td>
+</tr>
+<tr>
+<td>追保预案</td>
+<td style="text-align: right;">提前写</td>
+<td>补多少钱/减多少仓/找谁</td>
+</tr>
+</tbody>
+</table>
+<h3>压力测试表（示例）</h3>
+<table>
+<thead>
+<tr>
+<th>情景</th>
+<th style="text-align: right;">组合跌幅</th>
+<th style="text-align: right;">维持担保比例</th>
+<th>是否平仓</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>正常回调</td>
+<td style="text-align: right;">−10%</td>
+<td style="text-align: right;">190%</td>
+<td>否</td>
+<td>观察</td>
+</tr>
+<tr>
+<td>中度下跌</td>
+<td style="text-align: right;">−20%</td>
+<td style="text-align: right;">155%</td>
+<td>接近警戒</td>
+<td>降杠杆</td>
+</tr>
+<tr>
+<td>极端下跌</td>
+<td style="text-align: right;">−30%</td>
+<td style="text-align: right;">130%</td>
+<td><strong>是</strong></td>
+<td>提前减仓</td>
+</tr>
+<tr>
+<td>黑天鹅</td>
+<td style="text-align: right;">−40%</td>
+<td style="text-align: right;">105%</td>
+<td><strong>是</strong></td>
+<td>必须有预案</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>6. 自有资金加杠杆的四个额外风险</h2>
+<ol>
+<li><strong>利息是刚性的</strong>：亏钱也要付利息；</li>
+<li><strong>强平是机械的</strong>：不会等你"再等等"；</li>
+<li><strong>情绪被放大</strong>：浮亏 + 追保电话 = 最容易做错决定；</li>
+<li><strong>家庭压力</strong>：杠杆亏损往往伴随家庭矛盾。</li>
+</ol>
+<blockquote>
+<p>自有资金的第一目标是"活得久"，不是"赚得快"。<strong>杠杆是加速器，也是加速死亡器。</strong></p>
+</blockquote>
+<hr />
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 我的总杠杆是多少？怎么算的（含期货/期权保证金）？</li>
+<li>[ ] 我的融资利率是多少？对收益的拖累是多少？</li>
+<li>[ ] 我的维持担保比例现在是多少？预警线/平仓线是多少？</li>
+<li>[ ] 标的跌 20%/30%/40% 时，我会不会被平仓？</li>
+<li>[ ] 我有追保预案吗？补多少钱、减多少仓？</li>
+<li>[ ] 我的策略在震荡市加杠杆会不会被"波动拖累"？</li>
+<li>[ ] 我有没有碰场外配资/消费贷炒股？</li>
+<li>[ ] 我的家人知道我在用杠杆吗？</li>
+</ul>
+<hr />
+<h2>8. 一句话总结</h2>
+<blockquote>
+<p><strong>杠杆不会让你更聪明，只会让你更快知道自己有多脆弱。能不借就不借；要借，先写死爆仓线。</strong></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="17_quant_wiki_088.html">← 14-03 · 现金、流动性与资金效率</a></span><span><a href="17_quant_wiki_090.html">14-05 · 税务、成本基准与盈亏台账 →</a></span></div></main>
+</div></body></html>

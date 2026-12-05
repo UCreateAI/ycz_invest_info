@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>16 · AI 能创造新的有价值的需求吗？证据、争论与判断 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<ul>
+<li><a href="24_future_wiki_000.html">万联 · AI 原生综合互联平台（UniversalConnect）</a></li>
+<li><a href="24_future_wiki_001.html">00 总论：为什么“连接”要重做</a></li>
+<li><a href="24_future_wiki_002.html">01 平台解剖：七个平台到底在连接什么</a></li>
+<li><a href="24_future_wiki_003.html">02 问题力学：创作者为什么越努力越不赚钱</a></li>
+<li><a href="24_future_wiki_004.html">03 核心思想：从“流量连接”到“意图连接”</a></li>
+<li><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么</a></li>
+<li><a href="24_future_wiki_006.html">05 供给侧：长尾、日常、高频、低频，怎么连成一张网</a></li>
+<li><a href="24_future_wiki_007.html">06 数据层：用户共享数据，怎么才不是“白送”</a></li>
+<li><a href="24_future_wiki_008.html">07 产能层：AI 调度、数字孪生与柔性制造</a></li>
+<li><a href="24_future_wiki_009.html">08 创作层：Agent 创作什么值钱，IP 怎么变成资产</a></li>
+<li><a href="24_future_wiki_010.html">09 结算层：消费者循环收益的真相</a></li>
+<li><a href="24_future_wiki_011.html">10 平台架构：六网一脑</a></li>
+<li><a href="24_future_wiki_012.html">11 冷启动与竞争：从哪个切口打，怎么打</a></li>
+<li><a href="24_future_wiki_013.html">12 度量与治理：怎么证明“更高效”，怎么不变成新地主</a></li>
+<li><a href="24_future_wiki_014.html">13 示例详解：十二个普通人的一天</a></li>
+<li><a href="24_future_wiki_015.html">14 质疑与回答：二十二个尖锐问题</a></li>
+<li><a href="24_future_wiki_016.html">15 路线图：2026 到 2035</a></li>
+<li><a href="24_future_wiki_017.html">16 数据源地图：制造、商品、创作，到底能拿到哪些数据</a></li>
+<li><a href="24_future_wiki_018.html">17 平台封锁：为什么巨头不给你“Agent 直连”</a></li>
+<li><a href="24_future_wiki_019.html">18 数据互联平台：采集、搜索、分析怎么真正落地</a></li>
+<li><a href="24_future_wiki_020.html">19 个人价值：Agent 如何把“我是谁”变成“可连接的资产”</a></li>
+<li><a href="24_future_wiki_021.html">20 个人价值关系网络：从“认识谁”到“谁愿意为你担保”</a></li>
+<li><a href="24_future_wiki_022.html">21 价值权力 51%：谁控制平台，谁承担后果</a></li>
+<li><a href="24_future_wiki_023.html">22 区块链利益分配：共同体账本怎么记、怎么分、怎么退出</a></li>
+<li><a href="24_future_wiki_024.html">23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></li>
+<li><a href="24_future_wiki_025.html">24 AI Agent 去中心互联：项目图谱与设计改进</a></li>
+<li><a href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</a></li>
+<li><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来”</a></li>
+<li><a href="24_future_wiki_028.html">27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</a></li>
+<li><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权</a></li>
+<li><a href="24_future_wiki_030.html">29 可计算商业数据底座：让 Agent 查得懂、算得出、用得起</a></li>
+<li><a href="24_future_wiki_031.html">30 数据引擎商业化：从信息平台到实时世界基座</a></li>
+<li><a href="24_future_wiki_032.html">31 个人创作节点：开机即在线，创作即数据</a></li>
+<li><a href="24_future_wiki_033.html">32 最小盈利闭环：用一笔订单跑通平台</a></li>
+<li><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒</a></li>
+<li><a href="24_future_wiki_035.html">34 创作数据服务：游戏与短视频可行吗</a></li>
+<li><a href="24_future_wiki_036.html">智联环 · AI 智能循环互联体系（CivicLoop）</a></li>
+<li><a href="24_future_wiki_037.html">00 · 总论：为什么必须现在建这个平台</a></li>
+<li><a href="24_future_wiki_038.html">01 · 问题力学：生产力暴涨，为什么会走向生产关系对抗</a></li>
+<li><a href="24_future_wiki_039.html">02 · 核心思想：把“AI 增量”变成可循环的权利</a></li>
+<li><a href="24_future_wiki_040.html">03 · 平台架构：六层、四网、三池</a></li>
+<li><a href="24_future_wiki_041.html">04 · 规则宪法：十五条协议不变量</a></li>
+<li><a href="24_future_wiki_042.html">05 · 利益循环：钱的完整路径</a></li>
+<li><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户</a></li>
+<li><a href="24_future_wiki_044.html">07 · 顶部补贴底部：可持续的转移支付</a></li>
+<li><a href="24_future_wiki_045.html">08 · 使用手册：八类角色怎么用</a></li>
+<li><a href="24_future_wiki_046.html">09 · 权力结构：AI 权力如何分布、如何变换、如何制衡</a></li>
+<li><a href="24_future_wiki_047.html">10 · 进化路线：从创作平台到社会基础设施</a></li>
+<li><a href="24_future_wiki_048.html">11 · 风险、度量与验收：循环率仪表盘</a></li>
+<li><a href="24_future_wiki_049.html">12 · 示例详解：十二个普通人的账本</a></li>
+<li><a href="24_future_wiki_050.html">13 · 实施映射：ConnectHub 代码怎么改</a></li>
+<li><a href="24_future_wiki_051.html">14 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_052.html">智效网 · 数据驱动的知识工作生产力体系（DataDrivenWork）</a></li>
+<li><a href="24_future_wiki_053.html">00 · 总论：为什么“效率问题”变成了“数据与验证问题”</a></li>
+<li><a href="24_future_wiki_054.html">01 · 问题力学：知识工作的六个断点</a></li>
+<li><a href="24_future_wiki_055.html">02 · 核心思想：从“生成力”到“判断力”</a></li>
+<li><a href="24_future_wiki_056.html">03 · 效率公式：单位结论成本与复用率</a></li>
+<li><a href="24_future_wiki_057.html">04 · 平台架构：六层飞轮，一张网</a></li>
+<li><a href="24_future_wiki_058.html">05 · 数据底座：水厂、矿场与外脑</a></li>
+<li><a href="24_future_wiki_059.html">06 · 知识底座：事实、事件与记忆</a></li>
+<li><a href="24_future_wiki_060.html">07 · 验证底座：PIT、闸门与可证伪</a></li>
+<li><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生</a></li>
+<li><a href="24_future_wiki_062.html">09 · 互联协议：能力卡、协商与结算</a></li>
+<li><a href="24_future_wiki_063.html">10 · 商业互联：从流量生意到能力生意</a></li>
+<li><a href="24_future_wiki_064.html">11 · 投资互联：最严苛的压力测试</a></li>
+<li><a href="24_future_wiki_065.html">12 · 组织形态：一人公司与小微网络</a></li>
+<li><a href="24_future_wiki_066.html">13 · 度量体系：效率仪表盘</a></li>
+<li><a href="24_future_wiki_067.html">14 · 实施路线：从个人外脑到联邦网络</a></li>
+<li><a href="24_future_wiki_068.html">15 · 示例详解：十二个知识工作者的账本</a></li>
+<li><a href="24_future_wiki_069.html">16 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_070.html">AI 未来价值创造 · 总目录</a></li>
+<li><a href="24_future_wiki_071.html">00 · 总论：AI 时代真正的稀缺是需求</a></li>
+<li><a href="24_future_wiki_072.html">01 · 底层逻辑：智能成本崩塌后的五种迁移</a></li>
+<li><a href="24_future_wiki_073.html">02 · 需求创造：八种机制与判断公式</a></li>
+<li><a href="24_future_wiki_074.html">03 · 行业地图：24 个新需求赛道</a></li>
+<li><a href="24_future_wiki_075.html">04 · 商业模式：从卖工具到卖结果</a></li>
+<li><a href="24_future_wiki_076.html">05 · AI 原生组织：从金字塔到任务网络</a></li>
+<li><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界</a></li>
+<li><a href="24_future_wiki_078.html">07 · 护城河：模型商品化后，什么值钱</a></li>
+<li><a href="24_future_wiki_079.html">08 · 新巨头：九种可能形态</a></li>
+<li><a href="24_future_wiki_080.html">09 · 价值连接：平台、生态与 Agent 经济</a></li>
+<li><a href="24_future_wiki_081.html">10 · 实施路线图：企业、组织、个人、投资者</a></li>
+<li><a href="24_future_wiki_082.html">11 · 风险与反脆弱：价值创造的边界</a></li>
+<li><a href="24_future_wiki_083.html">12 · 案例库：50 个样本</a></li>
+<li><a href="24_future_wiki_084.html">13 · 工具包：需求真伪评分与商业模型</a></li>
+<li><a href="24_future_wiki_085.html">14 · 未来情景：2026 到 2035</a></li>
+<li><a href="24_future_wiki_086.html">15 · 参考与数据来源</a></li>
+<li><a class="cur" href="24_future_wiki_087.html">16 · AI 能创造新的有价值的需求吗？证据、争论与判断</a></li>
+<li><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费</a></li>
+<li><a href="24_future_wiki_089.html">18 · 大裁员时代：AI 的效率红利如何变成普通人的收入与需求</a></li>
+<li><a href="24_future_wiki_090.html">19 · 小微组织生态：为什么 AI 时代需要更多“小而强”的组织</a></li>
+<li><a href="24_future_wiki_091.html">20 · 平台推荐、强强叠加与小微组织：AI 时代的新平台可能吗？</a></li>
+<li><a href="24_future_wiki_092.html">21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></li>
+<li><a href="24_future_wiki_093.html">22 · AI 危机的底层结构：为什么先受伤的是基层</a></li>
+<li><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地</a></li>
+<li><a href="24_future_wiki_095.html">24 · AI 时代的创作平台：游戏、短视频、短剧</a></li>
+<li><a href="24_future_wiki_096.html">AI 未来 · 名人观点库（notable）</a></li>
+<li><a href="24_future_wiki_097.html">00 · 共识地图：十二个判断</a></li>
+<li><a href="24_future_wiki_098.html">01 · 效率与就业：少人化不是终点</a></li>
+<li><a href="24_future_wiki_099.html">02 · 组织形态：从金字塔到智能体网络</a></li>
+<li><a href="24_future_wiki_100.html">03 · 新需求与行业地图：五道门与十二个赛道</a></li>
+<li><a href="24_future_wiki_101.html">04 · 新巨头：九种形态与价值捕获</a></li>
+<li><a href="24_future_wiki_102.html">05 · 金融与资本：生产力看多与估值看空</a></li>
+<li><a href="24_future_wiki_103.html">06 · 中国视角：大厂与创业者的组织实验</a></li>
+<li><a href="24_future_wiki_104.html">07 · 反方与实证：怀疑论者的证据</a></li>
+<li><a href="24_future_wiki_105.html">08 · 金句库：按主题索引</a></li>
+<li><a href="24_future_wiki_106.html">09 · 时间线：2023 到 2026 观点演化</a></li>
+<li><a href="24_future_wiki_107.html">10 · 方法与来源：证据分级与更新日志</a></li>
+<li><a href="24_future_wiki_108.html">11 · 观点对照矩阵：30 位人物 × 5 个问题</a></li>
+<li><a href="24_future_wiki_109.html">12 · 第二组声音：24 位 CEO、对冲基金经理、数学家与商业巨头</a></li>
+<li><a href="24_future_wiki_110.html">13 · 第三组声音：20 位行业精英的 AI 判断</a></li>
+<li><a href="24_future_wiki_111.html">人物档案 · 索引</a></li>
+<li><a href="24_future_wiki_112.html">李开复 · 创新工场董事长</a></li>
+<li><a href="24_future_wiki_113.html">梁文锋 · DeepSeek 创始人</a></li>
+<li><a href="24_future_wiki_114.html">马化腾 · 腾讯董事会主席兼 CEO</a></li>
+<li><a href="24_future_wiki_115.html">李彦宏 · 百度创始人</a></li>
+<li><a href="24_future_wiki_116.html">王兴 · 美团 CEO</a></li>
+<li><a href="24_future_wiki_117.html">吴泳铭 · 阿里巴巴 CEO</a></li>
+<li><a href="24_future_wiki_118.html">Bill Winters · Standard Chartered CEO</a></li>
+<li><a href="24_future_wiki_119.html">Brian Moynihan · Bank of America 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_120.html">David Solomon · Goldman Sachs CEO</a></li>
+<li><a href="24_future_wiki_121.html">Jamie Dimon · JPMorgan Chase CEO</a></li>
+<li><a href="24_future_wiki_122.html">Jane Fraser · Citigroup CEO</a></li>
+<li><a href="24_future_wiki_123.html">Ken Griffin · Citadel 创始人</a></li>
+<li><a href="24_future_wiki_124.html">Larry Fink · BlackRock CEO</a></li>
+<li><a href="24_future_wiki_125.html">Ray Dalio · Bridgewater 创始人</a></li>
+<li><a href="24_future_wiki_126.html">Ted Pick · Morgan Stanley 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_127.html">Bill Ackman · Pershing Square CEO</a></li>
+<li><a href="24_future_wiki_128.html">Cliff Asness · AQR 联合创始人</a></li>
+<li><a href="24_future_wiki_129.html">Dan Loeb · Third Point 创始人</a></li>
+<li><a href="24_future_wiki_130.html">Howard Marks · Oaktree 联合创始人</a></li>
+<li><a href="24_future_wiki_131.html">Stanley Druckenmiller · Duquesne Family Office</a></li>
+<li><a href="24_future_wiki_132.html">行业精英 · 索引</a></li>
+<li><a href="24_future_wiki_133.html">Adam Silver · NBA 总裁</a></li>
+<li><a href="24_future_wiki_134.html">Bernard Arnault · LVMH 董事长/CEO</a></li>
+<li><a href="24_future_wiki_135.html">Bob Iger · Disney 前 CEO</a></li>
+<li><a href="24_future_wiki_136.html">Brad Karp · Paul, Weiss 前主席</a></li>
+<li><a href="24_future_wiki_137.html">Dara Khosrowshahi · Uber CEO</a></li>
+<li><a href="24_future_wiki_138.html">Darren Woods · ExxonMobil 董事长/CEO</a></li>
+<li><a href="24_future_wiki_139.html">Doug McMillon · Walmart 前 CEO</a></li>
+<li><a href="24_future_wiki_140.html">Eric Topol · Scripps 心血管医生 / 数字医学</a></li>
+<li><a href="24_future_wiki_141.html">Jennifer Doudna · UC Berkeley / CRISPR 诺奖得主</a></li>
+<li><a href="24_future_wiki_142.html">John Ketchum · NextEra Energy CEO</a></li>
+<li><a href="24_future_wiki_143.html">John May · John Deere CEO</a></li>
+<li><a href="24_future_wiki_144.html">Jon Gray · Blackstone 总裁/COO</a></li>
+<li><a href="24_future_wiki_145.html">Kristalina Georgieva · IMF 总裁</a></li>
+<li><a href="24_future_wiki_146.html">Michael Crow · Arizona State University 校长</a></li>
+<li><a href="24_future_wiki_147.html">Palmer Luckey · Anduril 创始人</a></li>
+<li><a href="24_future_wiki_148.html">Robert Wachter · UCSF 内科主任</a></li>
+<li><a href="24_future_wiki_149.html">Roland Busch · Siemens CEO</a></li>
+<li><a href="24_future_wiki_150.html">Sal Khan · Khan Academy 创始人</a></li>
+<li><a href="24_future_wiki_151.html">Steve Hasker · Thomson Reuters CEO</a></li>
+<li><a href="24_future_wiki_152.html">Ted Sarandos · Netflix 联席 CEO</a></li>
+<li><a href="24_future_wiki_153.html">Garry Tan · Y Combinator CEO</a></li>
+<li><a href="24_future_wiki_154.html">Julie Sweet · Accenture CEO</a></li>
+<li><a href="24_future_wiki_155.html">Marc Andreessen · a16z 联合创始人</a></li>
+<li><a href="24_future_wiki_156.html">Peter Thiel · Founders Fund</a></li>
+<li><a href="24_future_wiki_157.html">Jeff Bezos · Amazon 创始人 / Prometheus 联合 CEO</a></li>
+<li><a href="24_future_wiki_158.html">Masayoshi Son · SoftBank 创始人/CEO</a></li>
+<li><a href="24_future_wiki_159.html">Stephen Schwarzman · Blackstone 董事长/CEO</a></li>
+<li><a href="24_future_wiki_160.html">Warren Buffett · Berkshire Hathaway 董事长</a></li>
+<li><a href="24_future_wiki_161.html">Alex Karp · Palantir CEO</a></li>
+<li><a href="24_future_wiki_162.html">Andy Jassy · Amazon CEO</a></li>
+<li><a href="24_future_wiki_163.html">Arvind Krishna · IBM CEO</a></li>
+<li><a href="24_future_wiki_164.html">Brian Chesky · Airbnb CEO</a></li>
+<li><a href="24_future_wiki_165.html">Dario Amodei · Anthropic CEO</a></li>
+<li><a href="24_future_wiki_166.html">Demis Hassabis · Google DeepMind CEO</a></li>
+<li><a href="24_future_wiki_167.html">Elon Musk · Tesla / SpaceX / xAI</a></li>
+<li><a href="24_future_wiki_168.html">Jensen Huang · Nvidia CEO</a></li>
+<li><a href="24_future_wiki_169.html">Larry Ellison · Oracle 联合创始人 / CTO / 董事长</a></li>
+<li><a href="24_future_wiki_170.html">Lisa Su · AMD CEO</a></li>
+<li><a href="24_future_wiki_171.html">Marc Benioff · Salesforce CEO</a></li>
+<li><a href="24_future_wiki_172.html">Mark Zuckerberg · Meta CEO</a></li>
+<li><a href="24_future_wiki_173.html">Patrick Collison · Stripe CEO</a></li>
+<li><a href="24_future_wiki_174.html">Sam Altman · OpenAI CEO</a></li>
+<li><a href="24_future_wiki_175.html">Satya Nadella · Microsoft CEO</a></li>
+<li><a href="24_future_wiki_176.html">Sundar Pichai · Google / Alphabet CEO</a></li>
+<li><a href="24_future_wiki_177.html">Tim Cook · Apple CEO（2026 年 9 月转任执行董事长）</a></li>
+<li><a href="24_future_wiki_178.html">Tobi Lütke · Shopify CEO</a></li>
+<li><a href="24_future_wiki_179.html">Bill Gates · Microsoft 创始人 / 慈善家</a></li>
+<li><a href="24_future_wiki_180.html">Cathy O&#x27;Neil · 数学家 / ORCAA 创始人</a></li>
+<li><a href="24_future_wiki_181.html">Daron Acemoglu · MIT 教授 / 诺贝尔经济学奖得主</a></li>
+<li><a href="24_future_wiki_182.html">Erik Brynjolfsson · Stanford 教授 / 数字经济学</a></li>
+<li><a href="24_future_wiki_183.html">Terence Tao · UCLA 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_184.html">Timothy Gowers · 剑桥大学 / Collège de France 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_185.html">Tyler Cowen · George Mason 大学教授 / Marginal Revolution</a></li>
+<li><a href="24_future_wiki_186.html">Yann LeCun · AMI Labs / 前 Meta 首席 AI 科学家</a></li>
+</ul></div></nav>
+<main><div class="meta">24 · AI 与未来　·　第 88/187 篇　·　专题文库：ai_future/value_create/16_AI能否创造新需求_证据与争论.md</div><h1>16 · AI 能创造新的有价值的需求吗？证据、争论与判断</h1>
+<blockquote>
+<p><strong>一句话：能，但要分三层看——AI 创造“使用价值”几乎确定；创造“有效需求”有条件；创造“可捕获的利润”很稀缺。</strong></p>
+<p>很多争论把这三层混在一起：有人说“AI 价值巨大”，有人说“AI 没有需求、全是泡沫”。他们可能都对，只是说的不是同一件事。</p>
+</blockquote>
+<hr />
+<h2>0. 先给结论</h2>
+<h3>0.1 三层需求，三个答案</h3>
+<table>
+<thead>
+<tr>
+<th>层次</th>
+<th>问题</th>
+<th>答案</th>
+<th>证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>使用价值</strong></td>
+<td>人们愿意放弃多少来保留 AI？</td>
+<td><strong>几乎确定：巨大且增长</strong></td>
+<td>美国生成式 AI 消费者剩余约 1720 亿美元/年；约为厂商消费者收入的 12 倍</td>
+</tr>
+<tr>
+<td><strong>有效需求</strong></td>
+<td>有人愿意按可持续价格付费吗？</td>
+<td><strong>有条件：局部成立</strong></td>
+<td>消费者 AI 支出约 400 亿美元；企业 Agent 采用上升；但付费高度集中</td>
+</tr>
+<tr>
+<td><strong>可捕获需求</strong></td>
+<td>企业能把它变成利润吗？</td>
+<td><strong>稀缺：多数公司还没有</strong></td>
+<td>80% 员工提效，仅 37% 企业报告 EBIT 正影响，6% 高绩效；capex 与 AI 收入差距大</td>
+</tr>
+</tbody>
+</table>
+<h3>0.2 一句话版本</h3>
+<blockquote>
+<p><strong>AI 能创造“新的有价值的使用”，但不自动创造“新的可付费市场”，更不自动创造“新的可持续利润”。</strong></p>
+<p>从使用价值到利润，中间隔着五道漏斗：<strong>付费意愿 → 预算 → 采购 → 生产使用 → 续费/毛利</strong>。每一道都会漏掉大量价值。</p>
+</blockquote>
+<h3>0.3 最容易被混淆的三件事</h3>
+<ol>
+<li><strong>使用价值 ≠ 收入</strong>：用户觉得值钱，不代表愿意付钱；愿意付钱，不代表付得起。</li>
+<li><strong>收入 ≠ 利润</strong>：收入增长可能被推理成本、人工兜底、获客成本吃掉。</li>
+<li><strong>利润 ≠ 可持续</strong>：靠补贴/尝鲜/一次性项目赚的钱，不是“新需求”。</li>
+</ol>
+<h3>0.4 还要再分一层：中间需求 vs 终端需求</h3>
+<ul>
+<li><strong>中间需求</strong>：企业/创作者买 AI 去生产更多东西，是“派生需求”；</li>
+<li><strong>终端需求</strong>：普通家庭买最终商品/服务，是“最终消费”。</li>
+</ul>
+<p>AI 当前更多在推高中间需求（capex、软件、内容生产），而不是终端消费。结果可能是：供给爆炸、价格战、创作者内卷，但普通消费者没有多花钱。</p>
+<p><strong>消费者剩余再大，也不等于终端需求。</strong> 其中很大一部分是工作用途的生产者剩余。详见 <a href="24_future_wiki_088.html">17_终端需求缺口</a>。</p>
+<hr />
+<h2>1. 支持“AI 能创造新需求”的证据</h2>
+<h3>1.1 消费者剩余：AI 已经“很值钱”</h3>
+<p>Stanford Digital Economy Lab 的研究（Brynjolfsson 等，2026）用“愿意接受多少补偿来放弃 AI 一个月”来估算消费者剩余：</p>
+<ul>
+<li>平均 WTA 从 2025 年的 98 美元/月上升到 2026 年的 124.5 美元/月；</li>
+<li>中位数从 3.39 美元/月上升到 11.40 美元/月；</li>
+<li>美国成年用户从约 9880 万增加到约 1.15 亿；</li>
+<li>aggregate consumer surplus 从约 1160 亿美元/年增加到约 1720 亿美元/年；</li>
+<li>这个数字约为厂商从消费者那里获得收入的 12 倍。</li>
+</ul>
+<p><strong>这说明什么：</strong></p>
+<ul>
+<li>AI 对很多人已经不只是“玩具”，而是有真实价值的基础设施；</li>
+<li>大量价值被消费者拿走，而不是被厂商捕获；</li>
+<li>“AI 很有价值”和“AI 公司很赚钱”可以同时不成立。</li>
+</ul>
+<p><strong>要注意：</strong></p>
+<ul>
+<li>这是“stated willingness to accept”，不是实际支付；</li>
+<li>平均值受重度用户拉高，中位数只有约 11 美元/月；</li>
+<li>不同国家、不同人群差异很大。</li>
+</ul>
+<p><strong>但方向是清楚的：使用价值真实存在，而且增长很快。</strong></p>
+<h3>1.2 新品类：AI 硬件、陪伴、健康监测</h3>
+<p>2026 年出现了一批“过去不太存在”的消费品类：</p>
+<ul>
+<li><strong>AI 眼镜</strong>：2026 年上半年全球出货量同比增长约 263%（Counterpoint，口径为出货到渠道，不是最终销售）；中国 618 期间 AI 眼镜销售额同比增长约 900%（天猫数据）。</li>
+<li><strong>AI 陪伴/玩具</strong>：中国 618 期间 AI 陪伴精灵增长约 270%；CES 2026 有大量 AI 玩具/陪伴机器人；有机构估算全球 AI 玩具市场从 2024 年约 181 亿美元增长到 2033 年约 600 亿美元（IMARC 估算，口径不一）。</li>
+<li><strong>智能戒指/健康硬件</strong>：Oura 2026 财年前三季度营收约 12.15 亿美元，同比增长约 74%；AI 录音硬件 Plaud 2025 年收入约 2.5 亿美元。</li>
+<li><strong>AI 陪伴</strong>：Menlo Ventures 2026 消费者 AI 报告显示，约 6% 美国人已经和 AI 伴侣/聊天机器人有过“陪伴式”交流；连接类应用仍在增长。</li>
+</ul>
+<p><strong>这些是不是“新需求”？</strong></p>
+<ul>
+<li>有一部分是：过去没有“随时可用的 AI 陪伴/健康教练/第一视角助手”；</li>
+<li>有一部分是旧需求的新载体：陪伴、健康、记录、学习，本来就有需求；</li>
+<li>还有一部分是“尝鲜型”：买完用几次就吃灰，不是可持续需求。</li>
+</ul>
+<p><strong>判断标准：</strong></p>
+<blockquote>
+<p>看复购/留存/日均使用，而不是看首发销量和融资额。</p>
+</blockquote>
+<h3>1.3 新能力：过去做不到的事</h3>
+<p>AI 让一些“理论上想要、实际上做不到”的事情变得可行：</p>
+<ul>
+<li>文生视频、图生视频、3D 生成；</li>
+<li>实时多语言同传/声音克隆；</li>
+<li>一个人读完大量财报/合同/文献；</li>
+<li>为每个学生生成个性化练习；</li>
+<li>为每个老人配健康监测 + 预警；</li>
+<li>AI 制药/材料发现；</li>
+<li>具身智能/机器人。</li>
+</ul>
+<p>这些能力会创造新需求，但通常需要时间：</p>
+<ul>
+<li>技术能做 ≠ 产品可用；</li>
+<li>产品可用 ≠ 用户愿意付钱；</li>
+<li>用户愿意付钱 ≠ 能规模化赚钱。</li>
+</ul>
+<h3>1.4 价格下降激活增量需求：有因果证据</h3>
+<p>NBER 2026 年一篇研究（Barwick 等）研究了中国某领先电商平台在 2024 年把生成式 AI 嵌入商家运营软件的效果：</p>
+<ul>
+<li>对年销售额低于 500 万元的小商家；</li>
+<li>AI 采用使月销售额提高约 <strong>51.6%</strong>；</li>
+<li>订单数提高约 <strong>47.0%</strong>；</li>
+<li>商家触达更多客户、更快更新产品线、提升产品/服务质量；</li>
+<li>最小的企业获得最大的比例增益；</li>
+<li>市场层面，信息摩擦更大的品类出现更多销售、更多进入、更多新产品。</li>
+</ul>
+<p><strong>关键结论：</strong></p>
+<blockquote>
+<p><strong>AI 扩大市场，而不只是把销售从非采用者转移给采用者。</strong></p>
+</blockquote>
+<p>另一组大规模随机 field experiment（MSI 2026，某跨境零售平台）发现：</p>
+<ul>
+<li>GenAI 嵌入 7 个消费者流程，销售提升在 0%～16.3% 之间；</li>
+<li>有正向效果的 4 个应用，估算每年每消费者约 5 美元的增量价值；</li>
+<li>效果主要来自转化率提升，退货率和评分没有恶化；</li>
+<li>对经验较少的消费者效果更大。</li>
+</ul>
+<p><strong>这说明：</strong></p>
+<ul>
+<li>在“信息摩擦大、匹配质量差”的市场，AI 确实能创造增量需求；</li>
+<li>不是所有场景都有同样效果；</li>
+<li>增量可能不大，但真实存在。</li>
+</ul>
+<h3>1.5 新职业/新技能需求</h3>
+<p>中国自 2019 年以来发布了 8 批 121 个新职业，近半数是数字职业；过去 5 年 72 个新职业中，超过 20 个与 AI 直接相关。2026 年又出现了：</p>
+<ul>
+<li>具身智能机器人应用技术员；</li>
+<li>生成式人工智能系统应用员；</li>
+<li>生成式人工智能动画制作员；</li>
+<li>人工智能数字人训练师；</li>
+<li>AI 训练师、AI 产品经理、AI 质检、AI 运维等。</li>
+</ul>
+<p>数据：</p>
+<ul>
+<li>2026 年前 5 个月，新发校招 AI 岗位量同比增长约 47.3%；</li>
+<li>新发岗位 AI 渗透率从 2025 年的 26.41% 提升到 2026 年的 37.56%；</li>
+<li>2026 年上半年 AI 行业招聘企业数同比增长约 24.8%，职位数增长约 10.6%；</li>
+<li>养老/看护行业职位数前三季度同比增长约 43.9%。</li>
+</ul>
+<p><strong>这说明：</strong></p>
+<ul>
+<li>AI 不只是替代，也在创造“新任务”；</li>
+<li>新职业往往不是“纯 AI”，而是“行业 + AI + 责任”；</li>
+<li>但新职业的数量和速度，可能赶不上旧岗位被压缩的速度。</li>
+</ul>
+<h3>1.6 新中间需求：Agent 经济的基础设施</h3>
+<p>当 Agent 变多，会出现一批“过去不存在”的中间需求：</p>
+<ul>
+<li>Agent 身份/认证；</li>
+<li>Agent 支付/结算；</li>
+<li>Agent 运行时/沙箱；</li>
+<li>Agent 评测/可观测性；</li>
+<li>Agent 安全/保险；</li>
+<li>Agent 工具市场；</li>
+<li>GEO（让 Agent 推荐你）；</li>
+<li>Agent 友好的商品/服务数据；</li>
+<li>FDE（前置部署工程师）；</li>
+<li>AI 运营/治理。</li>
+</ul>
+<p>IDC 2026 年的调查称：</p>
+<ul>
+<li>95.3% 的企业至少有一个 Agent 工作流在生产环境；</li>
+<li>平均约 11 个；</li>
+<li>预计 2030 年有 25 亿个 Agent；</li>
+<li>67% 的企业过去 12 个月超出 Agent 预算，24% 超出 25% 以上。</li>
+</ul>
+<p><strong>注意：</strong> IDC 是市场研究机构，数据口径可能偏乐观；但“Agent 基础设施需求在增长”这个方向，与 a16z、CB Insights、Menlo 等观察一致。</p>
+<hr />
+<h2>2. 反对“AI 会自动创造足够需求”的证据</h2>
+<h3>2.1 宏观需求瓶颈：AI 可能压制消费</h3>
+<p>BIS 2026 年的工作论文《Transformative AI and Demand Bottlenecks》提出一个关键问题：</p>
+<blockquote>
+<p>如果 AI 大规模自动化，投资占产出的比例上升，劳动收入占比下降，消费者市场可能萎缩；而 AI 研发/算力投入最终要靠消费者需求来回收。</p>
+</blockquote>
+<p>模型结论：</p>
+<ul>
+<li>“需求瓶颈”是一个<strong>高度可信</strong>的情景；</li>
+<li>未来增长可能比最乐观的“15%～18%”低得多；</li>
+<li>政策含义包括自然利率、再分配、需求侧支持。</li>
+</ul>
+<p>中国也有类似讨论：</p>
+<ul>
+<li>有央行顾问/经济学家警告，AI 可能加深“强供给、弱需求”的失衡；</li>
+<li>AI 提高效率、压低价格、压缩劳动收入，可能带来长期通缩压力；</li>
+<li>新岗位创造的速度可能慢于旧岗位消失的速度。</li>
+</ul>
+<p><strong>这不是说 AI 没有价值，而是说：</strong></p>
+<blockquote>
+<p><strong>AI 的价值可能大量流向消费者（更便宜/更好），但厂商和劳动者未必能捕获；如果收入分配恶化，最终需求会反过来制约 AI 自己。</strong></p>
+</blockquote>
+<h3>2.2 Capex 与 AI 收入的巨大缺口</h3>
+<p>这是 2026 年最激烈的争论之一。</p>
+<ul>
+<li>Sequoia 的 David Cahn 在 2024 年提出“6000 亿美元问题”：AI 基础设施投入需要多少终端收入来支撑；</li>
+<li>2026 年 7 月，这个数字被更新为约 <strong>1.5 万亿美元/年</strong>（按一年 capex 的回收要求）；</li>
+<li>有分析按 2026 年 Q2 四大 hyperscaler 年化 capex 约 6800 亿美元、可披露 AI 收入约 1330 亿美元计算，覆盖率约 <strong>19.6%</strong>；</li>
+<li>Barclays 估计到 2028 年需要约 1 万亿美元 AI 收入，而届时 AI 收入 run rate 可能约 4000 亿美元，缺口约 6000 亿美元；</li>
+<li>Janus Henderson 估算到 2030 年需要约 2.5 万亿美元 AI 收入，才能支撑约 1.6 万亿美元累计 capex（在 15% ROIC/30% 运营利润率假设下）。</li>
+</ul>
+<p><strong>要注意：</strong></p>
+<ul>
+<li>这些不是同一口径：capex、run rate、收入、利润、生命周期收入混在一起；</li>
+<li>“缺口”不等于“泡沫”，可能是时间差、会计口径、基础设施外部性；</li>
+<li>但它至少说明：<strong>当前 AI 收入还远没有覆盖投入所需的终端需求。</strong></li>
+</ul>
+<h3>2.3 企业 ROI 平台期：用得多，赚得少</h3>
+<p>McKinsey 2026 年全球调研（1,719 人、97 个国家）：</p>
+<ul>
+<li>近 90% 企业在至少一个职能定期使用 AI；</li>
+<li>44% 企业已规模化 AI（上一年 38%）；</li>
+<li>80% 员工表示 AI 提升了个人效率；</li>
+<li>但只有 <strong>37%</strong> 企业报告 EBIT 层面的正影响；</li>
+<li>只有 <strong>6%</strong> 属于高绩效者；</li>
+<li>32% 企业曾因 AI 编程能力而放弃购买某些软件；</li>
+<li>高绩效者的共同点：<strong>重设工作流</strong>，而不是把 AI 塞进旧流程。</li>
+</ul>
+<p>MIT NANDA 2025 年的报告更激进：</p>
+<ul>
+<li>95% 的组织在生成式 AI 上看不到可测量的 P&amp;L 回报；</li>
+<li>只有约 5% 的定制企业 AI 工具进入生产并产生持续价值。</li>
+</ul>
+<p><strong>但要注意：</strong></p>
+<ul>
+<li>该报告基于 52 个访谈、153 份问卷、300 多个公开案例；</li>
+<li>不是同行评审，作者自己说“方向性”；</li>
+<li>“95%”是“组织没有可测量回报”，不是“95% 的 pilot 技术失败”；</li>
+<li>更合理的读法是：<strong>少数公司拿到了可测量价值，多数还停留在试点/个人提效。</strong></li>
+</ul>
+<p>Domino Data Lab 2026 年调查（639 位企业 AI 负责人）：</p>
+<ul>
+<li>93% 表示生产能力提升；</li>
+<li>但 <strong>57%</strong> 的企业“ROI 没有跑赢投资”，这个比例自 2025 年以来基本没变；</li>
+<li>模型进入生产不等于业务用户能用起来。</li>
+</ul>
+<p>S&amp;P Global 2026：</p>
+<ul>
+<li>企业对第三方 AI 模型的信任在下降：2026 年仅 16% “完全信任”，30% “比较信任”；2023 年分别是 24% 和 42%；</li>
+<li>大多数部署仍需要人工监督；</li>
+<li>准确性、可靠性、安全性限制全自动化。</li>
+</ul>
+<p>ILO 2026 年的证据 review：</p>
+<ul>
+<li>生产率提升是真实的，但往往未被验证、且不均衡；</li>
+<li>员工报告的时间节省只有几个百分点，尚未转化为更高的测量产出、收入或就业；</li>
+<li>很多企业缺乏把节省的时间重新配置的 KPI/流程。</li>
+</ul>
+<p><strong>结论：</strong></p>
+<blockquote>
+<p><strong>AI 的“个人使用价值”很高，但“组织级价值捕获”很低。</strong></p>
+<p>这不是模型问题，是流程、数据、责任、考核、治理问题。</p>
+</blockquote>
+<h3>2.4 消费者 AI：采用率增长放缓，支出高度集中</h3>
+<p>Menlo Ventures 2026 消费者 AI 报告：</p>
+<ul>
+<li>美国成年人使用 AI 的比例从 61% 升到 64%，只增长了 3 个百分点；</li>
+<li>但全球消费者 AI 支出达到约 400 亿美元，是上一年的 3 倍多；</li>
+<li>55% 的 AI 用户至少付费一个产品；</li>
+<li>46% 的付费者比一年前花得更多；</li>
+<li>但 <strong>前 14% 的付费者贡献了 60% 的支出</strong>。</li>
+</ul>
+<p><strong>这说明：</strong></p>
+<ul>
+<li>增长主要来自“现有用户用得更深、付得更多”，而不是“所有人都开始用”；</li>
+<li>需求是真实的，但高度集中；</li>
+<li>大众市场的付费意愿仍然有限。</li>
+</ul>
+<p>NBER 2026 年《Competition in Generative AI》进一步发现：</p>
+<ul>
+<li>消费者对 AI 服务的价格弹性约为 <strong>-4.6</strong>：价格涨 10%，需求降 46%；</li>
+<li>消费者越来越把不同 AI 服务视为替代品；</li>
+<li>平均愿意为 OpenAI 相对 Anthropic 多付约 10 美元/月；</li>
+<li>从 GPT-4 到 GPT-5.5 的能力提升，约值 25 美元/月；</li>
+<li>水平差异化有限，价格竞争激烈。</li>
+</ul>
+<p><strong>含义：</strong></p>
+<ul>
+<li>AI 产品有需求，但“品牌忠诚/切换成本”不高；</li>
+<li>新需求很容易被更便宜/更强的模型吸走；</li>
+<li>价值捕获难，不只是企业级问题，消费者级也一样。</li>
+</ul>
+<h3>2.5 很多“新需求”其实是替代</h3>
+<ul>
+<li>AI 编程工具替代部分软件采购/外包；</li>
+<li>AI 客服替代呼叫中心；</li>
+<li>AI 搜索替代传统搜索；</li>
+<li>AI 写作替代部分内容外包；</li>
+<li>AI 视频替代部分拍摄/剪辑；</li>
+<li>AI 法律工具替代部分初级律师工作。</li>
+</ul>
+<p><strong>替代型需求</strong>会重新分配预算，但不一定扩大总市场。</p>
+<ul>
+<li>如果客户把原来给外包公司的钱给你，这是“收入转移”；</li>
+<li>如果客户因为便宜而多做 10 倍的事，这是“市场扩大”；</li>
+<li>如果客户只是少雇几个人，省下的钱没有花出去，这是“需求萎缩”。</li>
+</ul>
+<p><strong>判断：</strong></p>
+<blockquote>
+<p>看客户是“新花一笔钱”，还是“把旧预算挪给你”。</p>
+</blockquote>
+<h3>2.6 信任/责任/组织吸收是硬约束</h3>
+<ul>
+<li>高风险场景需要人签字、保险、资质；</li>
+<li>企业数据/权限/系统集成难；</li>
+<li>员工怕被替代，抵触；</li>
+<li>中层不愿改变流程；</li>
+<li>合规/监管不确定；</li>
+<li>出错责任不清。</li>
+</ul>
+<p>这些约束不会因为模型变强而自动消失。</p>
+<hr />
+<h2>3. 一个更精确的答案：需求转化漏斗</h2>
+<h3>3.1 从“有价值”到“能赚钱”的六层漏斗</h3>
+<pre><code class="language-text">① 使用价值：用户觉得有用
+   ↓（愿不愿意付钱？）
+② 付费意愿：愿意为它掏钱
+   ↓（有没有预算？）
+③ 预算：有人批钱
+   ↓（能不能买？）
+④ 采购/接入：能集成、能合规、能培训
+   ↓（有没有用起来？）
+⑤ 生产使用：真正进入流程
+   ↓（会不会续？）
+⑥ 续费/毛利：持续付费且赚钱
+</code></pre>
+<p>每一层都会漏：</p>
+<ul>
+<li>①→②：免费用户多，付费少；</li>
+<li>②→③：个人愿意付，公司没预算；</li>
+<li>③→④：预算有，但采购/合规/集成过不了；</li>
+<li>④→⑤：买了不用，或只用一次；</li>
+<li>⑤→⑥：用是用了，但毛利被推理/人工/获客吃掉。</li>
+</ul>
+<h3>3.2 一个公式</h3>
+<blockquote>
+<p><strong>新付费需求 = 潜在需求 × 门槛下降 × 支付能力 × 信任 × 分发 × 价值捕获</strong></p>
+</blockquote>
+<p>每一项都是 0～1：</p>
+<ul>
+<li>潜在需求为 0：伪需求；</li>
+<li>门槛没下降：AI 没有优势；</li>
+<li>支付能力为 0：没有预算；</li>
+<li>信任为 0：不敢用；</li>
+<li>分发为 0：找不到客户；</li>
+<li>价值捕获为 0：用得多，赚不到钱。</li>
+</ul>
+<p><strong>任何一项接近 0，整个结果就接近 0。</strong></p>
+<h3>3.3 三种“新需求”要分开</h3>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>定义</th>
+<th>例子</th>
+<th>是否净新增</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>替代型</strong></td>
+<td>用 AI 替代旧供给</td>
+<td>AI 客服替代外包</td>
+<td>通常不是，预算是转移</td>
+</tr>
+<tr>
+<td><strong>扩容型</strong></td>
+<td>价格下降，更多人买</td>
+<td>AI 翻译、AI 设计、AI 法律</td>
+<td>可能是，取决于弹性</td>
+</tr>
+<tr>
+<td><strong>创造型</strong></td>
+<td>过去不存在的新产品/新体验</td>
+<td>AI 陪伴、AI 眼镜、AI 制药</td>
+<td>是，但需要验证</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最健康的新需求，是“创造型 + 扩容型”叠加：</strong></p>
+<ul>
+<li>新体验（创造型）让用户愿意多付；</li>
+<li>成本下降（扩容型）让更多人买得起；</li>
+<li>两者相乘，才是真正的新市场。</li>
+</ul>
+<hr />
+<h2>4. 八类“新需求”的真伪鉴别</h2>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>真需求信号</th>
+<th>伪需求信号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>新品类</strong>（AI 眼镜/陪伴/硬件）</td>
+<td>复购、日均使用、订阅续费</td>
+<td>首发销量高、用几次吃灰、靠网红带货</td>
+</tr>
+<tr>
+<td><strong>新能力</strong>（视频/3D/科学）</td>
+<td>进入工作流、替代外包、可验收</td>
+<td>demo 惊艳、无法量产、版权/质量问题</td>
+</tr>
+<tr>
+<td><strong>新中间层</strong>（Agent 基础设施）</td>
+<td>Agent 调用量增长、付费持续</td>
+<td>只有 pilot、靠融资、无标准</td>
+</tr>
+<tr>
+<td><strong>新服务</strong>（Services-as-Software）</td>
+<td>按结果收费、毛利为正、续费高</td>
+<td>按人头外包、AI 只是噱头、越做越亏</td>
+</tr>
+<tr>
+<td><strong>新职业</strong>（AI 训练师/FDE）</td>
+<td>岗位长期存在、技能可迁移</td>
+<td>头衔通胀、项目结束就裁</td>
+</tr>
+<tr>
+<td><strong>新情绪/陪伴</strong></td>
+<td>长期留存、真实关系、付费</td>
+<td>新鲜感、伦理争议、无法规模化</td>
+</tr>
+<tr>
+<td><strong>新科学</strong>（AI 制药/材料）</td>
+<td>临床/实验验证、合作收入</td>
+<td>只发论文、无法复现、周期无限</td>
+</tr>
+<tr>
+<td><strong>新硬件</strong></td>
+<td>明确场景、订阅/服务收入</td>
+<td>参数竞赛、没有高频场景、退货率高</td>
+</tr>
+</tbody>
+</table>
+<h3>4.1 五个“真需求”测试</h3>
+<ol>
+<li><strong>重复使用</strong>：用户会不会每周/每天回来？</li>
+<li><strong>预算主人</strong>：谁掏钱？是个人自费，还是企业预算？</li>
+<li><strong>付费 &gt; 成本</strong>：客户付的钱，能不能覆盖推理+人工+获客？</li>
+<li><strong>信任/责任</strong>：出错谁负责？客户敢不敢把重要的事交给你？</li>
+<li><strong>续费/留存</strong>：6 个月后还在用吗？还在付吗？</li>
+</ol>
+<p><strong>五个里过不了三个，大概率不是“新需求”，只是“新 demo”。</strong></p>
+<hr />
+<h2>5. 哪些领域最可能创造“新的有效需求”（2026–2030）</h2>
+<p>按“预算大、频率高、信任可建立、可规模化”排序：</p>
+<h3>5.1 第一梯队：已经有付费证据</h3>
+<ol>
+<li><strong>编程/软件工厂</strong>：离钱近、价值可衡量、开发者付费习惯成熟；</li>
+<li><strong>客服/销售/法律/财税</strong>：结果可定义、可按结果收费、预算大；</li>
+<li><strong>营销/内容/电商</strong>：直接关联收入，增量可测量；</li>
+<li><strong>企业知识/搜索/办公</strong>：高频、嵌入工作流、预算现成；</li>
+<li><strong>Agent 基础设施</strong>：Agent 越多，越需要身份/支付/评测/安全。</li>
+</ol>
+<h3>5.2 第二梯队：需求真实，但验证周期长</h3>
+<ol start="6">
+<li><strong>医疗文书/医院运营</strong>：价值清晰、监管/集成重；</li>
+<li><strong>养老/健康管理</strong>：老龄化刚需、线下履约重、支付者/使用者分离；</li>
+<li><strong>教育/生涯规划</strong>：需求大、效果难验证、政策敏感；</li>
+<li><strong>制造/质检/供应链</strong>：价值可计量、现场部署重；</li>
+<li><strong>建筑/能源</strong>：节能/安全可计量、资质/责任重。</li>
+</ol>
+<h3>5.3 第三梯队：高上限、高不确定</h3>
+<ol start="11">
+<li><strong>AI 硬件/陪伴/眼镜</strong>：新品类真实，但留存/伦理/供应链风险；</li>
+<li><strong>机器人/具身智能</strong>：物理世界大市场，但硬件/安全/泛化难；</li>
+<li><strong>AI for Science</strong>：成功后壁垒极高，但周期长、失败率高；</li>
+<li><strong>AI Roll-up</strong>：吃服务预算，但整合/估值风险；</li>
+<li><strong>Agent 商务/B2A</strong>：方向明确，但标准/信任/责任未成熟。</li>
+</ol>
+<hr />
+<h2>6. 哪些是“伪新需求”或“被高估的新需求”</h2>
+<ul>
+<li><strong>通用聊天机器人</strong>：没有场景、没有预算、没有切换成本；</li>
+<li><strong>薄壳 AI 工具</strong>：模型一升级就被吞掉；</li>
+<li><strong>AI 玩具/硬件没有复购</strong>：首发热闹，半年后吃灰；</li>
+<li><strong>企业 AI pilot</strong>：买了不用，或只在小范围用；</li>
+<li><strong>只省成本的工具</strong>：客户省的钱不会分给你；</li>
+<li><strong>靠补贴的“需求”</strong>：停补贴就消失；</li>
+<li><strong>AI + 一切咨询</strong>：项目制、不可复制；</li>
+<li><strong>内容农场</strong>：短期流量，长期信任崩塌；</li>
+<li><strong>越界的 AI 陪伴</strong>：伦理/监管/品牌风险；</li>
+<li><strong>没有验证的 AI 科学</strong>：论文≠产品。</li>
+</ul>
+<hr />
+<h2>7. 怎么把“使用价值”变成“可捕获需求”</h2>
+<h3>7.1 七个动作</h3>
+<ol>
+<li><strong>选预算，不选功能</strong>：先问“这笔钱原来花在哪”，而不是“我有个 AI 功能”。</li>
+<li><strong>卖结果，不卖工具</strong>：客户要的是“合同审完/工单解决/线索成交”，不是“一个 Agent”。</li>
+<li><strong>按价值定价，不按 token 定价</strong>：价格锚定“省下的钱/赚到的钱/降的风险”。</li>
+<li><strong>建信任/责任</strong>：资质、审计、保险、人工兜底、赔付。</li>
+<li><strong>占上下文/工作流</strong>：让客户换你要重新教 AI“我们公司怎么做事”。</li>
+<li><strong>设计复购/留存</strong>：从一次性项目转向订阅/结果/长期关系。</li>
+<li><strong>用分发/Agent 渠道</strong>：让客户在需要的第一秒找到你，也让 Agent 能读懂你。</li>
+</ol>
+<h3>7.2 一个价值捕获公式</h3>
+<blockquote>
+<p><strong>可捕获价值 = 使用价值 × 可归因比例 × 议价权 × 付费意愿 − 交付成本</strong></p>
+</blockquote>
+<ul>
+<li>使用价值很大，但不可归因 → 你收不到钱；</li>
+<li>可归因，但议价权低 → 价格战；</li>
+<li>有议价权，但付费意愿低 → 客户不买；</li>
+<li>都成立，但交付成本高 → 越做越亏。</li>
+</ul>
+<h3>7.3 消费者剩余陷阱</h3>
+<p>Stanford 的研究显示，生成式 AI 的消费者剩余约为厂商消费者收入的 12 倍。</p>
+<p>这意味着：</p>
+<ul>
+<li><strong>AI 可能是一个“对社会极有价值、对厂商利润不友好”的技术</strong>；</li>
+<li>用户拿走了大部分价值；</li>
+<li>厂商要赚钱，必须找到“可捕获”的环节：企业级、结果定价、工作流、信任、独占数据、分发。</li>
+</ul>
+<p><strong>这不是坏事，而是商业机会：</strong></p>
+<blockquote>
+<p>谁能把“用户已经觉得值钱”的东西，变成“企业愿意按结果付费”的服务，谁就能捕获价值。</p>
+</blockquote>
+<hr />
+<h2>8. 对宏观/政策的含义</h2>
+<p>如果 AI 同时：</p>
+<ul>
+<li>提高生产率；</li>
+<li>压低价格；</li>
+<li>压缩劳动收入；</li>
+<li>减少入门级岗位；</li>
+</ul>
+<p>那么可能出现：</p>
+<ul>
+<li>企业利润改善，但消费需求疲软；</li>
+<li>价格下降，但名义 GDP/工资增长慢；</li>
+<li>资产价格（AI 相关）上涨，但实体需求分化；</li>
+<li>“AI 产能”过剩，而“人类需求”不足。</li>
+</ul>
+<p>BIS 的“需求瓶颈”情景、中国经济学家的“强供给弱需求”警告，都指向同一个问题：</p>
+<blockquote>
+<p><strong>AI 的供给能力可能跑得比需求/收入分配快。</strong></p>
+</blockquote>
+<p>政策含义（简要）：</p>
+<ul>
+<li>再分配/社会保障，避免需求塌陷；</li>
+<li>教育培训/转岗，帮助劳动者；</li>
+<li>竞争政策，防止过度集中；</li>
+<li>公共数据/算力/标准，降低采用门槛；</li>
+<li>不要只补贴“供给”，也要支持“需求”（医疗、教育、养老、公共服务）。</li>
+</ul>
+<hr />
+<h2>9. 对投资者/企业的判断清单</h2>
+<h3>9.1 投资者</h3>
+<ul>
+<li>不要为“AI”付溢价，要为“可捕获需求”付溢价；</li>
+<li>看收入覆盖 capex 的比例，不只看 ARR；</li>
+<li>看毛利/推理成本/人工兜底；</li>
+<li>看留存/复购/预算主人；</li>
+<li>看“如果模型强 10 倍，它更强还是更没用”；</li>
+<li>区分“使用价值”与“利润”。</li>
+</ul>
+<h3>9.2 企业</h3>
+<ul>
+<li>不要用“员工用了多少次”证明 AI 成功；</li>
+<li>用“流程周期/成本/质量/收入”证明；</li>
+<li>先改流程，再买工具；</li>
+<li>选有预算、有频率、有责任人的场景；</li>
+<li>把 AI 省下的时间投入新需求，而不是只裁员。</li>
+</ul>
+<h3>9.3 个人</h3>
+<ul>
+<li>不要只学“工具操作”；</li>
+<li>学“定义问题、判断质量、编排 Agent、承担责任”；</li>
+<li>积累领域上下文/客户关系；</li>
+<li>做能展示结果的作品/案例；</li>
+<li>对高风险输出保留人工复核。</li>
+</ul>
+<hr />
+<h2>10. 最终回答：五句话</h2>
+<ol>
+<li><strong>AI 能创造巨大的使用价值</strong>：消费者剩余、效率、新体验、新能力，证据充分。</li>
+<li><strong>AI 能创造新的有效需求，但只在特定条件下</strong>：有预算、有频率、有信任、有分发、能捕获价值。</li>
+<li><strong>很多“新需求”是旧预算的转移、补贴或尝鲜</strong>，不是净新增；要用“客户是否新花一笔钱”来检验。</li>
+<li><strong>当前最大的矛盾不是“AI 能不能做”，而是“需求/收入/利润能不能跟上供给/capex”</strong>；企业 ROI 平台期、capex 收入缺口、宏观需求瓶颈都是真实信号。</li>
+<li><strong>未来赢家不是“最会用 AI 的人”，而是“最会把 AI 的使用价值转化为可付费结果，并持续捕获价值的人/组织”。</strong></li>
+</ol>
+<blockquote>
+<p>一句话收尾：</p>
+<p><strong>AI 创造需求，但不会平均地创造；它先创造使用价值，再创造有效需求，最后只把利润留给那些掌握预算、上下文、信任和结算的人。</strong></p>
+</blockquote>
+<hr />
+<h2>11. 本章新增数据来源</h2>
+<ul>
+<li>Stanford Digital Economy Lab, <em>What is Generative AI Worth?</em>, 2026-04。</li>
+<li>https://digitaleconomy.stanford.edu/publication/what-is-generative-ai-worth</li>
+<li>NBER Working Paper 36003, <em>AI as Shared Business Infrastructure</em>, 2026-11。</li>
+<li>https://www.nber.org/papers/w36003</li>
+<li>Marketing Science Institute, <em>Generative AI and Firm Productivity: Field Experiments in Online Retail</em>, 2026-02。</li>
+<li>http://thearf-org-unified-admin.s3.amazonaws.com/MSI/2026/MSI_Report_26-112.pdf</li>
+<li>BIS Working Paper 1381, <em>Transformative AI and Demand Bottlenecks</em>, 2026-10。</li>
+<li>https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks.pdf</li>
+<li>IDC, <em>AI Is Short of Capacity, Not Demand</em>, 2026-10-22。</li>
+<li>https://www.idc.com/resource-center/blog/ai-is-short-of-capacity-not-demand/</li>
+<li>Menlo Ventures, <em>2026: The State of Consumer AI</em>, 2026-09。</li>
+<li>https://menlovc.com/wp-content/uploads/2026/09/menlo_ventures_consumer_ai_report-2026.pdf</li>
+<li>NBER Working Paper 35953, <em>Competition in Generative AI: Evidence from Consumer Demand</em>, 2026-10。</li>
+<li>https://www.nber.org/system/files/working_papers/w35953/w35953.pdf</li>
+<li>MIT NANDA, <em>The GenAI Divide: State of AI in Business 2025</em>, 2025-07。</li>
+<li>https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf</li>
+<li>Domino Data Lab, <em>Fifth Annual Enterprise AI Report</em>, 2026-07（via ComputerWeekly）。</li>
+<li>https://www.computerweekly.com/blog/CW-Developer-Network/Domino-Data-Lab-Agentic-AI-is-scaling-faster-than-governance-the-split-explained</li>
+<li>Sequoia Capital, <em>AI’s $600B Question</em>（2024）及 2026 年更新讨论。</li>
+<li>https://sequoiacap.com/article/ais-600b-question</li>
+<li>36 氪《从 63 家 AI 硬件创业公司，我看到了这两个变化》，2026-11-18。</li>
+<li>http://www.36kr.com/p/4074651302008711</li>
+<li>36 氪《AI 硬件卖爆 618，装满年轻人的焦虑与孤独》，2026-07-02。</li>
+<li>https://www.36kr.com/p/3877170482887305</li>
+<li>Counterpoint Research, AI glasses shipments H1 2026（via Mixed-News）。</li>
+<li>https://mixed-news.com/en/counterpoint-ai-glasses-shipments-263-percent-96-percent-display-less</li>
+<li>新华网《新赛道催生新岗位，就业潜力加快释放》，2026-11-13。</li>
+<li>http://www.news.cn/20261113/04a80b70244845a29899a4657fb384aa/c.html</li>
+<li>新华网《未来五年，如何接住 AI“新饭碗”》，2026-09-07。</li>
+<li>https://www.news.cn/tech/20260907/eb1d91d961c84dd8b417ba41d649b129/c.html</li>
+</ul>
+<blockquote>
+<p>延伸阅读：<a href="24_future_wiki_088.html">17_终端需求缺口</a>、<a href="24_future_wiki_089.html">18_大裁员时代</a>。</p>
+<p>返回目录：<a href="24_future_wiki_070.html">README</a></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="24_future_wiki_086.html">← 15 · 参考与数据来源</a></span><span><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费 →</a></span></div></main>
+</div></body></html>

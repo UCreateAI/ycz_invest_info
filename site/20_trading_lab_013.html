@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 量化失败经验库（总览） · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a class="cur" href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 14/21 篇　·　专题文库：ai_trading_fail_exp/doc/README.md</div><h1>AI 量化失败经验库（总览）</h1>
+<blockquote>
+<p><strong>目的</strong>：把 <code>ai_invest</code> 里已经付过学费的失败，沉淀成下一次可以直接执行的检查清单。<br />
+<strong>范围</strong>：失败模型、PIT/前视泄漏、交易成本与容量、模型运气/多重检验、回测工程 Bug、数据口径事故。<br />
+<strong>证据</strong>：全部来自本仓库实测产物，主要出处是 <code>ai_invest/ai_trading/doc/backtest/</code>、<code>doc/model_risk/</code>、<code>doc/models_eval/</code>、<code>ai_trading_DSR_PBO/</code>、<code>ai_trading_alpha_vs_luck/</code>、<code>ai_trading_models_improve/</code>，以及 <code>ai_invest/doc/</code> 下的研究与设计文档。<br />
+<strong>整理日期</strong>：2026-11-23</p>
+</blockquote>
+<hr />
+<h2>0. 一句话</h2>
+<p><strong>回测里最贵的不是“没找到 alpha”，而是把噪声、泄漏、成本和运气误认成 alpha，然后押上真钱。</strong></p>
+<p>本仓库用真金白银级别的算力和时间，反复验证了一件事：</p>
+<blockquote>
+<p>一个策略从“回测年化 30%”到“实盘能拿 10%”，中间通常要扣掉四笔税：<br />
+<strong>逻辑税、数据税、成本税、运气税。</strong> 四笔税都交完还剩正收益，才叫策略。</p>
+</blockquote>
+<hr />
+<h2>1. 四本账</h2>
+<table>
+<thead>
+<tr>
+<th>账本</th>
+<th>问题</th>
+<th>典型表现</th>
+<th>主要文档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>逻辑税</strong></td>
+<td>盈利来源本身不成立</td>
+<td>波动率预测对了但选股 alpha 是负的；配对关系破裂还越亏越加；状态识别对了但下注慢半拍</td>
+<td><code>01_失败模型档案_收益与逻辑.md</code></td>
+</tr>
+<tr>
+<td><strong>数据税</strong></td>
+<td>决策时点看到了未来/不存在的数据</td>
+<td>财报按报告期对齐、静态成分股、前复权、缺失填 0、缓存混版</td>
+<td><code>02_PIT与前视泄漏错误档案.md</code></td>
+</tr>
+<tr>
+<td><strong>成本税</strong></td>
+<td>毛利被摩擦吃光</td>
+<td>日频换手 143~198×/年；费用占本金 94%；2,000 万规模年化从 19.5% 掉到 0.7%</td>
+<td><code>03_交易成本与容量陷阱.md</code></td>
+</tr>
+<tr>
+<td><strong>运气税</strong></td>
+<td>从大量试验里挑出的冠军</td>
+<td>845 格里年化≥15% 有 60 个，DSR≥0.95 的 0 个；Top20 的 PBO 69%</td>
+<td><code>04_模型运气与多重检验.md</code></td>
+</tr>
+</tbody>
+</table>
+<p>另有两本“工程账”，决定前面四本账是否可信：</p>
+<table>
+<thead>
+<tr>
+<th>账本</th>
+<th>问题</th>
+<th>主要文档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>工程账</strong></td>
+<td>会计符号、缓存版本、单位、参数未生效、静默跳过</td>
+<td><code>05_回测工程Bug与数据口径事故.md</code></td>
+</tr>
+<tr>
+<td><strong>纪律账</strong></td>
+<td>复盘模板、准入清单、红旗、停止规则</td>
+<td><code>06_失败复盘模板与准入清单.md</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. 文档地图</h2>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>回答什么问题</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="20_trading_lab_014.html"><code>01_失败模型档案_收益与逻辑.md</code></a></td>
+<td>哪些模型失败了？为什么失败？哪些“改进”被证伪？</td>
+<td>策略研究员、模型开发者</td>
+</tr>
+<tr>
+<td><a href="20_trading_lab_015.html"><code>02_PIT与前视泄漏错误档案.md</code></a></td>
+<td>未来函数长什么样？真实事故有多大？怎么防？</td>
+<td>数据工程、回测开发、模型训练</td>
+</tr>
+<tr>
+<td><a href="20_trading_lab_016.html"><code>03_交易成本与容量陷阱.md</code></a></td>
+<td>成本能吃多少？多大规模会失效？怎么降换手？</td>
+<td>组合管理、执行、资金方</td>
+</tr>
+<tr>
+<td><a href="20_trading_lab_017.html"><code>04_模型运气与多重检验.md</code></a></td>
+<td>怎么判断是能力还是运气？DSR/PBO/SPA 怎么用？</td>
+<td>投研负责人、评审、风控</td>
+</tr>
+<tr>
+<td><a href="20_trading_lab_018.html"><code>05_回测工程Bug与数据口径事故.md</code></a></td>
+<td>最离谱的假收益是怎么造出来的？怎么在运行时抓住？</td>
+<td>回测引擎开发、代码评审</td>
+</tr>
+<tr>
+<td><a href="20_trading_lab_019.html"><code>06_失败复盘模板与准入清单.md</code></a></td>
+<td>新模型上线前必须过哪些关？失败后怎么写复盘？</td>
+<td>所有人</td>
+</tr>
+<tr>
+<td><a href="20_trading_lab_020.html"><code>07_证据索引_源文件对照.md</code></a></td>
+<td>每条结论对应哪个原始文件/数据表</td>
+<td>审计、复核</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 失败类型速查（A~H）</h2>
+<table>
+<thead>
+<tr>
+<th>代号</th>
+<th>类型</th>
+<th>一句话识别</th>
+<th>典型代表</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A</strong></td>
+<td>方向性/逻辑失败</td>
+<td>风险控制很纪律，但底层 alpha 是负的</td>
+<td><code>sm_garchvol_score</code>、<code>sm_ou_mispricing</code></td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td>结构/架构错配</td>
+<td>模型复杂度、参数量与样本/任务不匹配</td>
+<td><code>HybridSeq_vlstm</code>、<code>HIER_fundpv25</code>、GNN v2</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td>数据/PIT 失败</td>
+<td>决策时点看到了未来或不存在的数据</td>
+<td>北向断供填 0、静态成分池、报告期对齐</td>
+</tr>
+<tr>
+<td><strong>D</strong></td>
+<td>成本/容量失败</td>
+<td>毛利为正，净利为负；规模一大就归零</td>
+<td><code>ML4T_way1_日频</code>、微盘周频、可转债 T0 大资金</td>
+</tr>
+<tr>
+<td><strong>E</strong></td>
+<td>统计/选择失败</td>
+<td>冠军是搜索出来的，不是能力</td>
+<td>845 格网格、<code>cd5</code> 网格冠军、Top20 PBO 69%</td>
+</tr>
+<tr>
+<td><strong>F</strong></td>
+<td>组合/相关失败</td>
+<td>很多策略其实是同一个赌注</td>
+<td>Top20 有效试验数仅 2.0；33 策略平均相关 0.40</td>
+</tr>
+<tr>
+<td><strong>G</strong></td>
+<td>执行/工程失败</td>
+<td>收益来自 bug，不是市场</td>
+<td>配对平仓符号反、R9 缓存混版、成交额×100</td>
+</tr>
+<tr>
+<td><strong>H</strong></td>
+<td>状态/非平稳失败</td>
+<td>跨窗口、跨池、跨 regime 就不能用</td>
+<td><code>vol_scale</code> 跨池双败、IV 权重熊窗反噬、2024-09 行情</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>4. 最贵的 12 个教训（先看这些）</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">#</th>
+<th>教训</th>
+<th>证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td><strong>会计 bug 可以凭空造出 +2253%</strong>：双腿多空平仓现金流方向写反，日终 NAV 还“守恒”</td>
+<td>配对交易复盘：<code>+2252.9%</code> → 修复后 <code>+8.2%</code>（每窗重选）/ <code>+48.4%</code>（固定对）</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td><strong>缓存混版可以造出“一级真赢”</strong>：GNN 守门员 <code>+203.9%</code> → 干净复跑 <code>+90.3%</code></td>
+<td>R9 缓存事故</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td><strong>缺失值填 0 + TopK = 静默买入代码表前 5 只</strong>：回测会赚钱，但你不知道在买什么</td>
+<td>北向资金改造：原 <code>+84%</code> 有两层水分，严格 PIT 后 <code>+13.21%</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td><strong>成交额单位错 100 倍，风控全部失效</strong>：<code>volume_cap</code>、最小成交额过滤形同虚设</td>
+<td>可转债 T0：<code>amount = close×volume×100</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td><strong>静态成分股每年虚增约 9.3pp</strong>：训练和回测两侧都必须 PIT</td>
+<td>静态池 vs 真实 PIT 池</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td><strong>退市股不是“慢慢消失”，是摘牌前连续跌停</strong>：漏掉它们等于系统性删除负收益</td>
+<td>全 A 等权 <code>+28.01%</code> → <code>+24.51%</code>（−0.77pp/年）</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td><strong>成本不是参数，是一阶约束</strong>：<code>prod_base</code> 从 0bp 到 50bp，年化 <code>27.22%</code> → <code>−1.35%</code></td>
+<td>A 股生产闭环成本压力测试</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td><strong>高换手能把费用做到本金的 94%</strong>：微盘周频基线费用 188.6 万 / 200 万本金</td>
+<td>六项改进措施</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td><strong>规模是策略的一部分</strong>：同一策略 100 万→2,000 万，年化 <code>+19.5%</code> → <code>+0.7%</code></td>
+<td>六项改进措施 R3</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td><strong>845 格里 0 个过 DSR 0.95</strong>：网格最优应优先视为运气</td>
+<td>Alpha vs Luck</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td><strong>单模型显著 ≠ 排名有效</strong>：Top20 里 15 个“更像能力”，但 PBO 69%、有效试验数 2.0、排序持续性 −0.18</td>
+<td>Top20 运气诊断</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td><strong>“改进”经常是负结果</strong>：L3 熔断、IC 门、IV 权重、自适应权重、软混合、半协方差小 N、RMT 协方差预测——全部被实测证伪</td>
+<td>各专题负结果</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>5. 怎么用这套文档</h2>
+<h3>5.1 新策略上线前</h3>
+<p>按 <a href="20_trading_lab_019.html"><code>06_失败复盘模板与准入清单.md</code></a> 的 <strong>“十道门”</strong> 逐项打勾：</p>
+<ol>
+<li>样本量够不够？</li>
+<li>HAC / bootstrap 显著吗？</li>
+<li>多重检验扣了吗（DSR / PBO / SPA）？</li>
+<li>样本外衰减多少？</li>
+<li>参数高原还是参数尖峰？</li>
+<li>20bps 后还剩多少 Sharpe？</li>
+<li>因子归因后还有残差 alpha 吗？</li>
+<li>跨窗口/跨 regime 稳定吗？</li>
+<li>回撤形态（CDaR / Ulcer / Penance）能接受吗？</li>
+<li>盈利来源能用一句话说清吗？</li>
+</ol>
+<blockquote>
+<p>十道门里任何一项不过，正确动作通常不是“再调参”，而是 <strong>降仓位、换假设、或直接归档为反例</strong>。</p>
+</blockquote>
+<h3>5.2 回测结果异常好时</h3>
+<p>先做 <strong>“反向敏感性三连”</strong>：</p>
+<ul>
+<li>把费率 ×3，收益是否明显下降？</li>
+<li>把敞口减半，收益是否近似减半？</li>
+<li>换一个相邻参数，结论是否还成立？</li>
+</ul>
+<p><strong>三者都不敏感 = 红色警报</strong>：收益可能来自会计、缓存或数据，而不是交易。</p>
+<h3>5.3 写复盘时</h3>
+<p>不要写“模型效果不及预期”。要写清：</p>
+<ul>
+<li><strong>症状</strong>：哪个数字不可能？</li>
+<li><strong>根因</strong>：逻辑 / 数据 / 成本 / 统计 / 工程，哪一类？</li>
+<li><strong>量化影响</strong>：修复前后差多少？</li>
+<li><strong>防线</strong>：下次用什么测试/断言/清单提前抓住？</li>
+<li><strong>反例价值</strong>：这个失败能作为谁的负对照？</li>
+</ul>
+<hr />
+<h2>6. 三条最重要的纪律</h2>
+<ol>
+<li>
+<p><strong>先证伪，再优化。</strong><br />
+   本仓库最值钱的不是那些年化 30% 的模型，而是那张“明确证伪清单”。它让你不再重复同样的错误。</p>
+</li>
+<li>
+<p><strong>任何“单窗口冠军”都不算数。</strong><br />
+   加一个压测窗就掉 20~30pp 的例子反复出现（v5 4 窗 +77.8pp，加 W0 后约 +49pp）。冠军必须先过新压测窗。</p>
+</li>
+<li>
+<p><strong>把试验次数记下来。</strong><br />
+<code>output/grid/cells.csv</code>、<code>trials.jsonl</code>、家族试验数，都是“搜索强度”的证据。没有试验台账的回测，无法做 DSR/PBO，也无法自证不是数据窥探。</p>
+</li>
+</ol>
+<hr />
+<h2>7. 快速索引：最值得先读的原始文档</h2>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>原始文档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全模型失败清单</td>
+<td><code>ai_invest/ai_trading/doc/model_risk/02_全模型风险排序总表.md</code>、<code>03_主力模型风险参数明细.md</code></td>
+</tr>
+<tr>
+<td>明确证伪的反例基线</td>
+<td><code>ai_invest/ai_trading/doc/models_eval/08_模型排名总榜.md</code> 第七节</td>
+</tr>
+<tr>
+<td>能力 vs 运气框架</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_Alpha_vs_Luck_00_判定框架与arXiv.md</code> ~ <code>05</code></td>
+</tr>
+<tr>
+<td>DSR / PBO 全仓库复核</td>
+<td><code>ai_invest/ai_trading_DSR_PBO/README.md</code>、<code>02_DSR_多重检验.md</code>、<code>03_PBO_过拟合概率.md</code></td>
+</tr>
+<tr>
+<td>PIT 数据契约</td>
+<td><code>ai_invest/ai_trading_data/design/06_PIT与时区语义.md</code>、<code>17_测试与PIT哨兵.md</code></td>
+</tr>
+<tr>
+<td>成本压力</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-17_A股生产闭环_成本压力测试.md</code></td>
+</tr>
+<tr>
+<td>回测工程事故</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-10_统计模型系列_01配对交易bug复盘.md</code>、<code>02_LGBM定名单_GNN守门员_实验报告.md</code></td>
+</tr>
+<tr>
+<td>生存者偏差实测</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_市场宽度_15_口径修复_退市股补齐.md</code>、<code>2026-11-23_中国ETF全球资产_生存者偏差*.md</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p><strong>最后一句</strong>：失败不是资产，<strong>被结构化、可检索、可执行的失败</strong>才是资产。<br />
+这套文档的目标不是让你“少犯错”，而是让你 <strong>犯新错，不犯旧错</strong>。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p><strong>免责声明</strong>：本文所有收益、回撤、Sharpe、成本数字均为本仓库历史回测/研究产物，用于方法论复盘，<strong>不构成投资建议</strong>。不同回测工程的费用、成交、数据口径不完全一致，跨族数字只用于说明量级与失败模式，不应直接作为收益预期。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_012.html">← 逐年收益表（有 yearly 字段的条目）</a></span><span><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑 →</a></span></div></main>
+</div></body></html>

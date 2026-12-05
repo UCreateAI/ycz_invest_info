@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复利与投资数学 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="01_foundation_index.html">01 · 投资学基础</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<ul>
+<li><a href="01_foundation_00.html">风险与收益</a></li>
+<li><a class="cur" href="01_foundation_01.html">复利与投资数学</a></li>
+<li><a href="01_foundation_02.html">资产类别全景</a></li>
+<li><a href="01_foundation_03.html">市场结构与参与者</a></li>
+<li><a href="01_foundation_04.html">行为金融</a></li>
+</ul></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">01 · 投资学基础　·　第 2/5 篇</div><h1>复利与投资数学</h1>
+<h2>1. 72 法则</h2>
+<p>本金翻倍所需年数 ≈ 72 ÷ 年化收益率。</p>
+<table>
+<thead>
+<tr>
+<th>年化收益</th>
+<th>翻倍年数（72 法则）</th>
+<th>精确值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3%</td>
+<td>24 年</td>
+<td>23.4 年</td>
+</tr>
+<tr>
+<td>5%</td>
+<td>14.4 年</td>
+<td>14.2 年</td>
+</tr>
+<tr>
+<td>8%</td>
+<td>9 年</td>
+<td>9.0 年</td>
+</tr>
+<tr>
+<td>10%</td>
+<td>7.2 年</td>
+<td>7.3 年</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>3.6 年</td>
+<td>3.8 年</td>
+</tr>
+</tbody>
+</table>
+<p>这个法则的价值不在精确，而在于让你<strong>对时间尺度有直觉</strong>：想要 10 年 5 倍，需要年化 17.5%；想要 20 年 5 倍，只需要 8.4%。</p>
+<p><img alt="复利的分水岭在 8%：30 年后 10% 与 8% 相差一倍以上" src="charts/01_foundation/compound_curve.png" /></p>
+<p><em>图 1　复利的分水岭在 8%：30 年后 10% 与 8% 相差一倍以上。假设 1 元本金、年度复利、无费用；横轴为年数。</em></p>
+<h2>2. 费用是复利的反面</h2>
+<p>管理费按资产规模收取，因此它也在"复利"。1% 的年费，在 8% 毛收益下相当于每年拿走 1/8 的收益，30 年累计吞掉约四分之一的终值。</p>
+<p><img alt="1% 的费率在 30 年吃掉约四分之一的终值" src="charts/01_foundation/fee_drag.png" /></p>
+<p><em>图 2　1% 的费率在 30 年吃掉约四分之一的终值。毛收益 8%，分别扣除 0.1%/1.0%/2.0% 年费后的净值曲线。</em></p>
+<p>更隐蔽的是<strong>交易成本与税</strong>：换手率越高，摩擦越大；资本利得税递延本身就有期权价值。</p>
+<h2>3. 波动的拖累：几何 vs 算术</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>g</mi><mo>&#x02248;</mo><mi>&#x003BC;</mi><mo>&#x02212;</mo><mfrac><mrow><msup><mi>&#x003C3;</mi><mn>2</mn></msup></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></math></div></p>
+<p>年化波动 20% 的资产，即使算术平均收益 10%，几何收益也只有约 8%。波动越大，差距越大。这就是"降低波动能提高长期复利"的数学依据，也是风险平价、波动率目标策略的理论起点。</p>
+<table>
+<thead>
+<tr>
+<th>年化波动</th>
+<th>波动拖累（σ²/2）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10%</td>
+<td>0.5%</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>2.0%</td>
+</tr>
+<tr>
+<td>40%</td>
+<td>8.0%</td>
+</tr>
+<tr>
+<td>60%</td>
+<td>18.0%</td>
+</tr>
+</tbody>
+</table>
+<h2>4. 凯利公式：仓位多少才"最优"</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mi>f</mi><mo>&#x0002A;</mo></msup><mo>&#x0003D;</mo><mfrac><mrow><mi>p</mi><mo>&#x000B7;</mo><mi>b</mi><mo>&#x02212;</mo><mi>q</mi></mrow><mrow><mi>b</mi></mrow></mfrac></mrow></math></div></p>
+<p>其中 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>p</mi></mrow></math> 为胜率、<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>q</mi><mo>&#x0003D;</mo><mn>1</mn><mo>&#x02212;</mo><mi>p</mi></mrow></math>、<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>b</mi></mrow></math> 为盈亏比。凯利仓位能最大化长期对数增长，但有两个实践问题：</p>
+<ol>
+<li><strong>参数估计误差极大</strong>：胜率与盈亏比都是估出来的，估错就会过度下注。</li>
+<li><strong>回撤极深</strong>：全凯利仓位的最大回撤常超过 50%，几乎没人能拿住。</li>
+</ol>
+<p>实务中普遍使用 <strong>1/4 到 1/2 凯利</strong>，或直接改用"固定比例风险"（每笔风险 0.5%–2%）。</p>
+<h2>5. 时间与频率的陷阱</h2>
+<ul>
+<li><strong>年化不能简单乘</strong>：月收益 ×12 会高估，因为忽略了复利与波动。</li>
+<li><strong>日频夏普不能直接与月频比</strong>：年化因子不同（√252 vs √12）。</li>
+<li><strong>"平均年化"与"年化平均"是两回事</strong>：前者是几何，后者是算术。</li>
+</ul>
+<p>本资料库统一约定：除非特别说明，"年化收益"= 几何年化（CAGR），"年化波动"= 日收益标准差 × √252。</p>
+<p><img alt="持有期越长，滚动收益越集中：这是「长期投资」的统计依据" src="charts/01_foundation/rolling_return_dist.png" /></p>
+<p><em>图 3　持有期越长，滚动收益越集中：这是「长期投资」的统计依据。标普 500 滚动 N 年总收益（价格指数，不含分红）的分布。</em></p>
+<p>这张分布图说明了"长期投资"的统计含义：持有 1 年的收益分布最宽（σ 最大），持有 10 年显著收窄。但注意，收窄不等于为正——它只是降低了"结果的不确定性区间"，并没有消除"买入时点估值过高"的风险。</p>
+<table>
+<thead>
+<tr>
+<th>资产</th>
+<th>年化收益(%)</th>
+<th>年化波动(%)</th>
+<th>夏普</th>
+<th>最大回撤(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美股(SPY)</td>
+<td>11.47</td>
+<td>17.20</td>
+<td>0.72</td>
+<td>-34.10</td>
+</tr>
+<tr>
+<td>黄金ETF(518880)</td>
+<td>9.68</td>
+<td>15.28</td>
+<td>0.70</td>
+<td>-34.04</td>
+</tr>
+<tr>
+<td>黄金(GLD)</td>
+<td>8.89</td>
+<td>16.26</td>
+<td>0.61</td>
+<td>-28.83</td>
+</tr>
+<tr>
+<td>沪深300</td>
+<td>4.28</td>
+<td>21.29</td>
+<td>0.31</td>
+<td>-46.70</td>
+</tr>
+<tr>
+<td>REITs(VNQ)</td>
+<td>3.15</td>
+<td>19.65</td>
+<td>0.26</td>
+<td>-42.84</td>
+</tr>
+<tr>
+<td>新兴市场(EEM)</td>
+<td>3.01</td>
+<td>20.80</td>
+<td>0.25</td>
+<td>-41.46</td>
+</tr>
+<tr>
+<td>商品(DBC)</td>
+<td>1.40</td>
+<td>17.70</td>
+<td>0.17</td>
+<td>-61.00</td>
+</tr>
+<tr>
+<td>短债(BIL)</td>
+<td>0.00</td>
+<td>0.77</td>
+<td>0.00</td>
+<td>-0.70</td>
+</tr>
+<tr>
+<td>高收益债(HYG)</td>
+<td>-1.49</td>
+<td>8.01</td>
+<td>-0.15</td>
+<td>-28.05</td>
+</tr>
+<tr>
+<td>美国长债(TLT)</td>
+<td>-4.40</td>
+<td>14.66</td>
+<td>-0.23</td>
+<td>-55.06</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　大类资产绩效（2014 年以来）。价格指数口径，未含分红与费用；年化为几何平均。　<a href="data/asset_performance.csv">下载 CSV</a></em></p>
+<h2>6. 一张自查表</h2>
+<ul>
+<li>[ ] 我算的是几何还是算术收益？</li>
+<li>[ ] 收益是否已扣除费用与税？</li>
+<li>[ ] 波动用的是日频还是月频？年化因子是否一致？</li>
+<li>[ ] 区间是否包含了一次完整熊市？</li>
+<li>[ ] 这个收益是否依赖极少数几个月？（检查收益集中度）</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="01_foundation_00.html">风险与收益</a> · <strong>下一篇</strong>：<a href="01_foundation_02.html">资产类别全景</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="01_foundation_00.html">← 风险与收益</a></span><span><a href="01_foundation_02.html">资产类别全景 →</a></span></div></main>
+</div></body></html>

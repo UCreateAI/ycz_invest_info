@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>22 · AI 危机的底层结构：为什么先受伤的是基层 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<ul>
+<li><a href="24_future_wiki_000.html">万联 · AI 原生综合互联平台（UniversalConnect）</a></li>
+<li><a href="24_future_wiki_001.html">00 总论：为什么“连接”要重做</a></li>
+<li><a href="24_future_wiki_002.html">01 平台解剖：七个平台到底在连接什么</a></li>
+<li><a href="24_future_wiki_003.html">02 问题力学：创作者为什么越努力越不赚钱</a></li>
+<li><a href="24_future_wiki_004.html">03 核心思想：从“流量连接”到“意图连接”</a></li>
+<li><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么</a></li>
+<li><a href="24_future_wiki_006.html">05 供给侧：长尾、日常、高频、低频，怎么连成一张网</a></li>
+<li><a href="24_future_wiki_007.html">06 数据层：用户共享数据，怎么才不是“白送”</a></li>
+<li><a href="24_future_wiki_008.html">07 产能层：AI 调度、数字孪生与柔性制造</a></li>
+<li><a href="24_future_wiki_009.html">08 创作层：Agent 创作什么值钱，IP 怎么变成资产</a></li>
+<li><a href="24_future_wiki_010.html">09 结算层：消费者循环收益的真相</a></li>
+<li><a href="24_future_wiki_011.html">10 平台架构：六网一脑</a></li>
+<li><a href="24_future_wiki_012.html">11 冷启动与竞争：从哪个切口打，怎么打</a></li>
+<li><a href="24_future_wiki_013.html">12 度量与治理：怎么证明“更高效”，怎么不变成新地主</a></li>
+<li><a href="24_future_wiki_014.html">13 示例详解：十二个普通人的一天</a></li>
+<li><a href="24_future_wiki_015.html">14 质疑与回答：二十二个尖锐问题</a></li>
+<li><a href="24_future_wiki_016.html">15 路线图：2026 到 2035</a></li>
+<li><a href="24_future_wiki_017.html">16 数据源地图：制造、商品、创作，到底能拿到哪些数据</a></li>
+<li><a href="24_future_wiki_018.html">17 平台封锁：为什么巨头不给你“Agent 直连”</a></li>
+<li><a href="24_future_wiki_019.html">18 数据互联平台：采集、搜索、分析怎么真正落地</a></li>
+<li><a href="24_future_wiki_020.html">19 个人价值：Agent 如何把“我是谁”变成“可连接的资产”</a></li>
+<li><a href="24_future_wiki_021.html">20 个人价值关系网络：从“认识谁”到“谁愿意为你担保”</a></li>
+<li><a href="24_future_wiki_022.html">21 价值权力 51%：谁控制平台，谁承担后果</a></li>
+<li><a href="24_future_wiki_023.html">22 区块链利益分配：共同体账本怎么记、怎么分、怎么退出</a></li>
+<li><a href="24_future_wiki_024.html">23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></li>
+<li><a href="24_future_wiki_025.html">24 AI Agent 去中心互联：项目图谱与设计改进</a></li>
+<li><a href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</a></li>
+<li><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来”</a></li>
+<li><a href="24_future_wiki_028.html">27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</a></li>
+<li><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权</a></li>
+<li><a href="24_future_wiki_030.html">29 可计算商业数据底座：让 Agent 查得懂、算得出、用得起</a></li>
+<li><a href="24_future_wiki_031.html">30 数据引擎商业化：从信息平台到实时世界基座</a></li>
+<li><a href="24_future_wiki_032.html">31 个人创作节点：开机即在线，创作即数据</a></li>
+<li><a href="24_future_wiki_033.html">32 最小盈利闭环：用一笔订单跑通平台</a></li>
+<li><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒</a></li>
+<li><a href="24_future_wiki_035.html">34 创作数据服务：游戏与短视频可行吗</a></li>
+<li><a href="24_future_wiki_036.html">智联环 · AI 智能循环互联体系（CivicLoop）</a></li>
+<li><a href="24_future_wiki_037.html">00 · 总论：为什么必须现在建这个平台</a></li>
+<li><a href="24_future_wiki_038.html">01 · 问题力学：生产力暴涨，为什么会走向生产关系对抗</a></li>
+<li><a href="24_future_wiki_039.html">02 · 核心思想：把“AI 增量”变成可循环的权利</a></li>
+<li><a href="24_future_wiki_040.html">03 · 平台架构：六层、四网、三池</a></li>
+<li><a href="24_future_wiki_041.html">04 · 规则宪法：十五条协议不变量</a></li>
+<li><a href="24_future_wiki_042.html">05 · 利益循环：钱的完整路径</a></li>
+<li><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户</a></li>
+<li><a href="24_future_wiki_044.html">07 · 顶部补贴底部：可持续的转移支付</a></li>
+<li><a href="24_future_wiki_045.html">08 · 使用手册：八类角色怎么用</a></li>
+<li><a href="24_future_wiki_046.html">09 · 权力结构：AI 权力如何分布、如何变换、如何制衡</a></li>
+<li><a href="24_future_wiki_047.html">10 · 进化路线：从创作平台到社会基础设施</a></li>
+<li><a href="24_future_wiki_048.html">11 · 风险、度量与验收：循环率仪表盘</a></li>
+<li><a href="24_future_wiki_049.html">12 · 示例详解：十二个普通人的账本</a></li>
+<li><a href="24_future_wiki_050.html">13 · 实施映射：ConnectHub 代码怎么改</a></li>
+<li><a href="24_future_wiki_051.html">14 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_052.html">智效网 · 数据驱动的知识工作生产力体系（DataDrivenWork）</a></li>
+<li><a href="24_future_wiki_053.html">00 · 总论：为什么“效率问题”变成了“数据与验证问题”</a></li>
+<li><a href="24_future_wiki_054.html">01 · 问题力学：知识工作的六个断点</a></li>
+<li><a href="24_future_wiki_055.html">02 · 核心思想：从“生成力”到“判断力”</a></li>
+<li><a href="24_future_wiki_056.html">03 · 效率公式：单位结论成本与复用率</a></li>
+<li><a href="24_future_wiki_057.html">04 · 平台架构：六层飞轮，一张网</a></li>
+<li><a href="24_future_wiki_058.html">05 · 数据底座：水厂、矿场与外脑</a></li>
+<li><a href="24_future_wiki_059.html">06 · 知识底座：事实、事件与记忆</a></li>
+<li><a href="24_future_wiki_060.html">07 · 验证底座：PIT、闸门与可证伪</a></li>
+<li><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生</a></li>
+<li><a href="24_future_wiki_062.html">09 · 互联协议：能力卡、协商与结算</a></li>
+<li><a href="24_future_wiki_063.html">10 · 商业互联：从流量生意到能力生意</a></li>
+<li><a href="24_future_wiki_064.html">11 · 投资互联：最严苛的压力测试</a></li>
+<li><a href="24_future_wiki_065.html">12 · 组织形态：一人公司与小微网络</a></li>
+<li><a href="24_future_wiki_066.html">13 · 度量体系：效率仪表盘</a></li>
+<li><a href="24_future_wiki_067.html">14 · 实施路线：从个人外脑到联邦网络</a></li>
+<li><a href="24_future_wiki_068.html">15 · 示例详解：十二个知识工作者的账本</a></li>
+<li><a href="24_future_wiki_069.html">16 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_070.html">AI 未来价值创造 · 总目录</a></li>
+<li><a href="24_future_wiki_071.html">00 · 总论：AI 时代真正的稀缺是需求</a></li>
+<li><a href="24_future_wiki_072.html">01 · 底层逻辑：智能成本崩塌后的五种迁移</a></li>
+<li><a href="24_future_wiki_073.html">02 · 需求创造：八种机制与判断公式</a></li>
+<li><a href="24_future_wiki_074.html">03 · 行业地图：24 个新需求赛道</a></li>
+<li><a href="24_future_wiki_075.html">04 · 商业模式：从卖工具到卖结果</a></li>
+<li><a href="24_future_wiki_076.html">05 · AI 原生组织：从金字塔到任务网络</a></li>
+<li><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界</a></li>
+<li><a href="24_future_wiki_078.html">07 · 护城河：模型商品化后，什么值钱</a></li>
+<li><a href="24_future_wiki_079.html">08 · 新巨头：九种可能形态</a></li>
+<li><a href="24_future_wiki_080.html">09 · 价值连接：平台、生态与 Agent 经济</a></li>
+<li><a href="24_future_wiki_081.html">10 · 实施路线图：企业、组织、个人、投资者</a></li>
+<li><a href="24_future_wiki_082.html">11 · 风险与反脆弱：价值创造的边界</a></li>
+<li><a href="24_future_wiki_083.html">12 · 案例库：50 个样本</a></li>
+<li><a href="24_future_wiki_084.html">13 · 工具包：需求真伪评分与商业模型</a></li>
+<li><a href="24_future_wiki_085.html">14 · 未来情景：2026 到 2035</a></li>
+<li><a href="24_future_wiki_086.html">15 · 参考与数据来源</a></li>
+<li><a href="24_future_wiki_087.html">16 · AI 能创造新的有价值的需求吗？证据、争论与判断</a></li>
+<li><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费</a></li>
+<li><a href="24_future_wiki_089.html">18 · 大裁员时代：AI 的效率红利如何变成普通人的收入与需求</a></li>
+<li><a href="24_future_wiki_090.html">19 · 小微组织生态：为什么 AI 时代需要更多“小而强”的组织</a></li>
+<li><a href="24_future_wiki_091.html">20 · 平台推荐、强强叠加与小微组织：AI 时代的新平台可能吗？</a></li>
+<li><a href="24_future_wiki_092.html">21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></li>
+<li><a class="cur" href="24_future_wiki_093.html">22 · AI 危机的底层结构：为什么先受伤的是基层</a></li>
+<li><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地</a></li>
+<li><a href="24_future_wiki_095.html">24 · AI 时代的创作平台：游戏、短视频、短剧</a></li>
+<li><a href="24_future_wiki_096.html">AI 未来 · 名人观点库（notable）</a></li>
+<li><a href="24_future_wiki_097.html">00 · 共识地图：十二个判断</a></li>
+<li><a href="24_future_wiki_098.html">01 · 效率与就业：少人化不是终点</a></li>
+<li><a href="24_future_wiki_099.html">02 · 组织形态：从金字塔到智能体网络</a></li>
+<li><a href="24_future_wiki_100.html">03 · 新需求与行业地图：五道门与十二个赛道</a></li>
+<li><a href="24_future_wiki_101.html">04 · 新巨头：九种形态与价值捕获</a></li>
+<li><a href="24_future_wiki_102.html">05 · 金融与资本：生产力看多与估值看空</a></li>
+<li><a href="24_future_wiki_103.html">06 · 中国视角：大厂与创业者的组织实验</a></li>
+<li><a href="24_future_wiki_104.html">07 · 反方与实证：怀疑论者的证据</a></li>
+<li><a href="24_future_wiki_105.html">08 · 金句库：按主题索引</a></li>
+<li><a href="24_future_wiki_106.html">09 · 时间线：2023 到 2026 观点演化</a></li>
+<li><a href="24_future_wiki_107.html">10 · 方法与来源：证据分级与更新日志</a></li>
+<li><a href="24_future_wiki_108.html">11 · 观点对照矩阵：30 位人物 × 5 个问题</a></li>
+<li><a href="24_future_wiki_109.html">12 · 第二组声音：24 位 CEO、对冲基金经理、数学家与商业巨头</a></li>
+<li><a href="24_future_wiki_110.html">13 · 第三组声音：20 位行业精英的 AI 判断</a></li>
+<li><a href="24_future_wiki_111.html">人物档案 · 索引</a></li>
+<li><a href="24_future_wiki_112.html">李开复 · 创新工场董事长</a></li>
+<li><a href="24_future_wiki_113.html">梁文锋 · DeepSeek 创始人</a></li>
+<li><a href="24_future_wiki_114.html">马化腾 · 腾讯董事会主席兼 CEO</a></li>
+<li><a href="24_future_wiki_115.html">李彦宏 · 百度创始人</a></li>
+<li><a href="24_future_wiki_116.html">王兴 · 美团 CEO</a></li>
+<li><a href="24_future_wiki_117.html">吴泳铭 · 阿里巴巴 CEO</a></li>
+<li><a href="24_future_wiki_118.html">Bill Winters · Standard Chartered CEO</a></li>
+<li><a href="24_future_wiki_119.html">Brian Moynihan · Bank of America 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_120.html">David Solomon · Goldman Sachs CEO</a></li>
+<li><a href="24_future_wiki_121.html">Jamie Dimon · JPMorgan Chase CEO</a></li>
+<li><a href="24_future_wiki_122.html">Jane Fraser · Citigroup CEO</a></li>
+<li><a href="24_future_wiki_123.html">Ken Griffin · Citadel 创始人</a></li>
+<li><a href="24_future_wiki_124.html">Larry Fink · BlackRock CEO</a></li>
+<li><a href="24_future_wiki_125.html">Ray Dalio · Bridgewater 创始人</a></li>
+<li><a href="24_future_wiki_126.html">Ted Pick · Morgan Stanley 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_127.html">Bill Ackman · Pershing Square CEO</a></li>
+<li><a href="24_future_wiki_128.html">Cliff Asness · AQR 联合创始人</a></li>
+<li><a href="24_future_wiki_129.html">Dan Loeb · Third Point 创始人</a></li>
+<li><a href="24_future_wiki_130.html">Howard Marks · Oaktree 联合创始人</a></li>
+<li><a href="24_future_wiki_131.html">Stanley Druckenmiller · Duquesne Family Office</a></li>
+<li><a href="24_future_wiki_132.html">行业精英 · 索引</a></li>
+<li><a href="24_future_wiki_133.html">Adam Silver · NBA 总裁</a></li>
+<li><a href="24_future_wiki_134.html">Bernard Arnault · LVMH 董事长/CEO</a></li>
+<li><a href="24_future_wiki_135.html">Bob Iger · Disney 前 CEO</a></li>
+<li><a href="24_future_wiki_136.html">Brad Karp · Paul, Weiss 前主席</a></li>
+<li><a href="24_future_wiki_137.html">Dara Khosrowshahi · Uber CEO</a></li>
+<li><a href="24_future_wiki_138.html">Darren Woods · ExxonMobil 董事长/CEO</a></li>
+<li><a href="24_future_wiki_139.html">Doug McMillon · Walmart 前 CEO</a></li>
+<li><a href="24_future_wiki_140.html">Eric Topol · Scripps 心血管医生 / 数字医学</a></li>
+<li><a href="24_future_wiki_141.html">Jennifer Doudna · UC Berkeley / CRISPR 诺奖得主</a></li>
+<li><a href="24_future_wiki_142.html">John Ketchum · NextEra Energy CEO</a></li>
+<li><a href="24_future_wiki_143.html">John May · John Deere CEO</a></li>
+<li><a href="24_future_wiki_144.html">Jon Gray · Blackstone 总裁/COO</a></li>
+<li><a href="24_future_wiki_145.html">Kristalina Georgieva · IMF 总裁</a></li>
+<li><a href="24_future_wiki_146.html">Michael Crow · Arizona State University 校长</a></li>
+<li><a href="24_future_wiki_147.html">Palmer Luckey · Anduril 创始人</a></li>
+<li><a href="24_future_wiki_148.html">Robert Wachter · UCSF 内科主任</a></li>
+<li><a href="24_future_wiki_149.html">Roland Busch · Siemens CEO</a></li>
+<li><a href="24_future_wiki_150.html">Sal Khan · Khan Academy 创始人</a></li>
+<li><a href="24_future_wiki_151.html">Steve Hasker · Thomson Reuters CEO</a></li>
+<li><a href="24_future_wiki_152.html">Ted Sarandos · Netflix 联席 CEO</a></li>
+<li><a href="24_future_wiki_153.html">Garry Tan · Y Combinator CEO</a></li>
+<li><a href="24_future_wiki_154.html">Julie Sweet · Accenture CEO</a></li>
+<li><a href="24_future_wiki_155.html">Marc Andreessen · a16z 联合创始人</a></li>
+<li><a href="24_future_wiki_156.html">Peter Thiel · Founders Fund</a></li>
+<li><a href="24_future_wiki_157.html">Jeff Bezos · Amazon 创始人 / Prometheus 联合 CEO</a></li>
+<li><a href="24_future_wiki_158.html">Masayoshi Son · SoftBank 创始人/CEO</a></li>
+<li><a href="24_future_wiki_159.html">Stephen Schwarzman · Blackstone 董事长/CEO</a></li>
+<li><a href="24_future_wiki_160.html">Warren Buffett · Berkshire Hathaway 董事长</a></li>
+<li><a href="24_future_wiki_161.html">Alex Karp · Palantir CEO</a></li>
+<li><a href="24_future_wiki_162.html">Andy Jassy · Amazon CEO</a></li>
+<li><a href="24_future_wiki_163.html">Arvind Krishna · IBM CEO</a></li>
+<li><a href="24_future_wiki_164.html">Brian Chesky · Airbnb CEO</a></li>
+<li><a href="24_future_wiki_165.html">Dario Amodei · Anthropic CEO</a></li>
+<li><a href="24_future_wiki_166.html">Demis Hassabis · Google DeepMind CEO</a></li>
+<li><a href="24_future_wiki_167.html">Elon Musk · Tesla / SpaceX / xAI</a></li>
+<li><a href="24_future_wiki_168.html">Jensen Huang · Nvidia CEO</a></li>
+<li><a href="24_future_wiki_169.html">Larry Ellison · Oracle 联合创始人 / CTO / 董事长</a></li>
+<li><a href="24_future_wiki_170.html">Lisa Su · AMD CEO</a></li>
+<li><a href="24_future_wiki_171.html">Marc Benioff · Salesforce CEO</a></li>
+<li><a href="24_future_wiki_172.html">Mark Zuckerberg · Meta CEO</a></li>
+<li><a href="24_future_wiki_173.html">Patrick Collison · Stripe CEO</a></li>
+<li><a href="24_future_wiki_174.html">Sam Altman · OpenAI CEO</a></li>
+<li><a href="24_future_wiki_175.html">Satya Nadella · Microsoft CEO</a></li>
+<li><a href="24_future_wiki_176.html">Sundar Pichai · Google / Alphabet CEO</a></li>
+<li><a href="24_future_wiki_177.html">Tim Cook · Apple CEO（2026 年 9 月转任执行董事长）</a></li>
+<li><a href="24_future_wiki_178.html">Tobi Lütke · Shopify CEO</a></li>
+<li><a href="24_future_wiki_179.html">Bill Gates · Microsoft 创始人 / 慈善家</a></li>
+<li><a href="24_future_wiki_180.html">Cathy O&#x27;Neil · 数学家 / ORCAA 创始人</a></li>
+<li><a href="24_future_wiki_181.html">Daron Acemoglu · MIT 教授 / 诺贝尔经济学奖得主</a></li>
+<li><a href="24_future_wiki_182.html">Erik Brynjolfsson · Stanford 教授 / 数字经济学</a></li>
+<li><a href="24_future_wiki_183.html">Terence Tao · UCLA 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_184.html">Timothy Gowers · 剑桥大学 / Collège de France 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_185.html">Tyler Cowen · George Mason 大学教授 / Marginal Revolution</a></li>
+<li><a href="24_future_wiki_186.html">Yann LeCun · AMI Labs / 前 Meta 首席 AI 科学家</a></li>
+</ul></div></nav>
+<main><div class="meta">24 · AI 与未来　·　第 94/187 篇　·　专题文库：ai_future/value_create/22_AI危机的底层结构_为什么先受伤的是基层.md</div><h1>22 · AI 危机的底层结构：为什么先受伤的是基层</h1>
+<blockquote>
+<p><strong>一句话：AI 先替代的不是“最没价值”的工作，而是“最可编码、最可观察、最可替换、最没有议价权”的工作。</strong></p>
+<p>基层不是“不担风险”；基层承担了最大的失业、降薪、技能过时风险，却没有利润、股权、决策权这些“上行收益”。真正的不对称是：<strong>风险下行给基层，收益上行给资本。</strong></p>
+</blockquote>
+<hr />
+<h2>0. 先回答你的几个问题</h2>
+<h3>0.1 “很多广告、短视频都是 AI 的，但质量并不行，为什么还是发生了？”</h3>
+<p>因为 AI 省的不是“广告总成本”，而是“制作环节的人工成本”。</p>
+<ul>
+<li>广告预算的大头是<strong>媒体投放</strong>，不是拍摄/剪辑/文案；</li>
+<li>AI 把“制作”变便宜，但媒体费不变；</li>
+<li>省下的制作费，更多变成<strong>代理公司/平台的毛利</strong>，不一定是广告主的总成本下降；</li>
+<li>AI 让“变体/迭代”成本暴跌，行业从“拍一条好片”变成“生成 100 条测试素材”；</li>
+<li>平台把 AI 创意/投放内置，广告主顺手就用；</li>
+<li>质量“够用”就能过 KPI：点击率、转化率、素材消耗；</li>
+<li>品牌/情感/长期资产损失，短期报表看不见。</li>
+</ul>
+<p><strong>所以：</strong></p>
+<blockquote>
+<p>AI 不是“总成本大降”才被采用，而是“制作便宜 + 变体更多 + 速度更快 + 竞争焦虑 + 平台推动 + 裁员容易”共同驱动。</p>
+</blockquote>
+<h3>0.2 “AI 抢的都是基层工作，基层并不占经济系统大量价值，为什么基层这么苦？”</h3>
+<p>因为<strong>“价值”和“工资/权力”不是一回事</strong>。</p>
+<ul>
+<li>一个岗位可以很有价值，但很<strong>可替换</strong>；</li>
+<li>一个岗位可以很辛苦，但很<strong>可编码</strong>；</li>
+<li>一个岗位可以很必要，但很<strong>没有议价权</strong>。</li>
+</ul>
+<p>AI 先替代的是：</p>
+<blockquote>
+<p><strong>可编码、可观察、可标准化、可外包、可计件、低议价权</strong>的任务。</p>
+</blockquote>
+<p>不是“最没价值”的任务。</p>
+<h3>0.3 “难道就是基础不担风险、基层工作确定吗？”</h3>
+<p><strong>要修正一下：</strong></p>
+<ul>
+<li>基层不是“不担风险”，而是承担了<strong>最大的下行风险</strong>（失业、降薪、技能过时、心理压力）；</li>
+<li>但基层不拥有<strong>上行收益</strong>（利润、股权、决策权、剩余索取权）；</li>
+<li>高层工作看起来“不确定”，但他们拥有<strong>判断权、关系、责任、资本/股权</strong>；</li>
+<li>基层工作看起来“确定”，但恰恰因为“确定、可编码”，才最容易被 AI 自动化。</li>
+</ul>
+<p><strong>一句话：</strong></p>
+<blockquote>
+<p>不是“基层不担风险”，而是“基层担了下行风险，却没有上行收益”。</p>
+</blockquote>
+<hr />
+<h2>1. 广告/短视频：为什么 AI 质量一般，还是全面渗透？</h2>
+<h3>1.1 广告的成本结构：制作只是小头</h3>
+<p>一个广告 campaign 的成本大致是：</p>
+<pre><code class="language-text">媒体投放（大头）
++ 代理费/服务费
++ 制作费（拍摄/剪辑/文案/设计/配音）
++ 测量/数据/工具
+</code></pre>
+<p>AI 主要压的是“制作费”，而制作费在总预算里往往不是最大项。</p>
+<p><strong>所以：</strong></p>
+<ul>
+<li>客户总预算不会因为 AI 下降很多；</li>
+<li>但代理公司的制作人力会大幅减少；</li>
+<li>省下的钱，可能变成代理公司的毛利，或拿去做更多投放/更多变体；</li>
+<li>广告主看到的是“更快/更多/更便宜的单条素材”，不一定是“总成本大降”。</li>
+</ul>
+<h3>1.2 AI 让“变体”比“精品”更便宜</h3>
+<p>过去：</p>
+<ul>
+<li>拍一条 TVC，几周、几十万；</li>
+<li>改一版，要重新拍/剪/配音。</li>
+</ul>
+<p>现在：</p>
+<ul>
+<li>生成 100 条素材，几小时、几百块；</li>
+<li>A/B 测试、千人千面、实时迭代；</li>
+<li>平台算法奖励“多素材/快迭代”。</li>
+</ul>
+<p><strong>结果：</strong></p>
+<ul>
+<li>不是“用 AI 替代一个导演”，而是“用 100 条 AI 素材替代 1 条精品”；</li>
+<li>制作团队被压缩，媒体预算没变；</li>
+<li>行业从“手艺”变成“产量 + 测试”。</li>
+</ul>
+<h3>1.3 质量“够用”就能过 KPI</h3>
+<p>Ipsos 2026 的实验（20 条广告、3,000 名消费者）：</p>
+<ul>
+<li>AI 广告“看起来可信”，但人类广告在<strong>短期效果</strong>上强约 <strong>14%</strong>，<strong>长期品牌资产</strong>上强约 <strong>17%</strong>；</li>
+<li>AI 广告在情感、信息性、创意上更弱；</li>
+<li>但很多 performance marketing 只看 CTR/转化/ROI，不看品牌情感；</li>
+<li>所以“质量一般”仍然会被采用。</li>
+</ul>
+<p><strong>另一组数据：</strong></p>
+<ul>
+<li>AI slop 约占开放网络 programmatic 支出的 <strong>1.3%～2.4%</strong>，但 viewability 反而更高（77.2% vs 74.9%）；</li>
+<li>42% 消费者说“低质量/诡异 AI 广告”会负面影响品牌；</li>
+<li>81% 消费者说至少有一类 AI 内容不适合品牌 adjacency；</li>
+<li>75% 广告主不愿广告出现在 AI slop 旁边；</li>
+<li>IAS 数据：非 AI slop 库存的 success rate 高 <strong>49%</strong>，cost per success 低 <strong>24%</strong>。</li>
+</ul>
+<p><strong>含义：</strong></p>
+<blockquote>
+<p>AI 广告“够用”但不够好；短期能跑，长期伤品牌。</p>
+<p>但在 KPI/竞争/预算压力下，“够用”就足够被采用。</p>
+</blockquote>
+<h3>1.4 为什么代理公司/平台有动力推</h3>
+<ul>
+<li>代理公司：用 AI 保毛利、接更多活、少招人；</li>
+<li>平台：把 AI 创意/投放内置，提高广告主依赖；</li>
+<li>广告主：要更多素材/更快测试/更低单条成本；</li>
+<li>资本市场：AI 提效叙事；</li>
+<li>管理者：裁员/不招人比“重构流程”更容易。</li>
+</ul>
+<p><strong>所以：</strong></p>
+<blockquote>
+<p>AI 在广告业的渗透，不是“总成本最优”，而是“价值链上谁有权力，谁就把效率变成自己的收益”。</p>
+</blockquote>
+<hr />
+<h2>2. 基层先受伤的五个机制</h2>
+<h3>2.1 可编码性（Codifiability）</h3>
+<p>AI 最擅长：</p>
+<ul>
+<li>有明确输入/输出；</li>
+<li>有规则/模板；</li>
+<li>可验证/可评分；</li>
+<li>可批量。</li>
+</ul>
+<p>所以先被替代：</p>
+<ul>
+<li>文案初稿、翻译、配音、基础设计、剪辑、客服、数据录入、报告、初级编程、基础分析。</li>
+</ul>
+<p><strong>不是“价值低”，而是“可编码”。</strong></p>
+<h3>2.2 可观察性（Observability）</h3>
+<ul>
+<li>基层产出容易计数：字数、条数、工时、工单量；</li>
+<li>高层判断难量化：战略、关系、审美、责任；</li>
+<li>管理者更容易用 AI 替代“看得见的工时”，而不是“看不见的判断”。</li>
+</ul>
+<p><strong>结果：</strong></p>
+<blockquote>
+<p>越容易被测量，越容易被优化；越容易被优化，越容易被替代。</p>
+</blockquote>
+<h3>2.3 可替换性（Replaceability）</h3>
+<ul>
+<li>基层任务标准化，市场上人多；</li>
+<li>AI 便宜、可扩展、不请假；</li>
+<li>高层工作依赖关系/信任/责任/稀缺经验，替换成本高。</li>
+</ul>
+<p><strong>工资不是按“价值”发，是按“替换成本 + 外部选项 + 制度”发。</strong></p>
+<h3>2.4 议价权（Bargaining Power）</h3>
+<ul>
+<li>少数雇主/平台 → monopsony；</li>
+<li>自由职业者面对全球竞争；</li>
+<li>工会/集体谈判弱；</li>
+<li>平台规则/算法决定收入；</li>
+<li>基层个体很难“说不”。</li>
+</ul>
+<p><strong>所以：</strong></p>
+<blockquote>
+<p>同样的生产率提升，谁有议价权，谁拿走收益；谁没有，谁承担成本。</p>
+</blockquote>
+<h3>2.5 风险/剩余索取权（Residual Claim）</h3>
+<ul>
+<li>基层承担失业/降薪/技能过时风险；</li>
+<li>但利润/股权/决策权归资本/股东；</li>
+<li>AI 把“固定人力成本”变成“可变算力成本”；</li>
+<li>企业更容易裁员，因为 AI 是“可开关”的。</li>
+</ul>
+<p><strong>这不是“基层不担风险”，而是：</strong></p>
+<blockquote>
+<p>基层担了下行风险，资本拿走了上行收益。</p>
+</blockquote>
+<hr />
+<h2>3. 为什么“价值不高”的岗位反而先被裁？</h2>
+<h3>3.1 “价值” vs “稀缺/权力”</h3>
+<ul>
+<li>价值：你对总产出的贡献；</li>
+<li>工资：你在分配中的谈判结果；</li>
+<li>权力：你能不能拒绝、能不能带走客户、能不能组织。</li>
+</ul>
+<p>一个岗位可以：</p>
+<ul>
+<li>很有价值，但很可替换；</li>
+<li>很辛苦，但很可编码；</li>
+<li>很必要，但没有议价权。</li>
+</ul>
+<p><strong>所以“价值不高”不是被裁的原因；“可替换 + 没权力”才是。</strong></p>
+<h3>3.2 O-ring 理论：生产是“乘法”，不是“加法”</h3>
+<p>Michael Kremer 的 O-ring 理论：</p>
+<ul>
+<li>生产由多个任务组成；</li>
+<li>任何一个环节出错，整体价值会大幅下降；</li>
+<li>高技能任务往往是“瓶颈/杠杆”；</li>
+<li>低技能任务必要，但<strong>单个可替换</strong>。</li>
+</ul>
+<p><strong>含义：</strong></p>
+<blockquote>
+<p>基层任务“必要”，但不“稀缺”；高层任务“少”，但“卡脖子”。</p>
+<p>AI 替代的是“可替换的必要任务”，不是“最没价值的任务”。</p>
+</blockquote>
+<h3>3.3 任务捆绑：岗位被“拆开”，不是整个人消失</h3>
+<p>一个岗位由多个任务组成：</p>
+<ul>
+<li>文案 = 研究 + 初稿 + 修改 + 品牌调性 + 客户沟通；</li>
+<li>翻译 = 机器翻译 + 审校 + 术语 + 文化 + 责任；</li>
+<li>剪辑 = 粗剪 + 节奏 + 叙事 + 调色 + 客户判断；</li>
+<li>客服 = 常见问题 + 异常 + 情绪 + 责任。</li>
+</ul>
+<p>AI 替代“routine 部分”，留下“判断/关系/责任”部分：</p>
+<ul>
+<li>岗位可能消失；</li>
+<li>也可能“seniorised”：同样叫“初级”，但要求更高；</li>
+<li>结果是“入门级岗位减少 + 中级岗位空心化”。</li>
+</ul>
+<h3>3.4 数据：基层/入门级先被挤</h3>
+<ul>
+<li>广告业：美国 agency 的 staff-level 岗位自 2022 年下降约 <strong>10%</strong>；20–24 岁员工占比从约 <strong>10.5%</strong> 降到 <strong>6.5%</strong>；</li>
+<li>英国创意 agency：员工从 14,775 降到 12,659；25 岁以下员工下降 <strong>19.2%</strong>；</li>
+<li>澳大利亚数字广告/广告科技：entry-level 只占 vacancy 的 <strong>1%</strong>；49% 岗位要求 6 年以上经验；</li>
+<li>过去 18 个月，Omnicom/Dentsu/WPP 等 agency 至少裁 <strong>18,000</strong> 人，WPP 自 2025 年初裁近 <strong>11,000</strong> 人；</li>
+<li>自由写作：Upwork 写作岗位 2025 年 1 月到 2026 年 6 月下降 <strong>53.8%</strong>；content writing 下降 <strong>63.3%</strong>；editing 只下降 <strong>17.5%</strong>；</li>
+<li>配音：73.9% 的 voice actor 说“肯定/可能”失去工作给 AI；dubbing actor 中 38.7% 报告费率下降；</li>
+<li>影视：美国 motion picture/sound recording 就业从 2022 年 7 月 45 万降到 2026 年 5 月 32.6 万，下降约 <strong>28%</strong>。</li>
+</ul>
+<p><strong>规律：</strong></p>
+<blockquote>
+<p>越靠近“执行/初稿/标准件/可计数”，越先被替代；</p>
+<p>越靠近“判断/关系/责任/信任”，越晚被替代。</p>
+</blockquote>
+<hr />
+<h2>4. “AI 没省多少总成本，为什么还是发生了？”</h2>
+<h3>4.1 因为省的不是“总成本”，是“人力成本”</h3>
+<ul>
+<li>媒体费不变；</li>
+<li>制作费下降；</li>
+<li>人力减少；</li>
+<li>代理公司毛利改善；</li>
+<li>客户不一定降价，但拿到了更多素材/更快速度。</li>
+</ul>
+<h3>4.2 因为“可测量”的节省，优先于“不可测量”的损失</h3>
+<ul>
+<li>省了几个文案/剪辑/客服，财务报表立刻可见；</li>
+<li>品牌情感、创意质量、客户关系、长期创新，难以量化；</li>
+<li>管理者更愿意做“可汇报的降本”，而不是“难证明的增值”。</li>
+</ul>
+<h3>4.3 因为竞争/模仿/恐惧</h3>
+<ul>
+<li>同行都在用 AI，你不用就“落后”；</li>
+<li>客户要求更多变体/更快交付；</li>
+<li>平台把 AI 内置，不用就少流量；</li>
+<li>投资人/董事会问“AI 战略”。</li>
+</ul>
+<h3>4.4 因为“AI washing”与资本市场叙事</h3>
+<ul>
+<li>裁员可以归因于 AI，取悦资本市场；</li>
+<li>即使 AI 不是主因，AI 也成为“降本”的合法叙事；</li>
+<li>组织内部：AI 项目容易获批，人头预算难保。</li>
+</ul>
+<h3>4.5 因为“期权价值”</h3>
+<ul>
+<li>现在 AI 质量一般，但未来会更好；</li>
+<li>先建能力/流程/数据，等模型升级；</li>
+<li>但“先建能力”往往意味着“先裁人/先不招人”。</li>
+</ul>
+<p><strong>所以：</strong></p>
+<blockquote>
+<p>AI adoption 不是“总成本最优”的结果，而是“权力 + 竞争 + 测量 + 叙事”的结果。</p>
+</blockquote>
+<hr />
+<h2>5. AI slop 与“柠檬市场”</h2>
+<h3>5.1 什么是“柠檬市场”</h3>
+<p>Akerlof 的“柠檬市场”：</p>
+<ul>
+<li>买家无法区分质量；</li>
+<li>低质量产品压低价格；</li>
+<li>高质量产品退出；</li>
+<li>市场信任崩塌。</li>
+</ul>
+<p>AI 内容正在制造类似问题：</p>
+<ul>
+<li>生产便宜 → 供给爆炸；</li>
+<li>质量难辨 → 买家压价/不信任；</li>
+<li>平台/品牌花更多钱做验证；</li>
+<li>中间/尾部创作者收入下降；</li>
+<li>头部/可信创作者反而更值钱。</li>
+</ul>
+<h3>5.2 数据</h3>
+<ul>
+<li>消费者对 AI 生成内容的信任从 <strong>73%</strong> 降到 <strong>55%</strong>（两年）；</li>
+<li>32% 的人会把人类内容误判为 AI；</li>
+<li>42% 消费者说“低质量/诡异 AI 广告”会负面影响品牌；</li>
+<li>81% 消费者说至少有一类 AI 内容不适合品牌；</li>
+<li>75% 广告主不愿广告出现在 AI slop 旁边；</li>
+<li>非 AI slop 库存的 success rate 高 <strong>49%</strong>，cost per success 低 <strong>24%</strong>。</li>
+</ul>
+<h3>5.3 谁赢谁输</h3>
+<p><strong>赢家：</strong></p>
+<ul>
+<li>平台（更多库存/广告）；</li>
+<li>验证/品牌安全公司；</li>
+<li>头部可信创作者/品牌；</li>
+<li>AI 工具商。</li>
+</ul>
+<p><strong>输家：</strong></p>
+<ul>
+<li>中间/尾部创作者；</li>
+<li>初级执行者；</li>
+<li>代理公司的制作/执行团队；</li>
+<li>依赖“产量”的商业模式。</li>
+</ul>
+<p><strong>一句话：</strong></p>
+<blockquote>
+<p>AI slop 不是“内容太多”，而是“信任太少”。</p>
+</blockquote>
+<hr />
+<h2>6. 更大的 AI 危机：十个层面</h2>
+<table>
+<thead>
+<tr>
+<th>危机</th>
+<th>表现</th>
+<th>谁承担</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>需求危机</strong></td>
+<td>生产增加、收入下降、消费不足</td>
+<td>普通人、企业</td>
+</tr>
+<tr>
+<td><strong>劳动危机</strong></td>
+<td>入门级/ routine 岗位减少、monopsony</td>
+<td>基层、年轻人</td>
+</tr>
+<tr>
+<td><strong>学徒危机</strong></td>
+<td>初级岗位消失，未来高级人才断层</td>
+<td>行业、社会</td>
+</tr>
+<tr>
+<td><strong>意义危机</strong></td>
+<td>工作身份/尊严/社交被削弱</td>
+<td>个人、社区</td>
+</tr>
+<tr>
+<td><strong>信任危机</strong></td>
+<td>AI slop、深度伪造、品牌安全</td>
+<td>消费者、品牌</td>
+</tr>
+<tr>
+<td><strong>集中危机</strong></td>
+<td>平台/模型/算力集中</td>
+<td>小微、创作者</td>
+</tr>
+<tr>
+<td><strong>金融危机</strong></td>
+<td>capex/收入缺口、估值波动</td>
+<td>投资者、员工</td>
+</tr>
+<tr>
+<td><strong>政治危机</strong></td>
+<td>不平等、民粹、反 AI</td>
+<td>全社会</td>
+</tr>
+<tr>
+<td><strong>区域危机</strong></td>
+<td>创意/外包/媒体城市受冲击</td>
+<td>地方经济</td>
+</tr>
+<tr>
+<td><strong>认知危机</strong></td>
+<td>信息质量下降、技能萎缩、过度依赖</td>
+<td>个人、组织</td>
+</tr>
+</tbody>
+</table>
+<p><strong>这些危机不是独立的，它们会互相强化：</strong></p>
+<pre><code class="language-text">基层失业 → 收入下降 → 需求下降 → 企业收入下降
+→ 更依赖 AI 降本 → 更多裁员 → 需求更弱
+</code></pre>
+<hr />
+<h2>7. “谁承担风险”才是核心问题</h2>
+<h3>7.1 风险不是“谁更辛苦”，而是“谁拥有剩余索取权”</h3>
+<ul>
+<li>基层：承担失业/降薪/技能过时/心理压力；</li>
+<li>资本：承担投资风险，但有分散/有限责任/上行；</li>
+<li>平台：拥有网络效应/数据/定价权；</li>
+<li>社会：承担需求/税收/稳定成本。</li>
+</ul>
+<p><strong>“风险承担”是资本回报的合法性之一，但不能变成：</strong></p>
+<blockquote>
+<p>基层承担全部下行，资本拿走全部上行。</p>
+</blockquote>
+<h3>7.2 为什么“基层工作确定”反而危险</h3>
+<ul>
+<li>确定性 = 可预测 = 可编码 = 可自动化；</li>
+<li>不确定性 = 判断/关系/责任 = 难自动化；</li>
+<li>基层工作看似“稳定”，实则“可替换”；</li>
+<li>高层工作看似“风险大”，但有“决策权/股权/关系”。</li>
+</ul>
+<p><strong>所以：</strong></p>
+<blockquote>
+<p>不是“基层不担风险”，而是“基层的确定性被 AI 定价为可替代”。</p>
+</blockquote>
+<hr />
+<h2>8. 怎么办：个人、企业、政策</h2>
+<h3>8.1 个人</h3>
+<ul>
+<li>从“生产”转向“判断/关系/责任/品味”；</li>
+<li>从“单技能”转向“行业 + AI + 商业”；</li>
+<li>做能展示结果的作品/案例，不只是“会用工具”；</li>
+<li>积累客户关系/个人品牌；</li>
+<li>持有资产/股权/副业收入；</li>
+<li>加入工会/协会/合作社，争取议价权。</li>
+</ul>
+<h3>8.2 企业</h3>
+<ul>
+<li>不要只裁初级，保留学徒/培养管道；</li>
+<li>用 AI 做“增强”，不是只做“替代”；</li>
+<li>重新设计初级岗位：判断、客户、异常、AI 监督；</li>
+<li>测量质量/品牌/创新，不只测量工时；</li>
+<li>利润分享/员工持股，让员工分享 AI 收益；</li>
+<li>透明沟通，减少恐惧。</li>
+</ul>
+<h3>8.3 政策</h3>
+<ul>
+<li>工资保险/失业保/便携福利；</li>
+<li>学徒制补贴/教育培训；</li>
+<li>普遍基本服务（医疗/教育/住房/交通）；</li>
+<li>反垄断/劳动市场集中度监管；</li>
+<li>AI 内容标识/质量/版权/责任；</li>
+<li>缩短工时/工作分享；</li>
+<li>公共 AI/开放模型，降低小企业成本；</li>
+<li>税收/再分配，让 AI 收益流向普通人。</li>
+</ul>
+<hr />
+<h2>9. 最终回答：五句话</h2>
+<ol>
+<li><strong>AI 先替代“可编码、可观察、可替换、低议价权”的工作，不是“最没价值”的工作。</strong></li>
+<li><strong>基层承担最大下行风险，却没有上行收益的所有权；这不是“不担风险”，是“风险收益不对称”。</strong></li>
+<li><strong>广告/短视频 AI 泛滥，不是因为总成本大降，而是因为制作成本占比小、变体/速度/竞争/毛利/叙事驱动；省下的钱更多变成平台/代理毛利。</strong></li>
+<li><strong>AI slop 是“柠檬市场”：供给爆炸、质量难辨、信任稀缺；赢家是平台/验证/头部信任，输家是中间层/基层。</strong></li>
+<li><strong>真正的危机不是“AI 太强”，而是“AI 收益归资本、风险归基层、需求没人管”。</strong></li>
+</ol>
+<blockquote>
+<p>一句话收尾：</p>
+<p><strong>基层不是没有价值，而是没有权力；不是没有风险，而是没有上行。AI 只是把这种不对称，放大得更快、更明显。</strong></p>
+</blockquote>
+<hr />
+<h2>10. 本章数据来源</h2>
+<ul>
+<li>Ipsos, <em>AI Ads Are Good Enough — And That's the Problem</em>, 2026-05。</li>
+<li>https://www.ipsos.com/en-us/ai-ads-are-good-enough-and-thats-problem</li>
+<li>HBR, <em>Research: AI-Generated Ads Perform Worse Than Human-Made Ones—Even When Customers Can't Tell Them Apart</em>, 2026-09。</li>
+<li>https://hbr.org/2026/09/research-ai-generated-ads-perform-worse-than-human-made-ones-even-when-customers-cant-tell-them-apart</li>
+<li>eMarketer, <em>AI slop exposes a blind spot in programmatic advertising</em>, 2026-07。</li>
+<li>https://www.emarketer.com/content/ai-slop-exposes-blind-spot-programmatic-advertising-ad-quality-metrics</li>
+<li>DoubleVerify, <em>Poor-Quality AI Content Puts Brand Trust at Risk</em>, 2026-07。</li>
+<li>https://doubleverify.com/company/newsroom/global-study-quality-matters-most-as-ai-transforms-online-content-and-advertising</li>
+<li>Integral Ad Science, <em>Cut the AI Slop</em>, 2026-05。</li>
+<li>https://integralads.com/insider/cut-the-ai-slop-ias-low-quality-genai-avoidance/</li>
+<li>AdNews, <em>Creative agency headcount down 4.5%, salary growth stalls</em>, 2026-09。</li>
+<li>https://www.adnews.com.au/news/creative-agency-headcount-down-4-5-salary-growth-stalls</li>
+<li>The Guardian, <em>UK ad agencies undergo their biggest exodus of staff as AI threatens industry</em>, 2026-02。</li>
+<li>https://www.theguardian.com/media/2026/feb/13/uk-ad-agencies-biggest-annual-exodus-of-staff-ai-threatens-industry</li>
+<li>SiiRA, <em>Agency Layoffs Open a Hiring Window for Ad Tech Engineers</em>, 2026-11。</li>
+<li>https://siira.world/blog/agency-layoffs-ad-tech-engineers</li>
+<li>UpHunt, <em>Did AI Kill Upwork Writing Jobs?</em>, 2026-07。</li>
+<li>https://uphunt.io/blog/did-ai-kill-upwork-writing-jobs-2026-data</li>
+<li>Slator, <em>Voice Actors Report Losing Work to AI, Dubbing Hit on Pay</em>, 2026-09。</li>
+<li>https://slator.com/dubbing-actors-losing-work-ai</li>
+<li>The Guardian, <em>‘Digging the grave of my profession’: the Hollywood creatives training AI to do their jobs</em>, 2026-08。</li>
+<li>https://www.theguardian.com/technology/2026/aug/22/the-hollywood-creatives-training-ai-to-do-their-jobs</li>
+<li>IZA, <em>Generative AI and the Redefinition of Entry-Level Software Work</em>, 2026-05。</li>
+<li>https://docs.iza.org/dp18723.pdf</li>
+<li>WEF, <em>Artificial Intelligence and the Future of Entry-Level Work</em>, 2026-06。</li>
+<li>https://reports.weforum.org/docs/WEF_Artificial_Intelligence_and_the_Future_of_Entry_Level_Work_2026.pdf</li>
+<li><em>Skill-biased technological change in the age of AI</em>, 2026-03。</li>
+<li>https://www.tandfonline.com/doi/full/10.1080/10438599.2026.2649376</li>
+<li><em>Contrasting pathways of automation: routine task substitution vs. AI complementarity</em>, 2026-05。</li>
+<li>https://www.nature.com/articles/s41599-026-07415-5</li>
+</ul>
+<blockquote>
+<p>延伸阅读：<a href="24_future_wiki_089.html">18_大裁员时代</a>、<a href="24_future_wiki_088.html">17_终端需求缺口</a>、<a href="24_future_wiki_090.html">19_小微组织生态</a>、<a href="24_future_wiki_095.html">24_AI时代的创作平台</a>。</p>
+<p>返回目录：<a href="24_future_wiki_070.html">README</a></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="24_future_wiki_092.html">← 21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></span><span><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地 →</a></span></div></main>
+</div></body></html>

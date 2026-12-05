@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>股息与股东回报 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="05_equity_index.html">05 · 股票</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<ul>
+<li><a href="05_equity_00.html">股票与市场结构</a></li>
+<li><a href="05_equity_01.html">估值方法</a></li>
+<li><a href="05_equity_02.html">基本面分析</a></li>
+<li><a href="05_equity_03.html">行业与风格</a></li>
+<li><a href="05_equity_04.html">中国市场专题</a></li>
+<li><a class="cur" href="05_equity_05.html">股息与股东回报</a></li>
+<li><a href="05_equity_06.html">行业领头羊：131 个行业里谁在赚钱</a></li>
+<li><a href="05_equity_07.html">龙头基本面与价量：五年 ROE、股价与回撤</a></li>
+<li><a href="05_equity_08.html">中国政策与行业：宽松不是万能钥匙</a></li>
+<li><a href="05_equity_09.html">美股龙头：AI 算力链与平台股</a></li>
+</ul></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">05 · 股票　·　第 6/10 篇</div><h1>股息与股东回报</h1>
+<h2>1. 总回报的三个来源</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>总回报</mtext><mo>&#x02248;</mo><mtext>股息率</mtext><mo>&#x0002B;</mo><mtext>盈利增长</mtext><mo>&#x0002B;</mo><mtext>估值变化</mtext></mrow></math></div></p>
+<p>三者中：</p>
+<ul>
+<li><strong>股息率</strong>最确定（已宣布的分红）；</li>
+<li><strong>盈利增长</strong>次确定（取决于经营）；</li>
+<li><strong>估值变化</strong>最不确定（取决于情绪与利率）。</li>
+</ul>
+<p>长期看，股息是总回报的"地基"。标普500 的长期年化回报中，约三分之一来自股息。</p>
+<h2>2. 股息率的计算陷阱</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>股息率</mtext><mo>&#x0003D;</mo><mfrac><mrow><mtext>每股分红</mtext></mrow><mrow><mtext>股价</mtext></mrow></mfrac></mrow></math></div></p>
+<p>三个陷阱：</p>
+<ol>
+<li><strong>一次性分红</strong>：卖出资产后的大额分红不可持续；</li>
+<li><strong>股价下跌推高股息率</strong>："高股息"可能是"价值陷阱"；</li>
+<li><strong>口径差异</strong>：近 12 个月 vs 最近年报 vs 预测股息。</li>
+</ol>
+<p><img alt="A 股股息率：中位数长期在 1% 附近，2024 年后抬升" src="charts/05_equity/dividend_yield.png" /></p>
+<p><em>图 1　A 股股息率：中位数长期在 1% 附近，2024 年后抬升。年报口径股息率中位数；样本随披露增加而变化。</em></p>
+<table>
+<thead>
+<tr>
+<th>年度</th>
+<th>分红公司数</th>
+<th>股息率中位数(%)</th>
+<th>股息率均值(%)</th>
+<th>每 10 股派现中位数(元)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2017</td>
+<td>2,823</td>
+<td>0.79</td>
+<td>1.15</td>
+<td>1.00</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>2,697</td>
+<td>0.98</td>
+<td>1.44</td>
+<td>1.20</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>2,826</td>
+<td>0.86</td>
+<td>1.39</td>
+<td>1.25</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>3,180</td>
+<td>0.97</td>
+<td>1.41</td>
+<td>1.60</td>
+</tr>
+<tr>
+<td>2021</td>
+<td>3,426</td>
+<td>1.07</td>
+<td>1.55</td>
+<td>1.80</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>3,513</td>
+<td>1.05</td>
+<td>1.55</td>
+<td>1.84</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>3,885</td>
+<td>1.33</td>
+<td>1.70</td>
+<td>1.87</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>3,773</td>
+<td>0.89</td>
+<td>1.26</td>
+<td>1.50</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>3,734</td>
+<td>0.75</td>
+<td>1.12</td>
+<td>1.50</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>1,230</td>
+<td>0.71</td>
+<td>0.95</td>
+<td>1.16</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　A 股分红与股息率。按年度汇总；股息率为年报口径。　<a href="data/dividend_table.csv">下载 CSV</a></em></p>
+<h2>3. 分红率与可持续性</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>分红率</mtext><mo>&#x0003D;</mo><mfrac><mrow><mtext>现金分红</mtext></mrow><mrow><mtext>净利润</mtext></mrow></mfrac></mrow></math></div></p>
+<table>
+<thead>
+<tr>
+<th>分红率</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&lt; 30%</td>
+<td>留存再投资，成长期</td>
+</tr>
+<tr>
+<td>30%–60%</td>
+<td>平衡，成熟期</td>
+</tr>
+<tr>
+<td>60%–80%</td>
+<td>高分红，低增长</td>
+</tr>
+<tr>
+<td>&gt; 100%</td>
+<td>不可持续（除非一次性）</td>
+</tr>
+</tbody>
+</table>
+<p>判断可持续性：<strong>自由现金流是否覆盖分红</strong>。</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>FCF</mtext><mo>&#x0003D;</mo><mtext>经营现金流</mtext><mo>&#x02212;</mo><mtext>资本开支</mtext></mrow></math></div></p>
+<p>如果 FCF &lt; 分红，公司需要借钱分红或消耗现金，不可持续。</p>
+<h2>4. 回购：更灵活的回报方式</h2>
+<p>回购与分红的区别：</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>分红</th>
+<th>回购</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>现金流向</td>
+<td>直接给股东</td>
+<td>给卖出者</td>
+</tr>
+<tr>
+<td>税务</td>
+<td>通常需缴税</td>
+<td>资本利得（可能递延）</td>
+</tr>
+<tr>
+<td>灵活性</td>
+<td>刚性（削减被视为负面）</td>
+<td>灵活</td>
+</tr>
+<tr>
+<td>信号</td>
+<td>稳定回报</td>
+<td>管理层认为股价低估</td>
+</tr>
+</tbody>
+</table>
+<p>美股回购规模巨大，是过去十年美股上涨的重要支撑。A 股回购近年上升，但多为"回购注销"与"员工激励"并存。</p>
+<h2>5. 高股息策略的适用条件</h2>
+<p>高股息策略在以下环境占优：</p>
+<ul>
+<li>利率下行（股息率相对债券有吸引力）；</li>
+<li>经济下行（防御性强）；</li>
+<li>市场风险偏好低（追求确定性）。</li>
+</ul>
+<p>在以下环境落后：</p>
+<ul>
+<li>经济强复苏（成长股弹性更大）；</li>
+<li>利率快速上行（债券替代效应减弱，但高股息股也会跌）。</li>
+</ul>
+<h2>6. 除权除息</h2>
+<p>除息日股价下调（约等于分红金额），因此：</p>
+<ul>
+<li><strong>短期</strong>：除息不是"白拿钱"，总市值不变；</li>
+<li><strong>长期</strong>：如果公司持续分红且盈利增长，股价会填权。</li>
+</ul>
+<p>"高股息 + 填权"才是真正的总回报。</p>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 股息率是基于哪一期分红？</li>
+<li>[ ] 分红率是否可持续（FCF 覆盖）？</li>
+<li>[ ] 是否含一次性分红？</li>
+<li>[ ] 回购是注销还是用于股权激励？</li>
+<li>[ ] 股息税负如何？（不同市场差异大）</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="05_equity_04.html">中国市场专题</a> · <strong>下一篇</strong>：<a href="06_technical_00.html">技术分析的定位</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="05_equity_04.html">← 中国市场专题</a></span><span><a href="05_equity_06.html">行业领头羊：131 个行业里谁在赚钱 →</a></span></div></main>
+</div></body></html>

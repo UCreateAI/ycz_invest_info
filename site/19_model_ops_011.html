@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>11 · 案例集：七个故事，七种死法 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="19_model_ops_index.html">19 · 模型运维</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<ul>
+<li><a href="19_model_ops_000.html">AI 模型运维（Model Ops）· 实盘模型的选择、使用、停用与复活</a></li>
+<li><a href="19_model_ops_001.html">01 · 模型坏了，还是环境变了？——把&quot;不行&quot;拆成七种死因</a></li>
+<li><a href="19_model_ops_002.html">02 · 监控体系：四层健康度与告警</a></li>
+<li><a href="19_model_ops_003.html">03 · 归因：把&quot;亏钱&quot;拆成可以动手的部件</a></li>
+<li><a href="19_model_ops_004.html">04 · 停机不停评：影子账本与暂停期评估</a></li>
+<li><a href="19_model_ops_005.html">05 · 切换实验：把&quot;模型能力&quot;从&quot;换的运气&quot;里拆出来</a></li>
+<li><a href="19_model_ops_006.html">06 · 选择能力：怎么知道&quot;我会不会选模型</a></li>
+<li><a href="19_model_ops_007.html">07 · 统计工具箱：少样本下怎么判断&quot;到底显不显著</a></li>
+<li><a href="19_model_ops_008.html">08 · 状态机与 SOP：把&quot;停不停&quot;变成一套可执行的合同</a></li>
+<li><a href="19_model_ops_009.html">09 · 组合化：用&quot;权重&quot;代替&quot;开关</a></li>
+<li><a href="19_model_ops_010.html">10 · 模板与清单：直接抄</a></li>
+<li><a class="cur" href="19_model_ops_011.html">11 · 案例集：七个故事，七种死法</a></li>
+<li><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天</a></li>
+<li><a href="19_model_ops_013.html">13 · 重训练节奏：模型的保质期、半衰期与&quot;什么时候该喂新数据</a></li>
+</ul></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">19 · 模型运维　·　第 12/14 篇　·　专题文库：ai_model_ops/11_案例集.md</div><h1>11 · 案例集：七个故事，七种死法</h1>
+<blockquote>
+<p>一句话：<strong>每个案例都对应前面某一章的方法。先看故事，再回看方法，最后抄模板。</strong><br />
+除特别注明外，数字为演示口径而构造；引用本仓库真实结论处会标注。</p>
+</blockquote>
+<hr />
+<h2>案例 1：雨伞的旱季（环境错配，不是死）</h2>
+<h3>场景</h3>
+<p>趋势 CTA，做 13 个跨境 ETF 的 60 日动量，2026-08 ~ 2026-10 连续三个月回撤 −9%。<br />
+你准备停掉它。</p>
+<h3>你看到的</h3>
+<ul>
+<li>净值一路向下，最大回撤 −9%，超过你心理线的 −8%；</li>
+<li>财经新闻说"市场进入震荡"；</li>
+<li>你想起上一轮它也是这样，停了之后又涨了。</li>
+</ul>
+<h3>证据</h3>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>指标</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L0</td>
+<td>对账/数据</td>
+<td>正常</td>
+</tr>
+<tr>
+<td>L1</td>
+<td>IC20</td>
+<td>0.050 → 0.030（仍为正）</td>
+</tr>
+<tr>
+<td>L1</td>
+<td>单调性</td>
+<td>0.78 → 0.62</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>暴露</td>
+<td>动量暴露 0.6，符合模型卡</td>
+</tr>
+<tr>
+<td>L3</td>
+<td>因子归因</td>
+<td>市场 −2.8pp、动量 −3.6pp、carry −1.2pp、特异 <strong>+0.8pp</strong></td>
+</tr>
+<tr>
+<td>L3</td>
+<td>执行</td>
+<td>滑点 14bps vs 假设 5bps（恶化）</td>
+</tr>
+<tr>
+<td>相对</td>
+<td>同族 5 个 CTA 中位</td>
+<td>−7.1%</td>
+</tr>
+</tbody>
+</table>
+<h3>判断</h3>
+<ul>
+<li><strong>不是信号失效</strong>：IC 仍正、特异 alpha 仍正；</li>
+<li><strong>是环境错配</strong>：高波 + 低趋势（ADX&lt;20）月均 −3.8%，而低波月 +0.9%；</li>
+<li><strong>叠加执行恶化</strong>：多吃了约 1.3pp。</li>
+</ul>
+<h3>正确动作</h3>
+<pre><code class="language-text">1. 权重 × 0.5（降权，不停用）
+2. 修执行：拆单/改时段/限价放宽
+3. &quot;ADX&lt;20 减半&quot; 进入 OOS 验证，不立刻上线
+4. 60 个交易日后复核
+</code></pre>
+<h3>教训</h3>
+<blockquote>
+<p><strong>雨伞没坏，是没下雨。</strong><br />
+如果你在旱季把伞扔了，雨季来临时你只能淋雨。<br />
+但如果你不修"伞骨"（执行），下雨了也接不住。</p>
+</blockquote>
+<hr />
+<h2>案例 2：体温计坏了（数据事故伪装成模型失灵）</h2>
+<h3>场景</h3>
+<p>某天开盘，ML 选股模型突然把一只权重股全部卖出，组合单日 −3.1%。<br />
+你第一反应："模型疯了。"</p>
+<h3>时间线</h3>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>事件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T−1 收盘</td>
+<td>上游数据源推送了<strong>未复权</strong>价格</td>
+</tr>
+<tr>
+<td>T 开盘</td>
+<td>模型看到该股"暴跌 48%"，触发卖出</td>
+</tr>
+<tr>
+<td>T 盘中</td>
+<td>组合单日 −3.1%</td>
+</tr>
+<tr>
+<td>T+1</td>
+<td>对账发现：券商持仓 ≠ 本地账本</td>
+</tr>
+<tr>
+<td>T+2</td>
+<td>查数据：除权日，复权因子未更新</td>
+</tr>
+</tbody>
+</table>
+<h3>证据</h3>
+<ul>
+<li>L0 对账差异 ≠ 0；</li>
+<li>该股当日实际涨跌 −0.8%，但数据里是 −48%；</li>
+<li>模型分数分布整体偏移，PSI 0.6；</li>
+<li>回滚数据后重跑，信号恢复正常，亏损大部分是"假亏损"（实际交易已发生，但本不该发生）。</li>
+</ul>
+<h3>判断</h3>
+<p><strong>不是模型坏了，是数据管道坏了。</strong> 模型只是忠实地对错误输入做出了反应。</p>
+<h3>正确动作</h3>
+<pre><code class="language-text">1. 立即冻结（任何人可拉闸）
+2. 回滚数据、重算、对账
+3. 补一条校验：除权日复权因子必须更新；单日涨跌幅 &gt; 20% 需人工确认
+4. 复盘：为什么盘前检查没拦住？
+5. 记录：本次亏损计入&quot;工程事故&quot;，不计入模型业绩
+</code></pre>
+<h3>教训</h3>
+<blockquote>
+<p><strong>每次"模型突然疯了"，先看数据，再看模型。</strong><br />
+至少三成的"策略事故"最后查出来是数据/工程问题。<br />
+这也是为什么 L0 必须一票否决。</p>
+</blockquote>
+<hr />
+<h2>案例 3：停了三天又行了（假复活）</h2>
+<h3>场景</h3>
+<p>模型 C（低 beta 价值选股），10 万小资金，连跌 15 天 −6.2%，你停了。<br />
+停后第 3 周，市场反弹 +4%，C 的持仓名单涨了 +5%。<br />
+你后悔了："你看，它其实没问题。"</p>
+<h3>你看到的</h3>
+<pre><code class="language-text">停用后第 3 周：
+  市场 +4.0%
+  C 的持仓 +5.0%
+  你：&quot;它复活了&quot;
+</code></pre>
+<h3>反事实（影子账本）</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">停用后 20 日</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C 影子收益</td>
+<td style="text-align: right;"><strong>+0.8%</strong></td>
+</tr>
+<tr>
+<td>市场</td>
+<td style="text-align: right;">+4.0%</td>
+</tr>
+<tr>
+<td>同族</td>
+<td style="text-align: right;">+3.6%</td>
+</tr>
+<tr>
+<td>基准（60/40）</td>
+<td style="text-align: right;">+2.7%</td>
+</tr>
+<tr>
+<td>C 影子 vs 基准</td>
+<td style="text-align: right;"><strong>−1.9%</strong></td>
+</tr>
+<tr>
+<td>IC20</td>
+<td style="text-align: right;">0.021（弱）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>为什么持仓名单涨 5%，影子只涨 0.8%？</strong><br />
+因为 C 是低 beta（β≈0.2），且只持有 20 只、仓位 60%。<br />
+"名单涨 5%"是<strong>未经仓位/beta 调整的错觉</strong>。</p>
+<h3>判断</h3>
+<ul>
+<li>绝对收益 +0.8% 是市场给的；</li>
+<li>相对基准 −1.9%，alpha 没回来；</li>
+<li>IC 仍弱；</li>
+<li><strong>不是复活，是市场反弹 + 低 beta 的算术。</strong></li>
+</ul>
+<h3>正确动作</h3>
+<pre><code class="language-text">1. 不重启
+2. 继续影子观察一个周期
+3. 若下期仍跑输基准 → 退役或换人
+4. 记录：这次&quot;后悔&quot;来自&quot;用名单涨幅代替组合收益&quot;
+</code></pre>
+<h3>教训</h3>
+<blockquote>
+<p><strong>停在大跌之后，反弹是算术，不是模型复活。</strong><br />
+判断复活只能用<strong>同期影子 + 相对基准</strong>，不能用"市场涨了"或"名单涨了"。</p>
+</blockquote>
+<hr />
+<h2>案例 4：换人之后多赚 2%（假换人）</h2>
+<h3>场景</h3>
+<p>2026-09 初，你把 F 换成 E。一个月后 E 赚 2%、F 上月 0%，你觉得"换对了"。</p>
+<h3>证据</h3>
+<p><strong>并行影子</strong>（9 月同跑）：</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">E</th>
+<th style="text-align: right;">F</th>
+<th style="text-align: right;">差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9 月收益</td>
+<td style="text-align: right;">+2.1%</td>
+<td style="text-align: right;">+1.8%</td>
+<td style="text-align: right;"><strong>+0.3%</strong></td>
+</tr>
+<tr>
+<td>持仓重叠</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>82%</strong></td>
+</tr>
+<tr>
+<td>日差年化</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">+2.4%</td>
+</tr>
+<tr>
+<td>t 值</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">0.6</td>
+</tr>
+</tbody>
+</table>
+<p><strong>时机分解</strong>：</p>
+<pre><code class="language-text">观察到的 +2.0%
+  = 模型差 +0.3%
+  + 时机差 +1.7%
+  + 执行差 −0.0%
+  + 噪音 0.0%
+</code></pre>
+<h3>判断</h3>
+<ul>
+<li>E 只是"F + 一点动量"，82% 重叠；</li>
+<li>多出来的 2% 里，1.7% 是 9 月行情；</li>
+<li>0.3% 在误差范围内。</li>
+</ul>
+<h3>正确动作</h3>
+<pre><code class="language-text">1. 不扩大 E（仍 30% 试用）
+2. 不停用 F（保留 70%）
+3. 60 天复核：配对差 &lt; 3% 年化且 t &lt; 1.5 → 回到 50/50
+4. 记录：这次&quot;换对了&quot;的感觉，70% 来自行情
+</code></pre>
+<h3>教训</h3>
+<blockquote>
+<p><strong>换完就赚，大概率是换在了行情转折点。</strong><br />
+只有同期并行影子能告诉你"模型差"；总收益差里，时机通常占大头。</p>
+</blockquote>
+<hr />
+<h2>案例 5：一年换 8 次（切换税）</h2>
+<h3>场景</h3>
+<p>你喜欢"追最强"：每季度挑过去一年 Sharpe 最高的模型，全仓换过去。<br />
+一年换了 8 次（含中途微调）。</p>
+<h3>账本</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align: right;">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>组合年化（毛）</td>
+<td style="text-align: right;">+11.0%</td>
+</tr>
+<tr>
+<td>切换显性成本</td>
+<td style="text-align: right;">−1.2%</td>
+</tr>
+<tr>
+<td>空窗损失</td>
+<td style="text-align: right;">−0.8%</td>
+</tr>
+<tr>
+<td>运营错误（2 次）</td>
+<td style="text-align: right;">−0.7%</td>
+</tr>
+<tr>
+<td>研究/审批时间</td>
+<td style="text-align: right;">约 20 人日</td>
+</tr>
+<tr>
+<td><strong>净年化</strong></td>
+<td style="text-align: right;"><strong>+8.3%</strong></td>
+</tr>
+<tr>
+<td>同期四模型组合</td>
+<td style="text-align: right;">+9.5%（成本 &lt;1%）</td>
+</tr>
+</tbody>
+</table>
+<h3>选择能力复盘</h3>
+<table>
+<thead>
+<tr>
+<th>决策</th>
+<th style="text-align: right;">选中 vs 菜单平均</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td style="text-align: right;">+0.3%</td>
+</tr>
+<tr>
+<td>2</td>
+<td style="text-align: right;">−1.0%</td>
+</tr>
+<tr>
+<td>3</td>
+<td style="text-align: right;">−0.3%</td>
+</tr>
+<tr>
+<td>4</td>
+<td style="text-align: right;">−0.8%</td>
+</tr>
+<tr>
+<td>5</td>
+<td style="text-align: right;">−0.3%</td>
+</tr>
+<tr>
+<td>6</td>
+<td style="text-align: right;">−0.5%</td>
+</tr>
+<tr>
+<td>7</td>
+<td style="text-align: right;">+0.1%</td>
+</tr>
+<tr>
+<td>8</td>
+<td style="text-align: right;">−0.4%</td>
+</tr>
+<tr>
+<td><strong>平均</strong></td>
+<td style="text-align: right;"><strong>−0.36%</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>selection alpha 为负；</li>
+<li>切换 8 次，成本约 2.7%；</li>
+<li>净结果：<strong>比"什么都不换"还差</strong>。</li>
+</ul>
+<h3>判断</h3>
+<ul>
+<li>不是"眼光差"这么简单，是<strong>追近期赢家</strong>（模型收益有均值回归）；</li>
+<li>每次切换都在"高点买入、低点卖出"模型；</li>
+<li>切换次数本身放大了噪音和成本。</li>
+</ul>
+<h3>正确动作</h3>
+<pre><code class="language-text">1. 切换预算：每季度最多 2 次
+2. 选择标准：OOS + 并行影子 + 相关性，近期收益权重 ≤20%
+3. 组合化：从&quot;全仓换&quot;改为&quot;调权重&quot;
+4. 季度复盘 selection alpha 和切换总成本
+</code></pre>
+<h3>教训</h3>
+<blockquote>
+<p><strong>切换不是免费的。</strong> 一年 8 次 ≈ 3% 成本；<br />
+如果你一年 alpha 只有 5%，切换就吃掉了 60%。</p>
+</blockquote>
+<hr />
+<h2>案例 6：四个人抬一张桌子（组合化）</h2>
+<h3>场景</h3>
+<p>你有 4 个 B 级模型：趋势、价值、低波、事件。<br />
+你一直在纠结"哪个最好"，每年换 2~3 次。</p>
+<h3>数据</h3>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">最大回撤</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>趋势</td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">0.82</td>
+<td style="text-align: right;">−15%</td>
+</tr>
+<tr>
+<td>价值</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">−12%</td>
+</tr>
+<tr>
+<td>低波</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">0.68</td>
+<td style="text-align: right;">−8%</td>
+</tr>
+<tr>
+<td>事件</td>
+<td style="text-align: right;">14%</td>
+<td style="text-align: right;">0.75</td>
+<td style="text-align: right;">−18%</td>
+</tr>
+</tbody>
+</table>
+<p>两两相关性 0.2~0.4。</p>
+<h3>组合 vs 追冠军</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">追冠军</th>
+<th style="text-align: right;">等权组合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年化</td>
+<td style="text-align: right;">11.5%</td>
+<td style="text-align: right;">10.2%</td>
+</tr>
+<tr>
+<td>最大回撤</td>
+<td style="text-align: right;">−24%</td>
+<td style="text-align: right;">−10.5%</td>
+</tr>
+<tr>
+<td>Sharpe</td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;"><strong>1.02</strong></td>
+</tr>
+<tr>
+<td>切换成本</td>
+<td style="text-align: right;">2.5%/年</td>
+<td style="text-align: right;">&lt;0.8%/年</td>
+</tr>
+<tr>
+<td>对"选对"的依赖</td>
+<td style="text-align: right;">极高</td>
+<td style="text-align: right;">低</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>本仓库准入文档的真实口径：<strong>4 个 B 级模型组合，Sharpe 1.20、MDD −9.9%</strong>；<br />
+单模型封顶 A≤40%、B≤25%；相关性 |ρ|&gt;0.6 报冗余警告。</p>
+</blockquote>
+<h3>判断</h3>
+<ul>
+<li>组合年化略低，但回撤减半、Sharpe 更高；</li>
+<li>不再需要"预测哪个最好"；</li>
+<li>单个模型失效时，组合只是拖累，不会崩。</li>
+</ul>
+<h3>正确动作</h3>
+<pre><code class="language-text">1. 等权起步（不优化 μ）
+2. 加相关性监控和单模型 cap
+3. 加波动率目标
+4. 加探索层（新模型 5% 小资金）
+5. 再平衡用&quot;带&quot;不用&quot;日历&quot;
+</code></pre>
+<h3>教训</h3>
+<blockquote>
+<p><strong>不要问"哪个模型最好"，问"每个模型该给多少权重"。</strong><br />
+组合化把"选错就归零"变成了"选错只是少赚"。</p>
+</blockquote>
+<hr />
+<h2>案例 7：招聘失败（过拟合 + 选择偏差）</h2>
+<h3>场景</h3>
+<p>你从 800 多个回测里挑出"年化 20%、Sharpe 1.37"的 <code>j7_ens</code>，准备重仓。</p>
+<h3>真实数据（本仓库）</h3>
+<table>
+<thead>
+<tr>
+<th>区间</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">最大回撤</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>样本内 2022-11 ~ 2026-10</td>
+<td style="text-align: right;"><strong>20.2%</strong></td>
+<td style="text-align: right;">1.37</td>
+<td style="text-align: right;">−14.5%</td>
+</tr>
+<tr>
+<td>真样本外 2016-01 ~ 2022-10</td>
+<td style="text-align: right;"><strong>6.0%</strong></td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">−19.2%</td>
+</tr>
+</tbody>
+</table>
+<p>全仓库口径：</p>
+<ul>
+<li>831 条去重试验，有效 N_eff ≈ 15.5；</li>
+<li>家族口径 DSR 中位 0.96，<strong>全局口径降到 0.60</strong>，最高 0.84；</li>
+<li>全局 CSCV PBO ≈ 0.35。</li>
+</ul>
+<h3>判断</h3>
+<ul>
+<li>不是"模型假"，是<strong>"20% 不能外推"</strong>；</li>
+<li>样本内的优秀，很大一部分来自"你搜了很多次"；</li>
+<li>真实预期应下调到 <strong>5%~8%</strong>，并定位为"低 beta 小盘卫星/防御仓"，而不是核心引擎。</li>
+</ul>
+<h3>正确动作</h3>
+<pre><code class="language-text">1. 按 DSR 打折配置，不按样本内收益配预算
+2. 用真 OOS 做预期，不用回测峰值
+3. 登记全部 831 条试验，计入 N
+4. 定位改为卫星仓（≤20%），设容量上限
+5. 不因为&quot;它曾经 20%&quot;而加仓
+</code></pre>
+<h3>教训</h3>
+<blockquote>
+<p><strong>不是模型骗了你，是你搜了太多次 + 把样本内当成了预期。</strong><br />
+招聘时看"简历"（回测）不够，还要看"背景调查"（OOS/DSR/PBO）；<br />
+入职后还要"试用期"（影子/小资金）。</p>
+</blockquote>
+<hr />
+<h2>七个故事的共同结构</h2>
+<table>
+<thead>
+<tr>
+<th>故事</th>
+<th>表面现象</th>
+<th>真正原因</th>
+<th>关键证据</th>
+<th>对应章节</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 雨伞</td>
+<td>连续亏损</td>
+<td>环境错配</td>
+<td>IC 正 + 因子归因 + 状态切片</td>
+<td>01/03</td>
+</tr>
+<tr>
+<td>2 体温计</td>
+<td>模型"发疯"</td>
+<td>数据事故</td>
+<td>对账不平 + 复权</td>
+<td>02</td>
+</tr>
+<tr>
+<td>3 假复活</td>
+<td>停后又涨</td>
+<td>市场反弹 + 低 beta</td>
+<td>影子 vs 基准</td>
+<td>04</td>
+</tr>
+<tr>
+<td>4 假换人</td>
+<td>换后多赚</td>
+<td>时机</td>
+<td>并行影子配对差</td>
+<td>05</td>
+</tr>
+<tr>
+<td>5 切换税</td>
+<td>追最强</td>
+<td>负选择能力 + 成本</td>
+<td>selection alpha + 成本账</td>
+<td>05/06</td>
+</tr>
+<tr>
+<td>6 组合</td>
+<td>选哪个最好</td>
+<td>二元思维</td>
+<td>相关性 + 组合 Sharpe</td>
+<td>09</td>
+</tr>
+<tr>
+<td>7 招聘</td>
+<td>回测 20%</td>
+<td>过拟合 + 选择偏差</td>
+<td>OOS + DSR + PBO</td>
+<td>07</td>
+</tr>
+</tbody>
+</table>
+<p><strong>共同点</strong>：</p>
+<ol>
+<li>表面现象都指向"模型不行"；</li>
+<li>真正原因分散在数据、环境、执行、选择、统计；</li>
+<li>每个案例都有一个"如果只看净值就会做错"的时刻；</li>
+<li>每个案例的正确动作都不是"换一个更好的模型"。</li>
+</ol>
+<hr />
+<h2>一句话总结</h2>
+<blockquote>
+<p><strong>模型运维的核心，不是找到不会死的模型，而是：<br />
+死的时候知道为什么死，活着的时候知道为什么活，换的时候知道换来了什么。</strong></p>
+<p>下一章 <a href="19_model_ops_012.html">12</a>：30/60/90 天，从三张表开始落地。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="19_model_ops_010.html">← 10 · 模板与清单：直接抄</a></span><span><a href="19_model_ops_012.html">12 · 落地路线图：30 / 60 / 90 天 →</a></span></div></main>
+</div></body></html>

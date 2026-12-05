@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13 · 基金运营：后台与合规 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<ul>
+<li><a href="18_fund_life_000.html">AI 量化对冲基金 · 全生命周期操作手册</a></li>
+<li><a href="18_fund_life_001.html">00 · 总览：一只量化对冲基金的一生</a></li>
+<li><a href="18_fund_life_002.html">01 · 创立：从 0 到第一只产品</a></li>
+<li><a href="18_fund_life_003.html">02 · 团队与分工：谁干什么</a></li>
+<li><a href="18_fund_life_004.html">03 · 研究：从想法到因子到模型</a></li>
+<li><a href="18_fund_life_005.html">04 · 回测：从可信回测到样本外</a></li>
+<li><a href="18_fund_life_006.html">05 · 策略上线：从模拟到实盘</a></li>
+<li><a href="18_fund_life_007.html">06 · 募资：从自有资金到 LP</a></li>
+<li><a href="18_fund_life_008.html">07 · 交易执行：从信号到成交</a></li>
+<li><a href="18_fund_life_009.html">08 · 风险管理：中台怎么管</a></li>
+<li><a href="18_fund_life_010.html">09 · 资金管理：现金与流动性</a></li>
+<li><a href="18_fund_life_011.html">10 · 仓位管理：从单笔到组合</a></li>
+<li><a href="18_fund_life_012.html">11 · 盈利模式：钱到底从哪来</a></li>
+<li><a href="18_fund_life_013.html">12 · 规模化：从 1 亿到 10 亿的坎</a></li>
+<li><a class="cur" href="18_fund_life_014.html">13 · 基金运营：后台与合规</a></li>
+<li><a href="18_fund_life_015.html">14 · 闭环：一年四季的运营节奏</a></li>
+<li><a href="18_fund_life_016.html">15 · 案例：星火量化三年账本</a></li>
+<li><a href="18_fund_life_017.html">16 · 失败与红线：怎么死掉的</a></li>
+<li><a href="18_fund_life_018.html">17 · 指标与仪表盘：每天看什么</a></li>
+<li><a href="18_fund_life_019.html">18 · 落地清单：90 天与 365 天</a></li>
+<li><a href="18_fund_life_020.html">19 · 与 aiinvest 系统的映射</a></li>
+<li><a href="18_fund_life_021.html">20 · AI 驱动：人机分工与 Agent 体系</a></li>
+<li><a href="18_fund_life_022.html">附录 A · 术语表</a></li>
+</ul></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">18 · 量化基金的一生　·　第 15/23 篇　·　专题文库：ai_quant_fund_lifetime/13_基金运营_后台与合规.md</div><h1>13 · 基金运营：后台与合规</h1>
+<blockquote>
+<p>这一篇讲<strong>"不性感但致命"的部分</strong>：估值、份额、对账、披露、适当性、AML。<br />
+核心原则：<strong>前台赚的钱，后台要能"证明"它存在；否则一次对账差异就能毁掉信任。</strong></p>
+</blockquote>
+<hr />
+<h2>1. 运营是什么</h2>
+<pre><code class="language-text">交易流水 → 估值 → 净值 → 份额登记 → 对账 → 披露 → 审计
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>产出</th>
+<th>出错后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>估值</td>
+<td>每日持仓市值</td>
+<td>净值错误</td>
+</tr>
+<tr>
+<td>净值</td>
+<td>单位净值</td>
+<td>LP 看到的数字错</td>
+</tr>
+<tr>
+<td>份额</td>
+<td>持有份额</td>
+<td>申赎算错</td>
+</tr>
+<tr>
+<td>对账</td>
+<td>账实一致</td>
+<td>资金/持仓差异</td>
+</tr>
+<tr>
+<td>披露</td>
+<td>月报/季报/年报</td>
+<td>合规风险</td>
+</tr>
+<tr>
+<td>审计</td>
+<td>年度审计报告</td>
+<td>信任崩塌</td>
+</tr>
+</tbody>
+</table>
+<p><strong>运营不是"成本中心"，是"信任基础设施"。</strong></p>
+<hr />
+<h2>2. 估值与净值</h2>
+<h3>2.1 每日估值流程</h3>
+<pre><code class="language-text">1. 取收盘价（停牌用最后价/估值价）
+2. 计算持仓市值
+3. 加现金/应收应付
+4. 减负债/费用
+5. 得基金资产净值（NAV）
+6. NAV / 总份额 = 单位净值
+</code></pre>
+<h3>2.2 估值要点</h3>
+<table>
+<thead>
+<tr>
+<th>资产</th>
+<th>估值方法</th>
+<th>注意</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股票</td>
+<td>收盘价</td>
+<td>停牌/退市特殊处理</td>
+</tr>
+<tr>
+<td>期货</td>
+<td>结算价</td>
+<td>保证金/浮动盈亏</td>
+</tr>
+<tr>
+<td>期权</td>
+<td>模型/市场价</td>
+<td>波动率假设</td>
+</tr>
+<tr>
+<td>ETF</td>
+<td>收盘价/净值</td>
+<td>折溢价</td>
+</tr>
+<tr>
+<td>债券</td>
+<td>估值价/收益率曲线</td>
+<td>违约债</td>
+</tr>
+<tr>
+<td>现金</td>
+<td>面值 + 应计利息</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>2.3 【例子】一次估值差异</h3>
+<pre><code class="language-text">本地估值：1.0234
+托管估值：1.0228
+差异：0.0006（约 0.06%）
+
+排查：
+1. 某停牌股，本地用最后价，托管用估值价
+2. 某期货结算价取错
+3. 费用计提日期差一天
+
+处理：以托管为准，修正本地，记录差异原因
+</code></pre>
+<p><strong>必须每日对账，不能月底才算。</strong></p>
+<hr />
+<h2>3. 份额登记（TA）</h2>
+<h3>3.1 核心概念</h3>
+<table>
+<thead>
+<tr>
+<th>概念</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>申购</td>
+<td>投资者买入份额</td>
+</tr>
+<tr>
+<td>赎回</td>
+<td>投资者卖出份额</td>
+</tr>
+<tr>
+<td>确认</td>
+<td>T+1/T+2 确认份额</td>
+</tr>
+<tr>
+<td>分红</td>
+<td>现金分红/红利再投</td>
+</tr>
+<tr>
+<td>高水位</td>
+<td>业绩报酬计算基准</td>
+</tr>
+</tbody>
+</table>
+<h3>3.2 申购计算</h3>
+<pre><code class="language-text">净申购金额 = 申购金额 / (1 + 申购费率)
+申购份额 = 净申购金额 / 当日净值
+</code></pre>
+<p>【例子】申购 100 万，费率 1%，净值 1.20：</p>
+<pre><code class="language-text">净申购 = 100万 / 1.01 = 99.01 万
+份额 = 99.01万 / 1.20 = 82.51 万份
+</code></pre>
+<h3>3.3 赎回计算</h3>
+<pre><code class="language-text">赎回金额 = 赎回份额 × 净值 × (1 − 赎回费率)
+</code></pre>
+<h3>3.4 份额登记的坑</h3>
+<ul>
+<li>开放日/锁定期计算错误；</li>
+<li>净值用错日期（T vs T-1）；</li>
+<li>分红后高水位未调整；</li>
+<li>大额赎回的延期处理。</li>
+</ul>
+<hr />
+<h2>4. 对账</h2>
+<h3>4.1 对什么账</h3>
+<table>
+<thead>
+<tr>
+<th>对账</th>
+<th>内容</th>
+<th>频率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资金</td>
+<td>银行流水 vs 账面</td>
+<td>每日</td>
+</tr>
+<tr>
+<td>持仓</td>
+<td>券商/期货 vs 本地</td>
+<td>每日</td>
+</tr>
+<tr>
+<td>份额</td>
+<td>TA vs 托管</td>
+<td>每日/每开放日</td>
+</tr>
+<tr>
+<td>净值</td>
+<td>本地 vs 托管</td>
+<td>每日</td>
+</tr>
+<tr>
+<td>费用</td>
+<td>计提 vs 实际支付</td>
+<td>每月</td>
+</tr>
+</tbody>
+</table>
+<h3>4.2 差异处理</h3>
+<pre><code class="language-text">发现差异 → 记录 → 排查 → 修正 → 复核 → 归档
+</code></pre>
+<p><strong>原则</strong>：差异 &gt; 阈值（如 1,000 元）必须当日处理；不能"攒着月底一起调"。</p>
+<hr />
+<h2>5. 信息披露</h2>
+<h3>5.1 披露节奏</h3>
+<table>
+<thead>
+<tr>
+<th>频率</th>
+<th>内容</th>
+<th>对象</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>每日</td>
+<td>净值（内部）</td>
+<td>内部</td>
+</tr>
+<tr>
+<td>每周</td>
+<td>净值/持仓概览</td>
+<td>LP（可选）</td>
+</tr>
+<tr>
+<td>每月</td>
+<td>月报（收益/回撤/归因）</td>
+<td>LP</td>
+</tr>
+<tr>
+<td>每季</td>
+<td>季报（详细归因/展望）</td>
+<td>LP</td>
+</tr>
+<tr>
+<td>每年</td>
+<td>年报 + 审计报告</td>
+<td>LP/监管</td>
+</tr>
+</tbody>
+</table>
+<h3>5.2 月报模板</h3>
+<pre><code class="language-markdown">## XX 基金 2028 年 3 月月报
+1. 业绩概览：净值/收益/回撤/基准
+2. 归因：市场/行业/风格/选股
+3. 持仓概览：行业/集中度/换手
+4. 市场观点与策略调整
+5. 风险提示
+</code></pre>
+<h3>5.3 披露红线</h3>
+<ul>
+<li>不公开宣传（私募）；</li>
+<li>不承诺收益；</li>
+<li>不用"稳赚""保本"等词；</li>
+<li>数据必须真实、可验证。</li>
+</ul>
+<hr />
+<h2>6. 合规体系</h2>
+<h3>6.1 投资者适当性</h3>
+<pre><code class="language-text">投资者风险测评 → 产品风险等级 → 匹配 → 双录 → 冷静期 → 确认
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>等级</th>
+<th>投资者</th>
+<th>可买产品</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td>保守</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>稳健</td>
+<td>R1–R2</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>平衡</td>
+<td>R1–R3</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>成长</td>
+<td>R1–R4</td>
+</tr>
+<tr>
+<td>C5</td>
+<td>进取</td>
+<td>R1–R5</td>
+</tr>
+</tbody>
+</table>
+<h3>6.2 合格投资者</h3>
+<ul>
+<li>金融资产 ≥ 300 万，或近 3 年年均收入 ≥ 50 万；</li>
+<li>单只私募基金投资 ≥ 100 万；</li>
+<li>需提供证明、签署承诺。</li>
+</ul>
+<h3>6.3 AML/反洗钱</h3>
+<ul>
+<li>客户身份识别（KYC）；</li>
+<li>受益所有人识别；</li>
+<li>资金来源审查；</li>
+<li>可疑交易监测；</li>
+<li>大额交易报告。</li>
+</ul>
+<h3>6.4 投资限制监控</h3>
+<table>
+<thead>
+<tr>
+<th>限制</th>
+<th>检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单票 ≤ 10%（公募）/合同约定</td>
+<td>每日</td>
+</tr>
+<tr>
+<td>双十规定</td>
+<td>每日</td>
+</tr>
+<tr>
+<td>关联交易</td>
+<td>事前</td>
+</tr>
+<tr>
+<td>杠杆上限</td>
+<td>实时</td>
+</tr>
+<tr>
+<td>禁止池</td>
+<td>事前</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. 审计与内控</h2>
+<h3>7.1 年度审计</h3>
+<ul>
+<li>财务报表审计；</li>
+<li>净值/份额复核；</li>
+<li>合规专项（如需要）。</li>
+</ul>
+<h3>7.2 内控要点</h3>
+<pre><code class="language-text">不相容岗位分离：
+  交易 ≠ 清算 ≠ 会计 ≠ 风控
+授权审批：
+  大额交易/费用/合同需审批
+留痕：
+  所有操作可追溯
+</code></pre>
+<hr />
+<h2>8. 【例子】一次月度运营日历</h2>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>每日 15:30</td>
+<td>估值、净值、对账</td>
+</tr>
+<tr>
+<td>每日 16:30</td>
+<td>内部日报</td>
+</tr>
+<tr>
+<td>每周五</td>
+<td>周报、持仓核对</td>
+</tr>
+<tr>
+<td>每月 1 日</td>
+<td>上月净值复核</td>
+</tr>
+<tr>
+<td>每月 3 日</td>
+<td>管理费/业绩报酬计提</td>
+</tr>
+<tr>
+<td>每月 5 日</td>
+<td>LP 月报</td>
+</tr>
+<tr>
+<td>每月 10 日</td>
+<td>合规检查清单</td>
+</tr>
+<tr>
+<td>每季末</td>
+<td>季报、投委会材料</td>
+</tr>
+<tr>
+<td>每年 3 月</td>
+<td>审计进场</td>
+</tr>
+<tr>
+<td>每年 4 月</td>
+<td>年报、LP 年会</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>9. 运营系统清单（自建 vs 外包）</h2>
+<table>
+<thead>
+<tr>
+<th>系统</th>
+<th>自建</th>
+<th>外包</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>估值核算</td>
+<td>复杂，建议外包</td>
+<td>✅ 托管/外包机构</td>
+</tr>
+<tr>
+<td>份额登记</td>
+<td>可自建（小规模）</td>
+<td>✅ 常见</td>
+</tr>
+<tr>
+<td>对账</td>
+<td>自建（核心）</td>
+<td>部分</td>
+</tr>
+<tr>
+<td>披露</td>
+<td>自建模板</td>
+<td>可外包</td>
+</tr>
+<tr>
+<td>合规</td>
+<td>自建流程 + 外部律师</td>
+<td>—</td>
+</tr>
+<tr>
+<td>风控</td>
+<td>自建（核心）</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>原则</strong>：<strong>核心能力（交易/风控/研究）自建；标准化后台（估值/TA）可外包。</strong></p>
+<hr />
+<h2>10. 可运行骨架（已落地）</h2>
+<p>本章的后台能力已在 <code>ai_invest/ai_fund_ops/</code> 落地为最小可运行代码：</p>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>模块</th>
+<th>测试</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>复式记账/试算平衡</td>
+<td><code>ledger.py</code>、<code>chart.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>估值/净值</td>
+<td><code>valuation.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>管理费/托管费/业绩报酬</td>
+<td><code>fees.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>日终一键结算</td>
+<td><code>daily_close.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>批量日终</td>
+<td><code>batch.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>托管对账/CSV 导入</td>
+<td><code>reconcile.py</code>、<code>custodian.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>SQLite 持久化</td>
+<td><code>sqlite_store.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>engine 模拟结果接入</td>
+<td><code>engine_bridge.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>月报/季报模板</td>
+<td><code>monthly_report.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>份额登记/申赎/分红/转让</td>
+<td><code>transfer_agent.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>报表</td>
+<td><code>report.py</code></td>
+<td>✅</td>
+</tr>
+<tr>
+<td>CLI + Job 协议</td>
+<td><code>cli.py</code>、<code>store.py</code></td>
+<td>✅</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-powershell">cd ai_invest
+python -m pytest ai_fund_ops/tests -q      # 83 passed
+python -m ai_fund_ops.cli batch-close --input batch.json --out batch_out.json --md batch.md --db fund.db
+</code></pre>
+<blockquote>
+<p>这是<strong>口径正确的起点</strong>，不是生产级系统；托管对账、多份额类别、巨额赎回、税务、监管报送仍在待办。</p>
+</blockquote>
+<hr />
+<h2>11. 检查清单</h2>
+<h3>每日</h3>
+<ul>
+<li>[ ] 估值完成</li>
+<li>[ ] 净值计算</li>
+<li>[ ] 资金/持仓对账</li>
+<li>[ ] 差异处理</li>
+</ul>
+<h3>每月</h3>
+<ul>
+<li>[ ] 费用计提</li>
+<li>[ ] 份额核对</li>
+<li>[ ] 月报披露</li>
+<li>[ ] 合规检查</li>
+</ul>
+<h3>每季/每年</h3>
+<ul>
+<li>[ ] 季报/年报</li>
+<li>[ ] 审计</li>
+<li>[ ] 适当性复核</li>
+<li>[ ] AML 复查</li>
+</ul>
+<h3>治理</h3>
+<ul>
+<li>[ ] 岗位分离</li>
+<li>[ ] 审批留痕</li>
+<li>[ ] 应急预案</li>
+</ul>
+<hr />
+<h2>12. 一页纸总结</h2>
+<pre><code class="language-text">运营与合规 =
+  估值（每日）
+  + 份额（准确）
+  + 对账（零差异）
+  + 披露（准时/真实）
+  + 适当性（匹配）
+  + AML（审查）
+  + 审计（年度）
+</code></pre>
+<blockquote>
+<p><strong>前台决定基金能赚多少，后台决定基金能活多久。</strong></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="18_fund_life_013.html">← 12 · 规模化：从 1 亿到 10 亿的坎</a></span><span><a href="18_fund_life_015.html">14 · 闭环：一年四季的运营节奏 →</a></span></div></main>
+</div></body></html>

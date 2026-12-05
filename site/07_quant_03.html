@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>组合优化 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="07_quant_index.html">07 · 量化投资</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<ul>
+<li><a href="07_quant_00.html">量化投资全景</a></li>
+<li><a href="07_quant_01.html">数据与PIT</a></li>
+<li><a href="07_quant_02.html">因子体系</a></li>
+<li><a class="cur" href="07_quant_03.html">组合优化</a></li>
+<li><a href="07_quant_04.html">回测偏差与DSR</a></li>
+<li><a href="07_quant_05.html">交易成本与容量</a></li>
+<li><a href="07_quant_06.html">机器学习与深度学习</a></li>
+<li><a href="07_quant_07.html">实盘运维与归因</a></li>
+</ul></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">07 · 量化投资　·　第 4/8 篇</div><h1>组合优化</h1>
+<h2>1. 均值方差优化（MVO）</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mo>max</mo><mi>w</mi></msub><mspace width="1em" /><msup><mi>w</mi><mi>T</mi></msup><mi>&#x003BC;</mi><mo>&#x02212;</mo><mfrac><mrow><mi>&#x003BB;</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msup><mi>w</mi><mi>T</mi></msup><mi>&#x003A3;</mi><mi>w</mi></mrow></math></div></p>
+<p>目标：在给定风险下最大化收益，或在给定收益下最小化风险。</p>
+<p>两基金分离定理：最优组合 = 无风险资产 + 切点组合。</p>
+<h2>2. MVO 的四个实践问题</h2>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>表现</th>
+<th>后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>参数误差</td>
+<td>期望收益估不准</td>
+<td>权重极端、集中</td>
+</tr>
+<tr>
+<td>协方差病态</td>
+<td>资产多、样本少</td>
+<td>权重不稳定</td>
+</tr>
+<tr>
+<td>对输入敏感</td>
+<td>微调收益 → 权重剧变</td>
+<td>换手极高</td>
+</tr>
+<tr>
+<td>忽略尾部</td>
+<td>正态假设</td>
+<td>危机时失效</td>
+</tr>
+</tbody>
+</table>
+<p><strong>"误差最大化"</strong> 是 MVO 的绰号：它会把误差放大到权重里。</p>
+<p><img alt="有效前沿：加入低相关资产能把同样的风险换成更高收益" src="charts/12_portfolio/efficient_frontier_assets.png" /></p>
+<p><em>图 1　有效前沿：加入低相关资产能把同样的风险换成更高收益。由 7 类资产日收益随机组合 3000 次得到；点为风险-收益分布。</em></p>
+<h2>3. 稳健化的四种方法</h2>
+<ol>
+<li><strong>收缩估计</strong>：把样本协方差向对角矩阵收缩（Ledoit-Wolf）；</li>
+<li><strong>因子模型</strong>：用因子协方差替代个股协方差，降低维度；</li>
+<li><strong>约束</strong>：单资产权重上限、行业中性、换手上限；</li>
+<li><strong>重采样</strong>：多次抽样求平均权重（Resampled Efficiency）。</li>
+</ol>
+<h2>4. 风险平价</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>w</mi><mi>i</mi></msub><mo>&#x0221D;</mo><mfrac><mrow><mn>1</mn></mrow><mrow><msub><mi>&#x003C3;</mi><mi>i</mi></msub></mrow></mfrac></mrow></math></div></p>
+<p>更严格的版本考虑相关性：</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>w</mi><mi>i</mi></msub><mo>&#x0221D;</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mo stretchy="false">&#x00028;</mo><mi>&#x003A3;</mi><mi>w</mi><msub><mo stretchy="false">&#x00029;</mo><mi>i</mi></msub></mrow></mfrac></mrow></math></div></p>
+<p><img alt="风险平价：按波动倒数配权，债券拿到最大权重" src="charts/12_portfolio/risk_parity_weights.png" /></p>
+<p><em>图 2　风险平价：按波动倒数配权，债券拿到最大权重。权重 ∝ 1/年化波动，仅用价格波动，不考虑相关性。</em></p>
+<p>风险平价的优点：</p>
+<ul>
+<li>不需要估计期望收益（最难的参数）；</li>
+<li>天然分散，不依赖历史收益排序；</li>
+<li>对参数误差不敏感。</li>
+</ul>
+<p>缺点：</p>
+<ul>
+<li>低波动资产（债券）拿到最大权重 → 加杠杆后才能达到目标收益；</li>
+<li>在股债同跌时（2022）同样失效。</li>
+</ul>
+<h2>5. 约束是"投资观点"的表达</h2>
+<table>
+<thead>
+<tr>
+<th>约束</th>
+<th>隐含观点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单资产 ≤ 20%</td>
+<td>不相信集中</td>
+</tr>
+<tr>
+<td>行业中性</td>
+<td>不赌行业</td>
+</tr>
+<tr>
+<td>换手 ≤ 20%/月</td>
+<td>成本敏感</td>
+</tr>
+<tr>
+<td>因子暴露 ≤ 0.3</td>
+<td>控制风格漂移</td>
+</tr>
+</tbody>
+</table>
+<p>没有约束的优化，等于把全部风险押在"参数估计正确"上。</p>
+<h2>6. 组合方案对比</h2>
+<table>
+<thead>
+<tr>
+<th>组合</th>
+<th>年化收益(%)</th>
+<th>年化波动(%)</th>
+<th>夏普</th>
+<th>最大回撤(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>纯股票</td>
+<td>13.42</td>
+<td>17.72</td>
+<td>0.80</td>
+<td>-34.10</td>
+</tr>
+<tr>
+<td>60/40</td>
+<td>6.70</td>
+<td>11.37</td>
+<td>0.63</td>
+<td>-28.20</td>
+</tr>
+<tr>
+<td>等权</td>
+<td>6.24</td>
+<td>10.42</td>
+<td>0.63</td>
+<td>-21.72</td>
+</tr>
+<tr>
+<td>风险平价</td>
+<td>5.15</td>
+<td>9.48</td>
+<td>0.58</td>
+<td>-20.33</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　组合方案对比。60/40、等权、风险平价与纯股票；月度再平衡。　<a href="data/portfolio_stats.csv">下载 CSV</a></em></p>
+<p>读法：</p>
+<ul>
+<li>纯股票收益最高，但回撤也最大；</li>
+<li>60/40 用更低的波动获得了不错的风险调整收益；</li>
+<li>风险平价的波动最低，但收益也最低（未加杠杆）；</li>
+<li>夏普最高 ≠ 最适合你，还要看回撤与你的承受力。</li>
+</ul>
+<h2>7. 一个务实的流程</h2>
+<pre><code>1. 确定资产池（不超过 10 类，避免维度灾难）
+2. 用长期历史估计波动与相关
+3. 用风险平价或等权作为基准组合
+4. 加入 1–2 个有信心的战术偏离（不超过 10%）
+5. 设定再平衡规则与成本上限
+6. 每季度复核，不做高频调整
+</code></pre>
+<h2>8. 检查清单</h2>
+<ul>
+<li>[ ] 期望收益是怎么估的？误差多大？</li>
+<li>[ ] 协方差矩阵是否病态？</li>
+<li>[ ] 权重是否集中？换手多高？</li>
+<li>[ ] 是否有约束？</li>
+<li>[ ] 极端相关性上升时会怎样？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="07_quant_02.html">因子体系</a> · <strong>下一篇</strong>：<a href="07_quant_04.html">回测偏差与DSR</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="07_quant_02.html">← 因子体系</a></span><span><a href="07_quant_04.html">回测偏差与DSR →</a></span></div></main>
+</div></body></html>

@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>07 · 证据索引：结论 ↔ 源文件 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a class="cur" href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 21/21 篇　·　专题文库：ai_trading_fail_exp/doc/07_证据索引_源文件对照.md</div><h1>07 · 证据索引：结论 ↔ 源文件</h1>
+<blockquote>
+<p><strong>用途</strong>：每条失败经验都能追溯到原始文档/数据，方便复核与更新。<br />
+<strong>约定</strong>：路径相对 <code>ai_invest/</code>；<code>doc/backtest/</code> 指 <code>ai_trading/doc/backtest/</code>。<br />
+<strong>注意</strong>：不同回测工程的费用/成交假设不完全一致；跨族只看量级，不做精确排序。</p>
+</blockquote>
+<hr />
+<h2>1. 失败模型与风险画像</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>源文件</th>
+<th>关键数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>91 个模型风险排序；MDD&gt;40% 多为逻辑病</td>
+<td><code>ai_trading/doc/model_risk/02_全模型风险排序总表.md</code></td>
+<td><code>sm_garchvol_score</code> −16.7%/MDD 69%；<code>sm_pairs_ou_fixed</code> MDD 64.2%；<code>sm_ou_mispricing</code> −9.9%</td>
+</tr>
+<tr>
+<td>16 个主力模型参数卡</td>
+<td><code>ai_trading/doc/model_risk/03_主力模型风险参数明细.md</code></td>
+<td><code>st_C</code> +1.9%/MDD 28.8%/集中度 55.2%；<code>sm_hmm</code> −8.7%；<code>sm_kalman</code> MDD 58%/集中度 59.1%</td>
+</tr>
+<tr>
+<td>反例基线表</td>
+<td><code>ai_trading/doc/models_eval/08_模型排名总榜.md</code> 第七节</td>
+<td>ML4T way1 −12.3%；HybridSeq −10.3%；panel_master −10.5%；GARCH −16.7%</td>
+</tr>
+<tr>
+<td>盈利排名末位</td>
+<td><code>ai_trading/doc/models_profitability/02_全模型盈利排名与参数总榜.md</code></td>
+<td>第 73~88 名与失败原因</td>
+</tr>
+<tr>
+<td>全模型评分</td>
+<td><code>ai_trading/doc/models_eval/04_全模型评分排名.md</code>、<code>08_模型排名总榜.md</code></td>
+<td>B/C 级分布、反例基线</td>
+</tr>
+<tr>
+<td>优秀模型排序</td>
+<td><code>ai_trading/doc/models_eval/10_优秀模型排序_ai_model_eval.md</code></td>
+<td>DSR 高但 MDD 27~48%，硬门禁失败</td>
+</tr>
+<tr>
+<td>风险度量方法</td>
+<td><code>ai_trading/doc/model_risk/01_风险度量方法大全_通俗详解.md</code></td>
+<td>VaR/CVaR/CDaR/Ulcer/Penance 定义</td>
+</tr>
+<tr>
+<td>深度学习失败的结构原因</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_深度学习_04_为什么年化一般_通俗详解.md</code></td>
+<td>960 样本 / 233,473 参数 / 8 笔交易 / 35% 仓位</td>
+</tr>
+<tr>
+<td>深度学习显著性</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_深度学习_05_显著性检验与多重检验.md</code></td>
+<td>111 组合 RC p=0.213；S35 90% 区间跨 0</td>
+</tr>
+<tr>
+<td>GNN 守门员失败、头部指标噪声</td>
+<td><code>ai_trading/doc/backtest/02_LGBM定名单_GNN守门员_实验报告.md</code></td>
+<td>+203.9% 伪影；干净 +90.3%；headv1 测试 RankIC 转负</td>
+</tr>
+<tr>
+<td>配对 bug 与配对破裂</td>
+<td><code>ai_trading/doc/backtest/2026-11-10_统计模型系列_01配对交易bug复盘.md</code></td>
+<td>+2252.9% → +8.2% / +48.4%</td>
+</tr>
+<tr>
+<td>四项改进负结果</td>
+<td><code>doc/trading_models/2026-11-13_models_improve四项实验.md</code></td>
+<td>q10/mix/q50/gate；RMT vs LW；半协方差宽基 vs Top10；softmin 判负</td>
+</tr>
+<tr>
+<td>Top5 权重消融</td>
+<td><code>doc/research/trading/01_Top5权重模式消融_诚实负结果.md</code></td>
+<td>IV/ERC/半协方差全部劣于等权；W0 −27.6pp</td>
+</tr>
+<tr>
+<td>降换手改造</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_降换手改造_高换手策略_4年回测.md</code></td>
+<td>换手 34.08→10.33；费用 13.27%→5.19%；<code>high_52w</code> −39.1pp</td>
+</tr>
+<tr>
+<td>六项改进</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_改进措施_六项_4年回测.md</code></td>
+<td>费用 94.3%；2000 万年化 +0.7%；R5/R6</td>
+</tr>
+<tr>
+<td>L3 熔断、自适应权重、defend_combo</td>
+<td><code>ai_trading/doc/stategy/2026/11/04/06_策略全清单与H双擎对比.md</code>、<code>05_方法论与风险标注.md</code></td>
+<td>负结果清单</td>
+</tr>
+<tr>
+<td>历史基金思想负结果</td>
+<td><code>ai_trading/doc/backtest/2026-11-18_历史基金思想_对冲变体_vs_原策略_4年回测.md</code>、<code>..._成本压力测试_1.5x...md</code></td>
+<td>对冲变体、成本压力</td>
+</tr>
+<tr>
+<td>策略多样性/相关性</td>
+<td><code>ai_trading/doc/backtest/2026-11-18_策略多样性_04_组合相关性与稳健性.md</code></td>
+<td>33 策略平均相关 0.40；最高 0.98</td>
+</tr>
+<tr>
+<td>拥挤与 Alpha 衰减</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_拥挤度规避_03_优秀模型拥堵诊断.md</code></td>
+<td>20/60 衰减；5 高 + 7 偏高</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. PIT / 前视 / 幸存者偏差</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>源文件</th>
+<th>关键数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>四时间戳、<code>available_at</code>、10 类泄漏</td>
+<td><code>ai_trading_data/design/06_PIT与时区语义.md</code></td>
+<td>report_period vs publish_date；T+1；macro lag</td>
+</tr>
+<tr>
+<td>10 个 PIT 哨兵 + 2 元测试</td>
+<td><code>ai_trading_data/design/17_测试与PIT哨兵.md</code></td>
+<td>L1~L10；一票否决</td>
+</tr>
+<tr>
+<td>交易级 PIT 证据单</td>
+<td><code>ai_trading_sim/design/14_交易级PIT校验与模拟期复权重算.md</code></td>
+<td><code>PitAttestation</code>；deny-closed</td>
+</tr>
+<tr>
+<td>静态池虚增 9.3pp/年、IC 差 61%</td>
+<td><code>doc/14_训练回测系统链路与PIT无幸存者偏差评估_2026-11-06.md</code></td>
+<td>W1 +8.5 / W2 +13.9 / W3 +14.0 / W4 +1.0；IC 0.075 vs 0.046</td>
+</tr>
+<tr>
+<td>北向缺失填 0、+84%→+13.21%</td>
+<td><code>ai_trading/doc/backtest/14_北向资金模型改造_4年回测_2026-11-16.md</code></td>
+<td>非成分股 35.4%；空仓 517 天（49.24%）</td>
+</tr>
+<tr>
+<td>成交额 ×100</td>
+<td><code>ai_trading/doc/backtest/2026-11-20_ai_trade_types_可转债T0_成交额口径修复.md</code></td>
+<td>61.39%→55.29%；Sharpe 1.66→1.59</td>
+</tr>
+<tr>
+<td>退市股补齐</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_市场宽度_15_口径修复_退市股补齐.md</code></td>
+<td>+28.01%→+24.51%；−0.77pp/年；退市前 60 日 −34.9%</td>
+</tr>
+<tr>
+<td>生存者偏差方向不定</td>
+<td><code>ai_trading/doc/backtest/2026-11-23_中国ETF全球资产_生存者偏差修正_PIT全ETF池.md</code>、<code>..._长样本2017-2026.md</code></td>
+<td>matched EW −1.55pp；REV5 −2.10pp；HET +8.51pp</td>
+</tr>
+<tr>
+<td>CSI 三池 PIT 构建</td>
+<td><code>ai_trading/doc/backtest/2026-11-09_PIT池构建说明.md</code></td>
+<td>csi300 830×830；csi500 14,931 行/1,210 只；csi100 2,074 行/215 只</td>
+</tr>
+<tr>
+<td>基本面 PIT 口径</td>
+<td><code>ai_trading/doc/backtest/2026-11-11_基本面量价01_数据与PIT口径.md</code></td>
+<td>zcfz 97.1%；yjbb 公告日不可用；TTM 校验</td>
+</tr>
+<tr>
+<td>DRL 一日前视</td>
+<td><code>ai_trading/doc/models_eval/08_模型排名总榜.md</code> 第八节</td>
+<td>+153.69%/1.56 → +68.69%/14.04%/0.87</td>
+</tr>
+<tr>
+<td>CTALoop 选择偏差</td>
+<td><code>ai_trading/ai_model/CTALoop/output/PIT_AUDIT.md</code></td>
+<td>07 Sharpe 0.559→0.26；08 0.481→0.45；20bps 06/08 接近失效</td>
+</tr>
+<tr>
+<td>快照漂移 −37.8pp</td>
+<td><code>doc/research/trading/01_Top5权重模式消融_诚实负结果.md</code> 第四节</td>
+<td>W4 +5.4% vs +43.2%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 成本 / 容量 / 执行</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>源文件</th>
+<th>关键数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>prod_base</code> 0→50bp</td>
+<td><code>ai_trading/doc/backtest/2026-11-17_A股生产闭环_成本压力测试.md</code></td>
+<td>27.22% → −1.35%；盈亏平衡约 50bp</td>
+</tr>
+<tr>
+<td><code>ema_deup10</code> 成本容忍</td>
+<td>同上</td>
+<td>20.47% → 12.72%（50bp）；Sharpe 1.317→0.876</td>
+</tr>
+<tr>
+<td>生产口径费用/笔数</td>
+<td><code>ai_trading/doc/backtest/00_总表_4年_生产口径.md</code></td>
+<td><code>prod_base</code> 费用 111,573 / 2.789%；119~414 笔</td>
+</tr>
+<tr>
+<td>CTALoop 成本敏感</td>
+<td><code>ai_trading/ai_model/CTALoop/output/COST_SENSITIVITY.md</code></td>
+<td>regime 8.95→4.02；xsec_lgbm 3.74→−2.22</td>
+</tr>
+<tr>
+<td>黄金 1.5x/2x</td>
+<td><code>ai_trading/doc/backtest/2026-11-21_黄金_06_稳健性与成本压力.md</code></td>
+<td>RSI2 0.46→0.06；费用 21.19%</td>
+</tr>
+<tr>
+<td>微盘费用 94.3%、规模悬崖</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_改进措施_六项_4年回测.md</code></td>
+<td>100 万 19.5% → 2000 万 0.7%；R5/R6</td>
+</tr>
+<tr>
+<td>降换手四件套</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_降换手改造_高换手策略_4年回测.md</code></td>
+<td>换手 −70%；费用 −8.08pp；simons +38.1→+94.0</td>
+</tr>
+<tr>
+<td>可转债 T0 容量</td>
+<td><code>ai_trading/doc/backtest/2026-11-20_ai_trade_types_可转债T0_成交额口径修复.md</code></td>
+<td>1000 万 8.16%；2000 万 5.43%；1 亿 2.57%</td>
+</tr>
+<tr>
+<td>成交量约束 A/B</td>
+<td><code>doc/todo/P0-2_成交量约束撮合_对比报告.md</code></td>
+<td>10 万零影响；5 亿削减 6.31 亿</td>
+</tr>
+<tr>
+<td>整手/最低佣金</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_市场宽度_15_口径修复_退市股补齐.md</code></td>
+<td>全 A 等权 8bp 需 654 万；最小佣金 2.65%/边</td>
+</tr>
+<tr>
+<td>高换手反例</td>
+<td><code>ai_trading/doc/models_eval/08_模型排名总榜.md</code></td>
+<td>way1 143~198×；PCA 18~45×；cd5 30×</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>4. 运气 / 多重检验 / 回撤分布</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>源文件</th>
+<th>关键数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>八维判定框架</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_Alpha_vs_Luck_00_判定框架与arXiv.md</code></td>
+<td>样本/显著性/OOS/PBO/因子/稳定/成本/逻辑</td>
+</tr>
+<tr>
+<td>845 格：0 个 DSR≥0.95</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_Alpha_vs_Luck_04_结论与准入清单.md</code></td>
+<td>60 个年化≥15%；PBO 0.389；SPA p=0.601</td>
+</tr>
+<tr>
+<td>低端选择</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_Alpha_vs_Luck_05_低端选择_4年回测.md</code></td>
+<td>低 Sharpe −6.3%；低回撤 IS 2.27→OOS 0.22</td>
+</tr>
+<tr>
+<td>Top20 运气诊断</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_Top20_Alpha_vs_Luck_01_Top20运气诊断.md</code></td>
+<td>15/20 能力；PBO 69%；有效试验 2.0；持续性 −0.18</td>
+</tr>
+<tr>
+<td>头部模型复核</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_Alpha_vs_Luck_02_优秀模型复核.md</code></td>
+<td>IS→OOS、DSR、残差 α、CDaR</td>
+</tr>
+<tr>
+<td>全仓库 831 条 DSR/PBO</td>
+<td><code>ai_trading_DSR_PBO/README.md</code></td>
+<td>家族 DSR 0.96；全局 0.60/最高 0.84；PBO 0.35</td>
+</tr>
+<tr>
+<td>DSR 公式与三口径</td>
+<td><code>ai_trading_DSR_PBO/02_DSR_多重检验.md</code></td>
+<td>族内/族内原始/全池 N_eff</td>
+</tr>
+<tr>
+<td>PBO/CSCV</td>
+<td><code>ai_trading_DSR_PBO/03_PBO_过拟合概率.md</code></td>
+<td>全局/家族 PBO；近似并列陷阱</td>
+</tr>
+<tr>
+<td>防过拟合规程</td>
+<td><code>ai_trading_DSR_PBO/04_可信度清单与防过拟合建议.md</code></td>
+<td>A/B/C 清单、红旗、10 条规程</td>
+</tr>
+<tr>
+<td>j7_ens 真样本外</td>
+<td><code>ai_trading_DSR_PBO/oos_2016_2022/OOS_2016_2022_报告.md</code></td>
+<td>OOS 6.0%/0.58 vs IS 20.2%/1.37</td>
+</tr>
+<tr>
+<td>111 组合 White RC</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_深度学习_05_显著性检验与多重检验.md</code></td>
+<td>p=0.213/0.164/0.430；s28 2 笔 2% 仓位</td>
+</tr>
+<tr>
+<td>样本外选权重</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_样本外检验_Calmar选权重_4年回测.md</code></td>
+<td>最好 0.97；事后固定 1.48/1.84</td>
+</tr>
+<tr>
+<td>Bootstrap 回撤</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_回撤稳健性_Bootstrap验算_4年回测.md</code></td>
+<td><code>prod_lgbm</code> MDD 37.7→95% 54.0；P(Calmar&lt;1)=57%</td>
+</tr>
+<tr>
+<td>LGBM/AFT/GRU 运气检查</td>
+<td><code>ai_trading/my_trading/predict/output/_luck_check_report.md</code></td>
+<td>8 配置 7 个 LGBM 第一；bootstrap CI 跨 0</td>
+</tr>
+<tr>
+<td>模型准入治理</td>
+<td><code>doc/trading_models/2026-11-11_模型准入与组合治理协议.md</code></td>
+<td>G1~G4 / S1~S6</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>5. 工程 Bug / 数据口径</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>源文件</th>
+<th>关键数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>配对平仓符号反</td>
+<td><code>ai_trading/doc/backtest/2026-11-10_统计模型系列_01配对交易bug复盘.md</code></td>
+<td>+2252.9% → +8.2% / +48.4%；4 组手算测试</td>
+</tr>
+<tr>
+<td>R9 缓存混版</td>
+<td><code>ai_trading/doc/backtest/02_LGBM定名单_GNN守门员_实验报告.md</code></td>
+<td>+203.9% → +90.3%；W2/W3 反差</td>
+</tr>
+<tr>
+<td>成交额 ×100</td>
+<td><code>ai_trading/doc/backtest/2026-11-20_ai_trade_types_可转债T0_成交额口径修复.md</code></td>
+<td>单位断言；容量表</td>
+</tr>
+<tr>
+<td>缺失填 0 + TopK</td>
+<td><code>ai_trading/doc/backtest/14_北向资金模型改造_4年回测_2026-11-16.md</code></td>
+<td>+84% 两层水分</td>
+</tr>
+<tr>
+<td><code>vol5_lookup</code> 漏传</td>
+<td><code>doc/todo/P0-2_成交量约束撮合_对比报告.md</code></td>
+<td>三次 0 削减 → 修复后 5 亿削减 6.31 亿</td>
+</tr>
+<tr>
+<td>softmin <code>G=0</code> 静默跳过</td>
+<td><code>doc/trading_models/2026-11-13_models_improve四项实验.md</code></td>
+<td><code>batch_days=8 &lt; sm_window=20</code></td>
+</tr>
+<tr>
+<td>OOM 跳批、GPU 并行</td>
+<td>同上；<code>ai_trading/doc/summary/AFT/04_tools_and_reproduction.md</code></td>
+<td><code>batch_days=24</code> OOM；≤2 CUDA 进程</td>
+</tr>
+<tr>
+<td>年化与累计不自洽</td>
+<td><code>ai_trading/doc/models_eval/08_模型排名总榜.md</code> 第八节</td>
+<td>54.8% → 39.8%</td>
+</tr>
+<tr>
+<td>退市/分类 bug</td>
+<td><code>ai_trading/doc/backtest/2026-11-19_市场宽度_15_口径修复_退市股补齐.md</code></td>
+<td><code>SZ399*</code> 104 个指数误判</td>
+</tr>
+<tr>
+<td>快照漂移</td>
+<td><code>doc/research/trading/01_Top5权重模式消融_诚实负结果.md</code></td>
+<td>−37.8pp</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>6. 数据文件 / 产物（可复核）</h2>
+<table>
+<thead>
+<tr>
+<th>产物</th>
+<th>路径</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生产口径 4 年总表</td>
+<td><code>ai_trading/doc/backtest/00_总表_4年_生产口径.md</code></td>
+<td>基线</td>
+</tr>
+<tr>
+<td>成本压力 CSV</td>
+<td><code>ai_trading/doc/backtest/data/a_share_cost_stress_2026-11-17.csv</code></td>
+<td>成本表</td>
+</tr>
+<tr>
+<td>盈利策略明细 CSV</td>
+<td><code>ai_trading/doc/backtest/12_盈利策略_4年回测明细_2026-11-16.csv</code></td>
+<td>逐策略</td>
+</tr>
+<tr>
+<td>42 模型明细 CSV</td>
+<td><code>ai_trading/doc/backtest/11_中国资产42模型_4年回测明细_2026-11-15.csv</code></td>
+<td>逐策略</td>
+</tr>
+<tr>
+<td>指数策略明细</td>
+<td><code>ai_trading/doc/backtest/16_指数策略_4年回测_明细.csv</code></td>
+<td>指数族</td>
+</tr>
+<tr>
+<td>Alpha vs Luck 网格</td>
+<td><code>ai_trading_alpha_vs_luck/output/grid/cells.csv</code></td>
+<td>845 格试验台账</td>
+</tr>
+<tr>
+<td>Alpha vs Luck PBO</td>
+<td><code>ai_trading_alpha_vs_luck/output/grid/pbo_by_strategy.csv</code></td>
+<td>PBO</td>
+</tr>
+<tr>
+<td>改进组合</td>
+<td><code>ai_trading_alpha_vs_luck/output/improve/report.md</code></td>
+<td>改进组合指标</td>
+</tr>
+<tr>
+<td>低端选择</td>
+<td><code>ai_trading_alpha_vs_luck/output/low_selection/report.md</code></td>
+<td>低端组合</td>
+</tr>
+<tr>
+<td>Top40 可信度</td>
+<td><code>ai_trading_DSR_PBO/data/top40_credibility.csv</code></td>
+<td>DSR/PBO/OOS</td>
+</tr>
+<tr>
+<td>DSR 明细</td>
+<td><code>ai_trading_DSR_PBO/data/dsr_results.csv</code></td>
+<td>三种 N 口径</td>
+</tr>
+<tr>
+<td>家族 PBO</td>
+<td><code>ai_trading_DSR_PBO/data/pbo_family.csv</code></td>
+<td>49 家族</td>
+</tr>
+<tr>
+<td>全局 PBO</td>
+<td><code>ai_trading_DSR_PBO/data/pbo_global.csv</code></td>
+<td>CSCV</td>
+</tr>
+<tr>
+<td>候选主表</td>
+<td><code>ai_trading_DSR_PBO/data/candidates_master.csv</code></td>
+<td>831 条</td>
+</tr>
+<tr>
+<td>过拟合诊断</td>
+<td><code>ai_trading_DSR_PBO/data/overfit_diagnostics.csv</code></td>
+<td>HAC p、q、OOS、自相关</td>
+</tr>
+<tr>
+<td>CTALoop 成本</td>
+<td><code>ai_trading/ai_model/CTALoop/output/COST_SENSITIVITY.md</code></td>
+<td>3~20bps</td>
+</tr>
+<tr>
+<td>CTALoop PIT</td>
+<td><code>ai_trading/ai_model/CTALoop/output/PIT_AUDIT.md</code></td>
+<td>截断测试、选择偏差</td>
+</tr>
+<tr>
+<td>LGBM/AFT/GRU 运气</td>
+<td><code>ai_trading/my_trading/predict/output/_luck_check_report.md</code></td>
+<td>bootstrap/配对检验</td>
+</tr>
+<tr>
+<td>模型试验台账</td>
+<td><code>ai_trading_models_improve/output/*/trials.jsonl</code></td>
+<td>DSR 输入</td>
+</tr>
+<tr>
+<td>黄金成本/敏感度</td>
+<td><code>ai_trading/doc/backtest/2026-11-21_黄金_cost_stress.csv</code>、<code>..._sensitivity.csv</code></td>
+<td>成本/参数</td>
+</tr>
+<tr>
+<td>中国资产统计ML</td>
+<td><code>ai_trading/doc/backtest/2026-11-21_中国资产统计ML_*.csv</code></td>
+<td>成本/敏感度</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. 一页纸“结论 → 文件”速查</h2>
+<table>
+<thead>
+<tr>
+<th>你看到的现象</th>
+<th>先查这个文件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>回测好得不像真的</td>
+<td><code>02_LGBM定名单_GNN守门员_实验报告.md</code>（缓存混版）、<code>配对交易bug复盘</code>（会计）</td>
+</tr>
+<tr>
+<td>某个股票池收益特别高</td>
+<td><code>2026-11-09_PIT池构建说明.md</code>、<code>14_训练回测系统链路...</code>（静态池偏差）</td>
+</tr>
+<tr>
+<td>财务因子 IC 特别高</td>
+<td><code>2026-11-11_基本面量价01_数据与PIT口径.md</code>、<code>06_PIT与时区语义.md</code></td>
+</tr>
+<tr>
+<td>2024-08 后收益突然变好/变差</td>
+<td><code>14_北向资金模型改造...</code>（数据断供填 0）</td>
+</tr>
+<tr>
+<td>成本一加就崩</td>
+<td><code>2026-11-17_A股生产闭环_成本压力测试.md</code>、<code>03_交易成本与容量陷阱.md</code></td>
+</tr>
+<tr>
+<td>大资金版本收益归零</td>
+<td><code>2026-11-19_改进措施_六项_4年回测.md</code>（规模）、<code>可转债T0容量</code></td>
+</tr>
+<tr>
+<td>网格冠军/OOS 衰减</td>
+<td><code>2026-11-19_Alpha_vs_Luck_04</code>、<code>ai_trading_DSR_PBO/README.md</code></td>
+</tr>
+<tr>
+<td>很多模型都赚钱，但排名总变</td>
+<td><code>2026-11-19_Top20_Alpha_vs_Luck_01</code>（PBO 69%、有效试验 2.0）</td>
+</tr>
+<tr>
+<td>“改进”反而变差</td>
+<td><code>doc/research/trading/01_Top5权重模式消融</code>、<code>models_improve四项实验</code></td>
+</tr>
+<tr>
+<td>年化数字对不上</td>
+<td><code>08_模型排名总榜.md</code> 第八节（CAGR 重算/前视修正）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p><strong>维护建议</strong>：每新增一个失败复盘，就在本索引追加一行；每季度检查一次路径是否失效。<br />
+<strong>原则</strong>：<strong>没有源文件的结论，不算结论。</strong></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_019.html">← 06 · 失败复盘模板与准入清单</a></span><span></span></div></main>
+</div></body></html>

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>收益来源分桶（TOP1000 / 全池 / 亏损池） · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a class="cur" href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 10/21 篇　·　专题文库：ai_trading_strategy/data/source_buckets.md</div><h1>收益来源分桶（TOP1000 / 全池 / 亏损池）</h1>
+<blockquote>
+<p>规则：按族名/研究线/策略名关键词粗分（见脚本 <code>wiki_source_buckets.py</code>），用于看「钱从哪来」，不是精确归因。</p>
+</blockquote>
+<h2>TOP1000（n=1000）</h2>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>条数</th>
+<th>占比</th>
+<th>年化中位</th>
+<th>Sharpe中位</th>
+<th>MDD中位</th>
+<th>换手中位×</th>
+<th>费用/本金中位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选股/事件 Alpha</td>
+<td>292</td>
+<td>29%</td>
+<td>+12.19%</td>
+<td>0.78</td>
+<td>-20.93%</td>
+<td>21.8</td>
+<td>+6.72%</td>
+</tr>
+<tr>
+<td>风险溢价</td>
+<td>243</td>
+<td>24%</td>
+<td>+12.64%</td>
+<td>0.87</td>
+<td>-19.36%</td>
+<td>14.2</td>
+<td>+3.67%</td>
+</tr>
+<tr>
+<td>主题/市场 Beta</td>
+<td>174</td>
+<td>17%</td>
+<td>+10.07%</td>
+<td>0.87</td>
+<td>-16.61%</td>
+<td>9.4</td>
+<td>+3.99%</td>
+</tr>
+<tr>
+<td>微观结构</td>
+<td>82</td>
+<td>8%</td>
+<td>+14.79%</td>
+<td>1.26</td>
+<td>-12.60%</td>
+<td>32.1</td>
+<td>+24.35%</td>
+</tr>
+<tr>
+<td>组合构建</td>
+<td>114</td>
+<td>11%</td>
+<td>+12.72%</td>
+<td>1.10</td>
+<td>-14.99%</td>
+<td>6.9</td>
+<td>+2.36%</td>
+</tr>
+<tr>
+<td>跨资产混合</td>
+<td>95</td>
+<td>10%</td>
+<td>+13.72%</td>
+<td>1.20</td>
+<td>-10.95%</td>
+<td>7.1</td>
+<td>+4.22%</td>
+</tr>
+</tbody>
+</table>
+<h2>全池 kept（n=2622）</h2>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>条数</th>
+<th>占比</th>
+<th>年化中位</th>
+<th>Sharpe中位</th>
+<th>MDD中位</th>
+<th>换手中位×</th>
+<th>费用/本金中位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选股/事件 Alpha</td>
+<td>800</td>
+<td>31%</td>
+<td>+3.89%</td>
+<td>0.34</td>
+<td>-23.75%</td>
+<td>23.0</td>
+<td>+8.24%</td>
+</tr>
+<tr>
+<td>风险溢价</td>
+<td>593</td>
+<td>23%</td>
+<td>+4.41%</td>
+<td>0.42</td>
+<td>-20.90%</td>
+<td>12.2</td>
+<td>+2.61%</td>
+</tr>
+<tr>
+<td>主题/市场 Beta</td>
+<td>550</td>
+<td>21%</td>
+<td>+3.37%</td>
+<td>0.39</td>
+<td>-18.65%</td>
+<td>6.8</td>
+<td>+3.27%</td>
+</tr>
+<tr>
+<td>微观结构</td>
+<td>133</td>
+<td>5%</td>
+<td>+8.58%</td>
+<td>0.96</td>
+<td>-13.64%</td>
+<td>30.8</td>
+<td>+23.40%</td>
+</tr>
+<tr>
+<td>组合构建</td>
+<td>272</td>
+<td>10%</td>
+<td>+5.07%</td>
+<td>0.55</td>
+<td>-19.11%</td>
+<td>6.5</td>
+<td>+1.70%</td>
+</tr>
+<tr>
+<td>跨资产混合</td>
+<td>274</td>
+<td>10%</td>
+<td>+4.68%</td>
+<td>0.46</td>
+<td>-14.40%</td>
+<td>7.7</td>
+<td>+2.57%</td>
+</tr>
+</tbody>
+</table>
+<h2>亏损池 ann&lt;0（n=710）</h2>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>条数</th>
+<th>占比</th>
+<th>年化中位</th>
+<th>Sharpe中位</th>
+<th>MDD中位</th>
+<th>换手中位×</th>
+<th>费用/本金中位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选股/事件 Alpha</td>
+<td>265</td>
+<td>37%</td>
+<td>-5.15%</td>
+<td>-0.41</td>
+<td>-35.07%</td>
+<td>29.6</td>
+<td>+14.32%</td>
+</tr>
+<tr>
+<td>风险溢价</td>
+<td>156</td>
+<td>22%</td>
+<td>-3.64%</td>
+<td>-0.25</td>
+<td>-31.63%</td>
+<td>18.6</td>
+<td>+3.32%</td>
+</tr>
+<tr>
+<td>主题/市场 Beta</td>
+<td>173</td>
+<td>24%</td>
+<td>-4.10%</td>
+<td>-0.24</td>
+<td>-37.26%</td>
+<td>8.8</td>
+<td>+3.65%</td>
+</tr>
+<tr>
+<td>微观结构</td>
+<td>25</td>
+<td>4%</td>
+<td>-16.56%</td>
+<td>-0.55</td>
+<td>-61.04%</td>
+<td>48.7</td>
+<td>+35.77%</td>
+</tr>
+<tr>
+<td>组合构建</td>
+<td>47</td>
+<td>7%</td>
+<td>-3.61%</td>
+<td>-0.18</td>
+<td>-34.65%</td>
+<td>7.6</td>
+<td>+1.72%</td>
+</tr>
+<tr>
+<td>跨资产混合</td>
+<td>44</td>
+<td>6%</td>
+<td>-1.48%</td>
+<td>-0.12</td>
+<td>-22.65%</td>
+<td>8.2</td>
+<td>+2.91%</td>
+</tr>
+</tbody>
+</table>
+<h2>高收益 ≠ 高质量：分年化档看换手与回撤</h2>
+<table>
+<thead>
+<tr>
+<th>年化档</th>
+<th>条数</th>
+<th>Sharpe中位</th>
+<th>MDD中位</th>
+<th>换手中位×</th>
+<th>费用/本金中位</th>
+<th>A级占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>≥20%</td>
+<td>208</td>
+<td>1.33</td>
+<td>-19.86%</td>
+<td>13.2</td>
+<td>+6.53%</td>
+<td>43%</td>
+</tr>
+<tr>
+<td>15%~20%</td>
+<td>157</td>
+<td>1.02</td>
+<td>-18.41%</td>
+<td>23.7</td>
+<td>+6.00%</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>10%~15%</td>
+<td>297</td>
+<td>0.87</td>
+<td>-16.57%</td>
+<td>13.3</td>
+<td>+4.37%</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>5%~10%</td>
+<td>538</td>
+<td>0.63</td>
+<td>-15.11%</td>
+<td>9.4</td>
+<td>+2.99%</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>0%~5%</td>
+<td>712</td>
+<td>0.29</td>
+<td>-15.35%</td>
+<td>8.2</td>
+<td>+2.53%</td>
+<td>5%</td>
+</tr>
+<tr>
+<td>&lt;0%</td>
+<td>710</td>
+<td>-0.27</td>
+<td>-33.53%</td>
+<td>17.3</td>
+<td>+5.20%</td>
+<td>0%</td>
+</tr>
+</tbody>
+</table>
+<h2>全池相关性（2622 条，粗略 Pearson）</h2>
+<ul>
+<li>年化 × 年换手：-0.16</li>
+<li>年化 × 费用/本金：-0.24</li>
+<li>年化 × Sharpe：+0.56</li>
+<li>年化 × MDD：+0.50（MDD 为负：整体正相关由亏损尾部驱动——负收益组内部 +0.83，正收益组内部 -0.19，即正收益组内年化越高回撤越深）</li>
+</ul>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_008.html">← 族画像：冠军明细 + 族内分化 + 冠军逐年</a></span><span><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条） →</a></span></div></main>
+</div></body></html>

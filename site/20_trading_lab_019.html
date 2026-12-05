@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06 · 失败复盘模板与准入清单 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a class="cur" href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 20/21 篇　·　专题文库：ai_trading_fail_exp/doc/06_失败复盘模板与准入清单.md</div><h1>06 · 失败复盘模板与准入清单</h1>
+<blockquote>
+<p><strong>目的</strong>：把“失败”变成可执行的组织记忆。<br />
+<strong>原则</strong>：<strong>先证伪，再优化；先记试验次数，再谈显著性；先算成本，再谈收益。</strong><br />
+<strong>用法</strong>：新模型上线前逐项打勾；失败后按模板写复盘；每季度回看“停止清单”。</p>
+</blockquote>
+<hr />
+<h2>1. 十道门（模型准入）</h2>
+<blockquote>
+<p>任何一项不过，正确动作通常不是“再调参”，而是 <strong>降仓位、换假设、或归档为反例</strong>。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">#</th>
+<th>检查项</th>
+<th>通过标准</th>
+<th>证据字段/产物</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td><strong>样本量</strong></td>
+<td>≥30 笔交易且 ≥2 年；组合层看有效独立 sleeve 数</td>
+<td><code>n_trades</code>、<code>n_days</code>、<code>n_eff</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td><strong>统计显著性</strong></td>
+<td>HAC 单侧 p≤0.05；月度检验/符号检验不反向</td>
+<td><code>p_hac_one_sided</code>、<code>monthly_test</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td><strong>多重检验</strong></td>
+<td>DSR≥0.95；族级 PBO≤0.5；SPA p≤0.05（或明确说明为何不适用）</td>
+<td><code>dsr</code>、<code>pbo</code>、<code>p_spa</code>、<code>N</code>/<code>N_eff</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td><strong>样本外</strong></td>
+<td>OOS Sharpe ≥ 0.5×IS；OOS 未转负；OOS/IS 保留率可解释</td>
+<td><code>is_sharpe</code>、<code>oos_sharpe</code>、<code>oos_retention</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td><strong>参数稳健</strong></td>
+<td>邻档中位 Sharpe ≥ 0.5×本格；不是窄峰</td>
+<td><code>plateau_ratio</code>、<code>neighbor_pos_share</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td><strong>成本</strong></td>
+<td>20bps 后 Sharpe 保留≥60%，且年化仍为正</td>
+<td><code>cost_retention_20</code>、<code>breakeven_bps</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td><strong>因子归因</strong></td>
+<td>6 因子残差 α t≥1.0 且方向稳定</td>
+<td><code>factor_alpha_t</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td><strong>状态稳定</strong></td>
+<td>≥3/4 窗口为正；熊市不崩；跨标的/跨池方向一致</td>
+<td><code>pos_window_ratio</code>、<code>bear_ann_return</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td><strong>回撤形态</strong></td>
+<td>MaxDD≤25%（或按资金属性设限）；CDaR95、Ulcer、Penance 可解释；bootstrap 95% MDD 可承受</td>
+<td><code>max_drawdown</code>、<code>cdar95</code>、<code>penance_ratio</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td><strong>逻辑可解释</strong></td>
+<td>能说清：钱从哪来、风险从哪来、容量上限、失效边界</td>
+<td>人工审计</td>
+</tr>
+</tbody>
+</table>
+<h3>1.1 硬门禁 / 软门禁（本仓库治理口径）</h3>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>规则</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>硬门禁 G1~G4</strong></td>
+<td>任一失败</td>
+<td><strong>C 级：禁入实盘，只留研究</strong></td>
+</tr>
+<tr>
+<td><strong>软门禁 S1~S6</strong></td>
+<td>任一失败</td>
+<td><strong>封顶 B：只许模拟盘/观察仓，组合内单模型 ≤25%</strong></td>
+</tr>
+</tbody>
+</table>
+<p>典型硬门禁：<br />
+- G1：年化为正；<br />
+- G2：MDD ≤25%；<br />
+- G3：单笔/单票集中度 ≤50%；<br />
+- G4：样本/数据质量不触发红线（样本 &lt;250 天、Sharpe &gt;5、单日 &gt;30%、长期零收益等）。</p>
+<p>典型软门禁：<br />
+- S1：样本量；<br />
+- S2：分窗稳定性；<br />
+- S3：成本/滑点；<br />
+- S4：换手/容量；<br />
+- S5：相关性/拥挤；<br />
+- S6：参数高原。</p>
+<hr />
+<h2>2. 红旗清单（出现任意三条 → 先按运气候选）</h2>
+<ul>
+<li>[ ] 样本 &lt;30 笔，或 &lt;2 年</li>
+<li>[ ] HAC 单侧 p &gt;0.05</li>
+<li>[ ] DSR &lt;0.95</li>
+<li>[ ] OOS 衰减 &gt;50%</li>
+<li>[ ] 20bps 后 Sharpe 保留 &lt;60%</li>
+<li>[ ] 正窗 &lt;3/4</li>
+<li>[ ] 残差 α t &lt;1</li>
+<li>[ ] 参数高原 &lt;0.5</li>
+<li>[ ] 只有单标的/单窗口为正</li>
+<li>[ ] 平均相关 &gt;0.5，却按“独立策略”计数</li>
+<li>[ ] 有效试验数远小于名义数，但仍按名义数报显著性</li>
+<li>[ ] 交易笔数 &lt;30 但 Sharpe/t 值很高（低暴露幻觉）</li>
+<li>[ ] 回测年化 &gt;100% 且无逐笔/换手/成本证据</li>
+<li>[ ] 网格最优格的邻档全部大幅变差</li>
+<li>[ ] 收益对费率/敞口都不敏感（先查 bug）</li>
+<li>[ ] 数据断供后仍“稳定赚钱”（先查缺失填值）</li>
+<li>[ ] 年化与累计不自洽</li>
+<li>[ ] 回测滑点为 0bps，但策略换手 &gt;20×/年</li>
+</ul>
+<hr />
+<h2>3. 失败复盘模板（Postmortem）</h2>
+<blockquote>
+<p>复制以下模板到新文件，命名建议：<code>YYYY-MM-DD_主题_失败复盘.md</code>。</p>
+</blockquote>
+<pre><code class="language-markdown"># &lt;主题&gt; 失败复盘
+
+&gt; 日期：
+&gt; 负责人：
+&gt; 关联产物：
+&gt; 结论级别：作废 / 降级 / 保留为反例 / 待复核
+
+## 1. 一句话结论
+
+&lt;用一句话说清：什么失败了，为什么，影响多大。&gt;
+
+## 2. 症状（哪个数字不可能）
+
+| 指标 | 错误版本 | 修复/正确版本 | 差异 |
+|---|---:|---:|---:|
+| 累计 | | | |
+| 年化 | | | |
+| Sharpe | | | |
+| MDD | | | |
+| 费用/本金 | | | |
+
+## 3. 根因分类
+
+- [ ] 逻辑/方向（A）
+- [ ] 结构/架构（B）
+- [ ] 数据/PIT（C）
+- [ ] 成本/容量（D）
+- [ ] 统计/选择（E）
+- [ ] 组合/相关（F）
+- [ ] 工程/Bug（G）
+- [ ] 状态/非平稳（H）
+
+**具体根因**：
+
+## 4. 证据链
+
+| 证据 | 来源文件/数据 | 说明 |
+|---|---|---|
+| | | |
+
+## 5. 量化影响
+
+- 受影响的下游结论：
+- 需要作废的历史排名/文档：
+- 资金层面影响（如有）：
+
+## 6. 防线（下次怎么提前抓住）
+
+| 防线 | 类型 | 落地位置 |
+|---|---|---|
+| 运行时断言 | | |
+| 单元测试 | | |
+| 强制触发测试 | | |
+| 报告字段 | | |
+| 代码评审清单 | | |
+
+## 7. 反例价值
+
+- 这个失败可以作为谁的负对照？
+- 它验证了哪条“停止规则”？
+- 是否应加入 `models_eval` 的反例基线？
+
+## 8. 未解决问题
+
+- 
+</code></pre>
+<hr />
+<h2>4. 模型卡：必须包含“失败与失效边界”</h2>
+<blockquote>
+<p>只写“年化/Sharpe/MDD”的模型卡是不完整的。建议增加以下字段：</p>
+</blockquote>
+<pre><code class="language-yaml">model_card:
+  identity:
+    name: 
+    family: 
+    version: 
+    data_snapshot: 
+    code_commit: 
+
+  hypothesis:
+    source_of_return: &quot;&quot;        # 风险溢价 / 信息优势 / 结构约束 / 流动性提供
+    source_of_risk: &quot;&quot;
+    capacity_limit: &quot;&quot;
+    failure_boundary: &quot;&quot;        # 什么情况下会失效
+
+  metrics:
+    sample:
+      n_trades: 
+      n_days: 
+      n_eff: 
+    performance:
+      cagr: 
+      sharpe: 
+      max_drawdown: 
+      cdar95: 
+      ulcer: 
+      penance: 
+    significance:
+      hac_p: 
+      dsr: 
+      pbo: 
+      spa_p: 
+      bh_fdr_q: 
+    out_of_sample:
+      is_sharpe: 
+      oos_sharpe: 
+      oos_retention: 
+    cost:
+      turnover_annual: 
+      cost_per_capital: 
+      sharpe_20bps: 
+      breakeven_bps: 
+    attribution:
+      factor_alpha_t: 
+
+  risk:
+    max_concentration: 
+    worst_day: 
+    worst_month: 
+    tail_ratio_cvar_var: 
+    crowding_score: 
+    correlation_to_existing: 
+
+  governance:
+    grade: A/B/C
+    hard_gate_failures: []
+    soft_gate_failures: []
+    position_cap: 
+
+  negative_knowledge:
+    failed_variants: []
+    known_failure_modes: []
+    what_not_to_do: []
+</code></pre>
+<p><strong>核心字段解释</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>为什么必须有</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>source_of_return</code></td>
+<td>说不清钱从哪来，就无法判断失效</td>
+</tr>
+<tr>
+<td><code>failure_boundary</code></td>
+<td>所有策略都有失效条件，提前写清才能监控</td>
+</tr>
+<tr>
+<td><code>n_eff</code></td>
+<td>名义 20 个模型可能只有 2 个独立赌注</td>
+</tr>
+<tr>
+<td><code>pbo</code></td>
+<td>单模型 DSR 高，不代表“排名可靠”</td>
+</tr>
+<tr>
+<td><code>oos_retention</code></td>
+<td>只看 OOS 数字会掩盖衰减</td>
+</tr>
+<tr>
+<td><code>breakeven_bps</code></td>
+<td>成本容忍度比 0 成本收益更重要</td>
+</tr>
+<tr>
+<td><code>tail_ratio_cvar_var</code></td>
+<td>日常温顺、断裂日致命是配对类通病</td>
+</tr>
+<tr>
+<td><code>failed_variants</code></td>
+<td>负结果是最有价值的资产</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>5. 负结果归档模板</h2>
+<blockquote>
+<p>每个被证伪的方案都应有一页，避免后人重复。</p>
+</blockquote>
+<pre><code class="language-markdown"># &lt;方案名&gt; — 诚实负结果
+
+&gt; 日期：
+&gt; 关联路线图条目：
+&gt; 结论：证伪 / 不进生产 / 保留为反例
+
+## 1. 假设
+
+&lt;本来想证明什么？&gt;
+
+## 2. 实验设置
+
+- 数据：
+- 窗口：
+- 口径：
+- 对照组：
+- PIT 纪律：
+
+## 3. 结果
+
+| 方案 | 均值超额/窗 | 正窗 | Sharpe | MDD | 结论 |
+|---|---:|---:|---:|---:|---|
+| 对照 | | | | | |
+| 实验 | | | | | |
+
+## 4. 机制归因（为什么失效）
+
+1. 
+2. 
+3. 
+
+## 5. 与已有负结果的关系
+
+- 是否复现了某个已知失败模式？
+- 是否说明该机制有适用边界（如“宽基有效、小 N 失效”）？
+
+## 6. 可移植的部分
+
+- 哪些子结论仍然成立？
+- 哪些应换场景再试？
+
+## 7. 复现命令
+
+```bash
+...
+</code></pre>
+<pre><code>
+---
+
+## 6. 实验预注册模板（Pre-registration）
+
+&gt; 在跑实验前写，防止“看完结果再改口径”。
+
+```markdown
+# 实验预注册：&lt;名称&gt;
+
+## 假设
+- H1：
+- H0：
+
+## 数据与窗口
+- 池：
+- 训练/验证/测试切点：
+- PIT 口径：
+
+## 变量
+- 唯一改动：
+- 对照组：
+- 其他全部固定：
+
+## 成功标准（事前写死）
+- 主指标：
+- 阈值：
+- 必须同时满足的条件：
+
+## 多重检验
+- 本次新增试验数：
+- 家族累计试验数：
+- N_eff 估计方法：
+
+## 成本
+- 成本模型：
+- 压力档位：
+
+## 停止规则
+- 若出现以下情况，立即停止：
+  - 
+</code></pre>
+<hr />
+<h2>7. 试验台账模板</h2>
+<blockquote>
+<p>没有台账，就无法做 DSR/PBO，也无法自证不是数据窥探。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>trial_id</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>运行日期</td>
+</tr>
+<tr>
+<td><code>family</code></td>
+<td>策略族</td>
+</tr>
+<tr>
+<td><code>strategy</code></td>
+<td>策略名</td>
+</tr>
+<tr>
+<td><code>params</code></td>
+<td>参数 JSON</td>
+</tr>
+<tr>
+<td><code>data_snapshot</code></td>
+<td>数据版本</td>
+</tr>
+<tr>
+<td><code>window</code></td>
+<td>训练/验证/测试区间</td>
+</tr>
+<tr>
+<td><code>cagr</code> / <code>sharpe</code> / <code>mdd</code></td>
+<td>核心指标</td>
+</tr>
+<tr>
+<td><code>turnover</code> / <code>cost</code></td>
+<td>成本</td>
+</tr>
+<tr>
+<td><code>n_trades</code></td>
+<td>样本量</td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>success / failed / aborted</td>
+</tr>
+<tr>
+<td><code>notes</code></td>
+<td>失败原因/异常</td>
+</tr>
+</tbody>
+</table>
+<p>建议落盘为 <code>trials.jsonl</code> 或 <code>cells.csv</code>，并作为 DSR/PBO 的输入。</p>
+<hr />
+<h2>8. “停止做”清单（Stop Doing）</h2>
+<p>以下做法在本仓库已被反复证明有害，建议直接禁止：</p>
+<h3>8.1 数据/回测</h3>
+<ul>
+<li>❌ 用 <code>report_period</code> 对齐财务</li>
+<li>❌ 用今天的成分股回测历史</li>
+<li>❌ 用今天的前复权因子回填历史</li>
+<li>❌ 缺失值填 0 后参与排序</li>
+<li>❌ 回测滑点默认 0bps，却交易高换手策略</li>
+<li>❌ 用信号日收盘价成交（应为 T+1）</li>
+<li>❌ 不记录试验次数就报 Sharpe</li>
+<li>❌ 跨数据快照比较绝对收益</li>
+</ul>
+<h3>8.2 模型/策略</h3>
+<ul>
+<li>❌ 在未证明信号方向为正之前，先上波动率目标/Kelly/风险平价</li>
+<li>❌ 用全截面 RankIC 早停，却下注 Top5 头部</li>
+<li>❌ 用 Top5 指标做早停/选型（噪声大一个量级）</li>
+<li>❌ 两个弱模型简单拼接，期待“负负得正”</li>
+<li>❌ 在 Top5 小 N 组合里做静态风险加权（IV/ERC/半协方差）</li>
+<li>❌ 用个股止损管理回撤（优先仓位/分散）</li>
+<li>❌ 对坏策略做降换手（救不活）</li>
+<li>❌ 只看单窗口冠军就上线</li>
+</ul>
+<h3>8.3 统计/评审</h3>
+<ul>
+<li>❌ 用单模型 DSR 代替族级 PBO/SPA</li>
+<li>❌ 用名义 N 代替有效 N_eff</li>
+<li>❌ 用 IS 排名选权重，却宣称 OOS 结果</li>
+<li>❌ 把“低回撤/低波动”当成免疫冠军诅咒</li>
+<li>❌ 把 Top20 当成 20 个独立能力</li>
+<li>❌ 用“年化 &gt;100%”且无逐笔证据的模型做决策</li>
+</ul>
+<h3>8.4 工程</h3>
+<ul>
+<li>❌ 新引擎不过 PnL reconciliation 就谈收益</li>
+<li>❌ 缓存 key 不含架构/数据/特征版本</li>
+<li>❌ 参数无效时静默跳过</li>
+<li>❌ OOM 时跳批继续训练</li>
+<li>❌ 合成字段没有单位断言</li>
+<li>❌ 风控开关没有“强制触发”测试</li>
+<li>❌ <code>--no-*</code> 开关只改 tag 不改行为</li>
+</ul>
+<hr />
+<h2>9. 季度复盘会（建议议程）</h2>
+<ol>
+<li><strong>反例回顾</strong>：本季度新增了哪些负结果？是否已归档？</li>
+<li><strong>停止清单</strong>：有没有人又犯了“停止做”里的事？</li>
+<li><strong>试验台账</strong>：家族试验数是否更新？DSR/PBO 是否重算？</li>
+<li><strong>活模型体检</strong>：Alpha 衰减、拥挤分、相关性、容量是否变化？</li>
+<li><strong>成本偏差</strong>：实盘滑点 vs 回测假设，偏差多大？</li>
+<li><strong>数据事故</strong>：PIT 哨兵是否全绿？有没有新的泄漏模式？</li>
+<li><strong>下季度预注册</strong>：新实验的假设、成功标准、停止规则。</li>
+</ol>
+<hr />
+<h2>10. 一页纸检查表（打印版）</h2>
+<pre><code class="language-text">【上线前】
+[ ] 样本 ≥30 笔 / ≥2 年
+[ ] HAC p≤0.05
+[ ] DSR≥0.95
+[ ] PBO≤0.5
+[ ] OOS/IS≥0.5
+[ ] 参数高原≥0.5
+[ ] 20bps Sharpe 保留≥60%
+[ ] 残差 α t≥1
+[ ] 正窗≥3/4
+[ ] MDD≤25%（或按资金属性设限）
+[ ] bootstrap 95% MDD 可承受
+[ ] 能说清盈利来源/风险来源/容量/失效边界
+[ ] 试验次数已记录
+[ ] 逐笔交易与成本可复核
+[ ] PIT 哨兵全绿
+[ ] 缓存/数据/代码版本已绑定
+
+【异常好时】
+[ ] 费率×3 收益明显下降？
+[ ] 敞口减半收益近似减半？
+[ ] 相邻参数结论仍成立？
+[ ] 三者都不敏感 → 停，查 bug/泄漏
+
+【失败后】
+[ ] 症状：哪个数字不可能？
+[ ] 根因：A~H 哪一类？
+[ ] 量化影响：修复前后差多少？
+[ ] 防线：断言/测试/字段/评审？
+[ ] 反例价值：能当谁的负对照？
+[ ] 已归档到负结果库？
+</code></pre>
+<hr />
+<h2>11. 证据索引</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>原始文档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>硬门禁/软门禁</td>
+<td><code>ai_invest/ai_trading/doc/models_eval/01_门禁考核_通俗详解.md</code></td>
+</tr>
+<tr>
+<td>参数高原 S6</td>
+<td><code>ai_invest/ai_trading/doc/models_eval/01_门禁考核_通俗详解.md</code> 第五节</td>
+</tr>
+<tr>
+<td>组合分散与晋级</td>
+<td><code>ai_invest/ai_trading/doc/models_eval/03_组合分散与实盘晋级_通俗详解.md</code></td>
+</tr>
+<tr>
+<td>模型准入与组合治理</td>
+<td><code>ai_invest/doc/trading_models/2026-11-11_模型准入与组合治理协议.md</code></td>
+</tr>
+<tr>
+<td>判定框架与准入清单</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_Alpha_vs_Luck_00_判定框架与arXiv.md</code>、<code>04_结论与准入清单.md</code></td>
+</tr>
+<tr>
+<td>负结果归档范例</td>
+<td><code>ai_invest/doc/research/trading/01_Top5权重模式消融_诚实负结果.md</code></td>
+</tr>
+<tr>
+<td>实验纪律（只读数据、负结果保留）</td>
+<td><code>ai_invest/doc/trading_models/2026-11-13_models_improve四项实验.md</code> 第五节</td>
+</tr>
+<tr>
+<td>回测可信度与防过拟合规程</td>
+<td><code>ai_invest/ai_trading_DSR_PBO/04_可信度清单与防过拟合建议.md</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_018.html">← 05 · 回测工程 Bug 与数据口径事故</a></span><span><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件 →</a></span></div></main>
+</div></body></html>

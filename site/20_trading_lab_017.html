@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04 · 模型运气与多重检验 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a class="cur" href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 18/21 篇　·　专题文库：ai_trading_fail_exp/doc/04_模型运气与多重检验.md</div><h1>04 · 模型运气与多重检验</h1>
+<blockquote>
+<p><strong>一句话</strong>：网格里最好的那一格，先按 <strong>“运气候选”</strong> 处理，直到它通过样本外、多重检验、成本、归因和逻辑解释。<br />
+<strong>本仓库最反直觉的一组数</strong>：845 个（策略×标的×参数）格子里，年化 ≥15% 的有 60 个，但扣掉多重检验后 <strong>DSR≥0.95 的只有 0 个</strong>；族级 <strong>PBO=0.389、SPA p=0.601</strong>。<br />
+<strong>另一组</strong>：Top20 里 15 个被判“更像能力”，但族级 <strong>PBO=69%</strong>、有效试验数仅 <strong>2.0</strong>、跨年排名持续性 <strong>−0.18</strong>——<strong>“这些模型可能都有正收益”，但“谁排第一”是噪声。</strong></p>
+</blockquote>
+<hr />
+<h2>1. 运气的六种形式</h2>
+<table>
+<thead>
+<tr>
+<th>形式</th>
+<th>定义</th>
+<th>识别信号</th>
+<th>本仓库案例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>样本运气</strong></td>
+<td>交易笔数/覆盖天数太少</td>
+<td>&lt;30 笔、&lt;2 年、单笔决定结论</td>
+<td>S35 中证1000：4 年 8 笔，单笔最大盈亏 ±20 万</td>
+</tr>
+<tr>
+<td><strong>选择运气</strong></td>
+<td>从大量试验里挑最好</td>
+<td>网格最优、参数尖峰、试验次数未记录</td>
+<td>845 格 0 个过 DSR 0.95</td>
+</tr>
+<tr>
+<td><strong>参数运气</strong></td>
+<td>最优参数是窄峰</td>
+<td>邻档大幅变差、参数高原 &lt;0.5</td>
+<td><code>cd5</code>、7 年训练 60 格</td>
+</tr>
+<tr>
+<td><strong>状态运气</strong></td>
+<td>只在某个 regime 赚钱</td>
+<td>单窗冠军、加压测窗就崩</td>
+<td>v5 4 窗 +77.8pp，加 W0 后约 +49pp</td>
+</tr>
+<tr>
+<td><strong>相关运气</strong></td>
+<td>很多策略其实是同一个赌注</td>
+<td>平均相关高、有效试验数远小于名义数</td>
+<td>Top20 平均相关 0.56，有效试验 2.0</td>
+</tr>
+<tr>
+<td><strong>生存运气</strong></td>
+<td>只看到活下来的标的/策略</td>
+<td>静态成分股、未存续 ETF 被剔除</td>
+<td>静态池虚增 9.3pp/年；ETF 偏差方向不定</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. 八维判定框架</h2>
+<p>判断一个模型是“有 alpha”还是“只是运气好”，核心不是看某段时间赚了多少，而是看收益能否同时通过：</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>判断方法</th>
+<th>更像运气的信号</th>
+<th>本仓库实现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>样本量</strong></td>
+<td>交易次数、覆盖标的/天数、有效独立试验数</td>
+<td>几十笔、几只票、几个月</td>
+<td><code>n_trades</code>、<code>n_days</code>、<code>effective_trials()</code></td>
+</tr>
+<tr>
+<td><strong>统计显著性</strong></td>
+<td>均值收益 HAC t 检验；月度 t/符号检验；PSR/DSR；MinTRL</td>
+<td>p&gt;0.05、DSR&lt;0.95、IC 接近 0</td>
+<td><code>hac_mean_test</code>、<code>monthly_test</code>、<code>psr_dsr</code></td>
+</tr>
+<tr>
+<td><strong>样本外</strong></td>
+<td>IS 选参 → OOS 锁定检验；看衰减与排名</td>
+<td>验证集好、测试集/实盘明显衰减</td>
+<td><code>is_sharpe</code>、<code>oos_sharpe</code>、<code>oos_retention</code></td>
+</tr>
+<tr>
+<td><strong>过拟合</strong></td>
+<td>参数敏感性、CSCV/PBO、参数高原</td>
+<td>最优参数极窄、PBO 高</td>
+<td><code>pbo_cscv</code>、<code>param_plateau</code>、<code>neighbor_pos_share</code></td>
+</tr>
+<tr>
+<td><strong>因子归因</strong></td>
+<td>MKT/SMB/BOND/GOLD/MOM/LOWVOL 回归后的残差 alpha</td>
+<td>超额主要来自市值/动量/行业暴露</td>
+<td><code>factor_alpha</code>（HAC-OLS）</td>
+</tr>
+<tr>
+<td><strong>稳定性</strong></td>
+<td>W1~W4、牛熊分状态、滚动 Sharpe/MDD</td>
+<td>只在牛市或单一风格阶段赚钱</td>
+<td><code>regime_stats</code>、<code>window_perf</code></td>
+</tr>
+<tr>
+<td><strong>成本鲁棒性</strong></td>
+<td>0/10/20/30bps 成本情景，看 Sharpe 保留率</td>
+<td>10bps 后大幅衰减或转负</td>
+<td><code>sharpe_cost10/20/30</code>、<code>cost_retention_20</code></td>
+</tr>
+<tr>
+<td><strong>逻辑可解释性</strong></td>
+<td>能否说清盈利来源、风险来源、容量上限、失效边界</td>
+<td>只靠回测曲线漂亮</td>
+<td>策略族先验 + 人工审计</td>
+</tr>
+</tbody>
+</table>
+<h3>2.1 判定规则（事前写死）</h3>
+<p>综合能力分 0~100 = 样本(15) + 显著性(20) + 多重检验(20) + 样本外(15) + 因子残差(10) + 成本(10) + 状态(10)。</p>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>更可能是能力</strong></td>
+<td>分数≥70，且 DSR≥0.95、HAC 单侧 p≤0.05、成本保留≥60%、正窗≥75%、残差 α t≥1.0</td>
+</tr>
+<tr>
+<td><strong>更可能是运气</strong></td>
+<td>分数&lt;40，或（DSR&lt;0.5 且 p&gt;0.10）</td>
+</tr>
+<tr>
+<td><strong>证据不足/待观察</strong></td>
+<td>其余</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>重要</strong>：族级 PBO/SPA 与单模型 DSR <strong>不能混用</strong>。<br />
+- PBO/SPA 回答“这一族里最好的那个是不是数据窥探”；<br />
+- DSR 回答“扣掉 N 次试验后这个 Sharpe 还显著吗”；<br />
+- MinTRL 回答“还需要多久实盘才能确认”。</p>
+</blockquote>
+<hr />
+<h2>3. 多重检验的直觉</h2>
+<p>如果同时测试 845 个格子，即使全部是零 alpha，最大值也会因为极值分布而显得很高。</p>
+<p>设单期 Sharpe 的横截面标准差为 σ_SR，N 次独立试验下零假设的最大 Sharpe 期望约为：</p>
+<pre><code class="language-text">E[max SR] ≈ σ_SR · [(1−γ)Φ⁻¹(1−1/N) + γΦ⁻¹(1−1/(N·e))],  γ≈0.5772
+</code></pre>
+<p>因此：</p>
+<blockquote>
+<p><strong>“网格里最好的那一格年化 15%+”本身不构成能力证据；必须看 DSR、PBO、SPA/FDR 与 OOS。</strong></p>
+</blockquote>
+<p>若格子之间高度相关，<strong>有效独立试验数 <code>N_eff</code> 远小于名义 N</strong>。本仓库用平均相关、谱参与率、Li-Ji、层次聚类四种口径交叉验证，并取 Li-Ji 作为保守值。</p>
+<h3>3.1 三个指标分别在问什么</h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>回答的问题</th>
+<th>通俗解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>DSR</strong>（Deflated Sharpe Ratio）</td>
+<td>在试了 N 次之后，这个 Sharpe 还有多少可信度？</td>
+<td>先按“试错次数”抬高门槛，再看实际 Sharpe 超出多少</td>
+</tr>
+<tr>
+<td><strong>PBO</strong>（Probability of Backtest Overfitting, CSCV）</td>
+<td>这一族里“样本内最优”在样本外排第几？</td>
+<td>把收益矩阵切成 S 块，反复做 IS/OOS，统计“IS 冠军在 OOS 掉到中位数以下”的概率</td>
+</tr>
+<tr>
+<td><strong>SPA / Reality Check</strong></td>
+<td>“族里最好的那个”能否推翻“全是运气”？</td>
+<td>在零假设下模拟“最好值”的分布，看实测值能排第几</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>DSR 门槛随 N 上升</strong>：同一个 Sharpe，试了 10 次和试了 845 次，结论不同。</li>
+<li><strong>PBO 是族级指标</strong>：单模型没有 PBO；它回答“选优过程”是否可靠。</li>
+<li><strong>SPA 对差模型更稳健</strong>：比 Reality Check 更不容易被“一堆很差的对冲策略”干扰。</li>
+</ul>
+<hr />
+<h2>4. 实证一：845 格网格</h2>
+<table>
+<thead>
+<tr>
+<th>层次</th>
+<th>问题</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>单格</strong></td>
+<td>这个格子的 Sharpe 扣掉 N 次试验后还显著吗</td>
+<td><strong>DSR≥0.95 的格子：0 个</strong></td>
+</tr>
+<tr>
+<td><strong>族级</strong></td>
+<td>这一族里最好的那个是不是数据窥探</td>
+<td><strong>PBO=0.389；SPA p=0.601</strong></td>
+</tr>
+<tr>
+<td><strong>组合</strong></td>
+<td>分散 + 去膨胀 + 风险 overlay 后是否更稳</td>
+<td>改进组合 OOS Sharpe 0.97、MDD 8.8%、组合层 PSR 0.994；保守 DSR 0.616</td>
+</tr>
+</tbody>
+</table>
+<p><strong>改进模型做对了什么</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>做法</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>按 IS DSR 挑 10 个 sleeve</td>
+<td>OOS 分位只有 <strong>3.2%</strong>（比随机还差）</td>
+</tr>
+<tr>
+<td>候选池去重 + 等权</td>
+<td>OOS 分位拉到 <strong>63.6%</strong></td>
+</tr>
+<tr>
+<td>回撤</td>
+<td>朴素冠军 MDD 14.7% → 改进组合 <strong>8.8%</strong></td>
+</tr>
+<tr>
+<td>成本</td>
+<td>20bps 后 Sharpe 保留 <strong>72.8%</strong>（朴素冠军 76.1%）</td>
+</tr>
+<tr>
+<td>样本外</td>
+<td>IS 1.76 → OOS 0.97（朴素冠军 IS 2.01 → OOS 0.50）</td>
+</tr>
+<tr>
+<td>两层显著性</td>
+<td>组合层 PSR <strong>0.994</strong>；保守 DSR 按 N_eff=187 回填 <strong>0.616</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>关键不是收益更高，而是“不再依赖单一标的/单一参数；参数邻档不敏感；成本后仍存活；OOS 不崩；回撤更可控”。</strong><br />
+注意：改进组合的 alpha 仍主要来自趋势/动量的 <strong>风险溢价与分散</strong>，不是“预测得更准”。如果把它当“选股 alpha”卖，逻辑是错的。</p>
+</blockquote>
+<h3>4.1 低端选择：两个极端都不如合格池</h3>
+<table>
+<thead>
+<tr>
+<th>方案</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th style="text-align: right;">OOS Sharpe</th>
+<th>判定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IS Sharpe 最低 10 个</td>
+<td style="text-align: right;">−6.3%</td>
+<td style="text-align: right;">−0.71</td>
+<td style="text-align: right;">29.7%</td>
+<td style="text-align: right;">0.35</td>
+<td>更可能是运气</td>
+</tr>
+<tr>
+<td>IS 年化最低 10 个</td>
+<td style="text-align: right;">−7.7%</td>
+<td style="text-align: right;">−0.69</td>
+<td style="text-align: right;">33.6%</td>
+<td style="text-align: right;">0.26</td>
+<td>更可能是运气</td>
+</tr>
+<tr>
+<td>IS 波动最低 10 个</td>
+<td style="text-align: right;">+1.1%</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">4.6%</td>
+<td style="text-align: right;">0.42</td>
+<td>证据不足</td>
+</tr>
+<tr>
+<td>IS 最大回撤最低 10 个</td>
+<td style="text-align: right;">+6.8%</td>
+<td style="text-align: right;">1.03</td>
+<td style="text-align: right;">9.9%</td>
+<td style="text-align: right;"><strong>0.22</strong></td>
+<td>另一种冠军诅咒</td>
+</tr>
+<tr>
+<td>IS 换手最低 10 个</td>
+<td style="text-align: right;">+4.8%</td>
+<td style="text-align: right;">0.57</td>
+<td style="text-align: right;">11.6%</td>
+<td style="text-align: right;">0.74</td>
+<td>低端里最实用</td>
+</tr>
+<tr>
+<td>IS Sharpe 后 50%</td>
+<td style="text-align: right;">+5.3%</td>
+<td style="text-align: right;">0.63</td>
+<td style="text-align: right;">9.0%</td>
+<td style="text-align: right;">0.47</td>
+<td>证据不足</td>
+</tr>
+<tr>
+<td><strong>冠军（IS 最高）</strong></td>
+<td style="text-align: right;">+16.7%</td>
+<td style="text-align: right;">1.15</td>
+<td style="text-align: right;">14.7%</td>
+<td style="text-align: right;"><strong>0.50</strong></td>
+<td>冠军诅咒</td>
+</tr>
+<tr>
+<td><strong>合格池等权</strong></td>
+<td style="text-align: right;"><strong>+12.3%</strong></td>
+<td style="text-align: right;"><strong>1.32</strong></td>
+<td style="text-align: right;"><strong>8.8%</strong></td>
+<td style="text-align: right;"><strong>0.98</strong></td>
+<td>过滤 + 分散</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<br />
+- 最低 IS Sharpe 的 OOS 会从 −2.28 回到 +0.35（均值回归），但全期仍亏——<strong>均值回归救不了坏策略</strong>。<br />
+- 低回撤 10 个：IS Sharpe 2.27 → OOS <strong>0.22</strong>，<strong>低回撤也是冠军诅咒</strong>。<br />
+- <strong>两个极端都不如合格池等权。</strong></p>
+<hr />
+<h2>5. 实证二：全仓库 831 条候选</h2>
+<table>
+<thead>
+<tr>
+<th>口径</th>
+<th style="text-align: right;">中位 DSR</th>
+<th style="text-align: right;">≥0.95 的比例</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>家族口径</strong></td>
+<td style="text-align: right;"><strong>0.96</strong></td>
+<td style="text-align: right;">22/40</td>
+<td>榜内策略普遍有真实 alpha 迹象</td>
+</tr>
+<tr>
+<td><strong>全仓库搜索口径</strong>（N_eff=15.5）</td>
+<td style="text-align: right;"><strong>0.60</strong></td>
+<td style="text-align: right;">最高仅 <strong>0.84</strong></td>
+<td><strong>没有任何一条能扛住全仓库搜索的 95% 多重检验</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>全局 CSCV <strong>PBO = 0.35</strong>（中低）；家族级 PBO 中位 <strong>0.38</strong>。</li>
+<li>Top40 覆盖 25 个模型家族 / 12 个策略原型；中位年化 20.2%、中位 MDD −16.3%、中位 Sharpe 1.26。</li>
+<li><strong>结论</strong>：必须按 DSR 打折配置，并对 PBO 高的家族做组合分散，而不是押冠军。</li>
+</ul>
+<h3>5.1 真样本外：<code>j7_ens</code> 2016–2022</h3>
+<table>
+<thead>
+<tr>
+<th>区间</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th style="text-align: right;">Calmar</th>
+<th style="text-align: right;">小盘基准年化</th>
+<th style="text-align: right;">alpha/年</th>
+<th style="text-align: right;">alpha t</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>样本外 2016-01~2022-10</td>
+<td style="text-align: right;"><strong>6.0%</strong></td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">−19.2%</td>
+<td style="text-align: right;">0.32</td>
+<td style="text-align: right;">2.3%</td>
+<td style="text-align: right;">4.7%</td>
+<td style="text-align: right;">1.90</td>
+</tr>
+<tr>
+<td>样本内 2022-11~2026-10</td>
+<td style="text-align: right;"><strong>20.2%</strong></td>
+<td style="text-align: right;">1.37</td>
+<td style="text-align: right;">−14.5%</td>
+<td style="text-align: right;">1.39</td>
+<td style="text-align: right;">12.8%</td>
+<td style="text-align: right;">14.5%</td>
+<td style="text-align: right;">2.63</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>T+1 不是问题；问题是 20% 不能外推。</strong><br />
+样本外仍有边际显著的 alpha 和远低于小盘基准的回撤，但合理预期应下调到 <strong>5%~8%</strong>，并把 <code>j7_ens</code> 定位为低 beta 小盘卫星/防御仓，而不是核心 20% 引擎。</p>
+<hr />
+<h2>6. 实证三：Top20 排名运气</h2>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">HAC t</th>
+<th style="text-align: right;">p(单侧)</th>
+<th style="text-align: right;">DSR</th>
+<th style="text-align: right;">OOS/IS</th>
+<th style="text-align: right;">α t</th>
+<th style="text-align: right;">能力分</th>
+<th>判定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>HybridDual_H2_w60</code></td>
+<td style="text-align: right;">+47.5%</td>
+<td style="text-align: right;">1.63</td>
+<td style="text-align: right;">2.62</td>
+<td style="text-align: right;">0.005</td>
+<td style="text-align: right;">0.998</td>
+<td style="text-align: right;">2.67</td>
+<td style="text-align: right;">3.39</td>
+<td style="text-align: right;">86.6</td>
+<td>更可能是能力</td>
+</tr>
+<tr>
+<td><code>lgbm_w4_pit_v2_full_cd5</code></td>
+<td style="text-align: right;">+40.5%</td>
+<td style="text-align: right;">1.33</td>
+<td style="text-align: right;">2.40</td>
+<td style="text-align: right;">0.008</td>
+<td style="text-align: right;">0.991</td>
+<td style="text-align: right;">7.41</td>
+<td style="text-align: right;">3.11</td>
+<td style="text-align: right;">90.1</td>
+<td>更可能是能力</td>
+</tr>
+<tr>
+<td><code>tsmom_L60_run</code></td>
+<td style="text-align: right;">+27.2%</td>
+<td style="text-align: right;">1.45</td>
+<td style="text-align: right;">2.49</td>
+<td style="text-align: right;">0.006</td>
+<td style="text-align: right;">0.997</td>
+<td style="text-align: right;"><strong>0.28</strong></td>
+<td style="text-align: right;">2.98</td>
+<td style="text-align: right;">79.7</td>
+<td>证据不足（OOS 衰减）</td>
+</tr>
+<tr>
+<td><code>lgbm_w4_pit_clip_static</code></td>
+<td style="text-align: right;">+32.2%</td>
+<td style="text-align: right;">0.97</td>
+<td style="text-align: right;">1.96</td>
+<td style="text-align: right;">0.025</td>
+<td style="text-align: right;">0.966</td>
+<td style="text-align: right;"><strong>0.43</strong></td>
+<td style="text-align: right;">2.06</td>
+<td style="text-align: right;">70.3</td>
+<td>证据不足（OOS 衰减）</td>
+</tr>
+<tr>
+<td><code>H2b_w60_semi</code></td>
+<td style="text-align: right;">+23.5%</td>
+<td style="text-align: right;">0.76</td>
+<td style="text-align: right;">1.56</td>
+<td style="text-align: right;">0.060</td>
+<td style="text-align: right;">0.934</td>
+<td style="text-align: right;">1.80</td>
+<td style="text-align: right;">1.82</td>
+<td style="text-align: right;">73.6</td>
+<td>证据不足</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键发现</strong>：<br />
+- <strong>单模型显著 ≠ 排名有效</strong>：Top20 里 15 个被判“更像能力”，但族级 <strong>PBO 69%</strong>、经验贝叶斯 <strong>τ²=0</strong>、排序持续性 <strong>−0.18</strong>。<br />
+- <strong>Top20 内部平均相关 0.56，有效试验数仅 2.0</strong>——20 个模型其实只有约 2 个独立赌注。<br />
+- <strong>跨年度 Top20 重叠</strong>：W1-W2 0.8、W1-W3 0.1、W1-W4 0.0、W2-W3 0.0、W2-W4 0.0、W3-W4 0.1。<strong>去年的冠军和今年的冠军几乎不是同一批。</strong><br />
+- <strong>OOS 衰减是最大红旗</strong>：<code>clip_static</code> OOS/IS 0.43；<code>tsmom_L60</code> OOS/IS 0.28（虽然 Sharpe 高）。<br />
+- <strong>不要把 Top20 当成“20 个独立能力”</strong>；它们是 2~3 个共同赌注的重复下注。</p>
+<hr />
+<h2>7. 实证四：111 个深度学习组合</h2>
+<table>
+<thead>
+<tr>
+<th>检验范围</th>
+<th style="text-align: right;">max √T·均值</th>
+<th style="text-align: right;">p 值</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全部 111 个组合</td>
+<td style="text-align: right;">0.0228</td>
+<td style="text-align: right;"><strong>0.213</strong></td>
+<td>不能拒绝“最好也是运气”</td>
+</tr>
+<tr>
+<td>前沿 + 深度 51 个</td>
+<td style="text-align: right;">0.0228</td>
+<td style="text-align: right;">0.164</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>仅深度 6 个</td>
+<td style="text-align: right;">0.0083</td>
+<td style="text-align: right;">0.430</td>
+<td>深度模型连“看起来最好”都算不上</td>
+</tr>
+</tbody>
+</table>
+<p><strong>两个必须警惕的格子</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>格子</th>
+<th>表面指标</th>
+<th>真相</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>s28_jump_reversal / CSI300</code></td>
+<td>t=2.63 排第一</td>
+<td><strong>只有 2 笔交易、平均仓位 2%</strong>，4 年赚 +2.0%——分母效应，不能当 alpha</td>
+</tr>
+<tr>
+<td><code>s11_breadth_thrust / EW_ALL</code></td>
+<td>t=1.31</td>
+<td>4 年只有 <strong>8 次信号</strong>，参数一动结论就变</td>
+</tr>
+</tbody>
+</table>
+<p><strong>教训</strong>：</p>
+<blockquote>
+<p><strong>只看 t 值不够。必须同时看笔数、仓位、费用和参数敏感性。</strong><br />
+低暴露会放大 Sharpe 和 t 值（分母变小），这是“几乎不交易”的统计幻觉。</p>
+</blockquote>
+<hr />
+<h2>8. 实证五：用样本内选权重，样本外衰减</h2>
+<ul>
+<li>样本内 2022-11-14 ~ 2024-11-01；样本外 2024-11-01 ~ 2026-10-23；策略池 71 个。</li>
+<li>所有规则只用样本内数据定权重，切点之后不再调整。</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>规则</th>
+<th style="text-align: right;">样本外年化</th>
+<th style="text-align: right;">MDD</th>
+<th style="text-align: right;">Calmar</th>
+<th style="text-align: right;">P(Calmar&lt;1)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>top3_invmdd</code></td>
+<td style="text-align: right;">+3.6%</td>
+<td style="text-align: right;">3.7%</td>
+<td style="text-align: right;"><strong>0.97</strong></td>
+<td style="text-align: right;">47%</td>
+</tr>
+<tr>
+<td><code>top3_invvol</code></td>
+<td style="text-align: right;">+3.5%</td>
+<td style="text-align: right;">3.7%</td>
+<td style="text-align: right;">0.94</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr>
+<td><code>top3_calmar</code>（按 Calmar 加权）</td>
+<td style="text-align: right;">+4.6%</td>
+<td style="text-align: right;">6.3%</td>
+<td style="text-align: right;"><strong>0.72</strong></td>
+<td style="text-align: right;">63%</td>
+</tr>
+<tr>
+<td><code>top5_equal</code></td>
+<td style="text-align: right;">+3.8%</td>
+<td style="text-align: right;">5.5%</td>
+<td style="text-align: right;">0.70</td>
+<td style="text-align: right;">67%</td>
+</tr>
+<tr>
+<td><code>top3_equal</code></td>
+<td style="text-align: right;">+3.7%</td>
+<td style="text-align: right;">5.9%</td>
+<td style="text-align: right;">0.63</td>
+<td style="text-align: right;">67%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>“按 Calmar 排名选权重”在样本外明显衰减</strong>：0.72 vs 逆波动/逆 MDD 的 0.94/0.97。</li>
+<li><strong>事后固定权重的样本外是 1.48 / 1.84</strong>，显著高于最好的机械规则（0.97）。差额就是 <strong>选择偏差</strong>：前一篇组合文档的 Calmar 2.14 里有相当一部分是“事后挑中这三条腿”。</li>
+<li><strong>可执行结论</strong>：用有经济逻辑的三条腿，但权重用 <strong>逆波动</strong> 而不是“按 Calmar 加权”，预期 Calmar <strong>0.9~1.2</strong>、年化 <strong>4%~6%</strong>，而不是 2.14 / 10.5%。</li>
+</ul>
+<hr />
+<h2>9. 冠军诅咒的四种表现</h2>
+<table>
+<thead>
+<tr>
+<th>表现</th>
+<th>证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IS 最高 → OOS 崩</strong></td>
+<td>朴素冠军 IS Sharpe 2.01 → OOS 0.50</td>
+</tr>
+<tr>
+<td><strong>DSR 选优 → OOS 分位比随机还差</strong></td>
+<td>按 IS DSR 挑 10 个 sleeve，OOS 分位 <strong>3.2%</strong></td>
+</tr>
+<tr>
+<td><strong>低回撤也是冠军诅咒</strong></td>
+<td>低回撤 10 个：IS 2.27 → OOS 0.22</td>
+</tr>
+<tr>
+<td><strong>加一个压测窗就掉 20~30pp</strong></td>
+<td>v5 4 窗 +77.8pp，加 W0 后约 +49pp；<code>IV</code> 权重 W0 −27.6pp</td>
+</tr>
+</tbody>
+</table>
+<p><strong>统一解释</strong>：</p>
+<blockquote>
+<p><strong>“适合那段行情”不是能力。</strong> 单窗口/单风格/单标的的冠军，通常只是“参数恰好卡在那段路径上”。<br />
+真正的能力应该在 <strong>多窗口、多标的、多 regime</strong> 上表现出 <strong>方向一致性</strong>，而不是某一个点特别高。</p>
+</blockquote>
+<hr />
+<h2>10. 怎么把能力从运气里分出来（操作流程）</h2>
+<h3>第 1 步：先写死判定规则</h3>
+<p>在跑实验之前，写清楚：</p>
+<ul>
+<li>样本内/样本外怎么切？</li>
+<li>什么指标算“赢”？（年化、Sharpe、Calmar、MDD、成本后）</li>
+<li>多重检验用什么口径（N 是多少，N_eff 怎么估）？</li>
+<li>门槛是多少（DSR≥0.95、PBO≤0.5、OOS 保留≥0.5、20bps 保留≥60%）？</li>
+</ul>
+<blockquote>
+<p><strong>不要看完结果再改口径。</strong></p>
+</blockquote>
+<h3>第 2 步：记录全部试验</h3>
+<ul>
+<li>每个参数/特征/模型变体都写入 <code>trials.jsonl</code> 或 <code>cells.csv</code>；</li>
+<li>记录 <strong>失败的那些</strong>，否则无法算 DSR；</li>
+<li>家族试验数、相关性、有效试验数要可追溯。</li>
+</ul>
+<h3>第 3 步：做“反向敏感性三连”</h3>
+<ul>
+<li>费率 ×3，收益是否明显下降？</li>
+<li>敞口减半，收益是否近似减半？</li>
+<li>换相邻参数，结论是否还成立？</li>
+</ul>
+<p><strong>三者都不敏感 = 先查 bug/泄漏，不要庆祝。</strong></p>
+<h3>第 4 步：样本外锁定</h3>
+<ul>
+<li>只用 IS 选参数/权重；</li>
+<li>OOS 只跑一次，不调参；</li>
+<li>报告 <strong>OOS/IS 保留率</strong>，而不是只报 OOS 数字。</li>
+</ul>
+<h3>第 5 步：多重检验 + 因子归因</h3>
+<ul>
+<li>DSR（单模型/单格）</li>
+<li>PBO（族级）</li>
+<li>SPA / Reality Check（族级最优）</li>
+<li>BH-FDR（多个模型同时检验）</li>
+<li>6 因子残差 α（MKT/SMB/BOND/GOLD/MOM/LOWVOL）</li>
+</ul>
+<h3>第 6 步：成本 + 容量</h3>
+<ul>
+<li>20bps 后 Sharpe 保留率；</li>
+<li>目标资金下的容量曲线；</li>
+<li>盈亏平衡成本。</li>
+</ul>
+<h3>第 7 步：逻辑解释</h3>
+<ul>
+<li>钱从哪来？（风险溢价 / 信息优势 / 结构约束 / 流动性提供）</li>
+<li>风险从哪来？</li>
+<li>容量上限是多少？</li>
+<li>什么情况下会失效？</li>
+</ul>
+<blockquote>
+<p>说不清这四件事，就不能进实盘。</p>
+</blockquote>
+<hr />
+<h2>11. 运气判定红旗清单</h2>
+<p>出现下列任意 <strong>三条</strong>，先按运气候选处理：</p>
+<ul>
+<li>[ ] 样本 &lt;30 笔，或 &lt;2 年</li>
+<li>[ ] HAC 单侧 p &gt;0.05</li>
+<li>[ ] DSR &lt;0.95</li>
+<li>[ ] OOS 衰减 &gt;50%</li>
+<li>[ ] 20bps 后 Sharpe 保留 &lt;60%</li>
+<li>[ ] 正窗 &lt;3/4</li>
+<li>[ ] 残差 α t &lt;1</li>
+<li>[ ] 参数高原 &lt;0.5（邻档中位 Sharpe &lt;0.5×本格）</li>
+<li>[ ] 只有单标的/单窗口为正</li>
+<li>[ ] 平均相关 &gt;0.5 且被当作“独立策略”计数</li>
+<li>[ ] 有效试验数远小于名义数，但仍按名义数报显著性</li>
+<li>[ ] 交易笔数 &lt;30 但 Sharpe/t 值很高（低暴露幻觉）</li>
+<li>[ ] 回测年化 &gt;100% 且无逐笔/换手/成本证据</li>
+<li>[ ] 网格最优格的邻档全部大幅变差</li>
+</ul>
+<hr />
+<h2>12. 诚实报告的模板</h2>
+<p>一份可信的模型报告，至少应包含：</p>
+<pre><code class="language-text">1. 策略逻辑（一句话）+ 盈利来源 + 失效边界
+2. 数据口径（PIT 与否、样本期、池、成本模型）
+3. 全部试验次数（N、N_eff、家族大小）
+4. 样本内 / 样本外（切点、保留率）
+5. 成本情景（0/10/20/30/50bps）
+6. 分窗 / 分 regime / 分标的
+7. DSR / PBO / SPA / BH-FDR
+8. 因子残差 α
+9. 回撤形态（MaxDD、CDaR95、Ulcer、Penance、bootstrap 分布）
+10. 容量曲线（100 万/500 万/2000 万/1 亿）
+11. 失败记录（哪些变体被证伪）
+12. 结论：能力 / 运气 / 证据不足
+</code></pre>
+<hr />
+<h2>13. 证据索引</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>原始文档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>八维框架、判定规则、多重检验公式</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_Alpha_vs_Luck_00_判定框架与arXiv.md</code></td>
+</tr>
+<tr>
+<td>845 格结论、准入清单</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_Alpha_vs_Luck_04_结论与准入清单.md</code></td>
+</tr>
+<tr>
+<td>低端选择</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_Alpha_vs_Luck_05_低端选择_4年回测.md</code></td>
+</tr>
+<tr>
+<td>Top20 运气诊断、PBO 69%、有效试验 2.0</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_Top20_Alpha_vs_Luck_01_Top20运气诊断.md</code></td>
+</tr>
+<tr>
+<td>头部模型复核、IS→OOS、DSR</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_Alpha_vs_Luck_02_优秀模型复核.md</code></td>
+</tr>
+<tr>
+<td>全仓库 831 条 DSR/PBO</td>
+<td><code>ai_invest/ai_trading_DSR_PBO/README.md</code>、<code>02_DSR_多重检验.md</code>、<code>03_PBO_过拟合概率.md</code></td>
+</tr>
+<tr>
+<td>j7_ens 真样本外</td>
+<td><code>ai_invest/ai_trading_DSR_PBO/oos_2016_2022/OOS_2016_2022_报告.md</code></td>
+</tr>
+<tr>
+<td>111 个深度学习组合、White RC</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_深度学习_05_显著性检验与多重检验.md</code></td>
+</tr>
+<tr>
+<td>样本外选权重衰减</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_样本外检验_Calmar选权重_4年回测.md</code></td>
+</tr>
+<tr>
+<td>Bootstrap 回撤分布、P(Calmar&lt;1)</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_回撤稳健性_Bootstrap验算_4年回测.md</code></td>
+</tr>
+<tr>
+<td>拥挤与 Alpha 衰减</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_拥挤度规避_03_优秀模型拥堵诊断.md</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_016.html">← 03 · 交易成本与容量陷阱</a></span><span><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故 →</a></span></div></main>
+</div></body></html>

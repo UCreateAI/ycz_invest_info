@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交易成本与容量 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="07_quant_index.html">07 · 量化投资</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<ul>
+<li><a href="07_quant_00.html">量化投资全景</a></li>
+<li><a href="07_quant_01.html">数据与PIT</a></li>
+<li><a href="07_quant_02.html">因子体系</a></li>
+<li><a href="07_quant_03.html">组合优化</a></li>
+<li><a href="07_quant_04.html">回测偏差与DSR</a></li>
+<li><a class="cur" href="07_quant_05.html">交易成本与容量</a></li>
+<li><a href="07_quant_06.html">机器学习与深度学习</a></li>
+<li><a href="07_quant_07.html">实盘运维与归因</a></li>
+</ul></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">07 · 量化投资　·　第 6/8 篇</div><h1>交易成本与容量</h1>
+<h2>1. 成本的四个部分</h2>
+<table>
+<thead>
+<tr>
+<th>成本</th>
+<th>典型水平（A 股）</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>佣金</td>
+<td>万分之 1–3</td>
+<td>双边</td>
+</tr>
+<tr>
+<td>印花税</td>
+<td>千分之 1（卖出）</td>
+<td>单边</td>
+</tr>
+<tr>
+<td>过户费</td>
+<td>十万分之 1</td>
+<td>双边</td>
+</tr>
+<tr>
+<td>冲击成本</td>
+<td>万分之 5 – 千分之 5</td>
+<td>与规模、流动性相关</td>
+</tr>
+</tbody>
+</table>
+<p>对高频策略，冲击成本远大于显性成本。</p>
+<h2>2. 冲击成本的估算</h2>
+<p>常用的平方根模型：</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>冲击成本</mtext><mo>&#x02248;</mo><mi>k</mi><mo>&#x000B7;</mo><mi>&#x003C3;</mi><mo>&#x000B7;</mo><msqrt><mrow><mfrac><mrow><mi>Q</mi></mrow><mrow><mi>V</mi></mrow></mfrac></mrow></msqrt></mrow></math></div></p>
+<p>其中 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>Q</mi></mrow></math> 为下单量、<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>V</mi></mrow></math> 为日均成交量、<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>&#x003C3;</mi></mrow></math> 为日波动率、<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>k</mi></mrow></math> 约 0.1–0.5。</p>
+<p>含义：</p>
+<ul>
+<li>下单量占成交量比例越高，成本非线性上升；</li>
+<li>波动越大，成本越高。</li>
+</ul>
+<h2>3. 换手率决定成本</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>年化成本</mtext><mo>&#x02248;</mo><mtext>年换手率</mtext><mo>&#x000D7;</mo><mtext>单边成本</mtext></mrow></math></div></p>
+<p><img alt="换手率吃掉 Alpha：年换手 400% 时，2% 成本足以抹平超额" src="charts/07_quant/cost_sensitivity.png" /></p>
+<p><em>图 1　换手率吃掉 Alpha：年换手 400% 时，2% 成本足以抹平超额。毛 Alpha 5%、波动 6% 的假设下，不同换手与单边成本对应的净夏普。</em></p>
+<p>例：年换手 400%（每月换 1/3 仓位），单边成本 0.2% → 年化成本 1.6%。如果一个策略毛 Alpha 只有 3%，扣费后只剩 1.4%。</p>
+<h2>4. 容量：策略能装多少钱</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>容量</mtext><mo>&#x02248;</mo><mfrac><mrow><mtext>可交易金额</mtext><mo>&#x000D7;</mo><mtext>可承受的冲击成本</mtext></mrow><mrow><mtext>调仓频率</mtext></mrow></mfrac></mrow></math></div></p>
+<p>三个约束：</p>
+<ol>
+<li><strong>个股流动性</strong>：单只股票持仓不超过日均成交额的 5%–10%；</li>
+<li><strong>行业集中度</strong>：同时调仓会相互冲击；</li>
+<li><strong>市场冲击</strong>：资金越大，越难在理想价格成交。</li>
+</ol>
+<p>小盘股策略容量通常只有几亿；大盘股策略可达数百亿。</p>
+<h2>5. 成本对策略生命周期的影响</h2>
+<pre><code>Alpha 衰减曲线（示意）
+Alpha
+  │██
+  │  ███
+  │     ████
+  │         ██████
+  └───────────────→ 时间
+     成本线 ─────────
+</code></pre>
+<p>当 Alpha 衰减到成本线以下，策略就"死亡"。这也是为什么量化机构不断寻找新因子。</p>
+<h2>6. 降低成本的五种方法</h2>
+<ol>
+<li><strong>降低换手</strong>：加入换手惩罚、使用缓冲区（不严格排序）；</li>
+<li><strong>优化执行</strong>：TWAP/VWAP、算法交易、避开开盘收盘；</li>
+<li><strong>提高容量</strong>：转向大市值、增加持有期；</li>
+<li><strong>组合调仓</strong>：分散到多天执行；</li>
+<li><strong>选择低成本工具</strong>：ETF 替代个股篮子。</li>
+</ol>
+<h2>7. 一个容量估算的例子</h2>
+<p>假设：</p>
+<ul>
+<li>策略持仓 100 只小盘股；</li>
+<li>单只日均成交额 5,000 万元；</li>
+<li>单只持仓上限为成交额的 5%；</li>
+<li>则单只上限 250 万元，总容量约 2.5 亿元。</li>
+</ul>
+<p>如果规模超过这个数，冲击成本会快速吃掉 Alpha。</p>
+<h2>8. 检查清单</h2>
+<ul>
+<li>[ ] 显性成本算全了吗？（佣金、印花税、过户费）</li>
+<li>[ ] 冲击成本模型是否合理？</li>
+<li>[ ] 年换手率是多少？</li>
+<li>[ ] 单只持仓占日均成交额多少？</li>
+<li>[ ] 策略容量与我的资金规模匹配吗？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="07_quant_04.html">回测偏差与DSR</a> · <strong>下一篇</strong>：<a href="07_quant_06.html">机器学习与深度学习</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="07_quant_04.html">← 回测偏差与DSR</a></span><span><a href="07_quant_06.html">机器学习与深度学习 →</a></span></div></main>
+</div></body></html>

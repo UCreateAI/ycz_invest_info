@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>西蒙斯深度版：用数学把市场变成提款机 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<ul>
+<li><a href="22_people_wiki_000.html">金融投资名人堂 · 他们怎么赚钱，以及你能学到什么</a></li>
+<li><a href="22_people_wiki_001.html">赚钱的底层逻辑：所有大师共享的七个公式</a></li>
+<li><a href="22_people_wiki_002.html">沃伦·巴菲特 Warren Buffett</a></li>
+<li><a href="22_people_wiki_003.html">价值投资谱系：格雷厄姆、费雪、芒格</a></li>
+<li><a href="22_people_wiki_004.html">成长股双雄：彼得·林奇与威廉·欧奈尔</a></li>
+<li><a href="22_people_wiki_005.html">逆向与困境三巨头：邓普顿、马克斯、卡拉曼</a></li>
+<li><a href="22_people_wiki_006.html">宏观三巨头：索罗斯、德鲁肯米勒、罗伯逊</a></li>
+<li><a href="22_people_wiki_007.html">瑞·达里奥与桥水：把宏观做成机器</a></li>
+<li><a href="22_people_wiki_008.html">交易大师：利弗莫尔、巴鲁克、PTJ、科夫纳</a></li>
+<li><a href="22_people_wiki_009.html">吉姆·西蒙斯与文艺复兴：用数学收割市场</a></li>
+<li><a href="22_people_wiki_010.html">多经理平台三巨头：格里芬、英格兰德、科恩</a></li>
+<li><a href="22_people_wiki_011.html">量化学院派：AQR、Two Sigma、D.E. Shaw、Man Group</a></li>
+<li><a href="22_people_wiki_012.html">做市商：Jane Street、SIG、Virtu、Optiver</a></li>
+<li><a href="22_people_wiki_013.html">资管巨头：贝莱德、先锋、富达、资本集团</a></li>
+<li><a href="22_people_wiki_014.html">另类资管：黑石、KKR、凯雷、Apollo</a></li>
+<li><a href="22_people_wiki_015.html">其他传奇：泰珀、阿克曼、伊坎、辛格、查诺斯</a></li>
+<li><a href="22_people_wiki_016.html">中国金融名人：张磊、沈南鹏、葛卫东、梁文锋</a></li>
+<li><a href="22_people_wiki_017.html">组织建设：如何建立一家真正赚钱的投资组织</a></li>
+<li><a href="22_people_wiki_018.html">失败案例：大师翻车录</a></li>
+<li><a href="22_people_wiki_019.html">可操作手册：普通人怎么用大师的方法</a></li>
+<li><a href="22_people_wiki_020.html">深度版（20 页级）· 说明与批次计划</a></li>
+<li><a href="22_people_wiki_021.html">巴菲特深度版：从 1 万美元到 1 万亿美元的复利机器</a></li>
+<li><a href="22_people_wiki_022.html">索罗斯深度版：反身性、泡沫与“下重手”</a></li>
+<li><a class="cur" href="22_people_wiki_023.html">西蒙斯深度版：用数学把市场变成提款机</a></li>
+<li><a href="22_people_wiki_024.html">达里奥深度版：把宏观做成一台机器</a></li>
+<li><a href="22_people_wiki_025.html">格雷厄姆深度版：安全边际的发明者</a></li>
+<li><a href="22_people_wiki_026.html">费雪深度版：用“闲聊法”找到十年十倍股</a></li>
+<li><a href="22_people_wiki_027.html">芒格深度版：用多元思维模型做“少而重”的决策</a></li>
+<li><a href="22_people_wiki_028.html">林奇深度版：用生活常识战胜华尔街</a></li>
+<li><a href="22_people_wiki_029.html">欧奈尔深度版：CAN SLIM 与“止损是信仰”</a></li>
+<li><a href="22_people_wiki_030.html">邓普顿深度版：在全球最悲观的地方买最便宜的东西</a></li>
+<li><a href="22_people_wiki_031.html">马克斯深度版：用“周期 + 第二层思维”做不对称下注</a></li>
+<li><a href="22_people_wiki_032.html">卡拉曼深度版：用“安全边际 + 现金期权”做绝对收益</a></li>
+<li><a href="22_people_wiki_033.html">德鲁肯米勒深度版：把“流动性 + 集中 + 止损”做到极致</a></li>
+<li><a href="22_people_wiki_034.html">罗伯逊深度版：用“多空对冲 + 深度研究”打造老虎基金</a></li>
+<li><a href="22_people_wiki_035.html">利弗莫尔深度版：趋势、关键点与“活着”的教训</a></li>
+<li><a href="22_people_wiki_036.html">巴鲁克深度版：先活下来，再谈赚钱</a></li>
+<li><a href="22_people_wiki_037.html">保罗·都铎·琼斯（PTJ）深度版：防守第一，赔率第二，预测第三</a></li>
+<li><a href="22_people_wiki_038.html">科夫纳深度版：把“风险管理”变成第一能力</a></li>
+<li><a href="22_people_wiki_039.html">格里芬深度版：多策略平台如何把“个人天才”变成“组织能力”</a></li>
+<li><a href="22_people_wiki_040.html">英格兰德深度版：pod 模式的发明者</a></li>
+<li><a href="22_people_wiki_041.html">科恩深度版：信息、速度与“合规的边界”</a></li>
+<li><a href="22_people_wiki_042.html">Asness 深度版：因子投资与“价值 + 动量”的组合</a></li>
+<li><a href="22_people_wiki_043.html">D.E. Shaw 深度版：用计算机科学重写投资</a></li>
+<li><a href="22_people_wiki_044.html">Two Sigma 深度版：用“数据科学”做资产管理</a></li>
+<li><a href="22_people_wiki_045.html">Jane Street 深度版：做市、ETF 套利与“没有客户”的生意</a></li>
+<li><a href="22_people_wiki_046.html">SIG（海纳国际）深度版：期权做市与“概率思维”</a></li>
+<li><a href="22_people_wiki_047.html">Virtu 深度版：高频做市的“概率机器”</a></li>
+<li><a href="22_people_wiki_048.html">Optiver 深度版：欧洲期权做市的“工程师文化”</a></li>
+<li><a href="22_people_wiki_049.html">Fink 深度版：从债券交易员到“全球资管之王”</a></li>
+<li><a href="22_people_wiki_050.html">Bogle 深度版：用“低成本指数”改变一代人</a></li>
+<li><a href="22_people_wiki_051.html">富达（Fidelity）深度版：主动管理、渠道与“家族企业”的长期主义</a></li>
+<li><a href="22_people_wiki_052.html">资本集团（Capital Group）深度版：多经理制与“长期主义”的胜利</a></li>
+<li><a href="22_people_wiki_053.html">施瓦茨曼（Blackstone）深度版：把 PE 做成“永久资本”机器</a></li>
+<li><a href="22_people_wiki_054.html">KKR 深度版：杠杆收购（LBO）的发明者与进化</a></li>
+<li><a href="22_people_wiki_055.html">凯雷（Carlyle）深度版：政治资源、行业专长与“PE 的华盛顿路线”</a></li>
+<li><a href="22_people_wiki_056.html">Apollo 深度版：信贷、保险与“永久资本”的飞轮</a></li>
+<li><a href="22_people_wiki_057.html">泰珀深度版：在“最恐慌”时买“被错杀”的资产</a></li>
+<li><a href="22_people_wiki_058.html">阿克曼深度版：激进投资、集中持仓与“对冲尾部”</a></li>
+<li><a href="22_people_wiki_059.html">伊坎深度版：企业狙击手、股东积极主义与“价值释放”</a></li>
+<li><a href="22_people_wiki_060.html">辛格（Paul Singer）深度版：困境债、法律战与“不对称赔率”</a></li>
+<li><a href="22_people_wiki_061.html">查诺斯深度版：做空、会计侦探与“泡沫识别”</a></li>
+<li><a href="22_people_wiki_062.html">张磊深度版：长期主义、产业赋能与“把 PE 做成研究机构”</a></li>
+<li><a href="22_people_wiki_063.html">沈南鹏深度版：赛道、时机与“投人”的工业化</a></li>
+<li><a href="22_people_wiki_064.html">葛卫东深度版：期货、趋势与“混沌中的概率”</a></li>
+<li><a href="22_people_wiki_065.html">梁文锋深度版：量化、AI 与“用工程能力做研究”</a></li>
+<li><a href="22_people_wiki_066.html">裘国根深度版：价值投资在中国、“逆向 + 集中 + 长期”</a></li>
+<li><a href="22_people_wiki_067.html">但斌深度版：长期持有、消费龙头与“时间的玫瑰”</a></li>
+</ul></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">22 · 投资人物志　·　第 24/68 篇　·　专题文库：financial_celebrities/deep_dive/03_西蒙斯.md</div><h1>西蒙斯深度版：用数学把市场变成提款机</h1>
+<blockquote>
+<p><strong>一句话定位</strong>：西蒙斯不研究公司、不预测宏观，他用<strong>数学、统计、数据、算力</strong>寻找市场里重复出现的微小规律，然后用<strong>极高换手 + 高杠杆 + 严格风控</strong>把几百万次小优势变成印钞机。<br />
+Medallion 基金 1988–2018 年费前年化约 66%、费后约 39%（公开研究口径），是投资史上最恐怖的记录之一。</p>
+</blockquote>
+<p><a href="22_people_wiki_020.html">← 返回深度版索引</a> · <a href="22_people_wiki_009.html">速览版</a> · <a href="22_people_wiki_001.html">底层逻辑</a></p>
+<hr />
+<h2>0. 导读：为什么值得研究</h2>
+<p>西蒙斯值得研究，不是因为他“有个神秘公式”，而是因为他把投资变成了一门<strong>工程学</strong>：</p>
+<ol>
+<li><strong>数据</strong>：比别人更多、更干净、更早。</li>
+<li><strong>信号</strong>：几千个弱信号，每个只比随机好一点点。</li>
+<li><strong>组合</strong>：把弱信号组合成稳定的统计优势。</li>
+<li><strong>执行</strong>：用极低成本、极快速度，把优势变成利润。</li>
+<li><strong>风控</strong>：不让一次模型失效毁掉整个基金。</li>
+<li><strong>组织</strong>：招数学家/物理学家，不招华尔街“讲故事的人”。</li>
+</ol>
+<blockquote>
+<p><strong>警告</strong>：普通人无法复制高频交易，但可以学“<strong>用数据说话、控制成本、分散信号、严格回测</strong>”的思维。</p>
+</blockquote>
+<p><strong>三个必须先搞清的事实</strong>：</p>
+<ul>
+<li>他的收益<strong>不是</strong>来自“预测涨跌”，而是来自“<strong>大数定律 + 成本控制 + 杠杆</strong>”。</li>
+<li>他的基金<strong>不对外</strong>（1993 年后），普通人买不到。</li>
+<li>他的方法<strong>不可复制</strong>，但他的“工程纪律”可以借。</li>
+</ul>
+<hr />
+<h2>1. 时代与生平：从密码破译者到量化之王</h2>
+<h3>1.1 早年：数学天才（1938–1964）</h3>
+<ul>
+<li>1938 年生于美国马萨诸塞州布鲁克莱恩（Brookline），父亲是鞋厂老板，母亲是家庭主妇。</li>
+<li>MIT 数学本科（1958），加州大学伯克利分校数学博士（1961，23 岁）。</li>
+<li>在 MIT/哈佛任教，后到石溪大学（Stony Brook）任数学系主任（约 30 岁）。</li>
+<li>1976 年获 Oswald Veblen 几何奖（微分几何领域的重要奖项）——<strong>他是先成为一流数学家，再去做投资的</strong>。</li>
+</ul>
+<h3>1.2 密码破译：在噪音里找信号（1964–1968）</h3>
+<ul>
+<li>1964–1968 年在美国国防分析研究所（IDA）工作，参与破译苏联密码。</li>
+<li>这段经历的训练是：</li>
+<li>用统计/模式识别处理海量数据；</li>
+<li>在噪音中找微弱信号；</li>
+<li>用计算机做重复性工作；</li>
+<li><strong>“信号弱没关系，只要可重复。”</strong></li>
+<li>他后来因反战立场离开 IDA，回学术界。</li>
+</ul>
+<h3>1.3 从数学到投资（1978–1988）</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>事件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1978</td>
+<td>创立 Monemetrics，做外汇/商品量化交易</td>
+</tr>
+<tr>
+<td>1982</td>
+<td>改名 Renaissance Technologies（文艺复兴科技）</td>
+</tr>
+<tr>
+<td>1988</td>
+<td>成立 Medallion Fund（大奖章基金）</td>
+</tr>
+<tr>
+<td>1989–1990</td>
+<td>早期策略不稳定，引入 Elwyn Berlekamp 等</td>
+</tr>
+<tr>
+<td>1993</td>
+<td>Medallion 停止接受新外部资金</td>
+</tr>
+<tr>
+<td>2005</td>
+<td>退还外部资金，只管理员工资金</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键转折</strong>：早期他也想做“基本面 + 宏观”，但发现<strong>只有系统化、可回测的东西才能放大</strong>。于是彻底转向“数据 + 模型”。</p>
+<h3>1.4 巅峰与晚年（2000–2024）</h3>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>事件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2000</td>
+<td>科技泡沫破裂，Medallion 据公开报道仍大幅正收益</td>
+</tr>
+<tr>
+<td>2005</td>
+<td>清退外部资金，Medallion 成为“员工基金”</td>
+</tr>
+<tr>
+<td>2007</td>
+<td>量化地震，行业集体回撤，Medallion 相对抗跌</td>
+</tr>
+<tr>
+<td>2008</td>
+<td>金融危机，Medallion 据公开报道大幅正收益</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>疫情，Medallion 据公开报道约 +76%</td>
+</tr>
+<tr>
+<td>2021</td>
+<td>与 IRS 就“篮子期权”税务争议和解，约 70 亿美元（公开报道，史上最大税务和解之一）</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>5 月去世，享年 86 岁</td>
+</tr>
+</tbody>
+</table>
+<h3>1.5 业绩与规模</h3>
+<ul>
+<li>Medallion 1988–2018：费前年化约 <strong>66%</strong>，费后约 <strong>39%</strong>（公开研究口径）。</li>
+<li>收费结构：<strong>5% 管理费 + 44% 业绩报酬</strong>（行业罕见的高费率）。</li>
+<li>Medallion 规模约 <strong>100 亿美元</strong>量级，只对员工开放。</li>
+<li>公司总 AUM 约 500–600 亿美元（含 RIEF 等外部产品，公开报道量级）。</li>
+<li>西蒙斯个人财富约 300 亿美元量级（公开报道）。</li>
+</ul>
+<blockquote>
+<p><strong>注意</strong>：费前 66% 与费后 39% 的差距，说明“费率”本身就是理解这只基金的关键——<strong>它把 alpha 的大部分留在了公司内部</strong>。</p>
+</blockquote>
+<h3>1.6 时代背景：为什么 1980 年代是量化的起点</h3>
+<p>西蒙斯能在 1980 年代做成文艺复兴，不只是因为他聪明，还因为<strong>基础设施刚好成熟</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>条件</th>
+<th>1980s 的变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据</td>
+<td>交易所开始提供电子化历史数据</td>
+</tr>
+<tr>
+<td>算力</td>
+<td>个人电脑/工作站普及，回测成本骤降</td>
+</tr>
+<tr>
+<td>交易</td>
+<td>电子撮合/做市商制度发展</td>
+</tr>
+<tr>
+<td>监管</td>
+<td>美国佣金自由化（1975），交易成本下降</td>
+</tr>
+<tr>
+<td>学术</td>
+<td>有效市场/因子研究兴起，统计方法成熟</td>
+</tr>
+</tbody>
+</table>
+<p><strong>启示</strong>：任何“新方法”的爆发，都需要<strong>基础设施先行</strong>。今天的大模型量化、另类数据，本质上也是同一逻辑——<strong>不是人变聪明了，是工具变便宜了</strong>。</p>
+<hr />
+<h2>2. 他到底赚哪笔钱：收益分解</h2>
+<pre><code class="language-text">量化收益 =
+    信号预测力（胜率 − 50%）
+  × 交易次数
+  × 仓位/杠杆
+  − 交易成本（手续费 + 滑点 + 冲击）
+  − 融资成本
+  − 模型失效损失
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>收益来源</th>
+<th>说明</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>统计规律</td>
+<td>短期均值回归、动量、相关性</td>
+<td>规律衰减</td>
+</tr>
+<tr>
+<td>高频</td>
+<td>每天几万–几百万笔</td>
+<td>延迟、成本</td>
+</tr>
+<tr>
+<td>杠杆</td>
+<td>放大低波动策略</td>
+<td>爆仓</td>
+</tr>
+<tr>
+<td>分散</td>
+<td>几千个仓位</td>
+<td>相关性趋同</td>
+</tr>
+<tr>
+<td>执行</td>
+<td>低延迟、低成本</td>
+<td>技术故障</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：西蒙斯赚的是“<strong>统计优势 × 规模 × 成本控制</strong>”的钱，不是“企业成长”或“宏观判断”的钱。</p>
+<h3>2.1 一个反直觉的算术</h3>
+<p>假设每笔交易胜率 50.5%，赢亏各 1 元：</p>
+<pre><code class="language-text">单笔期望 = 0.505 × 1 − 0.495 × 1 = +0.01 元
+</code></pre>
+<p>单笔只赚 1 分钱。但如果：</p>
+<ul>
+<li>每天 10 万笔；</li>
+<li>一年 250 个交易日；</li>
+<li>每笔平均下注 1 万美元；</li>
+</ul>
+<pre><code class="language-text">年毛利 ≈ 0.01 × 10 万 × 250 × 1 万 = 250 亿美元
+</code></pre>
+<p>（这是极端示意，用来说明“频率 × 微弱优势”的威力，不是真实数据。）</p>
+<p><strong>这就是量化和平庸主动管理的根本区别</strong>：主动管理追求“每笔赚很多”，量化追求“每笔赚一点点，但做几百万次”。</p>
+<h3>2.2 收益分解算例（示意）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单笔期望毛利</td>
+<td>0.02%</td>
+</tr>
+<tr>
+<td>年交易笔数</td>
+<td>125 万笔（5,000 笔/天 × 250 天）</td>
+</tr>
+<tr>
+<td>年毛利</td>
+<td>250%</td>
+</tr>
+<tr>
+<td>成本（手续费+滑点+冲击）</td>
+<td>0.015%/笔 → 187.5%</td>
+</tr>
+<tr>
+<td>净利</td>
+<td>约 62.5%</td>
+</tr>
+<tr>
+<td>杠杆</td>
+<td>2–3 倍（放大净利，也放大回撤）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：高频策略的胜负，往往在“成本”而不是“信号”。<strong>成本降低 1/3，净利可能翻倍。</strong></p>
+<h3>2.3 三种钱：alpha、beta、执行</h3>
+<p>量化基金的收益，拆开其实是三块：</p>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>含义</th>
+<th>是否可复制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>alpha</td>
+<td>统计信号预测力</td>
+<td>难，会衰减</td>
+</tr>
+<tr>
+<td>beta</td>
+<td>承担市场/风格风险</td>
+<td>容易（买 ETF）</td>
+</tr>
+<tr>
+<td>执行</td>
+<td>低成本、低滑点</td>
+<td>需要基础设施</td>
+</tr>
+</tbody>
+</table>
+<p>很多人以为量化赚的是“alpha”，其实<strong>大量收益来自执行和杠杆</strong>：同样的信号，别人成本 0.05%、你 0.01%，长期差距就是几倍。这也是为什么文艺复兴要自建交易系统、自己做清算、自己控制下单路径——<strong>它把“执行”做成了资产</strong>。</p>
+<p>对普通人的启示：你没有 alpha，也没有执行优势，那就别假装有。<strong>老老实实拿 beta，把成本压到最低</strong>，这本身就是一种“量化思维”。</p>
+<hr />
+<h2>3. 核心方法论：五层系统</h2>
+<h3>3.1 数据层</h3>
+<ul>
+<li>价格、成交量、盘口、期货、期权、外汇。</li>
+<li>另类数据：天气、航运、卫星、新闻、财报文本。</li>
+<li>关键不是“数据多”，而是<strong>清洗、对齐、去幸存者偏差</strong>。</li>
+<li>西蒙斯说：“<strong>没有比更多数据更好的数据。</strong>”</li>
+</ul>
+<p><strong>数据工作的 80% 是脏活</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>缺失值</td>
+<td>插值/剔除/标记</td>
+</tr>
+<tr>
+<td>复权/拆股</td>
+<td>统一口径</td>
+</tr>
+<tr>
+<td>幸存者偏差</td>
+<td>纳入退市/破产样本</td>
+</tr>
+<tr>
+<td>时区/交易日</td>
+<td>对齐</td>
+</tr>
+<tr>
+<td>数据泄露</td>
+<td>严格按“当时可见”信息</td>
+</tr>
+</tbody>
+</table>
+<h3>3.2 信号层</h3>
+<ul>
+<li><strong>短期均值回归</strong>：涨多了会跌一点，跌多了会涨一点。</li>
+<li><strong>动量</strong>：趋势会持续一小段时间。</li>
+<li><strong>相关性</strong>：两个资产的价格关系会短暂偏离。</li>
+<li><strong>季节性/日历效应</strong>：月末、周末、财报季。</li>
+<li><strong>微观结构</strong>：买卖盘、订单流、价差。</li>
+</ul>
+<p><strong>每个信号都很弱</strong>（胜率可能只有 50.5%–51%），但<strong>几千个信号叠加</strong>，整体就有稳定优势。</p>
+<p><strong>信号的生命周期</strong>：</p>
+<pre><code class="language-text">发现 → 回测 → 小仓实盘 → 加仓 → 衰减 → 淘汰
+</code></pre>
+<h3>3.3 组合层</h3>
+<ul>
+<li>不是“押注一个信号”，而是<strong>同时持有几千个仓位</strong>。</li>
+<li>用优化器分配风险，控制行业/风格/因子暴露。</li>
+<li>让组合对市场方向“中性”，只赚统计规律的钱。</li>
+<li>控制换手、成本、容量。</li>
+</ul>
+<p><strong>关键</strong>：组合的目标不是“最大化收益”，而是“<strong>最大化夏普比率</strong>”——单位风险的收益。</p>
+<h3>3.4 执行层</h3>
+<ul>
+<li>高频交易，持仓几秒到几天。</li>
+<li>自建交易系统，低延迟。</li>
+<li>严格控制冲击成本、滑点、手续费。</li>
+<li><strong>执行成本决定策略生死</strong>：同样的信号，成本高 0.01%，可能就从赚变亏。</li>
+</ul>
+<h3>3.5 风控层</h3>
+<ul>
+<li>波动率目标、仓位限制、相关性监控。</li>
+<li>压力测试、历史回放。</li>
+<li>模型失效时自动降仓。</li>
+<li>不人工 override 模型（除非极端情况）。</li>
+</ul>
+<hr />
+<h2>4. 定价与容量：量化策略的“物理定律”</h2>
+<h3>4.1 夏普比率与杠杆</h3>
+<pre><code class="language-text">组合收益 ≈ 夏普比率 × 目标波动
+</code></pre>
+<p><strong>算例（示意）</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align: right;">夏普</th>
+<th style="text-align: right;">目标波动</th>
+<th style="text-align: right;">预期收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>普通股票多头</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">16%</td>
+<td style="text-align: right;">6.4%</td>
+</tr>
+<tr>
+<td>优秀量化中性</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>顶级高频</td>
+<td style="text-align: right;">3.0</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">15%（再加杠杆）</td>
+</tr>
+</tbody>
+</table>
+<p>Medallion 的可怕之处：<strong>夏普极高 + 波动可控 + 可以加杠杆</strong>。夏普 3、波动 5%、杠杆 3 倍 → 收益约 45%，回撤仍可控。</p>
+<h3>4.2 容量公式</h3>
+<pre><code class="language-text">策略容量 ≈ 市场每日可交易金额 × 可接受冲击成本 / 换手率
+</code></pre>
+<p><strong>算例（示意）</strong>：某小盘股每天成交 1 亿元，你最多能占 5%（500 万），一年 250 天，换手 50 次/年：</p>
+<pre><code class="language-text">容量 ≈ 500 万 × 250 / 50 = 2,500 万元
+</code></pre>
+<p>所以高频策略容量天然小。<strong>这就是 Medallion 必须封闭的原因</strong>：不是“不想赚钱”，是“装不下更多钱”。</p>
+<h3>4.3 换手率与成本敏感性</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">年换手</th>
+<th style="text-align: right;">单边成本</th>
+<th style="text-align: right;">年成本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">10 倍</td>
+<td style="text-align: right;">0.05%</td>
+<td style="text-align: right;">0.5%</td>
+</tr>
+<tr>
+<td style="text-align: right;">50 倍</td>
+<td style="text-align: right;">0.05%</td>
+<td style="text-align: right;">2.5%</td>
+</tr>
+<tr>
+<td style="text-align: right;">100 倍</td>
+<td style="text-align: right;">0.05%</td>
+<td style="text-align: right;">5%</td>
+</tr>
+<tr>
+<td style="text-align: right;">100 倍</td>
+<td style="text-align: right;">0.10%</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：高换手策略对成本极度敏感。<strong>成本是量化的第一护城河</strong>，不是模型。</p>
+<h3>4.4 凯利与风险预算</h3>
+<pre><code class="language-text">凯利比例 f* = 均值 / 方差
+</code></pre>
+<p>量化基金通常不用满凯利（因为参数估计误差），而用 <strong>1/4–1/2 凯利</strong>，再叠加“单日/单周最大亏损”限制。</p>
+<h3>4.5 量化 vs 主观：一张对照表</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>主观投资</th>
+<th>量化投资</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>决策依据</td>
+<td>研究、判断、经验</td>
+<td>数据、模型、回测</td>
+</tr>
+<tr>
+<td>可复制性</td>
+<td>低（依赖人）</td>
+<td>高（依赖系统）</td>
+</tr>
+<tr>
+<td>容量</td>
+<td>中（大资金反而有优势）</td>
+<td>小（高频）/中（低频）</td>
+</tr>
+<tr>
+<td>成本敏感度</td>
+<td>低</td>
+<td>极高</td>
+</tr>
+<tr>
+<td>回撤特征</td>
+<td>集中、突发</td>
+<td>分散、连续小回撤</td>
+</tr>
+<tr>
+<td>最大风险</td>
+<td>判断错、情绪</td>
+<td>模型失效、拥挤</td>
+</tr>
+<tr>
+<td>护城河</td>
+<td>认知、信息</td>
+<td>数据、执行、人才</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键区别</strong>：主观投资是“<strong>用认知换钱</strong>”，量化是“<strong>用工程换钱</strong>”。两者都能赚钱，但失败模式完全不同。</p>
+<p>对普通人的含义：<strong>你既没有主观的信息优势，也没有量化的工程优势</strong>。所以最理性的选择是“低成本 beta + 纪律”，而不是硬学其中一种。</p>
+<hr />
+<h2>5. 经典案例 A：Medallion 的长期记录</h2>
+<ul>
+<li>1988–2018 年费前年化约 66%，费后约 39%。</li>
+<li>1990 年代起，Medallion 成为“印钞机”。</li>
+<li>1993 年停止接受新外部资金，2005 年退还外部资金。</li>
+<li>只有员工能投资，规模约 100 亿美元。</li>
+<li>2007 年量化地震、2008 年金融危机、2020 年疫情，Medallion 都相对抗跌。</li>
+</ul>
+<p><strong>为什么能持续 30 年</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>护城河</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据</td>
+<td>自建、清洗、长期积累</td>
+</tr>
+<tr>
+<td>人才</td>
+<td>数学家/物理学家/工程师</td>
+</tr>
+<tr>
+<td>模型</td>
+<td>几千个弱信号 + 组合优化</td>
+</tr>
+<tr>
+<td>执行</td>
+<td>自建系统、低延迟、低成本</td>
+</tr>
+<tr>
+<td>资本结构</td>
+<td>员工自有资金，无赎回压力</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>持续淘汰衰减信号</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>注意：<strong>“持续 30 年”比“某一年 98%”更难</strong>。大多数量化基金活不过 5 年。</p>
+</blockquote>
+<h3>5.5 Medallion 的早期：差点做不成</h3>
+<p>Medallion 并不是一出生就会印钞。公开资料显示，1988–1990 年间它经历过明显的挣扎：</p>
+<ul>
+<li>早期的信号不够稳定，收益起伏大；</li>
+<li>团队里有人主张回到“基本面/宏观”，有人坚持“纯统计”；</li>
+<li>关键人物 Elwyn Berlekamp（信息论/编码理论学家）加入后又离开，James Ax（Axcom）也参与过早期体系；</li>
+<li>最终，<strong>“短周期 + 统计 + 高频”</strong>的路线胜出。</li>
+</ul>
+<p>这段历史的启示有三点：</p>
+<ol>
+<li><strong>量化不是“写个公式就赚钱”</strong>，前期需要大量试错；</li>
+<li><strong>路线之争比技术之争更致命</strong>——选错方向，再努力也没用；</li>
+<li><strong>活下来的基金，往往是“愿意改”的基金</strong>，而不是“一开始就对的基金”。</li>
+</ol>
+<p>西蒙斯后来回忆，早期最大的教训是“<strong>不要相信自己的直觉，要相信数据</strong>”——这句话听起来像口号，但在他们内部是“用回测结果否决老板判断”的制度。</p>
+<hr />
+<h2>6. 经典案例 B：2007 年量化地震</h2>
+<h3>6.1 背景</h3>
+<ul>
+<li>2007 年 8 月，次贷危机初现，多家量化基金被迫去杠杆。</li>
+<li>价值、动量、统计套利策略<strong>同时</strong>回撤（因为它们本质上是同一批“流动性提供”交易）。</li>
+<li>高杠杆基金被追加保证金，被迫平仓，形成“<strong>量化踩踏</strong>”。</li>
+</ul>
+<h3>6.2 文艺复兴的表现</h3>
+<ul>
+<li>据公开报道，Medallion 当年仍保持正收益或较小回撤；对外产品 RIEF 则明显受损。</li>
+<li>原因：</li>
+<li>策略分散，不依赖单一因子；</li>
+<li>风控严格，提前降杠杆；</li>
+<li>持仓周期短，能快速调整；</li>
+<li>资金结构稳定（员工资金）。</li>
+</ul>
+<h3>6.3 教训</h3>
+<blockquote>
+<p><strong>量化基金的最大风险不是“模型错”，而是“所有人同时去杠杆”。</strong></p>
+</blockquote>
+<p><strong>可操作的推论</strong>：</p>
+<ul>
+<li>不要用“回测最大回撤”当真实风险；</li>
+<li>要问“如果同行都被迫平仓，我会怎样”；</li>
+<li>杠杆要留“追加保证金”的缓冲。</li>
+</ul>
+<h3>6.4 2010 年闪崩：量化的另一面</h3>
+<p>2010 年 5 月 6 日，美股盘中暴跌近 1,000 点，随后快速反弹（“Flash Crash”）。事后监管报告指出，高频算法交易在流动性枯竭时放大了跌幅。</p>
+<p>这件事说明：</p>
+<ul>
+<li>量化在正常市场提供流动性，在极端市场<strong>可能抽走流动性</strong>；</li>
+<li>算法没有“常识”，遇到异常输入会做出机械反应；</li>
+<li>交易所的“熔断/限价”机制，是对算法的补丁。</li>
+</ul>
+<p><strong>对普通人的启示</strong>：<strong>不要用市价单在极端行情里交易</strong>。流动性消失时，你卖出的价格可能远低于预期。</p>
+<hr />
+<h2>7. 经典案例 C：RIEF 的“对外产品困境”</h2>
+<table>
+<thead>
+<tr>
+<th>产品</th>
+<th>对象</th>
+<th>策略</th>
+<th>业绩</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Medallion</td>
+<td>员工内部</td>
+<td>高频统计套利，高杠杆</td>
+<td>费前 66%、费后 39%</td>
+</tr>
+<tr>
+<td>RIEF</td>
+<td>外部机构</td>
+<td>低频股票量化，容量大</td>
+<td>长期跑输 Medallion</td>
+</tr>
+<tr>
+<td>RIDA</td>
+<td>外部机构</td>
+<td>低波动债券替代</td>
+<td>一般</td>
+</tr>
+</tbody>
+</table>
+<p><strong>原因</strong>：</p>
+<ul>
+<li>Medallion 容量小，可以高频、加杠杆、做小盘。</li>
+<li>RIEF 要装大资金，只能做低频、大盘、低杠杆，alpha 被稀释。</li>
+<li><strong>同一套方法，资金大了就失效。</strong></li>
+</ul>
+<p><strong>教训</strong>：<strong>对外产品 ≠ 旗舰基金</strong>；规模、容量、策略不同，业绩不能直接比较。</p>
+<p><strong>这也是一个行业普遍现象</strong>：很多“明星基金”的对外产品，业绩远不如自营盘。</p>
+<h3>7.1 为什么对外产品注定平庸</h3>
+<p>这不是文艺复兴“藏私”，而是数学决定的：</p>
+<ul>
+<li>自营盘可以选“容量小、赔率高”的策略（小盘、短周期、冷门市场）；</li>
+<li>对外产品要装几百亿资金，只能选“容量大、赔率低”的策略（大盘、低频、流动性好）；</li>
+<li>一旦策略被大规模复制，alpha 就被摊薄。</li>
+</ul>
+<p><strong>推论</strong>：当你看到“某量化巨头对外产品长期跑输指数”，不要惊讶——<strong>它卖的本来就不是旗舰策略</strong>。买量化产品时，要问三个问题：</p>
+<ol>
+<li>这是“自营策略”还是“容量适配后的版本”？</li>
+<li>费率是多少？超额收益能不能覆盖费率？</li>
+<li>规模多大？策略容量还有多少？</li>
+</ol>
+<hr />
+<h2>8. 经典案例 D：2021 年 IRS 税务和解</h2>
+<h3>8.1 结构：篮子期权（basket options）</h3>
+<ul>
+<li>文艺复兴通过一家开曼实体（Axcom）与投行签订“篮子期权”：</li>
+<li>投行持有股票组合；</li>
+<li>基金获得组合的经济收益；</li>
+<li>期权被记为“长期资本利得”，而不是“短期交易利润”。</li>
+<li>效果：把短期高频交易的利润，按长期资本利得税率纳税（税率差可能达 20 个百分点）。</li>
+</ul>
+<h3>8.2 争议与结果</h3>
+<ul>
+<li>IRS 认为这是“避税”，争议多年。</li>
+<li>2021 年和解，金额约 <strong>70 亿美元</strong>（公开报道）。</li>
+<li>参与的高管（包括西蒙斯）补缴税款/罚款。</li>
+</ul>
+<h3>8.3 教训</h3>
+<ul>
+<li><strong>税务结构是量化基金的重要成本</strong>；</li>
+<li>合规/税务风险可能比模型风险更大；</li>
+<li>高收益伴随高审查；</li>
+<li>对普通人：<strong>别为了省税设计复杂结构</strong>，成本可能高于收益。</li>
+</ul>
+<hr />
+<h2>9. 失败案例与局限</h2>
+<h3>9.1 早期策略不稳定（1988–1990）</h3>
+<ul>
+<li>Medallion 成立初期并非一帆风顺，曾出现回撤，团队调整模型。</li>
+<li><strong>教训</strong>：量化不是“一写就赚”，需要长期迭代。</li>
+</ul>
+<h3>9.2 RIEF 跑输</h3>
+<ul>
+<li>对外产品容量大、杠杆低，alpha 稀释。</li>
+<li><strong>教训</strong>：规模是收益的敌人。</li>
+</ul>
+<h3>9.3 模型衰减</h3>
+<ul>
+<li>市场结构变化、竞争加剧，信号会失效。</li>
+<li><strong>教训</strong>：持续研究新信号，淘汰旧信号。</li>
+</ul>
+<h3>9.4 黑箱与不透明</h3>
+<ul>
+<li>投资者难以理解风险；监管也难以穿透。</li>
+<li><strong>教训</strong>：不透明是风险溢价的一部分，也是监管风险的来源。</li>
+</ul>
+<h3>9.5 人才依赖</h3>
+<ul>
+<li>顶尖数学家/工程师流失会削弱优势；核心人物（如 Mercer/Brown）变动会影响公司。</li>
+<li><strong>教训</strong>：量化公司的资产是“人 + 数据 + 代码”，不是厂房。</li>
+</ul>
+<h3>9.6 税务/监管</h3>
+<ul>
+<li>2021 年 70 亿美元和解是典型案例。</li>
+<li><strong>教训</strong>：合规成本必须计入策略收益。</li>
+</ul>
+<h3>9.7 局限总结</h3>
+<ol>
+<li>普通人无法复制高频基础设施。</li>
+<li>策略容量有限，规模大了就失效。</li>
+<li>模型在极端行情中可能失效。</li>
+<li>高杠杆意味着尾部风险。</li>
+<li>不透明，外部人无法验证。</li>
+</ol>
+<h3>9.8 2020 年：同一家公司，两个世界</h3>
+<p>2020 年是理解文艺复兴的绝佳样本（以下为公开报道口径）：</p>
+<table>
+<thead>
+<tr>
+<th>产品</th>
+<th>2020 年表现</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Medallion（内部）</td>
+<td>约 +76%</td>
+<td>高频、短周期、高杠杆、容量小</td>
+</tr>
+<tr>
+<td>RIEF（对外）</td>
+<td>明显亏损/大幅跑输</td>
+<td>低频、大盘、低杠杆、容量大</td>
+</tr>
+</tbody>
+</table>
+<p>同一批人、同一套研究文化，业绩天差地别。<strong>这说明“业绩”不是由“公司品牌”决定的，而是由“策略容量 + 资金结构”决定的</strong>。</p>
+<p>对普通投资者的直接教训：</p>
+<ul>
+<li>不要因为“文艺复兴”四个字就买它的对外产品；</li>
+<li>要看“这个产品具体做什么策略、装多大资金”；</li>
+<li>品牌溢价，往往是负 alpha。</li>
+</ul>
+<h3>9.9 模型为什么会失效：三个原因</h3>
+<table>
+<thead>
+<tr>
+<th>原因</th>
+<th>机制</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>结构变化</td>
+<td>市场规则/参与者变了</td>
+<td>做市商制度、散户占比变化</td>
+</tr>
+<tr>
+<td>拥挤</td>
+<td>太多人用同一信号</td>
+<td>因子回撤、量化踩踏</td>
+</tr>
+<tr>
+<td>过拟合</td>
+<td>模型记住了历史噪音</td>
+<td>参数太多、样本太短</td>
+</tr>
+</tbody>
+</table>
+<p><strong>判断模型是否失效的三个信号</strong>：</p>
+<ol>
+<li>超额收益连续 6–12 个月衰减；</li>
+<li>回撤模式与历史不同（相关性变了）；</li>
+<li>同样的信号在多个市场同时失效。</li>
+</ol>
+<p><strong>应对</strong>：降杠杆 → 缩小仓位 → 重新研究 → 不要“加倍下注”证明自己。</p>
+<hr />
+<h2>10. 操作手法：它到底怎么交易</h2>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>做法</th>
+<th>关键</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选信号</td>
+<td>统计规律，不讲故事</td>
+<td>样本外验证</td>
+</tr>
+<tr>
+<td>建仓</td>
+<td>几千个仓位，分散</td>
+<td>风险中性</td>
+</tr>
+<tr>
+<td>加仓</td>
+<td>按信号强度/风险预算</td>
+<td>不情绪化</td>
+</tr>
+<tr>
+<td>杠杆</td>
+<td>低波动 + 高夏普 → 加杠杆</td>
+<td>控制尾部</td>
+</tr>
+<tr>
+<td>卖出</td>
+<td>信号消失/衰减</td>
+<td>不恋战</td>
+</tr>
+<tr>
+<td>风控</td>
+<td>波动率目标/相关性/压力测试</td>
+<td>自动降仓</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>持续研究/淘汰</td>
+<td>对抗衰减</td>
+</tr>
+</tbody>
+</table>
+<h3>10.1 “不 override 模型”的真正含义</h3>
+<ul>
+<li>不是“模型永远对”，而是“<strong>人的临时判断在统计上不如模型</strong>”。</li>
+<li>例外：极端流动性危机、模型明显失效（如数据错误）。</li>
+<li>对普通人：<strong>提前写规则，事后不改参数</strong>。</li>
+</ul>
+<h3>10.2 保密</h3>
+<ul>
+<li>文艺复兴极度保密：员工签竞业/保密协议，内部信息隔离。</li>
+<li>原因：<strong>信号一旦公开，就会被套利掉</strong>。</li>
+<li>启示：<strong>edge 是会被消耗的</strong>，别到处讲自己的策略。</li>
+</ul>
+<h3>10.3 交易台长什么样（公开描述的综合）</h3>
+<ul>
+<li>没有“盯盘喊单”的交易员，更多是<strong>监控系统 + 处理异常</strong>；</li>
+<li>大量工作在前端：数据清洗、信号研究、回测、组合优化；</li>
+<li>交易执行由算法完成，人只处理“模型没预料到的情况”；</li>
+<li>每天结束时，系统自动生成归因报告：赚的是哪个信号、亏的是哪个市场。</li>
+</ul>
+<p><strong>这和主观基金的文化完全相反</strong>：主观基金崇拜“明星”，量化基金崇拜“流程”。</p>
+<hr />
+<h2>11. 组织与商业模式：为什么是“数学家的公司”</h2>
+<table>
+<thead>
+<tr>
+<th>设计</th>
+<th>做法</th>
+<th>目的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>招聘</td>
+<td>数学、物理、天文、计算机博士</td>
+<td>找“能建模”的人，不找“会讲故事”的人</td>
+</tr>
+<tr>
+<td>文化</td>
+<td>扁平、开放、争论</td>
+<td>让好想法胜出</td>
+</tr>
+<tr>
+<td>保密</td>
+<td>严格保密、竞业协议</td>
+<td>保护信号</td>
+</tr>
+<tr>
+<td>薪酬</td>
+<td>高薪 + 基金份额</td>
+<td>留住核心人才</td>
+</tr>
+<tr>
+<td>决策</td>
+<td>模型说了算，不人工干预</td>
+<td>避免情绪化</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>不断研究新信号、淘汰旧信号</td>
+<td>对抗衰减</td>
+</tr>
+<tr>
+<td>资本</td>
+<td>员工自有资金</td>
+<td>无赎回压力</td>
+</tr>
+</tbody>
+</table>
+<h3>11.1 5/44 的费率为什么能成立</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>普通对冲基金</th>
+<th>Medallion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>管理费</td>
+<td>2%</td>
+<td>5%</td>
+</tr>
+<tr>
+<td>业绩报酬</td>
+<td>20%</td>
+<td>44%</td>
+</tr>
+<tr>
+<td>投资者</td>
+<td>外部</td>
+<td>员工</td>
+</tr>
+<tr>
+<td>赎回</td>
+<td>有</td>
+<td>无</td>
+</tr>
+</tbody>
+</table>
+<p>逻辑：<strong>如果费后还能年化 39%，投资者（员工）愿意付 44%</strong>。这本质上是“内部人把 alpha 留给自己”。</p>
+<h3>11.2 西蒙斯的名言</h3>
+<ul>
+<li>“<strong>我们不相信故事，我们相信数据。</strong>”</li>
+<li>“<strong>不要 override 模型。</strong>”</li>
+<li>“<strong>没有比更多数据更好的数据。</strong>”</li>
+<li>“<strong>我们雇的是科学家，不是华尔街的人。</strong>”</li>
+</ul>
+<h3>11.3 传承</h3>
+<ul>
+<li>西蒙斯 2010 年卸任 CEO，Peter Brown / Robert Mercer 等接手。</li>
+<li>公司从“创始人驱动”转向“委员会/系统驱动”。</li>
+<li><strong>启示</strong>：量化公司比主观基金更容易传承（因为知识在系统里），但核心人才仍是关键。</li>
+</ul>
+<hr />
+<h2>12. 他的进化史：从“基本面”到“纯统计”</h2>
+<table>
+<thead>
+<tr>
+<th>时期</th>
+<th>方法</th>
+<th>关键变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1978–1982</td>
+<td>商品/外汇，半主观</td>
+<td>发现“模型比直觉稳”</td>
+</tr>
+<tr>
+<td>1982–1988</td>
+<td>系统化交易</td>
+<td>建立数据/回测体系</td>
+</tr>
+<tr>
+<td>1988–1993</td>
+<td>Medallion 高频统计套利</td>
+<td>找到“弱信号 + 高频”模式</td>
+</tr>
+<tr>
+<td>1993–2005</td>
+<td>扩容、加杠杆、封闭</td>
+<td>容量限制显现</td>
+</tr>
+<tr>
+<td>2005–2024</td>
+<td>员工基金 + 对外低频产品</td>
+<td>双轨制</td>
+</tr>
+</tbody>
+</table>
+<p><strong>核心没变</strong>：<strong>统计规律 + 成本控制 + 分散</strong>。</p>
+<p><strong>变化的是</strong>：从“单一市场”到“多市场”，从“小资金”到“大平台”，从“个人”到“组织”。</p>
+<h3>12.1 他为什么放弃基本面</h3>
+<p>西蒙斯早年也试过“研究公司、判断宏观”，但结论是：</p>
+<ul>
+<li>基本面判断<strong>难以验证</strong>（一个观点可以争论十年）；</li>
+<li>基本面<strong>无法高频复制</strong>（一年只有几次机会）；</li>
+<li>基本面<strong>依赖个人</strong>（换个人就不行）。</li>
+</ul>
+<p>而统计信号可以：</p>
+<ul>
+<li>用数据验证（样本内/样本外）；</li>
+<li>高频复制（每天几万次）；</li>
+<li>由系统执行（不依赖某个人）。</li>
+</ul>
+<p><strong>这是一个根本性的选择</strong>：他要的不是“更聪明”，而是“<strong>更可复制</strong>”。这也是所有量化机构的底层逻辑。</p>
+<h3>12.2 他晚年怎么看量化</h3>
+<p>公开访谈中，西蒙斯反复表达过几个观点（意译）：</p>
+<ul>
+<li><strong>市场会越来越有效</strong>，简单策略会先失效；</li>
+<li><strong>数据和研究</strong>是唯一可持续的优势；</li>
+<li><strong>不要把量化神秘化</strong>，它就是“科学方法 + 工程”；</li>
+<li><strong>运气很重要</strong>，但长期看，系统会胜出。</li>
+</ul>
+<p>他还多次强调：<strong>“我们不是靠预测，我们是靠概率。”</strong> 这句话值得所有投资者记住——你不需要知道明天涨跌，你只需要在“赔率有利”时下注，并控制好仓位。</p>
+<hr />
+<h2>13. 争议、误解与局限</h2>
+<table>
+<thead>
+<tr>
+<th>争议/误解</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>西蒙斯有个“神秘公式”</td>
+<td>没有单一公式，是几千个弱信号 + 工程体系</td>
+</tr>
+<tr>
+<td>量化 = 稳赚</td>
+<td>2007 量化地震、模型失效都会亏</td>
+</tr>
+<tr>
+<td>Medallion 谁都能买</td>
+<td>1993 年后不对外，2005 年清退外部资金</td>
+</tr>
+<tr>
+<td>高收益靠“内幕”</td>
+<td>靠数据/统计/执行；但税务结构有争议</td>
+</tr>
+<tr>
+<td>量化 = 高频</td>
+<td>量化包括低频因子、中频统计套利</td>
+</tr>
+<tr>
+<td>普通人能复制</td>
+<td>基础设施、数据、人才都不可复制</td>
+</tr>
+</tbody>
+</table>
+<h3>局限</h3>
+<ol>
+<li><strong>容量</strong>：策略容量有限，规模大了就失效。</li>
+<li><strong>成本</strong>：高频对成本极度敏感。</li>
+<li><strong>拥挤</strong>：同行多了，alpha 衰减。</li>
+<li><strong>模型风险</strong>：极端行情/结构变化会失效。</li>
+<li><strong>杠杆</strong>：放大尾部风险。</li>
+<li><strong>不透明</strong>：外部人无法验证。</li>
+</ol>
+<h3>13.1 一个绕不开的争议：量化是否加剧了市场波动</h3>
+<table>
+<thead>
+<tr>
+<th>观点</th>
+<th>论据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>量化提供流动性</td>
+<td>做市/套利缩小价差，降低交易成本</td>
+</tr>
+<tr>
+<td>量化放大波动</td>
+<td>同质化策略在危机时同时平仓（2007、2010 闪崩）</td>
+</tr>
+<tr>
+<td>量化提高效率</td>
+<td>价格更快反映信息</td>
+</tr>
+<tr>
+<td>量化造成不公</td>
+<td>速度优势/数据优势，普通投资者处于劣势</td>
+</tr>
+</tbody>
+</table>
+<p><strong>比较平衡的看法</strong>：量化在“正常时期”提供流动性，在“危机时期”可能抽走流动性。<strong>它不是天使，也不是恶魔，而是一种会改变市场结构的技术</strong>。</p>
+<p>对普通人的含义：<strong>不要假设“流动性永远在”</strong>。极端行情下，你看到的买价可能瞬间消失。</p>
+<hr />
+<h2>14. 普通人可操作版</h2>
+<h3>14.1 能学的</h3>
+<ul>
+<li><strong>用数据说话</strong>：不要只听故事，看数字、看回测、看样本外。</li>
+<li><strong>分散</strong>：不要押一个信号，多个不相关策略组合。</li>
+<li><strong>成本意识</strong>：手续费、滑点、税，会吃掉大部分收益。</li>
+<li><strong>纪律</strong>：提前写规则，按规则执行，不情绪化。</li>
+<li><strong>持续迭代</strong>：市场在变，策略会衰减。</li>
+</ul>
+<h3>14.2 不能学的</h3>
+<ul>
+<li><strong>高频交易</strong>：需要低延迟、交易所托管、海量数据、顶尖团队。</li>
+<li><strong>高杠杆</strong>：普通人没有风控系统，杠杆会爆仓。</li>
+<li><strong>几千个信号</strong>：没有数据、算力、人才，做不出来。</li>
+<li><strong>内部基金结构</strong>：你没有“只管理自己钱”的资本。</li>
+</ul>
+<h3>14.3 一个普通人版的“量化思维”流程</h3>
+<ol>
+<li>选一个简单的规则（如 200 日均线、动量、低估值）。</li>
+<li>用历史数据回测，注意<strong>幸存者偏差、前视偏差、交易成本</strong>。</li>
+<li>样本外测试，至少 3–5 年。</li>
+<li>小资金实盘，记录滑点。</li>
+<li>如果 1 年后跑不赢指数，放弃。</li>
+<li>不要加杠杆，不要频繁改参数。</li>
+</ol>
+<h3>14.4 回测的七个坑</h3>
+<table>
+<thead>
+<tr>
+<th>坑</th>
+<th>表现</th>
+<th>对策</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前视偏差</td>
+<td>用了未来数据</td>
+<td>严格按时间点</td>
+</tr>
+<tr>
+<td>幸存者偏差</td>
+<td>只回测活下来的公司</td>
+<td>用全样本/退市数据</td>
+</tr>
+<tr>
+<td>过拟合</td>
+<td>参数调到完美</td>
+<td>样本外、简单模型</td>
+</tr>
+<tr>
+<td>忽略成本</td>
+<td>回测收益虚高</td>
+<td>加手续费/滑点</td>
+</tr>
+<tr>
+<td>数据挖掘</td>
+<td>试了 1000 个策略，挑最好的</td>
+<td>多重检验校正</td>
+</tr>
+<tr>
+<td>制度变化</td>
+<td>用旧规则套新市场</td>
+<td>分时段检验</td>
+</tr>
+<tr>
+<td>流动性假设</td>
+<td>假设能按收盘价成交</td>
+<td>用成交量/冲击模型</td>
+</tr>
+</tbody>
+</table>
+<h3>14.5 分资金规模的方案</h3>
+<table>
+<thead>
+<tr>
+<th>资金</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&lt; 50 万</td>
+<td>宽基指数定投；不碰量化策略</td>
+</tr>
+<tr>
+<td>50–500 万</td>
+<td>核心指数 + 因子 ETF（价值/动量/质量）；小仓位试规则</td>
+</tr>
+<tr>
+<td>&gt; 500 万</td>
+<td>可配置量化私募/公募（看费率、容量、回撤）；仍以指数为核心</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>因子 ETF 是普通人“最接近量化”的工具：低成本、透明、可分散。</p>
+</blockquote>
+<h3>14.6 一个“量化式”检查清单</h3>
+<ul>
+<li>[ ] 我的信号有经济逻辑吗？</li>
+<li>[ ] 样本外验证了吗？</li>
+<li>[ ] 成本算进去了吗？</li>
+<li>[ ] 有没有前视/幸存者偏差？</li>
+<li>[ ] 我是不是试了太多参数？</li>
+<li>[ ] 策略容量多大？</li>
+<li>[ ] 失效信号是什么？</li>
+<li>[ ] 我有没有用杠杆？</li>
+<li>[ ] 极端行情会怎样？</li>
+<li>[ ] 我能不能坚持 1 年不改规则？</li>
+</ul>
+<h3>14.7 普通人最容易犯的三个量化错误</h3>
+<p><strong>错误一：把“回测好看”当成“未来会赚”。</strong></p>
+<p>回测是“在已知答案的情况下做题”。你调了 50 次参数，找到一条漂亮的曲线——那不是策略，那是<strong>对历史的记忆</strong>。正确做法是：先定规则，再看结果；样本外验证；参数越少越好。</p>
+<p><strong>错误二：忽略成本和税。</strong></p>
+<p>一个年换手 300% 的策略，光交易成本就可能吃掉 2%–3%，再加上税，超额收益所剩无几。<strong>先算成本，再谈 alpha。</strong></p>
+<p><strong>错误三：用杠杆放大“还没验证的优势”。</strong></p>
+<p>杠杆只放大结果，不创造优势。如果策略本身期望值为负，杠杆只会让你更快破产。</p>
+<h3>14.8 一个更现实的“半量化”方案</h3>
+<p>普通人不必写代码，也能用“半量化”：</p>
+<ol>
+<li>选 3–5 个<strong>有逻辑的因子</strong>（低估值、高 ROE、动量、低波动）；</li>
+<li>用<strong>指数基金/因子 ETF</strong> 表达，而不是自己选股；</li>
+<li>每年再平衡一次，<strong>不做择时</strong>；</li>
+<li>记录每年的收益/回撤，和基准比较；</li>
+<li>连续 3 年跑输，就回到宽基指数。</li>
+</ol>
+<p>这不是“量化交易”，而是“<strong>量化的纪律</strong>”——用规则约束自己，而不是用模型预测市场。它不会让你一年翻倍，但能让你在十年里少犯那些“致命的、可以避免的”错误。</p>
+<h3>14.9 一个自测：你有没有“量化思维”</h3>
+<p>回答下面 8 个问题，答“是”得 1 分：</p>
+<ol>
+<li>我做决策前会看数据，而不是只看新闻标题。</li>
+<li>我会把“成本/税”算进收益。</li>
+<li>我有书面的买入/卖出规则。</li>
+<li>我不会因为一次亏损就改规则。</li>
+<li>我分散在多个不相关的资产/策略。</li>
+<li>我知道自己策略的“失效条件”。</li>
+<li>我不用杠杆做没验证过的事。</li>
+<li>我每年复盘，并记录“赚的是逻辑还是运气”。</li>
+</ol>
+<p><strong>6 分以上</strong>：你有基本的量化纪律。<br />
+<strong>3–5 分</strong>：知道概念，但执行不够。<br />
+<strong>0–2 分</strong>：你更接近“凭感觉交易”，先补纪律，别学模型。</p>
+<hr />
+<h2>15. 关键金句（25 条）</h2>
+<ol>
+<li>我们不相信故事，我们相信数据。</li>
+<li>不要 override 模型。</li>
+<li>没有比更多数据更好的数据。</li>
+<li>市场里没有“永远有效”的规律。</li>
+<li>每个信号都很弱，但组合起来很强。</li>
+<li>成本是高频交易的生死线。</li>
+<li>规模是收益的敌人。</li>
+<li>我们不预测，我们统计。</li>
+<li>模型会失效，所以要不断迭代。</li>
+<li>风控不是限制收益，是保证生存。</li>
+<li>招聘要招“能解决问题的人”，不是“会讲故事的人”。</li>
+<li>数学、物理、计算机，比金融更接近真相。</li>
+<li>不要因为一次成功就觉得自己懂了市场。</li>
+<li>回测很容易骗自己。</li>
+<li>样本外测试才是真的。</li>
+<li>杠杆放大优势，也放大错误。</li>
+<li>保密是策略的一部分。</li>
+<li>税收/合规可能比模型更致命。</li>
+<li>长期看，市场会变得更有效，优势会衰减。</li>
+<li>投资是一场工程，不是一场赌博。</li>
+<li>大数定律，是量化唯一的信仰。</li>
+<li>不要和成本作对。</li>
+<li>信号会衰减，纪律不能衰减。</li>
+<li>数据脏，结论就脏。</li>
+<li>活下来，才有复利。</li>
+<li>不要用“我觉得”对抗“数据显示”。</li>
+<li>回测是地图，不是领土。</li>
+<li>简单模型 + 严格执行 &gt; 复杂模型 + 随意干预。</li>
+<li>你的优势，必须能被解释；不能被解释的收益，通常是运气或风险。</li>
+<li>长期主义在量化里，就是“持续迭代，不换赛道”。</li>
+</ol>
+<hr />
+<h2>16. 延伸阅读</h2>
+<ul>
+<li>《The Man Who Solved the Market》（Gregory Zuckerman）</li>
+<li>文艺复兴官方资料/公开访谈</li>
+<li>量化投资经典教材（统计套利、因子、回测）</li>
+<li>2007 年量化地震相关研究</li>
+<li>2021 年 IRS 篮子期权案公开报道</li>
+</ul>
+<hr />
+<h2>17. 一页纸总结</h2>
+<blockquote>
+<p>如果只能记一句话：<strong>他不猜市场，他只是把“概率 + 成本 + 纪律”做到工业级。</strong></p>
+</blockquote>
+<ol>
+<li><strong>赚什么</strong>：统计规律，不是企业成长或宏观判断。</li>
+<li><strong>怎么赚</strong>：海量数据 → 几千个弱信号 → 组合优化 → 低成本执行 → 高杠杆放大。</li>
+<li><strong>核心公式</strong>：收益 ≈ 夏普 × 目标波动；容量 ≈ 可交易金额 × 冲击容忍 / 换手。</li>
+<li><strong>护城河</strong>：数据、人才、模型、执行、资本结构。</li>
+<li><strong>容量</strong>：Medallion 封闭，因为策略容量有限；对外产品跑不过内部基金。</li>
+<li><strong>风险</strong>：模型失效、拥挤、杠杆、监管/税务。</li>
+<li><strong>组织</strong>：数学家/物理学家/工程师，扁平、保密、高激励、5/44 费率。</li>
+<li><strong>失败</strong>：早期不稳定、RIEF 跑输、模型衰减、70 亿美元税务和解。</li>
+<li><strong>普通人</strong>：学数据思维、成本意识、纪律；不要学高频和高杠杆。</li>
+<li><strong>一句话</strong>：他不猜市场，他只是把“概率 + 成本 + 纪律”做到极致。</li>
+</ol>
+<hr />
+<blockquote>
+<p><strong>数据说明</strong>：本文业绩、规模、案例来自公开研究、媒体报端与公司资料，部分为量级估算或“公开研究口径”；算例为示意，非真实产品数据。本文不构成投资建议。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="22_people_wiki_022.html">← 索罗斯深度版：反身性、泡沫与“下重手”</a></span><span><a href="22_people_wiki_024.html">达里奥深度版：把宏观做成一台机器 →</a></span></div></main>
+</div></body></html>

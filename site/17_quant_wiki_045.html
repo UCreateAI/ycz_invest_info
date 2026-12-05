@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>08-02 · 关键回测结果索引（真实数字） · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<ul>
+<li><a href="17_quant_wiki_000.html">AI 量化对冲基金知识库</a></li>
+<li><a href="17_quant_wiki_001.html">00 · 学习地图与能力模型</a></li>
+<li><a href="17_quant_wiki_002.html">01-00 · 量化对冲基金到底是什么</a></li>
+<li><a href="17_quant_wiki_003.html">01-01 · 全球资产 × 策略家族一张图</a></li>
+<li><a href="17_quant_wiki_004.html">01-02 · 模型家族地图：从线性回归到 LLM Agent</a></li>
+<li><a href="17_quant_wiki_005.html">01-03 · 从想法到实盘的十二道闸门</a></li>
+<li><a href="17_quant_wiki_006.html">01-04 · 知识图谱与术语表</a></li>
+<li><a href="17_quant_wiki_007.html">02-00 · 全球宏观四象限：增长、通胀、利率、流动性</a></li>
+<li><a href="17_quant_wiki_008.html">02-01 · 国家、地缘政治、行业轮动与产业链</a></li>
+<li><a href="17_quant_wiki_009.html">02-02 · 九类资产适用手册</a></li>
+<li><a href="17_quant_wiki_010.html">02-03 · 跨资产相关性、Regime 与危机传导</a></li>
+<li><a href="17_quant_wiki_011.html">02-04 · 全球数据地图与宏观案例复盘</a></li>
+<li><a href="17_quant_wiki_012.html">03-00 · 策略选择决策树 + 多因子选股</a></li>
+<li><a href="17_quant_wiki_013.html">03-01 · 趋势跟踪、时序动量与 CTA</a></li>
+<li><a href="17_quant_wiki_014.html">03-02 · 统计套利：配对、协整、OU 与 PCA</a></li>
+<li><a href="17_quant_wiki_015.html">03-03 · 事件驱动、文本信号、期权波动率与尾部</a></li>
+<li><a href="17_quant_wiki_016.html">03-04 · 做市、高频与订单簿</a></li>
+<li><a href="17_quant_wiki_017.html">03-05 · 机器学习、深度学习、强化学习与 LLM Agent</a></li>
+<li><a href="17_quant_wiki_018.html">03-06 · 策略适用性矩阵与负结果博物馆</a></li>
+<li><a href="17_quant_wiki_019.html">04-00 · 资产配置第一性原理、仓位与凯利</a></li>
+<li><a href="17_quant_wiki_020.html">04-01 · 组合优化 20 法：从均值方差到 HRP</a></li>
+<li><a href="17_quant_wiki_021.html">04-02 · 17 种风险度量、回撤控制与熔断</a></li>
+<li><a href="17_quant_wiki_022.html">04-03 · 压力测试、尾部风险、交易成本与容量</a></li>
+<li><a href="17_quant_wiki_023.html">04-04 · 组合层真实案例复盘</a></li>
+<li><a href="17_quant_wiki_024.html">05-00 · 评估总纲与收益/风险指标</a></li>
+<li><a href="17_quant_wiki_025.html">05-01 · 回测偏差、PIT 与前视审计</a></li>
+<li><a href="17_quant_wiki_026.html">05-02 · DSR、PBO 与多重检验：怎么判断“不是运气”</a></li>
+<li><a href="17_quant_wiki_027.html">05-03 · 稳健性三件套、准入评级、晋级与归因</a></li>
+<li><a href="17_quant_wiki_028.html">05-04 · 负结果的价值、模型葬礼与退役流程</a></li>
+<li><a href="17_quant_wiki_029.html">06-00 · AI 原生基金：组织、五闭环、权限与自治</a></li>
+<li><a href="17_quant_wiki_030.html">06-01 · 七层架构与接口契约</a></li>
+<li><a href="17_quant_wiki_031.html">06-02 · Agent 角色手册与多智能体协作模式</a></li>
+<li><a href="17_quant_wiki_032.html">06-03 · Prompt、记忆、工具、评测与重放</a></li>
+<li><a href="17_quant_wiki_033.html">06-04 · 数据工程、特征商店、因子工厂、模型工厂</a></li>
+<li><a href="17_quant_wiki_034.html">06-05 · 执行 OMS、监控运维、合规审计</a></li>
+<li><a href="17_quant_wiki_035.html">06-06 · AI Worker 时代的人机分工与 90 天落地路线</a></li>
+<li><a href="17_quant_wiki_036.html">07-00 · 四周模拟营：用 1000 万虚拟资金跑一遍基金全流程</a></li>
+<li><a href="17_quant_wiki_037.html">07-01 · 第 1 周：看懂一个策略</a></li>
+<li><a href="17_quant_wiki_038.html">07-02 · 第 2 周：跑通一次可复现回测</a></li>
+<li><a href="17_quant_wiki_039.html">07-03 · 第 3 周：组合构建与风控</a></li>
+<li><a href="17_quant_wiki_040.html">07-04 · 第 4 周：投委会答辩</a></li>
+<li><a href="17_quant_wiki_041.html">07-05 · 基金一日运行 + 危机周演习</a></li>
+<li><a href="17_quant_wiki_042.html">07-06 · 能力自评表与下一步</a></li>
+<li><a href="17_quant_wiki_043.html">08-00 · 项目全景：每个目录在基金里的位置</a></li>
+<li><a href="17_quant_wiki_044.html">08-01 · 数据、模型、策略资产清单</a></li>
+<li><a class="cur" href="17_quant_wiki_045.html">08-02 · 关键回测结果索引（真实数字）</a></li>
+<li><a href="17_quant_wiki_046.html">08-03 · 运行手册、复现路径与已知坑</a></li>
+<li><a href="17_quant_wiki_047.html">09-00 · 文献地图与 30 篇必读</a></li>
+<li><a href="17_quant_wiki_048.html">09-01 · arXiv 检索、下载与精读模板</a></li>
+<li><a href="17_quant_wiki_049.html">09-02 · 经典书单、课程、数据源与工具</a></li>
+<li><a href="17_quant_wiki_050.html">10-00 · 公式与指标速查</a></li>
+<li><a href="17_quant_wiki_051.html">10-01 · 检查清单合集（可打印）</a></li>
+<li><a href="17_quant_wiki_052.html">10-02 · 面试题、模板与演练</a></li>
+<li><a href="17_quant_wiki_053.html">11-00 · 自上而下总框架：从全球宏观到基金组合</a></li>
+<li><a href="17_quant_wiki_054.html">11-01 · 全球增长与通胀：nowcast、surprise 与 regime 打分</a></li>
+<li><a href="17_quant_wiki_055.html">11-02 · 利率、收益率曲线与流动性：资产的“重力”</a></li>
+<li><a href="17_quant_wiki_056.html">11-03 · 汇率、资本流动与全球美元周期</a></li>
+<li><a href="17_quant_wiki_057.html">11-04 · 国家筛选：六张表、打分卡与可交易性</a></li>
+<li><a href="17_quant_wiki_058.html">11-05 · 行业轮动与产业链：从景气到瓶颈</a></li>
+<li><a href="17_quant_wiki_059.html">11-06 · 地缘政治事件图谱：从新闻到仓位</a></li>
+<li><a href="17_quant_wiki_060.html">11-07 · 战略配置 SAA 与战术偏离 TAA：从观点到权重</a></li>
+<li><a href="17_quant_wiki_061.html">11-08 · Regime 与策略匹配：什么市场用什么策略</a></li>
+<li><a href="17_quant_wiki_062.html">11-09 · 自上而下组合案例：从 2026 全球判断到 1000 万组合</a></li>
+<li><a href="17_quant_wiki_063.html">11-10 · 自上而下检查清单、数据字典与决策日志</a></li>
+<li><a href="17_quant_wiki_064.html">12-00 · 自下而上总框架：从数据/代码到基金</a></li>
+<li><a href="17_quant_wiki_065.html">12-01 · 数据管线实战：market.db、PIT 与数据证书</a></li>
+<li><a href="17_quant_wiki_066.html">12-02 · 因子研究实战：从表达式到 IC 报告</a></li>
+<li><a href="17_quant_wiki_067.html">12-03 · 模型训练实战：LightGBM、标签、走前验证与模型注册</a></li>
+<li><a href="17_quant_wiki_068.html">12-04 · 回测引擎实战：撮合、费用、T+1 与对账</a></li>
+<li><a href="17_quant_wiki_069.html">12-05 · 组合优化实战：从信号到权重与约束</a></li>
+<li><a href="17_quant_wiki_070.html">12-06 · 风险引擎实战：限额、预检、熔断与压力测试</a></li>
+<li><a href="17_quant_wiki_071.html">12-07 · 执行 OMS 实战：订单生命周期、切片与对账</a></li>
+<li><a href="17_quant_wiki_072.html">12-08 · Agent 编排实战：FundCycle、DAG、调度器与工具权限</a></li>
+<li><a href="17_quant_wiki_073.html">12-09 · 基金模拟实战：组织、多模型、资本分配与赛季</a></li>
+<li><a href="17_quant_wiki_074.html">12-10 · 从模型到基金：一个模型的“成人礼”</a></li>
+<li><a href="17_quant_wiki_075.html">12-11 · 自下而上检查清单：代码、复现、测试与发布</a></li>
+<li><a href="17_quant_wiki_076.html">13-00 · 盈利策略与模型实战榜（先读这页）</a></li>
+<li><a href="17_quant_wiki_077.html">13-01 · 资产实战手册：每类资产到底怎么赚钱</a></li>
+<li><a href="17_quant_wiki_078.html">13-02 · 策略卡：18 个值得先研究的盈利策略</a></li>
+<li><a href="17_quant_wiki_079.html">13-03 · 模型卡：从线性回归到 LLM Agent，哪些模型真的能赚钱</a></li>
+<li><a href="17_quant_wiki_080.html">13-04 · 组合配方：为什么“拼起来”比“选最强”更赚钱</a></li>
+<li><a href="17_quant_wiki_081.html">13-05 · 风险与失败手册：先想清楚怎么亏，再想怎么赚</a></li>
+<li><a href="17_quant_wiki_082.html">13-06 · 运行手册：从回测到模拟盘，怎么跑、怎么复现</a></li>
+<li><a href="17_quant_wiki_083.html">13-07 · 数字审计：同一策略为什么会有三个收益？</a></li>
+<li><a href="17_quant_wiki_084.html">14 · 自有资金量化闭环</a></li>
+<li><a href="17_quant_wiki_085.html">14-00 · 自有资金闭环：定义、六环与七个常见错误</a></li>
+<li><a href="17_quant_wiki_086.html">14-01 · 资金分层、生存线与回撤承受力</a></li>
+<li><a href="17_quant_wiki_087.html">14-02 · 账户、券商与权限：自有资金的基础设施</a></li>
+<li><a href="17_quant_wiki_088.html">14-03 · 现金、流动性与资金效率</a></li>
+<li><a href="17_quant_wiki_089.html">14-04 · 杠杆、融资与资金成本</a></li>
+<li><a href="17_quant_wiki_090.html">14-05 · 税务、成本基准与盈亏台账</a></li>
+<li><a href="17_quant_wiki_091.html">14-06 · 绩效衡量：TWR、MWR 与机会成本</a></li>
+<li><a href="17_quant_wiki_092.html">14-07 · 个人风控与心理：人是最脆弱的环节</a></li>
+<li><a href="17_quant_wiki_093.html">14-08 · 小资金执行：成本、时点与故障处理</a></li>
+<li><a href="17_quant_wiki_094.html">14-09 · 法律边界：自有资金 vs 代客理财</a></li>
+<li><a href="17_quant_wiki_095.html">14-10 · 日常运行手册与复盘节奏</a></li>
+<li><a href="17_quant_wiki_096.html">14-11 · 从自有资金到家族办公室 / 私募基金</a></li>
+<li><a href="17_quant_wiki_097.html">14-12 · 知识缺口清单与补齐路线</a></li>
+<li><a href="17_quant_wiki_098.html">14-13 · 一页纸速查（打印版）</a></li>
+<li><a href="17_quant_wiki_099.html">14 · 模板使用说明</a></li>
+<li><a href="17_quant_wiki_100.html">月度报告模板（YYYY-MM）</a></li>
+</ul></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">17 · 量化基金知识库　·　第 46/101 篇　·　专题文库：ai_quant_fund_know/08_project/02_backtest_index.md</div><h1>08-02 · 关键回测结果索引（真实数字）</h1>
+<blockquote>
+<p>这一章是“查数”的地方：<strong>哪个报告有什么数字、什么口径、能怎么用。</strong><br />
+所有数字来自本项目报告，默认扣费/T+1/含约束；不同系列不可直接横比。</p>
+</blockquote>
+<hr />
+<h2>1. 模型总排名</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/doc/models_eval/08_模型排名总榜.md</code></p>
+<ul>
+<li>104 个模型/配置；</li>
+<li>综合分 = 40×min(Sharpe/2,1) + 25×clamp((0.35−|MDD|)/0.30) + 20×正窗 + 15×min(年化/30%,1)；</li>
+<li>治理：A=0、B=6、C=11。</li>
+</ul>
+<h3>Top 10（节选）</h3>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th style="text-align: right;">综合分</th>
+<th>准入</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>债券×股 50/50</td>
+<td style="text-align: right;">+9.4%</td>
+<td style="text-align: right;">2.04</td>
+<td style="text-align: right;">2.7%</td>
+<td style="text-align: right;">89.7</td>
+<td>未建卡</td>
+</tr>
+<tr>
+<td>债券 B3 定尺 3%</td>
+<td style="text-align: right;">+6.0%</td>
+<td style="text-align: right;">1.65</td>
+<td style="text-align: right;">3.7%</td>
+<td style="text-align: right;">76.0</td>
+<td>未建卡</td>
+</tr>
+<tr>
+<td>sm_tsmom_l60</td>
+<td style="text-align: right;">+26.4%</td>
+<td style="text-align: right;">1.42</td>
+<td style="text-align: right;">18.4%</td>
+<td style="text-align: right;">75.5</td>
+<td>B</td>
+</tr>
+<tr>
+<td>债券 B2 定尺 3%</td>
+<td style="text-align: right;">+10.5%</td>
+<td style="text-align: right;">1.66</td>
+<td style="text-align: right;">9.8%</td>
+<td style="text-align: right;">74.4</td>
+<td>未建卡</td>
+</tr>
+<tr>
+<td>债券 B2 曲线轮动</td>
+<td style="text-align: right;">+7.2%</td>
+<td style="text-align: right;">1.40</td>
+<td style="text-align: right;">6.4%</td>
+<td style="text-align: right;">70.4</td>
+<td>未建卡</td>
+</tr>
+<tr>
+<td>BroadUniverse MLP/MV T50</td>
+<td style="text-align: right;">+13.8%</td>
+<td style="text-align: right;">1.03</td>
+<td style="text-align: right;">12.6%</td>
+<td style="text-align: right;">66.1</td>
+<td>未建卡</td>
+</tr>
+<tr>
+<td>mt_lgbm_a158_cd5</td>
+<td style="text-align: right;">+39.6%</td>
+<td style="text-align: right;">1.29</td>
+<td style="text-align: right;">29.6%</td>
+<td style="text-align: right;">65.3</td>
+<td>C</td>
+</tr>
+<tr>
+<td>BroadUniverse MLP/RP T5</td>
+<td style="text-align: right;">+15.9%</td>
+<td style="text-align: right;">1.02</td>
+<td style="text-align: right;">15.4%</td>
+<td style="text-align: right;">64.8</td>
+<td>未建卡</td>
+</tr>
+<tr>
+<td>hier_b35m_resmlp</td>
+<td style="text-align: right;">+15.6%</td>
+<td style="text-align: right;">0.97</td>
+<td style="text-align: right;">14.0%</td>
+<td style="text-align: right;">64.8</td>
+<td>B</td>
+</tr>
+<tr>
+<td>债券 B2E3 固定杠杆</td>
+<td style="text-align: right;">+20.0%</td>
+<td style="text-align: right;">1.29</td>
+<td style="text-align: right;">20.0%</td>
+<td style="text-align: right;">63.3</td>
+<td>未建卡</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. A 股多因子</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/doc/backtest/2026-11-17_多因子选股13_全指标总表.md</code></p>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">累计</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th style="text-align: right;">月度胜率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LightGBM 多因子融合</td>
+<td style="text-align: right;">+64.6%</td>
+<td style="text-align: right;">+13.3%</td>
+<td style="text-align: right;">0.87</td>
+<td style="text-align: right;">14.0%</td>
+<td style="text-align: right;">55.1%</td>
+</tr>
+<tr>
+<td>低波/低振幅</td>
+<td style="text-align: right;">+47.2%</td>
+<td style="text-align: right;">+10.2%</td>
+<td style="text-align: right;">0.77</td>
+<td style="text-align: right;">14.1%</td>
+<td style="text-align: right;">53.1%</td>
+</tr>
+<tr>
+<td>价值+质量</td>
+<td style="text-align: right;">+34.6%</td>
+<td style="text-align: right;">+7.8%</td>
+<td style="text-align: right;">0.52</td>
+<td style="text-align: right;">15.6%</td>
+<td style="text-align: right;">51.0%</td>
+</tr>
+<tr>
+<td>沪深300</td>
+<td style="text-align: right;">+6.7%</td>
+<td style="text-align: right;">+1.7%</td>
+<td style="text-align: right;">0.10</td>
+<td style="text-align: right;">24.8%</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 33 策略工程</h2>
+<p><strong>目录</strong>：<code>ai_invest/ai_trading/doc/backtest/2026-11-17_多因子选股*.md</code></p>
+<ul>
+<li>53 个因子；</li>
+<li>33 策略；</li>
+<li>4 窗 walk-forward；</li>
+<li>统一 T+1/费用/涨跌停/停牌/ADV。</li>
+</ul>
+<hr />
+<h2>4. 历史基金 28 策略</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/doc/backtest/2026-11-17_历史基金思想_全球资产_4年回测_总表.md</code></p>
+<h3>最佳</h3>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>thorp_pairs</td>
+<td style="text-align: right;">+15.2%</td>
+<td style="text-align: right;">1.52</td>
+<td style="text-align: right;">7.4%</td>
+<td>配对有效</td>
+</tr>
+<tr>
+<td>taleb_barbell</td>
+<td style="text-align: right;">+6.3%</td>
+<td style="text-align: right;">1.40</td>
+<td style="text-align: right;">3.8%</td>
+<td>尾部保护</td>
+</tr>
+<tr>
+<td>browne_permanent</td>
+<td style="text-align: right;">+12.8%</td>
+<td style="text-align: right;">1.38</td>
+<td style="text-align: right;">8.6%</td>
+<td>永久组合</td>
+</tr>
+<tr>
+<td>moreira_muir_vol</td>
+<td style="text-align: right;">+16.5%</td>
+<td style="text-align: right;">1.33</td>
+<td style="text-align: right;">13.7%</td>
+<td>波动率管理</td>
+</tr>
+<tr>
+<td>bridgewater_risk_parity</td>
+<td style="text-align: right;">+12.0%</td>
+<td style="text-align: right;">1.30</td>
+<td style="text-align: right;">8.0%</td>
+<td>风险平价</td>
+</tr>
+<tr>
+<td>antonacci_gem</td>
+<td style="text-align: right;">+18.9%</td>
+<td style="text-align: right;">1.29</td>
+<td style="text-align: right;">19.1%</td>
+<td>双动量</td>
+</tr>
+<tr>
+<td>dalio_all_weather</td>
+<td style="text-align: right;">+9.1%</td>
+<td style="text-align: right;">0.93</td>
+<td style="text-align: right;">11.7%</td>
+<td>全天候</td>
+</tr>
+</tbody>
+</table>
+<h3>最差</h3>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>教训</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>oneil_canslim</td>
+<td style="text-align: right;">−4.7%</td>
+<td style="text-align: right;">−0.17</td>
+<td style="text-align: right;">34.4%</td>
+<td>美股规则不能照搬</td>
+</tr>
+<tr>
+<td>minervini_sepa</td>
+<td style="text-align: right;">−8.3%</td>
+<td style="text-align: right;">−0.20</td>
+<td style="text-align: right;">47.4%</td>
+<td>周频突破成本高</td>
+</tr>
+<tr>
+<td>residual_momentum</td>
+<td style="text-align: right;">−5.0%</td>
+<td style="text-align: right;">−0.32</td>
+<td style="text-align: right;">30.3%</td>
+<td>A 股失效</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>5. 全球资产 Type-1（25 策略）</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/doc/backtest/2026-11-17_全球资产Type1_07_全策略总表_4年回测.md</code></p>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>real_yield_gold</td>
+<td style="text-align: right;">+14.2%</td>
+<td style="text-align: right;">1.66</td>
+<td style="text-align: right;">7.5%</td>
+</tr>
+<tr>
+<td>dollar_em_transmission</td>
+<td style="text-align: right;">+13.6%</td>
+<td style="text-align: right;">1.26</td>
+<td style="text-align: right;">11.3%</td>
+</tr>
+<tr>
+<td>inflation_commodity</td>
+<td style="text-align: right;">+9.9%</td>
+<td style="text-align: right;">1.20</td>
+<td style="text-align: right;">14.3%</td>
+</tr>
+<tr>
+<td>curve_steepener_banks</td>
+<td style="text-align: right;">+9.6%</td>
+<td style="text-align: right;">1.10</td>
+<td style="text-align: right;">12.1%</td>
+</tr>
+<tr>
+<td>credit_risk_appetite</td>
+<td style="text-align: right;">+9.7%</td>
+<td style="text-align: right;">1.07</td>
+<td style="text-align: right;">14.8%</td>
+</tr>
+<tr>
+<td>pmi_industry_rotation</td>
+<td style="text-align: right;">+9.0%</td>
+<td style="text-align: right;">0.81</td>
+<td style="text-align: right;">14.4%</td>
+</tr>
+<tr>
+<td>copper_gold_cycle</td>
+<td style="text-align: right;">+11.5%</td>
+<td style="text-align: right;">1.04</td>
+<td style="text-align: right;">14.9%</td>
+</tr>
+<tr>
+<td>dual_momentum_global</td>
+<td style="text-align: right;">+17.8%</td>
+<td style="text-align: right;">1.34</td>
+<td style="text-align: right;">11.0%</td>
+</tr>
+<tr>
+<td>barbell_tail</td>
+<td style="text-align: right;">+8.3%</td>
+<td style="text-align: right;">1.38</td>
+<td style="text-align: right;">4.6%</td>
+</tr>
+<tr>
+<td>vol_target_spy</td>
+<td style="text-align: right;">+12.7%</td>
+<td style="text-align: right;">1.18</td>
+<td style="text-align: right;">11.6%</td>
+</tr>
+<tr>
+<td>crypto_tsmom</td>
+<td style="text-align: right;">+16.5%</td>
+<td style="text-align: right;">0.63</td>
+<td style="text-align: right;">25.4%</td>
+</tr>
+<tr>
+<td>lgbm_macro_panel</td>
+<td style="text-align: right;">+11.5%</td>
+<td style="text-align: right;">1.03</td>
+<td style="text-align: right;">11.4%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>负结果</strong>：<code>china_credit_impulse</code> −1.9%、Sharpe −0.24。</p>
+<hr />
+<h2>6. 全球 16 国 × 9 资产</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/doc/backtest/2026-11-16_全球资产排名与模型改进_v2.md</code></p>
+<ul>
+<li>46 节点、29 模型、1449 次运行；</li>
+<li>国家稳健 Sharpe：TW 0.92、US 0.67、CH 0.54、SG 0.52、JP 0.49、KR 0.47、CN 0.24；</li>
+<li>资产稳健 Sharpe：商品 0.74、股票 0.57、股票 ETF 0.36、股指 0.36、债券 0.29、加密 −0.05、REITs −0.08、外汇 −0.22、期货 −0.22；</li>
+<li>DSR ≥0.95 只有 3/46；</li>
+<li>组合 Sharpe ~2.0。</li>
+</ul>
+<hr />
+<h2>7. 债券</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/doc/backtest/2026-11-12_债券系列_4年回测_100万本金示例.md</code></p>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B2 门控 + 定尺 3%</td>
+<td style="text-align: right;">+10.5%</td>
+<td style="text-align: right;">1.66</td>
+<td style="text-align: right;">9.8%</td>
+</tr>
+<tr>
+<td>B3 门控 + 定尺 3%</td>
+<td style="text-align: right;">+6.0%</td>
+<td style="text-align: right;">1.65</td>
+<td style="text-align: right;">3.7%</td>
+</tr>
+<tr>
+<td>B2E3 固定杠杆</td>
+<td style="text-align: right;">+20.0%</td>
+<td style="text-align: right;">1.29</td>
+<td style="text-align: right;">20.0%</td>
+</tr>
+<tr>
+<td>B1 LGBM</td>
+<td style="text-align: right;">+1.1%</td>
+<td style="text-align: right;">0.32</td>
+<td style="text-align: right;">7.5%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>8. 股指期货</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/stock_index_futures/out/final_summary.md</code></p>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E2 逆波动率</td>
+<td style="text-align: right;">+7.3%</td>
+<td style="text-align: right;">1.02</td>
+<td style="text-align: right;">6.8%</td>
+</tr>
+<tr>
+<td>sif_final_carryw</td>
+<td style="text-align: right;">+7.3%</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">9.5%</td>
+</tr>
+<tr>
+<td>趋势 LGBM</td>
+<td style="text-align: right;">+7.0%</td>
+<td style="text-align: right;">0.53</td>
+<td style="text-align: right;">20.9%</td>
+</tr>
+<tr>
+<td>杠杆 3×</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">0.61</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>9. 外汇</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/FX_models/</code></p>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>xsmomcarry</td>
+<td style="text-align: right;">+5.9%</td>
+<td style="text-align: right;">0.47</td>
+<td style="text-align: right;">11.0%</td>
+</tr>
+<tr>
+<td>carry 逐对</td>
+<td style="text-align: right;">+1.1%</td>
+<td style="text-align: right;">0.23</td>
+<td style="text-align: right;">5.3%</td>
+</tr>
+<tr>
+<td>momentum 逐对</td>
+<td style="text-align: right;">−3.5%</td>
+<td style="text-align: right;">−0.69</td>
+<td style="text-align: right;">10.3%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>10. 宏观</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/macro_models/</code></p>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M6 跨资产旗舰</td>
+<td style="text-align: right;">+9.0%</td>
+<td style="text-align: right;">1.14</td>
+<td style="text-align: right;">5.2%</td>
+</tr>
+<tr>
+<td>M5 对冲层</td>
+<td style="text-align: right;">+7.1%</td>
+<td style="text-align: right;">0.56</td>
+<td style="text-align: right;">13.4%</td>
+</tr>
+<tr>
+<td>M1 链式</td>
+<td style="text-align: right;">+0.9%</td>
+<td style="text-align: right;">0.05</td>
+<td style="text-align: right;">27.6%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>11. 对冲策略</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/doc/backtest/2026-11-17_对冲策略_4年回测_总表.md</code></p>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th style="text-align: right;">费用/本金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H8 趋势择时对冲</td>
+<td style="text-align: right;">+11.8%</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">21.9%</td>
+<td style="text-align: right;">8.95%</td>
+</tr>
+<tr>
+<td>H0 多头</td>
+<td style="text-align: right;">+11.1%</td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">21.9%</td>
+<td style="text-align: right;">6.03%</td>
+</tr>
+<tr>
+<td>H1 β 对冲</td>
+<td style="text-align: right;">+8.6%</td>
+<td style="text-align: right;">0.48</td>
+<td style="text-align: right;">19.5%</td>
+<td style="text-align: right;">5.94%</td>
+</tr>
+<tr>
+<td>H2 波动目标</td>
+<td style="text-align: right;">+5.2%</td>
+<td style="text-align: right;">0.48</td>
+<td style="text-align: right;">15.8%</td>
+<td style="text-align: right;">5.13%</td>
+</tr>
+<tr>
+<td>H7 CPPI</td>
+<td style="text-align: right;">+2.7%</td>
+<td style="text-align: right;">0.38</td>
+<td style="text-align: right;">9.2%</td>
+<td style="text-align: right;">3.35%</td>
+</tr>
+<tr>
+<td>H4 市场中性</td>
+<td style="text-align: right;">−2.8%</td>
+<td style="text-align: right;">−0.26</td>
+<td style="text-align: right;">22.6%</td>
+<td style="text-align: right;">17.67%</td>
+</tr>
+<tr>
+<td>H5 配对</td>
+<td style="text-align: right;">−0.9%</td>
+<td style="text-align: right;">−0.12</td>
+<td style="text-align: right;">17.7%</td>
+<td style="text-align: right;">24.78%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>12. 20 种组合方法</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading/doc/backtest/2026-11-16_交易手法库改进_20手法4年回测全指标.md</code></p>
+<p>| 排名 | 方法 | 累计 | 年化 | Sharpe | MDD |<br />
+|---|---|---|---:|---:|---:|---:|<br />
+| 1 | MinVar + 分数倾斜 | +51.1% | +10.9% | 0.76 | 14.8% |<br />
+| 2 | MinVar Top30 月频 | +45.0% | +9.8% | 0.67 | 19.7% |<br />
+| 3 | ERC | +27.2% | +6.2% | 0.35 | 29.5% |<br />
+| 4 | MinVar | +24.6% | +5.7% | 0.35 | 22.4% |<br />
+| 5 | HRP Top30 | +24.1% | +5.6% | 0.42 | 19.2% |</p>
+<hr />
+<h2>13. 模型改进（424 试验）</h2>
+<p><strong>文件</strong>：<code>ai_invest/ai_trading_models_improve/output/RESULTS.md</code></p>
+<ul>
+<li>rg_mom_ema：四门槛全过，8 窗 6/8，MDD +4.2pp；</li>
+<li>gru_hinge：风险/成本改善，链式 +52.7%；</li>
+<li>ema_deup10：4 窗过，8 窗 6/8，10bps 下 −11.3%；</li>
+<li>15 账本 DSR 0.34–0.72，全部 &lt;0.95。</li>
+</ul>
+<hr />
+<h2>14. 风险/盈利/评估文档</h2>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>文件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>风险 17 式</td>
+<td><code>doc/model_risk/01_风险度量方法大全_通俗详解.md</code></td>
+</tr>
+<tr>
+<td>风险排序 91 模型</td>
+<td><code>doc/model_risk/02_全模型风险排序总表.md</code></td>
+</tr>
+<tr>
+<td>极端风险/杠杆</td>
+<td><code>doc/model_risk/04_极端风险与压力测试_通俗详解.md</code></td>
+</tr>
+<tr>
+<td>盈利 19 式</td>
+<td><code>doc/models_profitability/01_盈利能力度量方法大全.md</code></td>
+</tr>
+<tr>
+<td>盈利排名 88 模型</td>
+<td><code>doc/models_profitability/02_全模型盈利排名与参数总榜.md</code></td>
+</tr>
+<tr>
+<td>平稳性</td>
+<td><code>doc/models_profitability/03_平稳性与稳健性专题详解.md</code></td>
+</tr>
+<tr>
+<td>评估/准入</td>
+<td><code>doc/models_eval/README.md</code>、<code>08_模型排名总榜.md</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>15. 读表注意</h2>
+<ol>
+<li>不同系列费率/资产/窗口不同，<strong>不可直接比大小</strong>；</li>
+<li>年化统一为 4 窗链式 CAGR；</li>
+<li>滑点多为 0bps，高换手策略需打折；</li>
+<li>cd5/7 年/Top3 等最优格点有“幸运格”嫌疑；</li>
+<li>DRL/robust 单 seed；</li>
+<li>SOTA agents 的 LLM 是规则 mock；</li>
+<li>配对依赖融券可行性；</li>
+<li>债券/FX/CTA 的 Sharpe 分母口径不同；</li>
+<li>4 年样本 Sharpe 标准误约 ±0.3；</li>
+<li>研究排序，不构成投资建议。</li>
+</ol>
+<hr />
+<h2>16. 下一步</h2>
+<ul>
+<li>想看运行/坑：去 <a href="17_quant_wiki_046.html">08_project/03_runbook_and_pitfalls.md</a></li>
+<li>想看资产清单：去 <a href="17_quant_wiki_044.html">08_project/01_data_model_strategy_assets.md</a></li>
+<li>想看评估：去 <a href="17_quant_wiki_024.html">05_evaluation/00_framework_and_metrics.md</a></li>
+<li>想回到总目录：去 <a href="17_quant_wiki_000.html">README.md</a></li>
+</ul>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="17_quant_wiki_044.html">← 08-01 · 数据、模型、策略资产清单</a></span><span><a href="17_quant_wiki_046.html">08-03 · 运行手册、复现路径与已知坑 →</a></span></div></main>
+</div></body></html>

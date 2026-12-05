@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>03 核心思想：从“流量连接”到“意图连接” · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<ul>
+<li><a href="24_future_wiki_000.html">万联 · AI 原生综合互联平台（UniversalConnect）</a></li>
+<li><a href="24_future_wiki_001.html">00 总论：为什么“连接”要重做</a></li>
+<li><a href="24_future_wiki_002.html">01 平台解剖：七个平台到底在连接什么</a></li>
+<li><a href="24_future_wiki_003.html">02 问题力学：创作者为什么越努力越不赚钱</a></li>
+<li><a class="cur" href="24_future_wiki_004.html">03 核心思想：从“流量连接”到“意图连接”</a></li>
+<li><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么</a></li>
+<li><a href="24_future_wiki_006.html">05 供给侧：长尾、日常、高频、低频，怎么连成一张网</a></li>
+<li><a href="24_future_wiki_007.html">06 数据层：用户共享数据，怎么才不是“白送”</a></li>
+<li><a href="24_future_wiki_008.html">07 产能层：AI 调度、数字孪生与柔性制造</a></li>
+<li><a href="24_future_wiki_009.html">08 创作层：Agent 创作什么值钱，IP 怎么变成资产</a></li>
+<li><a href="24_future_wiki_010.html">09 结算层：消费者循环收益的真相</a></li>
+<li><a href="24_future_wiki_011.html">10 平台架构：六网一脑</a></li>
+<li><a href="24_future_wiki_012.html">11 冷启动与竞争：从哪个切口打，怎么打</a></li>
+<li><a href="24_future_wiki_013.html">12 度量与治理：怎么证明“更高效”，怎么不变成新地主</a></li>
+<li><a href="24_future_wiki_014.html">13 示例详解：十二个普通人的一天</a></li>
+<li><a href="24_future_wiki_015.html">14 质疑与回答：二十二个尖锐问题</a></li>
+<li><a href="24_future_wiki_016.html">15 路线图：2026 到 2035</a></li>
+<li><a href="24_future_wiki_017.html">16 数据源地图：制造、商品、创作，到底能拿到哪些数据</a></li>
+<li><a href="24_future_wiki_018.html">17 平台封锁：为什么巨头不给你“Agent 直连”</a></li>
+<li><a href="24_future_wiki_019.html">18 数据互联平台：采集、搜索、分析怎么真正落地</a></li>
+<li><a href="24_future_wiki_020.html">19 个人价值：Agent 如何把“我是谁”变成“可连接的资产”</a></li>
+<li><a href="24_future_wiki_021.html">20 个人价值关系网络：从“认识谁”到“谁愿意为你担保”</a></li>
+<li><a href="24_future_wiki_022.html">21 价值权力 51%：谁控制平台，谁承担后果</a></li>
+<li><a href="24_future_wiki_023.html">22 区块链利益分配：共同体账本怎么记、怎么分、怎么退出</a></li>
+<li><a href="24_future_wiki_024.html">23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></li>
+<li><a href="24_future_wiki_025.html">24 AI Agent 去中心互联：项目图谱与设计改进</a></li>
+<li><a href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</a></li>
+<li><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来”</a></li>
+<li><a href="24_future_wiki_028.html">27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</a></li>
+<li><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权</a></li>
+<li><a href="24_future_wiki_030.html">29 可计算商业数据底座：让 Agent 查得懂、算得出、用得起</a></li>
+<li><a href="24_future_wiki_031.html">30 数据引擎商业化：从信息平台到实时世界基座</a></li>
+<li><a href="24_future_wiki_032.html">31 个人创作节点：开机即在线，创作即数据</a></li>
+<li><a href="24_future_wiki_033.html">32 最小盈利闭环：用一笔订单跑通平台</a></li>
+<li><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒</a></li>
+<li><a href="24_future_wiki_035.html">34 创作数据服务：游戏与短视频可行吗</a></li>
+<li><a href="24_future_wiki_036.html">智联环 · AI 智能循环互联体系（CivicLoop）</a></li>
+<li><a href="24_future_wiki_037.html">00 · 总论：为什么必须现在建这个平台</a></li>
+<li><a href="24_future_wiki_038.html">01 · 问题力学：生产力暴涨，为什么会走向生产关系对抗</a></li>
+<li><a href="24_future_wiki_039.html">02 · 核心思想：把“AI 增量”变成可循环的权利</a></li>
+<li><a href="24_future_wiki_040.html">03 · 平台架构：六层、四网、三池</a></li>
+<li><a href="24_future_wiki_041.html">04 · 规则宪法：十五条协议不变量</a></li>
+<li><a href="24_future_wiki_042.html">05 · 利益循环：钱的完整路径</a></li>
+<li><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户</a></li>
+<li><a href="24_future_wiki_044.html">07 · 顶部补贴底部：可持续的转移支付</a></li>
+<li><a href="24_future_wiki_045.html">08 · 使用手册：八类角色怎么用</a></li>
+<li><a href="24_future_wiki_046.html">09 · 权力结构：AI 权力如何分布、如何变换、如何制衡</a></li>
+<li><a href="24_future_wiki_047.html">10 · 进化路线：从创作平台到社会基础设施</a></li>
+<li><a href="24_future_wiki_048.html">11 · 风险、度量与验收：循环率仪表盘</a></li>
+<li><a href="24_future_wiki_049.html">12 · 示例详解：十二个普通人的账本</a></li>
+<li><a href="24_future_wiki_050.html">13 · 实施映射：ConnectHub 代码怎么改</a></li>
+<li><a href="24_future_wiki_051.html">14 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_052.html">智效网 · 数据驱动的知识工作生产力体系（DataDrivenWork）</a></li>
+<li><a href="24_future_wiki_053.html">00 · 总论：为什么“效率问题”变成了“数据与验证问题”</a></li>
+<li><a href="24_future_wiki_054.html">01 · 问题力学：知识工作的六个断点</a></li>
+<li><a href="24_future_wiki_055.html">02 · 核心思想：从“生成力”到“判断力”</a></li>
+<li><a href="24_future_wiki_056.html">03 · 效率公式：单位结论成本与复用率</a></li>
+<li><a href="24_future_wiki_057.html">04 · 平台架构：六层飞轮，一张网</a></li>
+<li><a href="24_future_wiki_058.html">05 · 数据底座：水厂、矿场与外脑</a></li>
+<li><a href="24_future_wiki_059.html">06 · 知识底座：事实、事件与记忆</a></li>
+<li><a href="24_future_wiki_060.html">07 · 验证底座：PIT、闸门与可证伪</a></li>
+<li><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生</a></li>
+<li><a href="24_future_wiki_062.html">09 · 互联协议：能力卡、协商与结算</a></li>
+<li><a href="24_future_wiki_063.html">10 · 商业互联：从流量生意到能力生意</a></li>
+<li><a href="24_future_wiki_064.html">11 · 投资互联：最严苛的压力测试</a></li>
+<li><a href="24_future_wiki_065.html">12 · 组织形态：一人公司与小微网络</a></li>
+<li><a href="24_future_wiki_066.html">13 · 度量体系：效率仪表盘</a></li>
+<li><a href="24_future_wiki_067.html">14 · 实施路线：从个人外脑到联邦网络</a></li>
+<li><a href="24_future_wiki_068.html">15 · 示例详解：十二个知识工作者的账本</a></li>
+<li><a href="24_future_wiki_069.html">16 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_070.html">AI 未来价值创造 · 总目录</a></li>
+<li><a href="24_future_wiki_071.html">00 · 总论：AI 时代真正的稀缺是需求</a></li>
+<li><a href="24_future_wiki_072.html">01 · 底层逻辑：智能成本崩塌后的五种迁移</a></li>
+<li><a href="24_future_wiki_073.html">02 · 需求创造：八种机制与判断公式</a></li>
+<li><a href="24_future_wiki_074.html">03 · 行业地图：24 个新需求赛道</a></li>
+<li><a href="24_future_wiki_075.html">04 · 商业模式：从卖工具到卖结果</a></li>
+<li><a href="24_future_wiki_076.html">05 · AI 原生组织：从金字塔到任务网络</a></li>
+<li><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界</a></li>
+<li><a href="24_future_wiki_078.html">07 · 护城河：模型商品化后，什么值钱</a></li>
+<li><a href="24_future_wiki_079.html">08 · 新巨头：九种可能形态</a></li>
+<li><a href="24_future_wiki_080.html">09 · 价值连接：平台、生态与 Agent 经济</a></li>
+<li><a href="24_future_wiki_081.html">10 · 实施路线图：企业、组织、个人、投资者</a></li>
+<li><a href="24_future_wiki_082.html">11 · 风险与反脆弱：价值创造的边界</a></li>
+<li><a href="24_future_wiki_083.html">12 · 案例库：50 个样本</a></li>
+<li><a href="24_future_wiki_084.html">13 · 工具包：需求真伪评分与商业模型</a></li>
+<li><a href="24_future_wiki_085.html">14 · 未来情景：2026 到 2035</a></li>
+<li><a href="24_future_wiki_086.html">15 · 参考与数据来源</a></li>
+<li><a href="24_future_wiki_087.html">16 · AI 能创造新的有价值的需求吗？证据、争论与判断</a></li>
+<li><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费</a></li>
+<li><a href="24_future_wiki_089.html">18 · 大裁员时代：AI 的效率红利如何变成普通人的收入与需求</a></li>
+<li><a href="24_future_wiki_090.html">19 · 小微组织生态：为什么 AI 时代需要更多“小而强”的组织</a></li>
+<li><a href="24_future_wiki_091.html">20 · 平台推荐、强强叠加与小微组织：AI 时代的新平台可能吗？</a></li>
+<li><a href="24_future_wiki_092.html">21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></li>
+<li><a href="24_future_wiki_093.html">22 · AI 危机的底层结构：为什么先受伤的是基层</a></li>
+<li><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地</a></li>
+<li><a href="24_future_wiki_095.html">24 · AI 时代的创作平台：游戏、短视频、短剧</a></li>
+<li><a href="24_future_wiki_096.html">AI 未来 · 名人观点库（notable）</a></li>
+<li><a href="24_future_wiki_097.html">00 · 共识地图：十二个判断</a></li>
+<li><a href="24_future_wiki_098.html">01 · 效率与就业：少人化不是终点</a></li>
+<li><a href="24_future_wiki_099.html">02 · 组织形态：从金字塔到智能体网络</a></li>
+<li><a href="24_future_wiki_100.html">03 · 新需求与行业地图：五道门与十二个赛道</a></li>
+<li><a href="24_future_wiki_101.html">04 · 新巨头：九种形态与价值捕获</a></li>
+<li><a href="24_future_wiki_102.html">05 · 金融与资本：生产力看多与估值看空</a></li>
+<li><a href="24_future_wiki_103.html">06 · 中国视角：大厂与创业者的组织实验</a></li>
+<li><a href="24_future_wiki_104.html">07 · 反方与实证：怀疑论者的证据</a></li>
+<li><a href="24_future_wiki_105.html">08 · 金句库：按主题索引</a></li>
+<li><a href="24_future_wiki_106.html">09 · 时间线：2023 到 2026 观点演化</a></li>
+<li><a href="24_future_wiki_107.html">10 · 方法与来源：证据分级与更新日志</a></li>
+<li><a href="24_future_wiki_108.html">11 · 观点对照矩阵：30 位人物 × 5 个问题</a></li>
+<li><a href="24_future_wiki_109.html">12 · 第二组声音：24 位 CEO、对冲基金经理、数学家与商业巨头</a></li>
+<li><a href="24_future_wiki_110.html">13 · 第三组声音：20 位行业精英的 AI 判断</a></li>
+<li><a href="24_future_wiki_111.html">人物档案 · 索引</a></li>
+<li><a href="24_future_wiki_112.html">李开复 · 创新工场董事长</a></li>
+<li><a href="24_future_wiki_113.html">梁文锋 · DeepSeek 创始人</a></li>
+<li><a href="24_future_wiki_114.html">马化腾 · 腾讯董事会主席兼 CEO</a></li>
+<li><a href="24_future_wiki_115.html">李彦宏 · 百度创始人</a></li>
+<li><a href="24_future_wiki_116.html">王兴 · 美团 CEO</a></li>
+<li><a href="24_future_wiki_117.html">吴泳铭 · 阿里巴巴 CEO</a></li>
+<li><a href="24_future_wiki_118.html">Bill Winters · Standard Chartered CEO</a></li>
+<li><a href="24_future_wiki_119.html">Brian Moynihan · Bank of America 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_120.html">David Solomon · Goldman Sachs CEO</a></li>
+<li><a href="24_future_wiki_121.html">Jamie Dimon · JPMorgan Chase CEO</a></li>
+<li><a href="24_future_wiki_122.html">Jane Fraser · Citigroup CEO</a></li>
+<li><a href="24_future_wiki_123.html">Ken Griffin · Citadel 创始人</a></li>
+<li><a href="24_future_wiki_124.html">Larry Fink · BlackRock CEO</a></li>
+<li><a href="24_future_wiki_125.html">Ray Dalio · Bridgewater 创始人</a></li>
+<li><a href="24_future_wiki_126.html">Ted Pick · Morgan Stanley 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_127.html">Bill Ackman · Pershing Square CEO</a></li>
+<li><a href="24_future_wiki_128.html">Cliff Asness · AQR 联合创始人</a></li>
+<li><a href="24_future_wiki_129.html">Dan Loeb · Third Point 创始人</a></li>
+<li><a href="24_future_wiki_130.html">Howard Marks · Oaktree 联合创始人</a></li>
+<li><a href="24_future_wiki_131.html">Stanley Druckenmiller · Duquesne Family Office</a></li>
+<li><a href="24_future_wiki_132.html">行业精英 · 索引</a></li>
+<li><a href="24_future_wiki_133.html">Adam Silver · NBA 总裁</a></li>
+<li><a href="24_future_wiki_134.html">Bernard Arnault · LVMH 董事长/CEO</a></li>
+<li><a href="24_future_wiki_135.html">Bob Iger · Disney 前 CEO</a></li>
+<li><a href="24_future_wiki_136.html">Brad Karp · Paul, Weiss 前主席</a></li>
+<li><a href="24_future_wiki_137.html">Dara Khosrowshahi · Uber CEO</a></li>
+<li><a href="24_future_wiki_138.html">Darren Woods · ExxonMobil 董事长/CEO</a></li>
+<li><a href="24_future_wiki_139.html">Doug McMillon · Walmart 前 CEO</a></li>
+<li><a href="24_future_wiki_140.html">Eric Topol · Scripps 心血管医生 / 数字医学</a></li>
+<li><a href="24_future_wiki_141.html">Jennifer Doudna · UC Berkeley / CRISPR 诺奖得主</a></li>
+<li><a href="24_future_wiki_142.html">John Ketchum · NextEra Energy CEO</a></li>
+<li><a href="24_future_wiki_143.html">John May · John Deere CEO</a></li>
+<li><a href="24_future_wiki_144.html">Jon Gray · Blackstone 总裁/COO</a></li>
+<li><a href="24_future_wiki_145.html">Kristalina Georgieva · IMF 总裁</a></li>
+<li><a href="24_future_wiki_146.html">Michael Crow · Arizona State University 校长</a></li>
+<li><a href="24_future_wiki_147.html">Palmer Luckey · Anduril 创始人</a></li>
+<li><a href="24_future_wiki_148.html">Robert Wachter · UCSF 内科主任</a></li>
+<li><a href="24_future_wiki_149.html">Roland Busch · Siemens CEO</a></li>
+<li><a href="24_future_wiki_150.html">Sal Khan · Khan Academy 创始人</a></li>
+<li><a href="24_future_wiki_151.html">Steve Hasker · Thomson Reuters CEO</a></li>
+<li><a href="24_future_wiki_152.html">Ted Sarandos · Netflix 联席 CEO</a></li>
+<li><a href="24_future_wiki_153.html">Garry Tan · Y Combinator CEO</a></li>
+<li><a href="24_future_wiki_154.html">Julie Sweet · Accenture CEO</a></li>
+<li><a href="24_future_wiki_155.html">Marc Andreessen · a16z 联合创始人</a></li>
+<li><a href="24_future_wiki_156.html">Peter Thiel · Founders Fund</a></li>
+<li><a href="24_future_wiki_157.html">Jeff Bezos · Amazon 创始人 / Prometheus 联合 CEO</a></li>
+<li><a href="24_future_wiki_158.html">Masayoshi Son · SoftBank 创始人/CEO</a></li>
+<li><a href="24_future_wiki_159.html">Stephen Schwarzman · Blackstone 董事长/CEO</a></li>
+<li><a href="24_future_wiki_160.html">Warren Buffett · Berkshire Hathaway 董事长</a></li>
+<li><a href="24_future_wiki_161.html">Alex Karp · Palantir CEO</a></li>
+<li><a href="24_future_wiki_162.html">Andy Jassy · Amazon CEO</a></li>
+<li><a href="24_future_wiki_163.html">Arvind Krishna · IBM CEO</a></li>
+<li><a href="24_future_wiki_164.html">Brian Chesky · Airbnb CEO</a></li>
+<li><a href="24_future_wiki_165.html">Dario Amodei · Anthropic CEO</a></li>
+<li><a href="24_future_wiki_166.html">Demis Hassabis · Google DeepMind CEO</a></li>
+<li><a href="24_future_wiki_167.html">Elon Musk · Tesla / SpaceX / xAI</a></li>
+<li><a href="24_future_wiki_168.html">Jensen Huang · Nvidia CEO</a></li>
+<li><a href="24_future_wiki_169.html">Larry Ellison · Oracle 联合创始人 / CTO / 董事长</a></li>
+<li><a href="24_future_wiki_170.html">Lisa Su · AMD CEO</a></li>
+<li><a href="24_future_wiki_171.html">Marc Benioff · Salesforce CEO</a></li>
+<li><a href="24_future_wiki_172.html">Mark Zuckerberg · Meta CEO</a></li>
+<li><a href="24_future_wiki_173.html">Patrick Collison · Stripe CEO</a></li>
+<li><a href="24_future_wiki_174.html">Sam Altman · OpenAI CEO</a></li>
+<li><a href="24_future_wiki_175.html">Satya Nadella · Microsoft CEO</a></li>
+<li><a href="24_future_wiki_176.html">Sundar Pichai · Google / Alphabet CEO</a></li>
+<li><a href="24_future_wiki_177.html">Tim Cook · Apple CEO（2026 年 9 月转任执行董事长）</a></li>
+<li><a href="24_future_wiki_178.html">Tobi Lütke · Shopify CEO</a></li>
+<li><a href="24_future_wiki_179.html">Bill Gates · Microsoft 创始人 / 慈善家</a></li>
+<li><a href="24_future_wiki_180.html">Cathy O&#x27;Neil · 数学家 / ORCAA 创始人</a></li>
+<li><a href="24_future_wiki_181.html">Daron Acemoglu · MIT 教授 / 诺贝尔经济学奖得主</a></li>
+<li><a href="24_future_wiki_182.html">Erik Brynjolfsson · Stanford 教授 / 数字经济学</a></li>
+<li><a href="24_future_wiki_183.html">Terence Tao · UCLA 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_184.html">Timothy Gowers · 剑桥大学 / Collège de France 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_185.html">Tyler Cowen · George Mason 大学教授 / Marginal Revolution</a></li>
+<li><a href="24_future_wiki_186.html">Yann LeCun · AMI Labs / 前 Meta 首席 AI 科学家</a></li>
+</ul></div></nav>
+<main><div class="meta">24 · AI 与未来　·　第 5/187 篇　·　专题文库：ai_future/connect_platform_universal/03_核心思想_从流量连接到意图连接.md</div><h1>03 核心思想：从“流量连接”到“意图连接”</h1>
+<blockquote>
+<p><strong>一句话：旧平台连接“人”，新平台连接“意图”；旧平台卖“曝光”，新平台卖“被满足”。</strong></p>
+<p>这不是把推荐算法换成大模型，而是把平台的<strong>基本单位</strong>从“内容/商品/页面”换成“一个被完成的意图”。</p>
+</blockquote>
+<hr />
+<h2>1. 一个思想实验：如果入口不是 App</h2>
+<p>假设三年后，你的手机主屏上只有一个对话框：</p>
+<blockquote>
+<p>“帮我把下周的事安排一下：周三前买好沙发，周五前把婚礼视频剪出来，周末找个师傅修水管，预算 3,000 以内。”</p>
+</blockquote>
+<p>这个对话框背后是<strong>你的 Agent</strong>，它：</p>
+<ul>
+<li>知道你的预算、地址、偏好、日程；</li>
+<li>能调用多个平台、商家、工厂、服务者；</li>
+<li>能比较、谈判、下单、验收、售后；</li>
+<li>只忠于你，不忠于任何平台。</li>
+</ul>
+<p>这时候，平台的“首页”“搜索框”“信息流”“购物车”还有意义吗？</p>
+<p><strong>有，但它们从“入口”降级为“被调用的能力”。</strong></p>
+<p>这就是“连接要重做”的思想起点。</p>
+<hr />
+<h2>2. 七个迁移</h2>
+<h3>2.1 迁移一：从“注意力”到“意图”</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>旧平台</th>
+<th>新平台</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基本单位</td>
+<td>曝光/点击/订单</td>
+<td>意图（目标+预算+约束+偏好+时限）</td>
+</tr>
+<tr>
+<td>优化目标</td>
+<td>时长、转化率</td>
+<td>意图满足率、总成本、确定性</td>
+</tr>
+<tr>
+<td>用户行为</td>
+<td>逛、刷、比</td>
+<td>说、委托、确认</td>
+</tr>
+<tr>
+<td>平台角色</td>
+<td>货架/信息流</td>
+<td>路由器/履约网络</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键区别：</strong></p>
+<blockquote>
+<p>注意力经济问“怎么让用户多待一会儿”；意图经济问“怎么让用户更快办完事”。</p>
+</blockquote>
+<p>这两者的 KPI 是<strong>相反</strong>的。</p>
+<h3>2.2 迁移二：从“内容供给”到“能力供给”</h3>
+<p>旧平台连接的是“内容/商品”，新平台连接的是“能力”：</p>
+<ul>
+<li>会做什么（工艺/风格/技能）；</li>
+<li>现在有没有产能（档期/设备/人手）；</li>
+<li>怎么计价（按件/按小时/按结果）；</li>
+<li>交付什么（规格/验收标准）；</li>
+<li>出问题谁负责（质保/保险/争议）。</li>
+</ul>
+<p><strong>内容可以被无限复制，能力不能被无限复制。</strong> 这就是新平台的稀缺性来源。</p>
+<h3>2.3 迁移三：从“平台拥有数据”到“用户拥有数据”</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>旧平台</th>
+<th>新平台</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据归属</td>
+<td>平台</td>
+<td>用户/供给方</td>
+</tr>
+<tr>
+<td>使用方式</td>
+<td>平台自由使用</td>
+<td>按许可使用</td>
+</tr>
+<tr>
+<td>用户权利</td>
+<td>看隐私政策</td>
+<td>可带走、可撤回、可审计</td>
+</tr>
+<tr>
+<td>收益分配</td>
+<td>平台独享</td>
+<td>数据许可费/分红</td>
+</tr>
+</tbody>
+</table>
+<p><strong>没有数据主权，“意图连接”就是一句空话</strong>：Agent 不知道你的真实约束，只能猜。</p>
+<h3>2.4 迁移四：从“交易闭环”到“履约网络”</h3>
+<p>旧平台追求“在平台内完成交易”，新平台追求“把交付做成确定的事”：</p>
+<ul>
+<li>产能可查；</li>
+<li>交期可承诺；</li>
+<li>质量可验收；</li>
+<li>问题可追责；</li>
+<li>钱可按里程碑放。</li>
+</ul>
+<p><strong>交易只是开始，履约才是产品。</strong></p>
+<h3>2.5 迁移五：从“平台规则”到“可审计协议”</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>旧平台</th>
+<th>新平台</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>规则</td>
+<td>平台单方制定</td>
+<td>多方治理 + 可审计</td>
+</tr>
+<tr>
+<td>费率</td>
+<td>不透明/可调整</td>
+<td>公开梯度 + 可比较</td>
+</tr>
+<tr>
+<td>排序</td>
+<td>黑箱</td>
+<td>可解释 + 可切换</td>
+</tr>
+<tr>
+<td>退出</td>
+<td>封号/限流</td>
+<td>可迁移 + 可分裂</td>
+</tr>
+</tbody>
+</table>
+<p><strong>可退出，才是真竞争。</strong></p>
+<h3>2.6 迁移六：从“平台拥有我的档案”到“我拥有个人价值账本”</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>旧平台</th>
+<th>新平台</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能力证明</td>
+<td>平台标签/等级</td>
+<td>能力卡 + 履约记录</td>
+</tr>
+<tr>
+<td>信誉</td>
+<td>平台评分，不能带走</td>
+<td>VC/凭证，可携带</td>
+</tr>
+<tr>
+<td>关系</td>
+<td>平台好友/粉丝</td>
+<td>价值关系网络，归个人</td>
+</tr>
+<tr>
+<td>数据</td>
+<td>平台资产</td>
+<td>数据金库 + 许可</td>
+</tr>
+<tr>
+<td>收益</td>
+<td>平台分多少算多少</td>
+<td>贡献账本 + 可审计分账</td>
+</tr>
+</tbody>
+</table>
+<p><strong>平台可以借你流量，但不能拥有你的价值。</strong> 详见 <a href="24_future_wiki_020.html">19 个人价值</a> 与 <a href="24_future_wiki_021.html">20 价值关系网络</a>。</p>
+<h3>2.7 迁移七：从“自建协议”到“接事实标准”</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>旧思路</th>
+<th>新思路</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>通信</td>
+<td>自研 RPC/消息</td>
+<td>MCP（工具）+ A2A（Agent）</td>
+</tr>
+<tr>
+<td>商业</td>
+<td>自定义商品/订单</td>
+<td>UCP / ACP（商业）</td>
+</tr>
+<tr>
+<td>支付</td>
+<td>自建钱包/积分</td>
+<td>AP2 / x402 / ERC-8183</td>
+</tr>
+<tr>
+<td>身份/信誉</td>
+<td>平台账号/评分</td>
+<td>DID/VC / ERC-8004</td>
+</tr>
+<tr>
+<td>发现</td>
+<td>平台搜索框</td>
+<td>OASF / ANP / NANDA / Agentverse</td>
+</tr>
+<tr>
+<td>账本</td>
+<td>平台数据库</td>
+<td>联盟链/共同体账本</td>
+</tr>
+</tbody>
+</table>
+<p><strong>协议是插头，平台是插座。</strong> 万联不重造协议，只做“路由 + 履约 + 证据 + 账本”。详见 <a href="24_future_wiki_025.html">24 Agent 互联项目图谱</a>。</p>
+<hr />
+<h2>3. 三层结构：协议、Hub、Agent</h2>
+<pre><code class="language-text">┌──────────────────────────────────────────────┐
+│  个人 Agent / 商家 Agent / 工厂 Agent          │  ← 代表各自利益
+├──────────────────────────────────────────────┤
+│  联邦 Hub（城市/行业/社区）                     │  ← 路由、信任、履约、结算
+├──────────────────────────────────────────────┤
+│  开放协议（MCP/A2A/UCP/ACP/AP2/schema.org）    │  ← 互操作
+└──────────────────────────────────────────────┘
+</code></pre>
+<h3>3.1 个人 Agent：用户的“买方代理”</h3>
+<ul>
+<li>读取用户授权数据；</li>
+<li>表达意图；</li>
+<li>跨 Hub 查询；</li>
+<li>谈判、下单、验收；</li>
+<li>维护个人价值账本（能力/信誉/关系/数据/收益）；</li>
+<li>不被平台返点收买。</li>
+</ul>
+<h3>3.2 联邦 Hub：不垄断的“地方平台”</h3>
+<ul>
+<li>一个城市群/产业带/社区一个 Hub；</li>
+<li>负责本地供给、履约、质检、争议；</li>
+<li>与其他 Hub 用协议互联；</li>
+<li>用户可以换 Hub、带走数据。</li>
+</ul>
+<h3>3.3 开放协议：大家都能接</h3>
+<ul>
+<li><strong>MCP</strong>：Agent 调工具/数据；</li>
+<li><strong>A2A</strong>：Agent 间协作；</li>
+<li><strong>UCP/ACP</strong>：商品目录、购物车、结账；</li>
+<li><strong>AP2</strong>：支付授权；</li>
+<li><strong>schema.org</strong>：商品/作品/组织描述；</li>
+<li><strong>C2PA</strong>：内容溯源；</li>
+<li><strong>DID/VC</strong>：身份与凭证。</li>
+</ul>
+<p><strong>协议不是目的，是为了“任何 Agent 都能接进来，任何 Hub 都能互联”。</strong></p>
+<hr />
+<h2>4. 意图连接的理论模型</h2>
+<h3>4.1 意图的五要素</h3>
+<pre><code class="language-text">Intent = Goal（目标）
+       + Budget（预算）
+       + Constraints（硬约束：尺寸/时间/材质/合规）
+       + Preferences（软偏好：风格/品牌/颜色）
+       + Trust（信任要求：认证/质保/口碑）
+</code></pre>
+<h3>4.2 连接公式</h3>
+<blockquote>
+<p><strong>意图满足 = 理解 × 匹配 × 履约 × 信任 × 结算</strong></p>
+</blockquote>
+<p>任何一个乘数为零，结果为零。</p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>失败表现</th>
+<th>解决</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>理解</td>
+<td>推荐的不是我要的</td>
+<td>用户授权 + 多轮澄清</td>
+</tr>
+<tr>
+<td>匹配</td>
+<td>找不到能做的</td>
+<td>能力图谱 + 长尾供给</td>
+</tr>
+<tr>
+<td>履约</td>
+<td>说得好听，交付拉胯</td>
+<td>产能网 + 里程碑</td>
+</tr>
+<tr>
+<td>信任</td>
+<td>不敢下单</td>
+<td>认证/质检/保险/争议</td>
+</tr>
+<tr>
+<td>结算</td>
+<td>钱分不清</td>
+<td>托管/分账/审计</td>
+</tr>
+</tbody>
+</table>
+<h3>4.3 意图图谱 vs 知识图谱</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>知识图谱</th>
+<th>意图图谱</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>节点</td>
+<td>实体（人/物/概念）</td>
+<td>意图（目标+约束）</td>
+</tr>
+<tr>
+<td>边</td>
+<td>关系（属于/位于）</td>
+<td>满足关系（谁能满足）</td>
+</tr>
+<tr>
+<td>更新</td>
+<td>慢</td>
+<td>快（每次交互）</td>
+</tr>
+<tr>
+<td>归属</td>
+<td>平台</td>
+<td>用户</td>
+</tr>
+</tbody>
+</table>
+<p><strong>意图图谱是“活的”，它随着用户每一次决策而更新。这是旧平台拿不到的数据。</strong></p>
+<hr />
+<h2>5. 与旧平台的本质区别</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>流量平台</th>
+<th>意图平台</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心资产</td>
+<td>用户规模、注意力</td>
+<td>能力网络、履约记录</td>
+</tr>
+<tr>
+<td>收入</td>
+<td>广告、佣金、金融</td>
+<td>路由费、履约费、数据许可</td>
+</tr>
+<tr>
+<td>竞争壁垒</td>
+<td>网络效应、补贴</td>
+<td>密度、信任、账清</td>
+</tr>
+<tr>
+<td>用户关系</td>
+<td>平台拥有</td>
+<td>用户拥有</td>
+</tr>
+<tr>
+<td>供给关系</td>
+<td>平台分配流量</td>
+<td>供给直接触达</td>
+</tr>
+<tr>
+<td>失败模式</td>
+<td>用户流失</td>
+<td>履约崩坏</td>
+</tr>
+<tr>
+<td>治理</td>
+<td>中心化</td>
+<td>联邦 + 可退出</td>
+</tr>
+</tbody>
+</table>
+<p><strong>一句话：</strong></p>
+<blockquote>
+<p>流量平台是“把人的注意力批发给商家”；意图平台是“把人的委托零售给能力”。</p>
+</blockquote>
+<hr />
+<h2>6. 为什么这个思想现在才成立</h2>
+<table>
+<thead>
+<tr>
+<th>条件</th>
+<th>过去</th>
+<th>现在</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agent 能力</td>
+<td>只能聊天</td>
+<td>能调工具、浏览、下单</td>
+</tr>
+<tr>
+<td>协议</td>
+<td>各做各的</td>
+<td>MCP/A2A/UCP/ACP 逐步成型</td>
+</tr>
+<tr>
+<td>生成成本</td>
+<td>高</td>
+<td>低，供给充足</td>
+</tr>
+<tr>
+<td>制造业</td>
+<td>大批量</td>
+<td>柔性产线 + 数字孪生</td>
+</tr>
+<tr>
+<td>用户意识</td>
+<td>接受算法</td>
+<td>反感算法操控</td>
+</tr>
+<tr>
+<td>监管</td>
+<td>宽松</td>
+<td>数据可携带/互操作/反垄断</td>
+</tr>
+</tbody>
+</table>
+<p><strong>六个条件同时成熟，才有“意图连接”的窗口。</strong></p>
+<hr />
+<h2>7. 边界：这个思想不解决什么</h2>
+<ul>
+<li>不解决“物理成本”：材料、人工、物流还是要钱；</li>
+<li>不解决“信任的最后一公里”：还是要有人验货、担责；</li>
+<li>不解决“人性”：用户还是会冲动消费、会被情绪驱动；</li>
+<li>不解决“权力”：平台仍可能用资本/流量碾压；</li>
+<li>不解决“分配”：需要制度设计，不能靠技术自动实现。</li>
+</ul>
+<p><strong>思想的价值，是给出方向；落地，要靠一单一单跑。</strong></p>
+<hr />
+<h2>8. 一句话总结</h2>
+<blockquote>
+<p><strong>旧平台问：“怎么让你多逛一会儿？”</strong></p>
+<p><strong>新平台问：“怎么让你更快办完，而且办对？”</strong></p>
+<p><strong>前者卖注意力，后者卖确定性。</strong></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>下一篇：<a href="24_future_wiki_005.html">04_需求侧_AI替用户决策之后</a></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="24_future_wiki_003.html">← 02 问题力学：创作者为什么越努力越不赚钱</a></span><span><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么 →</a></span></div></main>
+</div></body></html>

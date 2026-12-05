@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>风险与收益 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="01_foundation_index.html">01 · 投资学基础</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<ul>
+<li><a class="cur" href="01_foundation_00.html">风险与收益</a></li>
+<li><a href="01_foundation_01.html">复利与投资数学</a></li>
+<li><a href="01_foundation_02.html">资产类别全景</a></li>
+<li><a href="01_foundation_03.html">市场结构与参与者</a></li>
+<li><a href="01_foundation_04.html">行为金融</a></li>
+</ul></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">01 · 投资学基础　·　第 1/5 篇</div><h1>风险与收益</h1>
+<h2>1. 收益的三种算法</h2>
+<table>
+<thead>
+<tr>
+<th>算法</th>
+<th>公式</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>算术收益</td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>r</mi><mo>&#x0003D;</mo><msub><mi>P</mi><mn>1</mn></msub><mo>&#x0002F;</mo><msub><mi>P</mi><mn>0</mn></msub><mo>&#x02212;</mo><mn>1</mn></mrow></math></td>
+<td>单期、可加总（近似）</td>
+</tr>
+<tr>
+<td>对数收益</td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>r</mi><mo>&#x0003D;</mo><mi>ln</mi><mo stretchy="false">&#x00028;</mo><msub><mi>P</mi><mn>1</mn></msub><mo>&#x0002F;</mo><msub><mi>P</mi><mn>0</mn></msub><mo stretchy="false">&#x00029;</mo></mrow></math></td>
+<td>多期可加、便于统计建模</td>
+</tr>
+<tr>
+<td>几何年化（CAGR）</td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false">&#x00028;</mo><msub><mi>P</mi><mi>T</mi></msub><mo>&#x0002F;</mo><msub><mi>P</mi><mn>0</mn></msub><msup><mo stretchy="false">&#x00029;</mo><mrow><mn>1</mn><mo>&#x0002F;</mo><mi>T</mi></mrow></msup><mo>&#x02212;</mo><mn>1</mn></mrow></math></td>
+<td>跨期比较、长期业绩</td>
+</tr>
+</tbody>
+</table>
+<p>差异有多大？假设两年分别 +50% 和 −50%：算术平均是 0%，但实际资产从 100 变成 75，年化为 −13.4%。<strong>波动会侵蚀复利</strong>，这是"风险"最朴素的含义。</p>
+<h2>2. 风险不是"跌"，而是"不确定 + 不可承受"</h2>
+<p>学术上用波动率（收益的标准差）度量风险，因为它可计算、可加总、可优化。但真实投资者感受到的风险是：</p>
+<ul>
+<li><strong>回撤深度</strong>：从高点跌多少；</li>
+<li><strong>回撤时长</strong>：多久能回本；</li>
+<li><strong>尾部事件</strong>：极端一天亏多少。</li>
+</ul>
+<p>三者缺一不可。只看波动率，会低估"缓慢阴跌三年"的痛苦。</p>
+<p><img alt="风险与收益并非线性：债券低波动低收益，商品高波动负收益" src="charts/01_foundation/risk_return_scatter.png" /></p>
+<p><em>图 1　风险与收益并非线性：债券低波动低收益，商品高波动负收益。横轴年化波动率、纵轴年化收益，均为 2014 年以来；散点为资产代表。</em></p>
+<p>这张图说明两件事：第一，风险与收益大体正相关，但<strong>不是线性</strong>；第二，同一风险水平下，资产之间的效率差异很大——这正是资产配置存在的理由。</p>
+<table>
+<thead>
+<tr>
+<th>资产</th>
+<th>年化收益(%)</th>
+<th>年化波动(%)</th>
+<th>夏普</th>
+<th>最大回撤(%)</th>
+<th>区间累计(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美股(SPY)</td>
+<td>11.47</td>
+<td>17.20</td>
+<td>0.72</td>
+<td>-34.10</td>
+<td>304.52</td>
+</tr>
+<tr>
+<td>黄金ETF(518880)</td>
+<td>9.68</td>
+<td>15.28</td>
+<td>0.70</td>
+<td>-34.04</td>
+<td>228.63</td>
+</tr>
+<tr>
+<td>黄金(GLD)</td>
+<td>8.89</td>
+<td>16.26</td>
+<td>0.61</td>
+<td>-28.83</td>
+<td>199.09</td>
+</tr>
+<tr>
+<td>沪深300</td>
+<td>4.28</td>
+<td>21.29</td>
+<td>0.31</td>
+<td>-46.70</td>
+<td>71.40</td>
+</tr>
+<tr>
+<td>REITs(VNQ)</td>
+<td>3.15</td>
+<td>19.65</td>
+<td>0.26</td>
+<td>-42.84</td>
+<td>49.03</td>
+</tr>
+<tr>
+<td>新兴市场(EEM)</td>
+<td>3.01</td>
+<td>20.80</td>
+<td>0.25</td>
+<td>-41.46</td>
+<td>46.53</td>
+</tr>
+<tr>
+<td>商品(DBC)</td>
+<td>1.40</td>
+<td>17.70</td>
+<td>0.17</td>
+<td>-61.00</td>
+<td>19.61</td>
+</tr>
+<tr>
+<td>短债(BIL)</td>
+<td>0.00</td>
+<td>0.77</td>
+<td>0.00</td>
+<td>-0.70</td>
+<td>0.01</td>
+</tr>
+<tr>
+<td>高收益债(HYG)</td>
+<td>-1.49</td>
+<td>8.01</td>
+<td>-0.15</td>
+<td>-28.05</td>
+<td>-17.53</td>
+</tr>
+<tr>
+<td>美国长债(TLT)</td>
+<td>-4.40</td>
+<td>14.66</td>
+<td>-0.23</td>
+<td>-55.06</td>
+<td>-38.47</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　大类资产绩效（2014 年以来）。价格指数口径，未含分红与费用；年化为几何平均。　<a href="data/asset_performance.csv">下载 CSV</a></em></p>
+<h2>3. 夏普比率：最常用也最容易被滥用</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>S</mi><mi>h</mi><mi>a</mi><mi>r</mi><mi>p</mi><mi>e</mi><mo>&#x0003D;</mo><mfrac><mrow><mi>E</mi><mo stretchy="false">[</mo><msub><mi>r</mi><mi>p</mi></msub><mo stretchy="false">]</mo><mo>&#x02212;</mo><msub><mi>r</mi><mi>f</mi></msub></mrow><mrow><msub><mi>&#x003C3;</mi><mi>p</mi></msub></mrow></mfrac></mrow></math></div></p>
+<p>它衡量"每承担一单位波动，换来多少超额收益"。但有三个陷阱：</p>
+<ol>
+<li><strong>对上行波动也惩罚</strong>：涨得猛也会拉高分母，因此高成长资产夏普常被低估。</li>
+<li><strong>假设正态分布</strong>：尾部风险被忽略。</li>
+<li><strong>对样本极度敏感</strong>：同一策略在不同区间可能从 1.5 变 0.3。</li>
+</ol>
+<p>因此专业机构更常用 <strong>Sortino（只罚下行波动）</strong>、<strong>Calmar（年化收益/最大回撤）</strong>、<strong>Omega</strong> 等补充指标。</p>
+<h2>4. 一个可操作的判断顺序</h2>
+<p>面对任何资产或策略，按顺序问四个问题：</p>
+<ol>
+<li><strong>期望收益来自哪里？</strong>（票息、盈利增长、估值变化、风险溢价、套利）</li>
+<li><strong>最坏情况亏多少？</strong>（历史最大回撤、压力情景）</li>
+<li><strong>多久能回本？</strong>（水下曲线、恢复时间）</li>
+<li><strong>这个收益是否可重复？</strong>（样本外、成本、容量）</li>
+</ol>
+<p>如果第 1 题答不上来，后面的都不必谈。</p>
+<p><img alt="水下曲线：A 股的回本周期以年计" src="charts/11_risk/underwater.png" /></p>
+<p><em>图 2　水下曲线：A 股的回本周期以年计。相对历史高点的回撤（%）；横轴为时间。</em></p>
+<h2>5. 收益分解：把"运气"和"能力"分开</h2>
+<p>一个组合的收益可以写成：</p>
+<pre><code>总收益 = 市场 Beta × 市场收益
+       + 风格暴露 × 风格收益（价值/成长/小盘/动量…）
+       + 选股 Alpha
+       + 择时 Alpha
+       - 交易成本
+</code></pre>
+<p>只有最后两项（扣费后仍稳定为正）才算"能力"。这也是 <a href="07_quant_00.html">07 量化投资</a> 反复强调归因的原因。</p>
+<hr />
+<p><strong>上一篇</strong>：<a href="00_intro_02.html">风险与免责</a> · <strong>下一篇</strong>：<a href="01_foundation_01.html">复利与投资数学</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span></span><span><a href="01_foundation_01.html">复利与投资数学 →</a></span></div></main>
+</div></body></html>

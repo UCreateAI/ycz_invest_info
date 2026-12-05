@@ -1,0 +1,1669 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>27 机构信息层：商业机构可检索、可核验、可被 Agent 调用 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<ul>
+<li><a href="24_future_wiki_000.html">万联 · AI 原生综合互联平台（UniversalConnect）</a></li>
+<li><a href="24_future_wiki_001.html">00 总论：为什么“连接”要重做</a></li>
+<li><a href="24_future_wiki_002.html">01 平台解剖：七个平台到底在连接什么</a></li>
+<li><a href="24_future_wiki_003.html">02 问题力学：创作者为什么越努力越不赚钱</a></li>
+<li><a href="24_future_wiki_004.html">03 核心思想：从“流量连接”到“意图连接”</a></li>
+<li><a href="24_future_wiki_005.html">04 需求侧：AI 替用户决策之后，平台会变成什么</a></li>
+<li><a href="24_future_wiki_006.html">05 供给侧：长尾、日常、高频、低频，怎么连成一张网</a></li>
+<li><a href="24_future_wiki_007.html">06 数据层：用户共享数据，怎么才不是“白送”</a></li>
+<li><a href="24_future_wiki_008.html">07 产能层：AI 调度、数字孪生与柔性制造</a></li>
+<li><a href="24_future_wiki_009.html">08 创作层：Agent 创作什么值钱，IP 怎么变成资产</a></li>
+<li><a href="24_future_wiki_010.html">09 结算层：消费者循环收益的真相</a></li>
+<li><a href="24_future_wiki_011.html">10 平台架构：六网一脑</a></li>
+<li><a href="24_future_wiki_012.html">11 冷启动与竞争：从哪个切口打，怎么打</a></li>
+<li><a href="24_future_wiki_013.html">12 度量与治理：怎么证明“更高效”，怎么不变成新地主</a></li>
+<li><a href="24_future_wiki_014.html">13 示例详解：十二个普通人的一天</a></li>
+<li><a href="24_future_wiki_015.html">14 质疑与回答：二十二个尖锐问题</a></li>
+<li><a href="24_future_wiki_016.html">15 路线图：2026 到 2035</a></li>
+<li><a href="24_future_wiki_017.html">16 数据源地图：制造、商品、创作，到底能拿到哪些数据</a></li>
+<li><a href="24_future_wiki_018.html">17 平台封锁：为什么巨头不给你“Agent 直连”</a></li>
+<li><a href="24_future_wiki_019.html">18 数据互联平台：采集、搜索、分析怎么真正落地</a></li>
+<li><a href="24_future_wiki_020.html">19 个人价值：Agent 如何把“我是谁”变成“可连接的资产”</a></li>
+<li><a href="24_future_wiki_021.html">20 个人价值关系网络：从“认识谁”到“谁愿意为你担保”</a></li>
+<li><a href="24_future_wiki_022.html">21 价值权力 51%：谁控制平台，谁承担后果</a></li>
+<li><a href="24_future_wiki_023.html">22 区块链利益分配：共同体账本怎么记、怎么分、怎么退出</a></li>
+<li><a href="24_future_wiki_024.html">23 底层区块链：去中心化账本、共识与跨 Hub 怎么设计</a></li>
+<li><a href="24_future_wiki_025.html">24 AI Agent 去中心互联：项目图谱与设计改进</a></li>
+<li><a href="24_future_wiki_026.html">25 比特币与以太坊：哪些原理能用在 Agent 互联、创作与商业平台</a></li>
+<li><a href="24_future_wiki_027.html">26 可行改进：把“设计正确”改成“跑得起来”</a></li>
+<li><a class="cur" href="24_future_wiki_028.html">27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</a></li>
+<li><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权</a></li>
+<li><a href="24_future_wiki_030.html">29 可计算商业数据底座：让 Agent 查得懂、算得出、用得起</a></li>
+<li><a href="24_future_wiki_031.html">30 数据引擎商业化：从信息平台到实时世界基座</a></li>
+<li><a href="24_future_wiki_032.html">31 个人创作节点：开机即在线，创作即数据</a></li>
+<li><a href="24_future_wiki_033.html">32 最小盈利闭环：用一笔订单跑通平台</a></li>
+<li><a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台：最小闭环、数据类型与壁垒</a></li>
+<li><a href="24_future_wiki_035.html">34 创作数据服务：游戏与短视频可行吗</a></li>
+<li><a href="24_future_wiki_036.html">智联环 · AI 智能循环互联体系（CivicLoop）</a></li>
+<li><a href="24_future_wiki_037.html">00 · 总论：为什么必须现在建这个平台</a></li>
+<li><a href="24_future_wiki_038.html">01 · 问题力学：生产力暴涨，为什么会走向生产关系对抗</a></li>
+<li><a href="24_future_wiki_039.html">02 · 核心思想：把“AI 增量”变成可循环的权利</a></li>
+<li><a href="24_future_wiki_040.html">03 · 平台架构：六层、四网、三池</a></li>
+<li><a href="24_future_wiki_041.html">04 · 规则宪法：十五条协议不变量</a></li>
+<li><a href="24_future_wiki_042.html">05 · 利益循环：钱的完整路径</a></li>
+<li><a href="24_future_wiki_043.html">06 · 保底收益：普通人的 AI 生产力账户</a></li>
+<li><a href="24_future_wiki_044.html">07 · 顶部补贴底部：可持续的转移支付</a></li>
+<li><a href="24_future_wiki_045.html">08 · 使用手册：八类角色怎么用</a></li>
+<li><a href="24_future_wiki_046.html">09 · 权力结构：AI 权力如何分布、如何变换、如何制衡</a></li>
+<li><a href="24_future_wiki_047.html">10 · 进化路线：从创作平台到社会基础设施</a></li>
+<li><a href="24_future_wiki_048.html">11 · 风险、度量与验收：循环率仪表盘</a></li>
+<li><a href="24_future_wiki_049.html">12 · 示例详解：十二个普通人的账本</a></li>
+<li><a href="24_future_wiki_050.html">13 · 实施映射：ConnectHub 代码怎么改</a></li>
+<li><a href="24_future_wiki_051.html">14 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_052.html">智效网 · 数据驱动的知识工作生产力体系（DataDrivenWork）</a></li>
+<li><a href="24_future_wiki_053.html">00 · 总论：为什么“效率问题”变成了“数据与验证问题”</a></li>
+<li><a href="24_future_wiki_054.html">01 · 问题力学：知识工作的六个断点</a></li>
+<li><a href="24_future_wiki_055.html">02 · 核心思想：从“生成力”到“判断力”</a></li>
+<li><a href="24_future_wiki_056.html">03 · 效率公式：单位结论成本与复用率</a></li>
+<li><a href="24_future_wiki_057.html">04 · 平台架构：六层飞轮，一张网</a></li>
+<li><a href="24_future_wiki_058.html">05 · 数据底座：水厂、矿场与外脑</a></li>
+<li><a href="24_future_wiki_059.html">06 · 知识底座：事实、事件与记忆</a></li>
+<li><a href="24_future_wiki_060.html">07 · 验证底座：PIT、闸门与可证伪</a></li>
+<li><a href="24_future_wiki_061.html">08 · 创作底座：工厂、沙箱与派生</a></li>
+<li><a href="24_future_wiki_062.html">09 · 互联协议：能力卡、协商与结算</a></li>
+<li><a href="24_future_wiki_063.html">10 · 商业互联：从流量生意到能力生意</a></li>
+<li><a href="24_future_wiki_064.html">11 · 投资互联：最严苛的压力测试</a></li>
+<li><a href="24_future_wiki_065.html">12 · 组织形态：一人公司与小微网络</a></li>
+<li><a href="24_future_wiki_066.html">13 · 度量体系：效率仪表盘</a></li>
+<li><a href="24_future_wiki_067.html">14 · 实施路线：从个人外脑到联邦网络</a></li>
+<li><a href="24_future_wiki_068.html">15 · 示例详解：十二个知识工作者的账本</a></li>
+<li><a href="24_future_wiki_069.html">16 · 质疑与回答：二十个尖锐问题</a></li>
+<li><a href="24_future_wiki_070.html">AI 未来价值创造 · 总目录</a></li>
+<li><a href="24_future_wiki_071.html">00 · 总论：AI 时代真正的稀缺是需求</a></li>
+<li><a href="24_future_wiki_072.html">01 · 底层逻辑：智能成本崩塌后的五种迁移</a></li>
+<li><a href="24_future_wiki_073.html">02 · 需求创造：八种机制与判断公式</a></li>
+<li><a href="24_future_wiki_074.html">03 · 行业地图：24 个新需求赛道</a></li>
+<li><a href="24_future_wiki_075.html">04 · 商业模式：从卖工具到卖结果</a></li>
+<li><a href="24_future_wiki_076.html">05 · AI 原生组织：从金字塔到任务网络</a></li>
+<li><a href="24_future_wiki_077.html">06 · 超级个体：一个人的能力边界</a></li>
+<li><a href="24_future_wiki_078.html">07 · 护城河：模型商品化后，什么值钱</a></li>
+<li><a href="24_future_wiki_079.html">08 · 新巨头：九种可能形态</a></li>
+<li><a href="24_future_wiki_080.html">09 · 价值连接：平台、生态与 Agent 经济</a></li>
+<li><a href="24_future_wiki_081.html">10 · 实施路线图：企业、组织、个人、投资者</a></li>
+<li><a href="24_future_wiki_082.html">11 · 风险与反脆弱：价值创造的边界</a></li>
+<li><a href="24_future_wiki_083.html">12 · 案例库：50 个样本</a></li>
+<li><a href="24_future_wiki_084.html">13 · 工具包：需求真伪评分与商业模型</a></li>
+<li><a href="24_future_wiki_085.html">14 · 未来情景：2026 到 2035</a></li>
+<li><a href="24_future_wiki_086.html">15 · 参考与数据来源</a></li>
+<li><a href="24_future_wiki_087.html">16 · AI 能创造新的有价值的需求吗？证据、争论与判断</a></li>
+<li><a href="24_future_wiki_088.html">17 · 终端需求缺口：AI 为什么创造供给，却不自动创造消费</a></li>
+<li><a href="24_future_wiki_089.html">18 · 大裁员时代：AI 的效率红利如何变成普通人的收入与需求</a></li>
+<li><a href="24_future_wiki_090.html">19 · 小微组织生态：为什么 AI 时代需要更多“小而强”的组织</a></li>
+<li><a href="24_future_wiki_091.html">20 · 平台推荐、强强叠加与小微组织：AI 时代的新平台可能吗？</a></li>
+<li><a href="24_future_wiki_092.html">21 · 基础性 AI Agent 平台：连接小微组织的全国与全球网络</a></li>
+<li><a href="24_future_wiki_093.html">22 · AI 危机的底层结构：为什么先受伤的是基层</a></li>
+<li><a href="24_future_wiki_094.html">23 · AI 时代的量化投资平台：架构、商业模式、风控与落地</a></li>
+<li><a href="24_future_wiki_095.html">24 · AI 时代的创作平台：游戏、短视频、短剧</a></li>
+<li><a href="24_future_wiki_096.html">AI 未来 · 名人观点库（notable）</a></li>
+<li><a href="24_future_wiki_097.html">00 · 共识地图：十二个判断</a></li>
+<li><a href="24_future_wiki_098.html">01 · 效率与就业：少人化不是终点</a></li>
+<li><a href="24_future_wiki_099.html">02 · 组织形态：从金字塔到智能体网络</a></li>
+<li><a href="24_future_wiki_100.html">03 · 新需求与行业地图：五道门与十二个赛道</a></li>
+<li><a href="24_future_wiki_101.html">04 · 新巨头：九种形态与价值捕获</a></li>
+<li><a href="24_future_wiki_102.html">05 · 金融与资本：生产力看多与估值看空</a></li>
+<li><a href="24_future_wiki_103.html">06 · 中国视角：大厂与创业者的组织实验</a></li>
+<li><a href="24_future_wiki_104.html">07 · 反方与实证：怀疑论者的证据</a></li>
+<li><a href="24_future_wiki_105.html">08 · 金句库：按主题索引</a></li>
+<li><a href="24_future_wiki_106.html">09 · 时间线：2023 到 2026 观点演化</a></li>
+<li><a href="24_future_wiki_107.html">10 · 方法与来源：证据分级与更新日志</a></li>
+<li><a href="24_future_wiki_108.html">11 · 观点对照矩阵：30 位人物 × 5 个问题</a></li>
+<li><a href="24_future_wiki_109.html">12 · 第二组声音：24 位 CEO、对冲基金经理、数学家与商业巨头</a></li>
+<li><a href="24_future_wiki_110.html">13 · 第三组声音：20 位行业精英的 AI 判断</a></li>
+<li><a href="24_future_wiki_111.html">人物档案 · 索引</a></li>
+<li><a href="24_future_wiki_112.html">李开复 · 创新工场董事长</a></li>
+<li><a href="24_future_wiki_113.html">梁文锋 · DeepSeek 创始人</a></li>
+<li><a href="24_future_wiki_114.html">马化腾 · 腾讯董事会主席兼 CEO</a></li>
+<li><a href="24_future_wiki_115.html">李彦宏 · 百度创始人</a></li>
+<li><a href="24_future_wiki_116.html">王兴 · 美团 CEO</a></li>
+<li><a href="24_future_wiki_117.html">吴泳铭 · 阿里巴巴 CEO</a></li>
+<li><a href="24_future_wiki_118.html">Bill Winters · Standard Chartered CEO</a></li>
+<li><a href="24_future_wiki_119.html">Brian Moynihan · Bank of America 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_120.html">David Solomon · Goldman Sachs CEO</a></li>
+<li><a href="24_future_wiki_121.html">Jamie Dimon · JPMorgan Chase CEO</a></li>
+<li><a href="24_future_wiki_122.html">Jane Fraser · Citigroup CEO</a></li>
+<li><a href="24_future_wiki_123.html">Ken Griffin · Citadel 创始人</a></li>
+<li><a href="24_future_wiki_124.html">Larry Fink · BlackRock CEO</a></li>
+<li><a href="24_future_wiki_125.html">Ray Dalio · Bridgewater 创始人</a></li>
+<li><a href="24_future_wiki_126.html">Ted Pick · Morgan Stanley 董事长兼 CEO</a></li>
+<li><a href="24_future_wiki_127.html">Bill Ackman · Pershing Square CEO</a></li>
+<li><a href="24_future_wiki_128.html">Cliff Asness · AQR 联合创始人</a></li>
+<li><a href="24_future_wiki_129.html">Dan Loeb · Third Point 创始人</a></li>
+<li><a href="24_future_wiki_130.html">Howard Marks · Oaktree 联合创始人</a></li>
+<li><a href="24_future_wiki_131.html">Stanley Druckenmiller · Duquesne Family Office</a></li>
+<li><a href="24_future_wiki_132.html">行业精英 · 索引</a></li>
+<li><a href="24_future_wiki_133.html">Adam Silver · NBA 总裁</a></li>
+<li><a href="24_future_wiki_134.html">Bernard Arnault · LVMH 董事长/CEO</a></li>
+<li><a href="24_future_wiki_135.html">Bob Iger · Disney 前 CEO</a></li>
+<li><a href="24_future_wiki_136.html">Brad Karp · Paul, Weiss 前主席</a></li>
+<li><a href="24_future_wiki_137.html">Dara Khosrowshahi · Uber CEO</a></li>
+<li><a href="24_future_wiki_138.html">Darren Woods · ExxonMobil 董事长/CEO</a></li>
+<li><a href="24_future_wiki_139.html">Doug McMillon · Walmart 前 CEO</a></li>
+<li><a href="24_future_wiki_140.html">Eric Topol · Scripps 心血管医生 / 数字医学</a></li>
+<li><a href="24_future_wiki_141.html">Jennifer Doudna · UC Berkeley / CRISPR 诺奖得主</a></li>
+<li><a href="24_future_wiki_142.html">John Ketchum · NextEra Energy CEO</a></li>
+<li><a href="24_future_wiki_143.html">John May · John Deere CEO</a></li>
+<li><a href="24_future_wiki_144.html">Jon Gray · Blackstone 总裁/COO</a></li>
+<li><a href="24_future_wiki_145.html">Kristalina Georgieva · IMF 总裁</a></li>
+<li><a href="24_future_wiki_146.html">Michael Crow · Arizona State University 校长</a></li>
+<li><a href="24_future_wiki_147.html">Palmer Luckey · Anduril 创始人</a></li>
+<li><a href="24_future_wiki_148.html">Robert Wachter · UCSF 内科主任</a></li>
+<li><a href="24_future_wiki_149.html">Roland Busch · Siemens CEO</a></li>
+<li><a href="24_future_wiki_150.html">Sal Khan · Khan Academy 创始人</a></li>
+<li><a href="24_future_wiki_151.html">Steve Hasker · Thomson Reuters CEO</a></li>
+<li><a href="24_future_wiki_152.html">Ted Sarandos · Netflix 联席 CEO</a></li>
+<li><a href="24_future_wiki_153.html">Garry Tan · Y Combinator CEO</a></li>
+<li><a href="24_future_wiki_154.html">Julie Sweet · Accenture CEO</a></li>
+<li><a href="24_future_wiki_155.html">Marc Andreessen · a16z 联合创始人</a></li>
+<li><a href="24_future_wiki_156.html">Peter Thiel · Founders Fund</a></li>
+<li><a href="24_future_wiki_157.html">Jeff Bezos · Amazon 创始人 / Prometheus 联合 CEO</a></li>
+<li><a href="24_future_wiki_158.html">Masayoshi Son · SoftBank 创始人/CEO</a></li>
+<li><a href="24_future_wiki_159.html">Stephen Schwarzman · Blackstone 董事长/CEO</a></li>
+<li><a href="24_future_wiki_160.html">Warren Buffett · Berkshire Hathaway 董事长</a></li>
+<li><a href="24_future_wiki_161.html">Alex Karp · Palantir CEO</a></li>
+<li><a href="24_future_wiki_162.html">Andy Jassy · Amazon CEO</a></li>
+<li><a href="24_future_wiki_163.html">Arvind Krishna · IBM CEO</a></li>
+<li><a href="24_future_wiki_164.html">Brian Chesky · Airbnb CEO</a></li>
+<li><a href="24_future_wiki_165.html">Dario Amodei · Anthropic CEO</a></li>
+<li><a href="24_future_wiki_166.html">Demis Hassabis · Google DeepMind CEO</a></li>
+<li><a href="24_future_wiki_167.html">Elon Musk · Tesla / SpaceX / xAI</a></li>
+<li><a href="24_future_wiki_168.html">Jensen Huang · Nvidia CEO</a></li>
+<li><a href="24_future_wiki_169.html">Larry Ellison · Oracle 联合创始人 / CTO / 董事长</a></li>
+<li><a href="24_future_wiki_170.html">Lisa Su · AMD CEO</a></li>
+<li><a href="24_future_wiki_171.html">Marc Benioff · Salesforce CEO</a></li>
+<li><a href="24_future_wiki_172.html">Mark Zuckerberg · Meta CEO</a></li>
+<li><a href="24_future_wiki_173.html">Patrick Collison · Stripe CEO</a></li>
+<li><a href="24_future_wiki_174.html">Sam Altman · OpenAI CEO</a></li>
+<li><a href="24_future_wiki_175.html">Satya Nadella · Microsoft CEO</a></li>
+<li><a href="24_future_wiki_176.html">Sundar Pichai · Google / Alphabet CEO</a></li>
+<li><a href="24_future_wiki_177.html">Tim Cook · Apple CEO（2026 年 9 月转任执行董事长）</a></li>
+<li><a href="24_future_wiki_178.html">Tobi Lütke · Shopify CEO</a></li>
+<li><a href="24_future_wiki_179.html">Bill Gates · Microsoft 创始人 / 慈善家</a></li>
+<li><a href="24_future_wiki_180.html">Cathy O&#x27;Neil · 数学家 / ORCAA 创始人</a></li>
+<li><a href="24_future_wiki_181.html">Daron Acemoglu · MIT 教授 / 诺贝尔经济学奖得主</a></li>
+<li><a href="24_future_wiki_182.html">Erik Brynjolfsson · Stanford 教授 / 数字经济学</a></li>
+<li><a href="24_future_wiki_183.html">Terence Tao · UCLA 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_184.html">Timothy Gowers · 剑桥大学 / Collège de France 教授 / 菲尔兹奖得主</a></li>
+<li><a href="24_future_wiki_185.html">Tyler Cowen · George Mason 大学教授 / Marginal Revolution</a></li>
+<li><a href="24_future_wiki_186.html">Yann LeCun · AMI Labs / 前 Meta 首席 AI 科学家</a></li>
+</ul></div></nav>
+<main><div class="meta">24 · AI 与未来　·　第 29/187 篇　·　专题文库：ai_future/connect_platform_universal/27_机构信息层_商业机构可检索与Agent互联的数据底座.md</div><h1>27 机构信息层：商业机构可检索、可核验、可被 Agent 调用</h1>
+<blockquote>
+<p><strong>一句话：商业机构信息的价值不在“公开”，而在“可核验、可检索、可被 Agent 调用、可追到履约”。</strong></p>
+<p>这一册回答：哪些机构信息可以公开？怎么让 Agent 搜得到、看得懂、敢下单？怎么避免做成“又一个黄页”或“又一个爬虫”？</p>
+</blockquote>
+<hr />
+<h2>1. 先定义：什么叫“商业机构信息便于搜索公开”</h2>
+<h3>1.1 三个“公开”层次</h3>
+<p>“公开”不是把数据库全倒出来，而是三层不同的公开：</p>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>公开对象</th>
+<th>典型内容</th>
+<th>访问方式</th>
+<th>目的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P1 索引公开</strong></td>
+<td>搜索引擎、任何人</td>
+<td>机构名称、USCC、地址、行业、公开资质、产品大类</td>
+<td>公开网页 + sitemap + JSON-LD</td>
+<td>被找到</td>
+</tr>
+<tr>
+<td><strong>P2 接口公开</strong></td>
+<td>注册 Agent/开发者</td>
+<td>结构化机构卡、能力卡、核验状态</td>
+<td>REST/MCP/A2A + API Key</td>
+<td>被调用</td>
+</tr>
+<tr>
+<td><strong>P3 交易授权</strong></td>
+<td>交易对手/授权方</td>
+<td>报价、产能、库存、交期、合同、履约</td>
+<td>授权后按需</td>
+<td>能成交</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>P1 解决“搜得到”，P2 解决“读得懂”，P3 解决“敢下单”。三层混在一起，不是黄页就是爬虫。</strong></p>
+</blockquote>
+<h3>1.2 公开的边界：什么能公开，什么不能</h3>
+<table>
+<thead>
+<tr>
+<th>信息</th>
+<th>能否公开</th>
+<th>处理方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>企业名称、USCC、注册地址、成立时间、经营范围</td>
+<td>✅ 可公开</td>
+<td>来自官方公示，标注来源与时间</td>
+</tr>
+<tr>
+<td>注册资本、股东结构、对外投资</td>
+<td>⚠️ 谨慎</td>
+<td>官方公示可引用；受益所有人按法规处理</td>
+</tr>
+<tr>
+<td>资质证书（ISO/3C/CE/生产许可）</td>
+<td>✅ 可公开（核验后）</td>
+<td>证书编号 + 核验状态 + 有效期</td>
+</tr>
+<tr>
+<td>产品/服务目录、公开报价</td>
+<td>✅ 可公开</td>
+<td>企业授权或公开页面；标注价格时效</td>
+</tr>
+<tr>
+<td>企业总机/商务邮箱/官网</td>
+<td>✅ 可公开</td>
+<td>优先企业联系方式，不抓个人手机</td>
+</tr>
+<tr>
+<td>法定代表人姓名</td>
+<td>⚠️ 谨慎</td>
+<td>官方公示可引用；页面最小化展示</td>
+</tr>
+<tr>
+<td>法人/经办人身份证、个人手机、住址</td>
+<td>❌ 不公开</td>
+<td>个人信息，需单独授权、加密、最小必要</td>
+</tr>
+<tr>
+<td>真实成交价、库存、产能、账期</td>
+<td>❌ 不公开</td>
+<td>仅授权交易方可见</td>
+</tr>
+<tr>
+<td>员工名单、客户名单、BOM、工艺参数</td>
+<td>❌ 不公开</td>
+<td>商业秘密，授权 + 脱敏</td>
+</tr>
+<tr>
+<td>司法/被执行/行政处罚</td>
+<td>⚠️ 谨慎</td>
+<td>官方来源 + 时效 + 申辩通道，避免“标签化”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>三条硬规则：</strong></p>
+<ol>
+<li><strong>公开的是“机构事实”，不是“个人联系信息”</strong>；</li>
+<li><strong>公开的是“可核验字段”，不是“未经证实的宣传”</strong>；</li>
+<li><strong>公开的是“索引与链接”，不是“全文复制”</strong>。</li>
+</ol>
+<h3>1.3 与 16/18 册的分工</h3>
+<table>
+<thead>
+<tr>
+<th>册</th>
+<th>解决什么</th>
+<th>本册接什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 数据源地图</td>
+<td>制造/商品/创作数据从哪来</td>
+<td>聚焦“机构”这一主数据</td>
+</tr>
+<tr>
+<td>17 平台封锁</td>
+<td>巨头为什么不给直连</td>
+<td>机构信息走官方/自报/授权，不硬爬</td>
+</tr>
+<tr>
+<td>18 数据互联平台</td>
+<td>采集→标准化→对齐→检索</td>
+<td>把“机构”做成独立信息层</td>
+</tr>
+<tr>
+<td>24 Agent 互联</td>
+<td>协议与项目图谱</td>
+<td>把机构卡接到 MCP/A2A/OASF</td>
+</tr>
+<tr>
+<td>26 可行改进</td>
+<td>治理/账本/争议/分配</td>
+<td>机构层的核验与责任边界</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. 为什么这是 Agent 互联的冷启动数据层</h2>
+<h3>2.1 Agent 找不到机构，就谈不上互联</h3>
+<p>一个买方 Agent 要完成“找供应商”，至少要知道：</p>
+<ul>
+<li>这家机构<strong>是谁</strong>（法律身份、地址、规模）；</li>
+<li>它<strong>会做什么</strong>（工艺、品类、服务）；</li>
+<li>它<strong>现在能不能做</strong>（产能、交期、起订量）；</li>
+<li>它<strong>值不值得信</strong>（资质、验厂、履约、争议）；</li>
+<li>它<strong>怎么联系/下单</strong>（Agent 端点、报价、托管）。</li>
+</ul>
+<p>前两项主要来自公开信息，第三项必须授权，第四项必须履约积累，第五项必须协议适配。</p>
+<blockquote>
+<p><strong>公开机构信息是“发现层”，不是“成交层”。但没有发现层，Agent 连第一轮筛选都做不了。</strong></p>
+</blockquote>
+<h3>2.2 公开层是索引，核验层是信任，交易层是护城河</h3>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>作用</th>
+<th>可复制性</th>
+<th>变现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>公开层</td>
+<td>被搜到、被比较</td>
+<td>高（别人也能采）</td>
+<td>免费/引流</td>
+</tr>
+<tr>
+<td>核验层</td>
+<td>降低欺诈、提高转化</td>
+<td>中（要人、要流程）</td>
+<td>核验费/会员</td>
+</tr>
+<tr>
+<td>交易层</td>
+<td>履约、分账、复购</td>
+<td>低（要真实订单）</td>
+<td>路由费/金融/保险</td>
+</tr>
+</tbody>
+</table>
+<p><strong>只做公开层 = 黄页；只做核验层 = 认证公司；三层都做，才是 Agent 互联的数据底座。</strong></p>
+<h3>2.3 黄页陷阱</h3>
+<p>“机构黄页”最容易犯的三个错：</p>
+<ol>
+<li><strong>只收录，不核验</strong>：三个月后数据全过期，Agent 不敢用；</li>
+<li><strong>只展示，不交易</strong>：用户看完就走，机构拿不到订单，续费意愿为零；</li>
+<li><strong>只爬取，不自报</strong>：机构不认领、不更新、不纠错，数据越爬越脏。</li>
+</ol>
+<blockquote>
+<p><strong>破解黄页陷阱的唯一办法：让机构“认领—核验—接单—履约—复购”，把信息变成订单。</strong></p>
+</blockquote>
+<hr />
+<h2>3. 三层信息模型</h2>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>字段举例</th>
+<th>来源</th>
+<th>更新频率</th>
+<th>访问控制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>L1 公开层</strong></td>
+<td>名称、USCC、地址、行业、规模、官网、公开资质、产品大类</td>
+<td>官方公示、协会、展会、官网、企业自报</td>
+<td>周/月</td>
+<td>公开</td>
+</tr>
+<tr>
+<td><strong>L2 核验层</strong></td>
+<td>执照核验、资质原件、验厂、质检、产能、MOQ、交期、报价模型</td>
+<td>企业授权 + 第三方</td>
+<td>月/季</td>
+<td>注册可见/授权可见</td>
+</tr>
+<tr>
+<td><strong>L3 交易层</strong></td>
+<td>真实报价、库存、排产、合同、履约、争议、复购</td>
+<td>交易过程</td>
+<td>实时</td>
+<td>交易双方/授权方</td>
+</tr>
+</tbody>
+</table>
+<h3>3.1 L1 公开层：最小字段集</h3>
+<pre><code class="language-yaml">org_id: &quot;91330100MA2xxxxxxx&quot;        # 统一社会信用代码
+name: &quot;杭州XX精密机械有限公司&quot;
+legal_form: &quot;有限责任公司&quot;
+founded: &quot;2016-05-12&quot;
+registered_address: &quot;浙江省杭州市余杭区...&quot;
+region_code: &quot;CN-33-01-10&quot;          # GB/T 2260
+industry_codes: [&quot;C3484&quot;]            # GB/T 4754
+business_scope: [&quot;CNC加工&quot;, &quot;钣金&quot;, &quot;精密零件&quot;]
+website: &quot;https://example.com&quot;
+public_contact: &quot;sales@example.com&quot;  # 企业邮箱/总机，非个人手机
+brands: [&quot;XX&quot;]
+certificates_public: [&quot;ISO9001&quot;]
+product_categories: [&quot;cnc-machining&quot;, &quot;sheet-metal&quot;]
+same_as: [&quot;https://www.example.com&quot;, &quot;lei:...&quot;]
+sources:
+  - {type: &quot;official_registry&quot;, url: &quot;...&quot;, fetched_at: &quot;2026-11-30&quot;, license: &quot;public&quot;}
+last_verified_at: &quot;2026-11-30&quot;
+</code></pre>
+<p><strong>原则：L1 只放“能公开、能核验、能更新”的字段。</strong> 不放个人手机、不放真实成交价、不放客户名单。</p>
+<h3>3.2 L2 核验层：信任字段</h3>
+<table>
+<thead>
+<tr>
+<th>字段组</th>
+<th>内容</th>
+<th>核验方式</th>
+<th>展示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主体核验</td>
+<td>执照、法人/经办人授权</td>
+<td>官方接口 + 证照 OCR + 授权书</td>
+<td>“执照已核验”</td>
+</tr>
+<tr>
+<td>资质核验</td>
+<td>ISO/3C/CE/生产许可</td>
+<td>认证机构查询 + 原件</td>
+<td>“资质已核验（有效期）”</td>
+</tr>
+<tr>
+<td>能力核验</td>
+<td>设备、工艺、公差、材料</td>
+<td>设备照片/发票 + 抽检</td>
+<td>“能力已核验”</td>
+</tr>
+<tr>
+<td>产能核验</td>
+<td>日产能、排产、换线</td>
+<td>企业系统/日历 + 历史订单</td>
+<td>“产能已接入”</td>
+</tr>
+<tr>
+<td>质量核验</td>
+<td>质检设备、不良率、验厂</td>
+<td>第三方验厂/抽检</td>
+<td>“已验厂/质检达标”</td>
+</tr>
+<tr>
+<td>履约核验</td>
+<td>准时率、争议率、复购</td>
+<td>平台交易数据</td>
+<td>“履约优秀”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键：徽章要分级、要带证据、要带有效期。</strong> “执照已核验”不等于“已验厂”，更不等于“履约优秀”。</p>
+<h3>3.3 L3 交易层：只对交易方开放</h3>
+<ul>
+<li>真实报价、阶梯价、模具费；</li>
+<li>库存、排产、交期；</li>
+<li>合同、发票、账期；</li>
+<li>质检报告、验收单、争议记录；</li>
+<li>复购、退货、赔付。</li>
+</ul>
+<blockquote>
+<p><strong>L3 是护城河，也是隐私。</strong> 对外只输出“区间/等级/统计”，不输出原始明细。</p>
+</blockquote>
+<h3>3.4 公开五原则</h3>
+<ol>
+<li><strong>来源可追</strong>：每个字段带 <code>source_url / fetched_at / license / hash</code>；</li>
+<li><strong>时效可见</strong>：每个机构卡带 <code>last_verified_at</code>，过期自动降权；</li>
+<li><strong>纠错可达</strong>：机构可认领、纠错、申诉，48 小时内响应；</li>
+<li><strong>个人最小化</strong>：不公开个人手机/身份证/住址，法人姓名按需最小展示；</li>
+<li><strong>不卖排名</strong>：排序按相关性/核验/履约，不按付费。</li>
+</ol>
+<hr />
+<h2>4. 机构身份与实体对齐</h2>
+<h3>4.1 主键怎么选</h3>
+<table>
+<thead>
+<tr>
+<th>标识</th>
+<th>适用</th>
+<th>优点</th>
+<th>局限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>统一社会信用代码 USCC</strong></td>
+<td>中国境内企业/机构</td>
+<td>官方唯一、可校验</td>
+<td>境外机构没有</td>
+</tr>
+<tr>
+<td><strong>LEI（ISO 17442）</strong></td>
+<td>全球法人实体</td>
+<td>国际通用、含母公司关系</td>
+<td>国内覆盖率有限</td>
+</tr>
+<tr>
+<td><strong>GLN（GS1）</strong></td>
+<td>地点/门店/仓库</td>
+<td>供应链通用</td>
+<td>需要注册</td>
+</tr>
+<tr>
+<td><strong>DID</strong></td>
+<td>Agent/机构数字身份</td>
+<td>可携带、可验证</td>
+<td>需要运营方绑定</td>
+</tr>
+<tr>
+<td><strong>平台 org_id</strong></td>
+<td>内部主键</td>
+<td>稳定、可控</td>
+<td>不能对外当唯一身份</td>
+</tr>
+</tbody>
+</table>
+<p><strong>推荐：<code>org_id = USCC</code>（境内）/ <code>LEI</code>（境外），<code>DID</code> 做 Agent 身份，<code>GLN</code> 做地点，平台内部再用 <code>org_id</code> 做别名映射。</strong></p>
+<h3>4.2 实体对齐五步</h3>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>方法</th>
+<th>工具</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 精确匹配</td>
+<td>USCC / LEI / 域名</td>
+<td>SQL</td>
+</tr>
+<tr>
+<td>2. 名称归一</td>
+<td>去后缀、全半角、简称/别名</td>
+<td>词典 + 规则</td>
+</tr>
+<tr>
+<td>3. 地址/行业对齐</td>
+<td>行政区划 + 行业代码 + 地址相似</td>
+<td>规则 + 地理编码</td>
+</tr>
+<tr>
+<td>4. 关系证据</td>
+<td>同电话/同域名/同法人/同地址/互相投资</td>
+<td>图算法</td>
+</tr>
+<tr>
+<td>5. 人工复核</td>
+<td>高价值/高影响合并</td>
+<td>审核台</td>
+</tr>
+</tbody>
+</table>
+<p><strong>工具参考</strong>：Splink（MIT）、Dedupe（MIT）、Zingg（Apache-2.0）；图库 Neo4j/JanusGraph；地理编码用高德/腾讯/OSM。</p>
+<h3>4.3 一对多、多对一</h3>
+<ul>
+<li><strong>一个法人，多个门店/工厂/品牌</strong>：<code>org_id</code> 挂多个 <code>location_id / brand_id</code>；</li>
+<li><strong>一个店铺，多个经营主体</strong>：电商店群常见，必须拆到法人；</li>
+<li><strong>集团—子公司—工厂</strong>：建 <code>parent_org_id</code>，避免把子公司能力算到集团；</li>
+<li><strong>代工厂/贴牌</strong>：区分“品牌方”和“制造方”，否则履约责任错位。</li>
+</ul>
+<blockquote>
+<p><strong>实体对齐错一次，报价、交期、质检、责任全错。误合并比不合并更可怕。</strong></p>
+</blockquote>
+<h3>4.4 置信度与复核</h3>
+<table>
+<thead>
+<tr>
+<th>置信度</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>≥0.95</td>
+<td>自动合并，留审计日志</td>
+</tr>
+<tr>
+<td>0.80–0.95</td>
+<td>人工复核</td>
+</tr>
+<tr>
+<td>&lt;0.80</td>
+<td>保持独立，标注“疑似关联”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>每次合并/拆分都要可回滚，并保留证据链。</strong></p>
+<hr />
+<h2>5. 数据从哪来</h2>
+<h3>5.1 来源优先级</h3>
+<table>
+<thead>
+<tr>
+<th>优先级</th>
+<th>来源</th>
+<th>内容</th>
+<th>成本</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>企业自报/认领</strong></td>
+<td>能力、资质、联系方式、产品</td>
+<td>低</td>
+<td>真实性</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>官方公示/开放数据</strong></td>
+<td>工商、信用、海关、专利、商标、认证</td>
+<td>低</td>
+<td>时效/覆盖</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>行业协会/展会/产业带</strong></td>
+<td>会员名录、参展商、集群名单</td>
+<td>中</td>
+<td>更新慢</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>企业官网/公开页面</strong></td>
+<td>产品、案例、联系方式</td>
+<td>中</td>
+<td>条款/著作权</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>交易过程</strong></td>
+<td>报价、履约、质检、争议</td>
+<td>高</td>
+<td>需跑起来</td>
+</tr>
+</tbody>
+</table>
+<p><strong>顺序：先官方与自报，再协会与官网，最后才是页面采集。</strong> 不要把爬虫当主粮。</p>
+<h3>5.2 合规红线</h3>
+<table>
+<thead>
+<tr>
+<th>可以做</th>
+<th>不要做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用官方公示/开放数据</td>
+<td>绕过登录/验证码/付费墙</td>
+</tr>
+<tr>
+<td>抓公开、非个人、非实质性替代的页面</td>
+<td>抓个人手机/身份证/住址</td>
+</tr>
+<tr>
+<td>标注来源、链接回原站</td>
+<td>复制商品详情/图片/文案据为己有</td>
+</tr>
+<tr>
+<td>企业授权后读取产能/报价</td>
+<td>伪造授权、代注册账号</td>
+</tr>
+<tr>
+<td>做“平台内履约记录”</td>
+<td>无牌照做“企业信用报告/评分”</td>
+</tr>
+<tr>
+<td>数据最小化、去标识化</td>
+<td>把个人信息当“企业信息”公开</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>特别提醒：在中国，采集/加工/提供企业信用信息并形成“信用报告/评分”，可能触及征信业务监管；没有牌照就只做“平台内履约记录”，或与持牌征信机构合作。</strong></p>
+</blockquote>
+<h3>5.3 数据血缘</h3>
+<p>每个字段都要能回答：</p>
+<ul>
+<li>从哪来（source）；</li>
+<li>什么时候来（fetched_at）；</li>
+<li>什么许可（license/terms）；</li>
+<li>谁改过（editor/version）；</li>
+<li>能不能删（retention/deletion）。</li>
+</ul>
+<blockquote>
+<p><strong>没有血缘的数据，不能公开，也不能用于核验。</strong></p>
+</blockquote>
+<hr />
+<h2>6. 搜索与公开访问</h2>
+<h3>6.1 公开页面：让搜索引擎和 Agent 都读得懂</h3>
+<ul>
+<li>每个机构一个稳定 URL：<code>/org/{uscc}</code>；</li>
+<li>JSON-LD 用 <code>schema.org/Organization</code>，字段含 <code>identifier</code>（USCC）、<code>leiCode</code>、<code>address</code>、<code>areaServed</code>、<code>knowsAbout</code>、<code>hasCredential</code>、<code>makesOffer</code>、<code>sameAs</code>；</li>
+<li>生成 <code>sitemap.xml</code>、<code>robots.txt</code>、canonical；</li>
+<li>页面展示：机构名片、核验徽章、能力标签、产品目录、所在地、联系方式（表单优先）、“发起询价”；</li>
+<li>可选：<code>llms.txt</code> 说明站点结构与许可（采用率仍低，不要当主路径）。</li>
+</ul>
+<pre><code class="language-json">{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Organization&quot;,
+  &quot;@id&quot;: &quot;https://example.com/org/91330100MA2xxxxxxx&quot;,
+  &quot;name&quot;: &quot;杭州XX精密机械有限公司&quot;,
+  &quot;identifier&quot;: {&quot;@type&quot;: &quot;PropertyValue&quot;, &quot;propertyID&quot;: &quot;USCC&quot;, &quot;value&quot;: &quot;91330100MA2xxxxxxx&quot;},
+  &quot;leiCode&quot;: &quot;300300XXXXXX&quot;,
+  &quot;address&quot;: {&quot;@type&quot;: &quot;PostalAddress&quot;, &quot;addressRegion&quot;: &quot;浙江省&quot;, &quot;addressLocality&quot;: &quot;杭州市&quot;},
+  &quot;areaServed&quot;: &quot;CN-33&quot;,
+  &quot;knowsAbout&quot;: [&quot;CNC加工&quot;, &quot;钣金&quot;, &quot;精密零件&quot;],
+  &quot;hasCredential&quot;: [&quot;ISO9001&quot;],
+  &quot;makesOffer&quot;: [{&quot;@type&quot;: &quot;Offer&quot;, &quot;itemOffered&quot;: {&quot;@type&quot;: &quot;Service&quot;, &quot;name&quot;: &quot;CNC加工&quot;}}],
+  &quot;sameAs&quot;: [&quot;https://www.example.com&quot;]
+}
+</code></pre>
+<h3>6.2 搜索与筛选</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>示例</th>
+<th>数据来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>关键词</td>
+<td>“CNC 铝件 阳极氧化”</td>
+<td>全文索引</td>
+</tr>
+<tr>
+<td>能力</td>
+<td>工艺、材料、精度、设备</td>
+<td>能力卡</td>
+</tr>
+<tr>
+<td>地区</td>
+<td>产业带、城市、半径</td>
+<td>地址/地理编码</td>
+</tr>
+<tr>
+<td>资质</td>
+<td>ISO9001、IATF16949、3C</td>
+<td>核验层</td>
+</tr>
+<tr>
+<td>交易条件</td>
+<td>MOQ、交期、价格区间</td>
+<td>授权/询价</td>
+</tr>
+<tr>
+<td>信任</td>
+<td>核验等级、履约、争议</td>
+<td>核验层/交易层</td>
+</tr>
+</tbody>
+</table>
+<p><strong>排序公式（示意）：</strong></p>
+<pre><code class="language-text">score = 0.30 × 相关性
+      + 0.25 × 能力匹配
+      + 0.20 × 核验等级
+      + 0.15 × 履约记录
+      + 0.10 × 新鲜度
+</code></pre>
+<p><strong>不卖排名。</strong> 如果有推广位，必须显著标注、独立计数、设上限，且不能影响自然排序。</p>
+<h3>6.3 Agent 接口：REST + MCP + A2A</h3>
+<table>
+<thead>
+<tr>
+<th>接口</th>
+<th>用途</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>REST</td>
+<td>通用查询</td>
+<td><code>GET /v1/orgs?capability=cnc&amp;region=CN-33&amp;cert=ISO9001</code></td>
+</tr>
+<tr>
+<td>MCP</td>
+<td>Agent 调工具</td>
+<td><code>search_orgs</code>、<code>get_org</code>、<code>get_capability</code>、<code>request_quote</code></td>
+</tr>
+<tr>
+<td>A2A</td>
+<td>Agent 间任务</td>
+<td><code>request_quote</code>、<code>check_capacity</code>、<code>submit_rfq</code></td>
+</tr>
+<tr>
+<td>事件</td>
+<td>变更通知</td>
+<td><code>org.updated</code>、<code>cert.expired</code>、<code>capacity.changed</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>MCP 工具最小集：</strong></p>
+<pre><code class="language-yaml">tools:
+  - name: search_orgs
+    input: {query, capability, region, cert, moq_max, limit}
+  - name: get_org
+    input: {org_id}
+  - name: get_capability
+    input: {org_id, capability_id}
+  - name: check_verification
+    input: {org_id, type}
+  - name: request_quote
+    input: {org_id, spec, quantity, deadline}
+</code></pre>
+<p><strong>响应必须带：</strong> <code>org_id</code>、<code>verification_level</code>、<code>source</code>、<code>updated_at</code>、<code>confidence</code>、<code>disclaimer</code>。</p>
+<blockquote>
+<p><strong>接口只是“可调用”，不等于“可被引用”。</strong> 让 AI 搜索愿意引用机构卡，还需要实体一致、字段带来源与时效、有可验证事实；GEO/AEO 的具体清单见 <a href="24_future_wiki_029.html">28 册</a> §5。</p>
+</blockquote>
+<h3>6.4 访问控制与限流</h3>
+<table>
+<thead>
+<tr>
+<th>访问者</th>
+<th>读公开层</th>
+<th>读核验层</th>
+<th>写/询价</th>
+<th>限流</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>匿名</td>
+<td>✅</td>
+<td>❌</td>
+<td>❌</td>
+<td>60 次/分</td>
+</tr>
+<tr>
+<td>注册 Agent</td>
+<td>✅</td>
+<td>✅（脱敏）</td>
+<td>✅</td>
+<td>600 次/分</td>
+</tr>
+<tr>
+<td>合作方</td>
+<td>✅</td>
+<td>✅</td>
+<td>✅</td>
+<td>按合同</td>
+</tr>
+<tr>
+<td>机构本人</td>
+<td>✅</td>
+<td>✅</td>
+<td>✅（改自己的）</td>
+<td>600 次/分</td>
+</tr>
+</tbody>
+</table>
+<p><strong>公开读、授权写、敏感字段按需申请；所有调用留审计日志。</strong></p>
+<h3>6.5 新鲜度 SLA</h3>
+<table>
+<thead>
+<tr>
+<th>数据</th>
+<th>更新频率</th>
+<th>过期处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工商变更/经营异常</td>
+<td>T+1 ~ T+7</td>
+<td>标注“待更新”，降权</td>
+</tr>
+<tr>
+<td>资质到期</td>
+<td>T+1</td>
+<td>自动下架徽章</td>
+</tr>
+<tr>
+<td>产品目录</td>
+<td>T+7</td>
+<td>标注“可能过期”</td>
+</tr>
+<tr>
+<td>产能/报价</td>
+<td>实时（授权 API）</td>
+<td>无授权则显示“需询价”</td>
+</tr>
+<tr>
+<td>联系方式</td>
+<td>T+30 或纠错触发</td>
+<td>失效则隐藏</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>“最后核验时间”必须展示。没有时效的公开信息，比没有信息更危险。</strong></p>
+</blockquote>
+<hr />
+<h2>7. 核验与信任</h2>
+<h3>7.1 四级核验</h3>
+<table>
+<thead>
+<tr>
+<th>等级</th>
+<th>名称</th>
+<th>做什么</th>
+<th>展示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>V0</strong></td>
+<td>公开记录匹配</td>
+<td>USCC + 名称 + 地址匹配官方库</td>
+<td>“公开信息已匹配”</td>
+</tr>
+<tr>
+<td><strong>V1</strong></td>
+<td>证照核验</td>
+<td>执照、法人/经办人授权、资质原件</td>
+<td>“执照/资质已核验”</td>
+</tr>
+<tr>
+<td><strong>V2</strong></td>
+<td>现场/第三方</td>
+<td>验厂、质检、设备、产能</td>
+<td>“已验厂/质检达标”</td>
+</tr>
+<tr>
+<td><strong>V3</strong></td>
+<td>交易验证</td>
+<td>已完成订单、准时率、争议率</td>
+<td>“履约优秀”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>V0 不等于可信，V1 不等于能交付，V2 不等于长期稳定，V3 才是交易证据。</strong></p>
+<h3>7.2 徽章与证据</h3>
+<p>每个徽章必须包含：</p>
+<ul>
+<li>核验类型（执照/资质/验厂/履约）；</li>
+<li>核验机构（平台/第三方/认证机构）；</li>
+<li>证据链接/哈希；</li>
+<li>有效期；</li>
+<li>撤销条件。</li>
+</ul>
+<blockquote>
+<p><strong>没有证据的徽章，就是付费贴纸。</strong></p>
+</blockquote>
+<h3>7.3 假机构识别</h3>
+<table>
+<thead>
+<tr>
+<th>信号</th>
+<th>说明</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>USCC 校验失败</td>
+<td>18 位校验位不对</td>
+<td>拒绝入库</td>
+</tr>
+<tr>
+<td>名称/地址/电话/域名高度重合</td>
+<td>可能是壳公司/店群</td>
+<td>聚类 + 人工复核</td>
+</tr>
+<tr>
+<td>新注册 + 高风险品类 + 无官网</td>
+<td>欺诈高发</td>
+<td>提高核验等级</td>
+</tr>
+<tr>
+<td>证书持有人 ≠ 机构</td>
+<td>盗用/挂靠</td>
+<td>拒绝展示</td>
+</tr>
+<tr>
+<td>经营异常/严重违法</td>
+<td>官方记录</td>
+<td>标注 + 限制交易</td>
+</tr>
+<tr>
+<td>法人/股东频繁变更</td>
+<td>异常信号</td>
+<td>人工复核</td>
+</tr>
+<tr>
+<td>报价显著低于市场</td>
+<td>钓鱼/诈骗</td>
+<td>风险提示 + 托管</td>
+</tr>
+</tbody>
+</table>
+<h3>7.4 纠错、申诉、下架</h3>
+<pre><code class="language-text">机构/用户提交纠错
+  → 48h 内响应
+  → 证据核验（官方/第三方）
+  → 更正/驳回/标注争议
+  → 记录版本与理由
+  → 重大错误公开更正
+</code></pre>
+<p><strong>纠错通道必须比采集通道更容易找到。</strong> 否则数据只会越爬越脏。</p>
+<hr />
+<h2>8. 三张卡：OrganizationCard / CapabilityCard / AgentCard</h2>
+<h3>8.1 OrganizationCard（公开）</h3>
+<pre><code class="language-yaml">org_id: &quot;91330100MA2xxxxxxx&quot;
+did: &quot;did:web:example.com:org:91330100MA2xxxxxxx&quot;
+name: &quot;杭州XX精密机械有限公司&quot;
+legal_form: &quot;有限责任公司&quot;
+founded: &quot;2016-05-12&quot;
+address: {region: &quot;CN-33&quot;, city: &quot;杭州&quot;, detail: &quot;...&quot;}
+industry_codes: [&quot;C3484&quot;]
+business_scope: [&quot;CNC加工&quot;, &quot;钣金&quot;]
+website: &quot;https://example.com&quot;
+public_contact: &quot;sales@example.com&quot;
+brands: [&quot;XX&quot;]
+certificates: [{type: &quot;ISO9001&quot;, status: &quot;verified&quot;, expires: &quot;2027-06-30&quot;, evidence: &quot;...&quot;}]
+locations: [{gln: &quot;...&quot;, type: &quot;factory&quot;, address: &quot;...&quot;}]
+same_as: [&quot;lei:...&quot;, &quot;wikidata:...&quot;]
+verification_level: &quot;V2&quot;
+last_verified_at: &quot;2026-11-30&quot;
+sources: [{type: &quot;official_registry&quot;, url: &quot;...&quot;, fetched_at: &quot;...&quot;, license: &quot;public&quot;}]
+</code></pre>
+<h3>8.2 CapabilityCard（核验/授权）</h3>
+<pre><code class="language-yaml">capability_id: &quot;cap_cnc_001&quot;
+org_id: &quot;91330100MA2xxxxxxx&quot;
+category: &quot;manufacturing/cnc_machining&quot;
+process:
+  materials: [&quot;AL6061&quot;, &quot;SUS304&quot;, &quot;POM&quot;]
+  machines: [&quot;3-axis&quot;, &quot;4-axis&quot;, &quot;5-axis&quot;]
+  max_size_mm: [1200, 800, 600]
+  tolerance_mm: 0.02
+  surface: [&quot;anodized&quot;, &quot;powder_coated&quot;]
+capacity:
+  daily_output: 500
+  lead_time_days: {sample: 5, mass: 15}
+  calendar_url: &quot;https://.../capacity.ics&quot;
+pricing:
+  model: &quot;quote&quot;
+  moq: 50
+  tooling_from_cny: 0
+quality:
+  certificates: [&quot;ISO9001&quot;]
+  defect_rate_ppm: 500
+  inspection: [&quot;IQC&quot;, &quot;OQC&quot;]
+trust:
+  verification_level: &quot;V2&quot;
+  on_time_rate: 0.97
+  dispute_rate: 0.008
+updated_at: &quot;2026-11-30&quot;
+</code></pre>
+<h3>8.3 AgentCard（A2A）</h3>
+<pre><code class="language-json">{
+  &quot;did&quot;: &quot;did:web:example.com:agent:xx-cnc&quot;,
+  &quot;operator&quot;: &quot;did:web:example.com:org:91330100MA2xxxxxxx&quot;,
+  &quot;name&quot;: &quot;XX CNC 报价 Agent&quot;,
+  &quot;capabilities&quot;: [
+    {&quot;taxonomy&quot;: &quot;oasf:manufacturing.cnc&quot;, &quot;skills&quot;: [&quot;quote&quot;, &quot;dfm-check&quot;]}
+  ],
+  &quot;services&quot;: [
+    {&quot;type&quot;: &quot;A2A&quot;, &quot;endpoint&quot;: &quot;https://agent.example.com/a2a&quot;},
+    {&quot;type&quot;: &quot;MCP&quot;, &quot;endpoint&quot;: &quot;https://agent.example.com/mcp&quot;}
+  ],
+  &quot;pricing&quot;: {&quot;model&quot;: &quot;per_quote&quot;, &quot;currency&quot;: &quot;CNY&quot;},
+  &quot;trust&quot;: {&quot;erc8004&quot;: &quot;eip155:...:0x...:42&quot;, &quot;verification_level&quot;: &quot;V2&quot;},
+  &quot;payment&quot;: {&quot;x402&quot;: true, &quot;ap2&quot;: true, &quot;address&quot;: &quot;0x...&quot;},
+  &quot;updated_at&quot;: &quot;2026-11-30T00:00:00Z&quot;
+}
+</code></pre>
+<h3>8.4 ID 映射</h3>
+<table>
+<thead>
+<tr>
+<th>标识</th>
+<th>用途</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>org_id</code></td>
+<td>机构主键</td>
+<td>USCC / LEI</td>
+</tr>
+<tr>
+<td><code>did</code></td>
+<td>机构/Agent 数字身份</td>
+<td><code>did:web:...</code></td>
+</tr>
+<tr>
+<td><code>agentId</code></td>
+<td>ERC-8004 兼容</td>
+<td><code>eip155:8453:0x...:42</code></td>
+</tr>
+<tr>
+<td><code>gln</code></td>
+<td>地点</td>
+<td>GS1 GLN</td>
+</tr>
+<tr>
+<td><code>capability_id</code></td>
+<td>能力</td>
+<td>自建 + OASF taxonomy</td>
+</tr>
+<tr>
+<td><code>work_id</code></td>
+<td>作品/许可</td>
+<td>25 册</td>
+</tr>
+</tbody>
+</table>
+<p><strong>原则：一个机构一个 <code>org_id</code>，可以有多个 <code>did/agentId</code>；一个 Agent 必须绑定一个 <code>operator</code>（法律主体）。</strong></p>
+<hr />
+<h2>9. 一次 Agent 查询的完整链路</h2>
+<pre><code class="language-text">买方 Agent：&quot;找一家杭州能做 AL6061 阳极氧化、公差 0.02、50 件、7 天交的 CNC 厂&quot;
+  → 意图解析：capability=cnc, material=AL6061, tolerance≤0.02, qty=50, lead≤7, region=杭州
+  → 公开层检索：Postgres/Meilisearch（地区/行业/能力标签）
+  → 核验层过滤：V1+、ISO9001、设备匹配
+  → 交易层询问：授权 API / 询价（产能、报价、交期）
+  → 排序：能力匹配 + 核验 + 履约 + 新鲜度
+  → 返回 3 家：机构卡 + 能力卡 + 报价区间 + 交期 + 风险提示
+  → 买方确认 → 托管 → 履约 → 验收 → 分账 → 信誉回写
+</code></pre>
+<p><strong>关键：公开层只负责“召回”，核验层负责“过滤”，交易层负责“确认”。不要让公开信息直接决定成交。</strong></p>
+<hr />
+<h2>10. 平台自己的机构信息也要公开</h2>
+<p>如果平台要求机构透明，平台自己不能是黑箱。</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>公开内容</th>
+<th>频率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>法律实体</td>
+<td>公司名、USCC、注册地址、法人</td>
+<td>实时</td>
+</tr>
+<tr>
+<td>牌照/合作方</td>
+<td>支付、托管、保险、征信合作方及许可证号</td>
+<td>实时</td>
+</tr>
+<tr>
+<td>费率</td>
+<td>佣金、会员、数据许可、提现费</td>
+<td>变更前 30 天</td>
+</tr>
+<tr>
+<td>治理</td>
+<td>51/34/15 结构、理事名单、投票结果</td>
+<td>实时/季度</td>
+</tr>
+<tr>
+<td>审计</td>
+<td>第三方审计报告摘要</td>
+<td>年度</td>
+</tr>
+<tr>
+<td>投诉</td>
+<td>渠道、处理时长、结案率</td>
+<td>季度</td>
+</tr>
+<tr>
+<td>数据政策</td>
+<td>收集字段、用途、保留、删除、共享</td>
+<td>变更前 30 天</td>
+</tr>
+<tr>
+<td>争议</td>
+<td>仲裁规则、典型案例（脱敏）</td>
+<td>季度</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>平台自己也要是一张可检索、可核验、可纠错的机构名片。这是和“黑箱平台”的信任分水岭。</strong></p>
+</blockquote>
+<hr />
+<h2>11. 商业模式</h2>
+<table>
+<thead>
+<tr>
+<th>模式</th>
+<th>收费对象</th>
+<th>计价</th>
+<th>优点</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>公开目录</strong></td>
+<td>所有人</td>
+<td>免费</td>
+<td>SEO/网络效应</td>
+<td>黄页化</td>
+</tr>
+<tr>
+<td><strong>核验/认证</strong></td>
+<td>机构</td>
+<td>年费/按次</td>
+<td>信任溢价</td>
+<td>不能卖“通过”</td>
+</tr>
+<tr>
+<td><strong>API/分析</strong></td>
+<td>开发者/品牌/研究</td>
+<td>订阅/按调用</td>
+<td>高毛利</td>
+<td>数据合规</td>
+</tr>
+<tr>
+<td><strong>交易路由</strong></td>
+<td>交易双方</td>
+<td>GMV 1.5%–6%</td>
+<td>与价值挂钩</td>
+<td>需要履约</td>
+</tr>
+<tr>
+<td><strong>数据许可</strong></td>
+<td>研究/金融/政府</td>
+<td>按数据集</td>
+<td>可复制</td>
+<td>脱敏/授权</td>
+</tr>
+<tr>
+<td><strong>保险/金融导流</strong></td>
+<td>机构/买家</td>
+<td>佣金</td>
+<td>提高转化</td>
+<td>牌照/合规</td>
+</tr>
+</tbody>
+</table>
+<p><strong>建议组合：公开目录（引流）+ 核验（信任）+ 交易路由（主收入）+ 数据许可（增量）。</strong></p>
+<h3>11.1 不做什么</h3>
+<ul>
+<li>不卖“排名/关键词”；</li>
+<li>不卖个人手机/lead list；</li>
+<li>不做无牌照的“企业信用评分”；</li>
+<li>不复制商品详情页/图片；</li>
+<li>不做“只收录不核验”的黄页；</li>
+<li>不做“只进不出”的数据黑洞。</li>
+</ul>
+<hr />
+<h2>12. 12 周 MVP 与验收</h2>
+<h3>12.1 12 周计划</h3>
+<table>
+<thead>
+<tr>
+<th>周</th>
+<th>做什么</th>
+<th>交付</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–2</td>
+<td>选 1 个产业带/品类；定义 20 个公开字段 + 8 个核验字段；法律意见</td>
+<td>字段字典 + 合规清单</td>
+</tr>
+<tr>
+<td>3–4</td>
+<td>接官方公示/协会/展会名单；实体对齐</td>
+<td>1,000 家机构主数据</td>
+</tr>
+<tr>
+<td>5–6</td>
+<td>公开机构页 + 搜索 + JSON-LD/sitemap</td>
+<td>可被搜索引擎收录</td>
+</tr>
+<tr>
+<td>7–8</td>
+<td>认领/核验流程（执照、授权、资质）</td>
+<td>100 家 V1 核验</td>
+</tr>
+<tr>
+<td>9–10</td>
+<td>能力卡 + MCP Server + A2A AgentCard</td>
+<td>10 个 Agent 可查询</td>
+</tr>
+<tr>
+<td>11–12</td>
+<td>100 次 Agent 查询、10 次真实询价、纠错/下架演练</td>
+<td>指标看板 + 复盘</td>
+</tr>
+</tbody>
+</table>
+<h3>12.2 验收清单</h3>
+<ul>
+<li>[ ] 1 个产业带、1,000 家机构、20 个公开字段</li>
+<li>[ ] USCC 准确率 ≥ 99%</li>
+<li>[ ] 公开字段抽样准确率 ≥ 95%</li>
+<li>[ ] 工商信息新鲜度 ≤ 7 天；资质到期 T+1 下架</li>
+<li>[ ] 搜索成功率（查询→有效机构）≥ 70%</li>
+<li>[ ] Agent 查询成功率（返回结构化结果）≥ 80%</li>
+<li>[ ] 100 家 V1 核验，徽章证据可追</li>
+<li>[ ] 纠错响应 ≤ 48h；下架 ≤ 24h</li>
+<li>[ ] 个人信息泄露事件 = 0</li>
+<li>[ ] 数据来源/许可/时间覆盖率 100%</li>
+<li>[ ] 公开页→询价转化 ≥ 10%</li>
+<li>[ ] 询价→订单转化 ≥ 20%（品类而异）</li>
+</ul>
+<h3>12.3 成本（示意）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>月成本</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据获取</td>
+<td>¥0–5,000</td>
+<td>官方免费 + 协会/展会</td>
+</tr>
+<tr>
+<td>云/存储/搜索</td>
+<td>¥10,000–30,000</td>
+<td>4–8 台 + 对象存储</td>
+</tr>
+<tr>
+<td>核验运营</td>
+<td>¥30,000–80,000</td>
+<td>2–4 人（电话/证照/验厂）</td>
+</tr>
+<tr>
+<td>法务/合规</td>
+<td>一次性 ¥50,000–150,000</td>
+<td>数据/征信/隐私意见</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td><strong>¥5–12 万/月 + 法务</strong></td>
+<td>不含市场</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>机构信息层的成本不在“采”，在“核验”和“纠错”。</strong></p>
+</blockquote>
+<hr />
+<h2>13. 度量</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>定义</th>
+<th>目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>覆盖率</strong></td>
+<td>有 USCC + 10 个公开字段的机构 ÷ 目标机构</td>
+<td>≥ 80%</td>
+</tr>
+<tr>
+<td><strong>准确率</strong></td>
+<td>抽样字段正确数 ÷ 抽样数</td>
+<td>≥ 95%（公开）/ ≥ 99%（USCC）</td>
+</tr>
+<tr>
+<td><strong>新鲜度</strong></td>
+<td>距上次核验的中位天数</td>
+<td>≤ 7 天（工商）/ ≤ 30 天（能力）</td>
+</tr>
+<tr>
+<td><strong>搜索成功率</strong></td>
+<td>查询后点击有效机构 ÷ 总查询</td>
+<td>≥ 70%</td>
+</tr>
+<tr>
+<td><strong>Agent 成功率</strong></td>
+<td>返回结构化结果 ÷ Agent 查询</td>
+<td>≥ 80%</td>
+</tr>
+<tr>
+<td><strong>核验转化</strong></td>
+<td>V1+ 机构 ÷ 活跃机构</td>
+<td>≥ 30%（P1）</td>
+</tr>
+<tr>
+<td><strong>纠错时效</strong></td>
+<td>提交到处理完成的中位小时</td>
+<td>≤ 48h</td>
+</tr>
+<tr>
+<td><strong>PII 事件</strong></td>
+<td>个人信息泄露/误公开</td>
+<td>0</td>
+</tr>
+<tr>
+<td><strong>血缘覆盖</strong></td>
+<td>有来源/时间/许可的字段 ÷ 总字段</td>
+<td>100%</td>
+</tr>
+<tr>
+<td><strong>公开→询价</strong></td>
+<td>询价数 ÷ 机构页访问</td>
+<td>≥ 10%</td>
+</tr>
+<tr>
+<td><strong>询价→订单</strong></td>
+<td>订单数 ÷ 询价数</td>
+<td>≥ 20%</td>
+</tr>
+<tr>
+<td><strong>机构留存</strong></td>
+<td>12 个月仍活跃 ÷ 入驻机构</td>
+<td>≥ 60%</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>不要用“收录了多少万家企业”当 KPI。收录量可以买，核验和成交买不到。</strong></p>
+</blockquote>
+<hr />
+<h2>14. 风险与反模式</h2>
+<table>
+<thead>
+<tr>
+<th>风险/反模式</th>
+<th>表现</th>
+<th>后果</th>
+<th>对策</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>黄页陷阱</strong></td>
+<td>只收录、不核验、不交易</td>
+<td>数据过期、无人续费</td>
+<td>认领—核验—询价—履约闭环</td>
+</tr>
+<tr>
+<td><strong>爬虫公司</strong></td>
+<td>以抓取为核心</td>
+<td>法律风险、被封</td>
+<td>官方/自报/授权为主</td>
+</tr>
+<tr>
+<td><strong>个人信息误公开</strong></td>
+<td>法人手机、身份证上页</td>
+<td>违法、信任崩塌</td>
+<td>最小化、脱敏、授权</td>
+</tr>
+<tr>
+<td><strong>付费排名</strong></td>
+<td>谁付钱谁靠前</td>
+<td>变成新地主</td>
+<td>不卖排名，推广显著标注</td>
+</tr>
+<tr>
+<td><strong>假徽章</strong></td>
+<td>未核验就展示“认证”</td>
+<td>欺诈、监管</td>
+<td>证据 + 有效期 + 撤销</td>
+</tr>
+<tr>
+<td><strong>信用评分越界</strong></td>
+<td>无牌照做企业信用报告</td>
+<td>监管处罚</td>
+<td>只做平台内履约记录/持牌合作</td>
+</tr>
+<tr>
+<td><strong>著作权/数据库权</strong></td>
+<td>复制详情页/图片/数据库</td>
+<td>侵权</td>
+<td>只取事实 + 链接 + 许可</td>
+</tr>
+<tr>
+<td><strong>数据陈旧</strong></td>
+<td>无更新时间</td>
+<td>Agent 误判</td>
+<td>时效 SLA + 过期降权</td>
+</tr>
+<tr>
+<td><strong>实体误合并</strong></td>
+<td>A 厂能力挂到 B 厂</td>
+<td>报价/履约全错</td>
+<td>置信度 + 人工复核</td>
+</tr>
+<tr>
+<td><strong>跨 Hub 重复</strong></td>
+<td>同一机构多个 ID</td>
+<td>信誉分裂</td>
+<td>USCC/LEI 主键 + 联邦索引</td>
+</tr>
+<tr>
+<td><strong>只进不出</strong></td>
+<td>无纠错/导出</td>
+<td>数据脏、机构不认</td>
+<td>纠错 + 导出 + 删除</td>
+</tr>
+<tr>
+<td><strong>公开=免费误解</strong></td>
+<td>抓来就用、不标来源</td>
+<td>违约/侵权</td>
+<td>许可审查 + 来源标注</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>15. 一句话总结</h2>
+<blockquote>
+<p><strong>商业机构信息的价值，不在“公开”，而在“可核验、可检索、可被 Agent 调用、可追到履约”。</strong></p>
+<p><strong>公开层做发现，核验层做信任，交易层做护城河；三层混在一起，不是黄页就是爬虫。</strong></p>
+<p><strong>先让 1,000 家机构“被搜到、被核验、被询价、被履约”，再谈“连接所有机构”。</strong></p>
+</blockquote>
+<hr />
+<blockquote>
+<p>返回：<a href="24_future_wiki_000.html">README</a> ｜ 关联：<a href="24_future_wiki_017.html">16 数据源地图</a> · <a href="24_future_wiki_018.html">17 平台封锁</a> · <a href="24_future_wiki_019.html">18 数据互联平台</a> · <a href="24_future_wiki_025.html">24 Agent 互联</a> · <a href="24_future_wiki_027.html">26 可行改进</a> · <a href="24_future_wiki_029.html">28 AI 时代增长</a> · <a href="24_future_wiki_030.html">29 数据底座</a> · <a href="24_future_wiki_031.html">30 商业化</a> · <a href="24_future_wiki_032.html">31 个人创作节点</a> · <a href="24_future_wiki_033.html">32 最小盈利闭环</a> · <a href="24_future_wiki_034.html">33 AI 数据服务 Agent 平台</a> · <a href="24_future_wiki_035.html">34 创作数据服务</a></p>
+<p>注：本册是产品/技术/数据设计讨论，不构成法律意见；数据采集、征信、隐私、跨境与行业许可请咨询当地专业机构。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="24_future_wiki_027.html">← 26 可行改进：把“设计正确”改成“跑得起来”</a></span><span><a href="24_future_wiki_029.html">28 AI 时代增长：双轨受众与可被发现权 →</a></span></div></main>
+</div></body></html>

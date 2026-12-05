@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>波动率交易 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="08_derivatives_index.html">08 · 衍生品</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<ul>
+<li><a href="08_derivatives_00.html">衍生品全景</a></li>
+<li><a href="08_derivatives_01.html">期货与基差</a></li>
+<li><a href="08_derivatives_02.html">期权与Greeks</a></li>
+<li><a class="cur" href="08_derivatives_03.html">波动率交易</a></li>
+<li><a href="08_derivatives_04.html">对冲与套利</a></li>
+</ul></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">08 · 衍生品　·　第 4/5 篇</div><h1>波动率交易</h1>
+<h2>1. 波动率不是一个数，是一个曲面</h2>
+<p>波动率曲面有三个维度：</p>
+<ul>
+<li><strong>行权价</strong>（moneyness）→ 微笑/偏斜；</li>
+<li><strong>期限</strong>（tenor）→ 期限结构；</li>
+<li><strong>时间</strong>→ 曲面随时间演化。</li>
+</ul>
+<p>交易波动率，就是交易这个曲面的某个局部。</p>
+<h2>2. VIX 期限结构</h2>
+<p><img alt="VIX 期限结构：倒挂时市场处于急性恐慌" src="charts/08_derivatives/vix_term.png" /></p>
+<p><em>图 1　VIX 期限结构：倒挂时市场处于急性恐慌。VIX 与 VIX3M；VIX/VIX3M &gt; 1 为倒挂。</em></p>
+<ul>
+<li><strong>正向（contango）</strong>：VIX &lt; VIX3M，常态；</li>
+<li><strong>倒挂（backwardation）</strong>：VIX &gt; VIX3M，急性恐慌。</li>
+</ul>
+<p>倒挂时：</p>
+<ul>
+<li>持有 VIX 期货多头成本高（展期亏损）；</li>
+<li>反向 ETN（如 XIV）会剧烈波动甚至清盘。</li>
+</ul>
+<h2>3. 方差风险溢价（VRP）</h2>
+<p><img alt="方差风险溢价长期为正：隐含波动率系统性高于已实现波动" src="charts/08_derivatives/vol_risk_premium.png" /></p>
+<p><em>图 2　方差风险溢价长期为正：隐含波动率系统性高于已实现波动。VIX 与标普500 20 日已实现波动率（年化）；差值即风险溢价。</em></p>
+<p>定义：</p>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>V</mi><mi>R</mi><mi>P</mi><mo>&#x0003D;</mo><mtext>隐含方差</mtext><mo>&#x02212;</mo><mtext>已实现方差</mtext></mrow></math></div></p>
+<p>长期看，VRP 为正——投资者愿意为"保险"多付钱。</p>
+<p>含义：</p>
+<ul>
+<li><strong>卖出波动率</strong>（卖期权、卖 VIX 期货）长期有正收益；</li>
+<li>但尾部风险极大，需要严格风控。</li>
+</ul>
+<h2>4. 波动率交易的三类策略</h2>
+<table>
+<thead>
+<tr>
+<th>策略</th>
+<th>操作</th>
+<th>收益来源</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>卖波动率</td>
+<td>卖期权/卖 VIX 期货</td>
+<td>VRP</td>
+<td>尾部暴涨</td>
+</tr>
+<tr>
+<td>买波动率</td>
+<td>买期权/买 VIX</td>
+<td>恐慌时对冲</td>
+<td>持续权利金损耗</td>
+</tr>
+<tr>
+<td>相对价值</td>
+<td>跨期限/跨品种</td>
+<td>曲面扭曲</td>
+<td>模型风险</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 波动率与资产价格的关系</h2>
+<table>
+<thead>
+<tr>
+<th>关系</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>杠杆效应</td>
+<td>下跌时波动率上升更快（负相关）</td>
+</tr>
+<tr>
+<td>波动率聚集</td>
+<td>高波动后仍是高波动</td>
+</tr>
+<tr>
+<td>波动率与相关性</td>
+<td>危机时相关性上升，分散失效</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="波动率聚集：高波动之后仍是高波动，这是 GARCH 的实证基础" src="charts/06_technical/volatility_clustering.png" /></p>
+<p><em>图 3　波动率聚集：高波动之后仍是高波动，这是 GARCH 的实证基础。标普500 20 日已实现波动率（年化，对数轴）。</em></p>
+<h2>6. 波动率目标策略</h2>
+<p><div class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mtext>仓位</mtext><mo>&#x0003D;</mo><mfrac><mrow><mtext>目标波动率</mtext></mrow><mrow><mtext>当前波动率</mtext></mrow></mfrac></mrow></math></div></p>
+<p>例如目标 10%、当前 20% → 仓位 50%。</p>
+<p>优点：</p>
+<ul>
+<li>降低回撤；</li>
+<li>提高夏普（在波动率聚集的市场中）。</li>
+</ul>
+<p>缺点：</p>
+<ul>
+<li>震荡市频繁调仓；</li>
+<li>波动率跳升时被迫减仓，可能卖在底部。</li>
+</ul>
+<h2>7. 检查清单</h2>
+<ul>
+<li>[ ] 隐含波动率处于历史什么分位？</li>
+<li>[ ] 期限结构是正还是倒挂？</li>
+<li>[ ] VRP 是正还是负？</li>
+<li>[ ] 卖出波动率的最大损失是多少？</li>
+<li>[ ] 是否有尾部对冲？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="08_derivatives_02.html">期权与Greeks</a> · <strong>下一篇</strong>：<a href="08_derivatives_04.html">对冲与套利</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="08_derivatives_02.html">← 期权与Greeks</a></span><span><a href="08_derivatives_04.html">对冲与套利 →</a></span></div></main>
+</div></body></html>

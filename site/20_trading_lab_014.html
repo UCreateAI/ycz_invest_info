@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>01 · 失败模型档案：收益与逻辑 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<ul>
+<li><a href="20_trading_lab_000.html">AI 交易策略 4 年回测分析（TOP1000）</a></li>
+<li><a href="20_trading_lab_001.html">00 · 总览与结论</a></li>
+<li><a href="20_trading_lab_002.html">01 · 榜单与口径：从 5,306 条到 TOP1000</a></li>
+<li><a href="20_trading_lab_003.html">02 · 四年逐年指标与覆盖度：哪一年赚的，赚了多少，交易了多少</a></li>
+<li><a href="20_trading_lab_004.html">03 · 策略族画像与盈亏归因</a></li>
+<li><a href="20_trading_lab_005.html">04 · 评估方法与准入门槛</a></li>
+<li><a href="20_trading_lab_006.html">05 · 收益分解与资金属性</a></li>
+<li><a href="20_trading_lab_007.html">D. 交易额与费用换算（有年换手的族冠军，按 100 万本金）</a></li>
+<li><a href="20_trading_lab_008.html">族画像：冠军明细 + 族内分化 + 冠军逐年</a></li>
+<li><a href="20_trading_lab_009.html">收益来源分桶（TOP1000 / 全池 / 亏损池）</a></li>
+<li><a href="20_trading_lab_010.html">分族去重 TOP100（每族仅取年化最高 1 条）</a></li>
+<li><a href="20_trading_lab_011.html">附：4 年回测逐窗（W1~W4）明细</a></li>
+<li><a href="20_trading_lab_012.html">逐年收益表（有 yearly 字段的条目）</a></li>
+<li><a href="20_trading_lab_013.html">AI 量化失败经验库（总览）</a></li>
+<li><a class="cur" href="20_trading_lab_014.html">01 · 失败模型档案：收益与逻辑</a></li>
+<li><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案</a></li>
+<li><a href="20_trading_lab_016.html">03 · 交易成本与容量陷阱</a></li>
+<li><a href="20_trading_lab_017.html">04 · 模型运气与多重检验</a></li>
+<li><a href="20_trading_lab_018.html">05 · 回测工程 Bug 与数据口径事故</a></li>
+<li><a href="20_trading_lab_019.html">06 · 失败复盘模板与准入清单</a></li>
+<li><a href="20_trading_lab_020.html">07 · 证据索引：结论 ↔ 源文件</a></li>
+</ul></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">20 · 策略与失败档案　·　第 15/21 篇　·　专题文库：ai_trading_fail_exp/doc/01_失败模型档案_收益与逻辑.md</div><h1>01 · 失败模型档案：收益与逻辑</h1>
+<blockquote>
+<p><strong>范围</strong>：<code>ai_invest/ai_trading</code> 各模型族在 2022-10 ~ 2026-10 四年窗口上的失败案例，以及被实测证伪的“改进”。<br />
+<strong>口径提醒</strong>：下列年化/Sharpe/MDD 来自不同回测工程，费用与成交假设不完全一致，<strong>跨族只看量级，不做精确排序</strong>。所有数字均可在文末“证据索引”对应的原始文档中复核。<br />
+<strong>核心结论</strong>：失败模型不是“参数没调好”，而是 <strong>盈利逻辑本身不成立</strong>。调参只能让错误更精致。</p>
+</blockquote>
+<hr />
+<h2>1. 失败模型的八种死法</h2>
+<table>
+<thead>
+<tr>
+<th>死法</th>
+<th>本质</th>
+<th>识别信号</th>
+<th>代表模型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A1 方向负 + 风控放大</strong></td>
+<td>底层 alpha 为负，风险定尺纪律性地放大亏损</td>
+<td>波动预测对、选股 IC 负；MDD 极深</td>
+<td><code>sm_garchvol_score</code></td>
+</tr>
+<tr>
+<td><strong>A2 均值回归假设破裂</strong></td>
+<td>协整/价差关系会永久断裂</td>
+<td>高胜率、低日常 VaR，但单窗 −60%</td>
+<td><code>sm_pairs_ou_fixed</code></td>
+</tr>
+<tr>
+<td><strong>A3 状态识别 ≠ 交易</strong></td>
+<td>分类器有信息量，但下注时点慢半拍</td>
+<td>状态判断准、PnL 负</td>
+<td><code>sm_hmm_regime</code>、<code>frontier_跳模型</code></td>
+</tr>
+<tr>
+<td><strong>B1 复杂度 ≠ alpha</strong></td>
+<td>参数量/结构复杂度远超可用信息量</td>
+<td>全截面 IC 尚可、Top5 头部无优势</td>
+<td><code>HybridSeq_vlstm</code>、<code>panel_master</code></td>
+</tr>
+<tr>
+<td><strong>B2 架构错配</strong></td>
+<td>同一批特征，换架构就从大赚变大亏</td>
+<td>同特征 LGBM +82%，E2E −22%</td>
+<td><code>HIER_fundpv25</code></td>
+</tr>
+<tr>
+<td><strong>C 门控/叠加负结果</strong></td>
+<td>两个弱部件简单拼接不产生 alpha</td>
+<td>风险没降、收益更差</td>
+<td><code>st_C_lgbm_gated</code>、L3 熔断</td>
+</tr>
+<tr>
+<td><strong>D 成本吞噬</strong></td>
+<td>毛利为正，净利为负</td>
+<td>换手 20~200×/年、费用占本金 &gt;10%</td>
+<td><code>ML4T_way1_日频</code>、微盘周频</td>
+</tr>
+<tr>
+<td><strong>E 选择偏差</strong></td>
+<td>冠军是搜索出来的</td>
+<td>网格最优、单窗冠军、OOS 衰减 &gt;50%</td>
+<td><code>cd5</code> 网格冠军、7 年训练 60 格</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. 按失败机制逐个解剖</h2>
+<h3>2.1 A1：方向负 + 风控放大——<code>sm_garchvol_score</code></h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年化</td>
+<td style="text-align: right;"><strong>−16.7%</strong></td>
+</tr>
+<tr>
+<td>Sharpe</td>
+<td style="text-align: right;">−0.35</td>
+</tr>
+<tr>
+<td>最大回撤</td>
+<td style="text-align: right;"><strong>−69.0%</strong>（全库最深）</td>
+</tr>
+<tr>
+<td>年化波动</td>
+<td style="text-align: right;">48.3%</td>
+</tr>
+<tr>
+<td>换手/年</td>
+<td style="text-align: right;">24.0×</td>
+</tr>
+</tbody>
+</table>
+<p><strong>剧本</strong>：GARCH 预测波动 → 打分定仓。波动预测本身可能没错，错在 <strong>底层选股 alpha 是负的</strong>。给一台“反指”装上自动油门，跑得越纪律、亏得越彻底。100 万变 31 万，回本需要涨 222%。</p>
+<p><strong>教训</strong>：</p>
+<blockquote>
+<p><strong>风险定尺只能控制“亏的节奏”，不能把“亏的方向”扭成赚。</strong><br />
+先证明信号方向为正，再谈波动率目标、Kelly、风险平价。顺序反了，风控就是亏损放大器。</p>
+</blockquote>
+<p>同类：<code>sm_ou_mispricing</code>（年化 −9.9%、胜率 33.1%、PF 0.86、MDD −58.6%）——胜率与盈亏比同时不利，数学期望为负，178 笔样本足够大，<strong>不是运气差，是逻辑在 A 股微盘域不成立</strong>。</p>
+<hr />
+<h3>2.2 A2：均值回归假设破裂——<code>sm_pairs_ou_fixed</code></h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年化</td>
+<td style="text-align: right;">+2.0%</td>
+</tr>
+<tr>
+<td>Sharpe</td>
+<td style="text-align: right;">0.06</td>
+</tr>
+<tr>
+<td>最大回撤</td>
+<td style="text-align: right;"><strong>−64.2%</strong></td>
+</tr>
+<tr>
+<td>胜率</td>
+<td style="text-align: right;">63.2%</td>
+</tr>
+<tr>
+<td>PF</td>
+<td style="text-align: right;">1.19</td>
+</tr>
+<tr>
+<td>W4 单窗</td>
+<td style="text-align: right;">−4.95%，<strong>窗内回撤 −62.4%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>剧本</strong>：协整配对，做多低估 A + 做空高估 B，赌价差回归。前三窗看起来像“稳赚机器”，W4 某对股票协整关系彻底断裂（重组/退市/基本面巨变），策略按“价差会回归”越跌越买，直到资金耗尽。</p>
+<p><strong>最危险的特征</strong>：</p>
+<blockquote>
+<p><strong>日常越温顺，断裂日越致命。</strong><br />
+<code>sm_pairs_ou_fixed</code> 的 CVaR/VaR = 3.2：日常 VaR 只有 −1.3%，出事时平均 −4.2%。高胜率是均值回复策略的麻醉剂。</p>
+</blockquote>
+<p><strong>教训</strong>：<br />
+- 配对类必须加 <strong>“配对存活检测”</strong>：价差半衰期突变、协整检验失效、单腿停牌/退市 → 强平。<br />
+- 不要“挑最显著的对”：每窗从 5,112 对里挑 ADF 最显著 12 对 = 多重检验 data snooping。实测 <strong>固定 2017-2022 形成期的老关系跨年交易，反而显著优于每年重选最显著对</strong>。<br />
+- A 股融券现实：券源稀缺、年化成本 8~11%、可被随时召回。补计 10%/年融券成本后，固定对 <code>+48.4% → +32.1%</code>，每窗重选 <code>+8.2% → +0.4%</code>（实质归零）。</p>
+<hr />
+<h3>2.3 A3：状态识别成功，赚钱失败——<code>sm_hmm_regime</code></h3>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年化</td>
+<td style="text-align: right;"><strong>−8.7%</strong></td>
+</tr>
+<tr>
+<td>Sharpe</td>
+<td style="text-align: right;">−0.475</td>
+</tr>
+<tr>
+<td>最大回撤</td>
+<td style="text-align: right;"><strong>−56.9%</strong></td>
+</tr>
+<tr>
+<td>胜率</td>
+<td style="text-align: right;">34.1%</td>
+</tr>
+<tr>
+<td>PF</td>
+<td style="text-align: right;">0.90</td>
+</tr>
+</tbody>
+</table>
+<p><strong>剧本</strong>：HMM 确实学会了识别牛熊（分类器本身有信息量），但按状态下注的时机总是慢半拍：等模型确认“牛市”，行情已过半；确认“熊市”，反弹已开始。<strong>买高卖低的机械版。</strong></p>
+<p><strong>教训</strong>：</p>
+<blockquote>
+<p><strong>预测状态 ≠ 预测拐点。</strong> 状态模型的输出有滞后，直接拿来开关仓位，等于把“确认偏差”系统化。<br />
+状态信息的正确用法通常是 <strong>风险预算/仓位渐变</strong>，而不是二元开关；且必须与“滞后补偿”一起测试。</p>
+</blockquote>
+<p>同类：<code>frontier_跳模型_波动目标</code>（年化 +0.8%、Sharpe 0.05、MDD −38.9%）——状态识别成功但择时不赚钱，<strong>静态 60/40 完胜</strong>。</p>
+<hr />
+<h3>2.4 B1：复杂度 ≠ alpha——序列深度与面板集成</h3>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>失败机制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>HybridSeq_vlstm_v2_4窗</code></td>
+<td style="text-align: right;">−10.3%</td>
+<td style="text-align: right;">−0.41</td>
+<td style="text-align: right;">52.7%</td>
+<td>序列深度失败：4 窗 3 窗为负</td>
+</tr>
+<tr>
+<td><code>panel_master</code></td>
+<td style="text-align: right;">−10.5%</td>
+<td style="text-align: right;">−0.36</td>
+<td style="text-align: right;">54.5%</td>
+<td>多 seed 集成仍失效</td>
+</tr>
+<tr>
+<td><code>ML4TStack_gbm</code></td>
+<td style="text-align: right;">−3.6%</td>
+<td style="text-align: right;">0.01</td>
+<td style="text-align: right;">49.4%</td>
+<td>成本拖累 400~500bp/年吃掉微弱信号</td>
+</tr>
+<tr>
+<td><code>ML4TStack_mom126_基准</code></td>
+<td style="text-align: right;">−15.5%</td>
+<td style="text-align: right;">−0.24</td>
+<td style="text-align: right;">54.9%</td>
+<td>动量风格 2022-24 回撤拖累</td>
+</tr>
+</tbody>
+</table>
+<p><strong>共同病根</strong>：<strong>全截面排序质量 ≠ Top5 头部挑选质量。</strong><br />
+GNN 守门员实验提供了最清晰的证据：GNN v2 的验证段 RankIC 最高 0.068，但 <strong>Top5 超额仅 −0.003 ~ +0.0075</strong>——模型信息均匀分布在截面，头部没有优势。用全截面 MSE + RankIC 早停，会把容量花在中尾部，而不是你真正下注的头部。</p>
+<p><strong>教训</strong>：<br />
+- 评价指标必须与 <strong>实际下注的头部</strong> 对齐（Top-K 前瞻收益、listwise 排序损失），不能只看全截面 RankIC。<br />
+- 但 <strong>头部指标噪声大一个量级</strong>：用 Top5 指标做早停/选型，实测直接把测试段 RankIC 从正打成负（<code>headv1</code>：W1 +0.024 → −0.079，W2 +0.035 → −0.061）。正确做法是平滑的头部代理（Top-20 平均）或 listwise loss + 多种子方差检验。</p>
+<p><strong>样本量诊断（深度学习专题）</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>数字</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>960</td>
+<td>每折真正能训练的样本（970 个交易日，扣 60 日窗口和 5 日标签）</td>
+</tr>
+<tr>
+<td>233,473</td>
+<td>S35 参数量</td>
+</tr>
+<tr>
+<td>243</td>
+<td>每个样本要养的参数个数（经验值 10~100 样本养 1 个参数）</td>
+</tr>
+<tr>
+<td>8</td>
+<td>S35 在中证1000 上 4 年的交易笔数</td>
+</tr>
+<tr>
+<td>35%</td>
+<td>S35 平均仓位（65% 时间空仓，收益天花板被自己封住）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：<strong>不是显存不够，是“能学的信息量”不够。</strong> 用 960 道题训练一个能背 23 万个数字的学生，只能背答案。</p>
+<hr />
+<h3>2.5 B2：架构错配——同一批特征的两种命运</h3>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>HIER_fundpv25_25维</code>（三层 E2E）</td>
+<td style="text-align: right;"><strong>−6.0%</strong></td>
+<td style="text-align: right;">−0.25</td>
+<td style="text-align: right;">33.0%</td>
+<td>同特征 LGBM +82.2% / E2E −21.8%</td>
+</tr>
+<tr>
+<td><code>HIER_concat193_拼接</code></td>
+<td style="text-align: right;">+6.3%</td>
+<td style="text-align: right;">0.39</td>
+<td style="text-align: right;">22.5%</td>
+<td>“拼接让模型自己选”被证伪：弱于两个母集</td>
+</tr>
+<tr>
+<td><code>HIER_gtja14_严选</code></td>
+<td style="text-align: right;">+6.3%</td>
+<td style="text-align: right;">0.36</td>
+<td style="text-align: right;">20.0%</td>
+<td>GTJA191 严选 14 因子（185 条仅 14 条过三关），<strong>未带来增量</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>教训</strong>：</p>
+<blockquote>
+<p><strong>特征有价值 ≠ 任何架构都能把它变成收益。</strong><br />
+端到端 / 分层网络在小样本、低频、弱信噪比的任务上，经常输给“特征工程 + 树模型”。上线前必须做 <strong>同特征、同标签、同执行层的架构消融</strong>。</p>
+</blockquote>
+<hr />
+<h3>2.6 C：门控/风控叠加的负结果</h3>
+<table>
+<thead>
+<tr>
+<th>方案</th>
+<th>结果</th>
+<th>教训</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>st_C_lgbm_gated</code>（LGBM 选股 × 择时门控）</td>
+<td>年化 +1.9%、Sharpe 0.087、MDD −28.8%、<strong>集中度 55.2%</strong></td>
+<td>承担 C 档风险，只赚 1.9%——<strong>风险白付了</strong>。G2+G3 双 fail</td>
+</tr>
+<tr>
+<td>L3 账户回撤熔断（H3_fullstack）</td>
+<td>均值超额 +33.8pp/窗、Sharpe 1.18，但 <strong>负结果</strong></td>
+<td>85/55 + trim + 停买已足够防御时，再加熔断 = 双重降风险</td>
+</tr>
+<tr>
+<td><code>defend_combo</code>（市况防御复测）</td>
+<td>−2.1pp、正窗 1/4</td>
+<td>诚实负结果：防御引擎无效</td>
+</tr>
+<tr>
+<td>自适应权重（验证段选权重）</td>
+<td>1/4 正失败</td>
+<td>一年验证窗的 IC 记忆撑不起一年权重预测</td>
+</tr>
+<tr>
+<td>逆波案权重（IV/ERC/半协方差）</td>
+<td>相对等权 −6.0 ~ −12.2pp（5/5 窗仍正超额），Sharpe 减半</td>
+<td>熊窗反噬；低波股权重集中 → 补跌时集中度反噬</td>
+</tr>
+<tr>
+<td><code>softmin</code> 低显存版</td>
+<td>4 年 −46.4% vs 基线 −42.1%；波动 28.8% vs 21.7%</td>
+<td>只改善换手/费用与月胜率，收益/回撤/尾部更差，判负</td>
+</tr>
+<tr>
+<td><code>q10</code> 分位排序单独使用</td>
+<td>mean −38.6%、q10 −18.2%、q50 +61.1%、mix +11.1%</td>
+<td>q10 是<strong>风险工具</strong>，不是收益工具；软混合优于硬过滤</td>
+</tr>
+<tr>
+<td>半协方差 ERC（Top5 内）</td>
+<td>超额 −6.0 ~ −12.2pp，回撤恶化</td>
+<td>小 N + 日频，20 日协方差估计噪声淹没信号</td>
+</tr>
+<tr>
+<td>半协方差（80 行业宽基）</td>
+<td>Sharpe 0.61 vs 等权 0.57、MDD −25.1% vs −30.5%</td>
+<td>宽基有效，小 N 失效——<strong>同一机制有适用边界</strong></td>
+</tr>
+<tr>
+<td>RMT 协方差预测</td>
+<td>聚类 ARI +7.8%，但 Ledoit-Wolf 预测更准</td>
+<td>RMT 用于聚类，不用于协方差预测</td>
+</tr>
+</tbody>
+</table>
+<p><strong>共同教训</strong>：</p>
+<blockquote>
+<p><strong>弱 + 弱 ≠ 强。</strong> 两个各自没有头部 alpha 的部件拼在一起，通常只是把噪声放大。<br />
+风控/组合层的改进，只有在“底层 alpha 已成立”时才有意义；否则只是改变亏损的形状。</p>
+</blockquote>
+<hr />
+<h3>2.7 D：成本吞噬——高换手策略的集体坟墓</h3>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>换手/费用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ML4T_way1_日频</code></td>
+<td style="text-align: right;">−12.3%</td>
+<td style="text-align: right;">−0.35</td>
+<td style="text-align: right;">54.7%</td>
+<td>日频换手 <strong>143~198×/年</strong>，税费吃光 alpha</td>
+</tr>
+<tr>
+<td><code>frontier_PCA残差多头</code></td>
+<td style="text-align: right;">+0.8%</td>
+<td style="text-align: right;">0.03</td>
+<td style="text-align: right;">42.6%</td>
+<td><strong>18~45× 换手</strong>吃掉收益</td>
+</tr>
+<tr>
+<td><code>intraday_reversal</code></td>
+<td style="text-align: right;">−54.1%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>日/周频 20~100×/年</td>
+</tr>
+<tr>
+<td><code>ret5_reversal</code></td>
+<td style="text-align: right;">−39.7%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>同上</td>
+</tr>
+<tr>
+<td><code>cb_double_low</code></td>
+<td style="text-align: right;">−39.1%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>同上</td>
+</tr>
+<tr>
+<td><code>gap_reversal</code></td>
+<td style="text-align: right;">−34.9%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>同上</td>
+</tr>
+</tbody>
+</table>
+<p><strong>教训</strong>：</p>
+<blockquote>
+<p>高换手策略的“回测收益”与“实盘收益”之间，隔着一整个成本模型。<br />
+详见 <a href="20_trading_lab_016.html"><code>03_交易成本与容量陷阱.md</code></a>。</p>
+</blockquote>
+<hr />
+<h3>2.8 E：选择偏差——冠军诅咒</h3>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>证据</th>
+<th>教训</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>网格最优 <code>cd5</code></td>
+<td>年化 +39.6%，但网格试了 N 组后最好的一格；实盘预期应主动打折 20%~30%</td>
+<td>多重比较</td>
+</tr>
+<tr>
+<td><code>LGBM_TP10SL5_cd5</code></td>
+<td>年化标称 +54.8%，按累计/3.98 年重算 CAGR 约 <strong>+39.8%</strong>；换手 30×/年</td>
+<td>年化口径必须与累计自洽</td>
+</tr>
+<tr>
+<td><code>LGBM_7y训练_TP10SL10_T3</code></td>
+<td>年化 +35.2%，但 60 格点“幸运格”嫌疑；MDD 38.1%</td>
+<td>参数尖峰不是能力</td>
+</tr>
+<tr>
+<td>7 年训练 / Top3 集中</td>
+<td>回测好看，但随样本外/成本迅速衰减</td>
+<td>训练年限、集中度都是搜索维度</td>
+</tr>
+<tr>
+<td>单窗冠军</td>
+<td>S35 中证1000：4 年 8 笔、单笔最大盈利 26 万、最大亏损 −19.9 万；一笔反过来结论就变</td>
+<td>样本量 &lt;30 笔不能叫能力</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. 失败模型的共同统计画像</h2>
+<p>从 91 个模型的风险排序中提炼出的规律：</p>
+<table>
+<thead>
+<tr>
+<th>规律</th>
+<th>证据</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MDD &gt; 40% 几乎必然伴随逻辑缺陷</strong></td>
+<td>E 档 5 个 sm 系列（−58% ~ −69%）；全为负 Sharpe 或 C 级</td>
+<td>回撤深不是“激进”，是“有病”</td>
+</tr>
+<tr>
+<td><strong>高胜率是均值回复策略的麻醉剂</strong></td>
+<td><code>sm_pairs_ou_once</code> 胜率 67.1%，W3 单窗 −3.6%、窗内回撤 −17.8%；<code>sm_pairs_ou_fixed</code> 胜率 63.2%，W4 窗内 −62.4%</td>
+<td>胜率不告诉你尾部</td>
+</tr>
+<tr>
+<td><strong>集中度 &gt;50% 的利润不可信</strong></td>
+<td><code>sm_kalman_trend</code> 集中度 59.1%、<code>st_C</code> 55.2%</td>
+<td>一笔交易决定结论 = 运气</td>
+</tr>
+<tr>
+<td><strong>低波动 ≠ 低回撤</strong></td>
+<td><code>st_A_joint_twohead</code> 波动 12.7%、MDD −19.2%（阴跌型）</td>
+<td>看 Calmar 和回撤形态</td>
+</tr>
+<tr>
+<td><strong>回撤深到 −69%，需要涨 222% 回本</strong></td>
+<td><code>sm_garchvol_score</code></td>
+<td>避免“不可恢复”的亏损</td>
+</tr>
+<tr>
+<td><strong>年化第一 ≠ 好模型</strong></td>
+<td><code>LGBM_TP10SL5_cd5</code> 年化最高，但 cd 事后选择 + 换手 30×</td>
+<td>先查幸运格和成本</td>
+</tr>
+<tr>
+<td><strong>Sharpe 第一往往是回撤最小的</strong></td>
+<td>债券×股跨资产 Sharpe 2.04、MDD 2.7%、ρ≈−0.07</td>
+<td>组合 &gt; 单模型</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>4. 反例基线（明确证伪，保留用于防坑）</h2>
+<blockquote>
+<p>这些模型不应再被当作“候选策略”，但应作为新模型的 <strong>负对照</strong>：如果你的新模型连它们都跑不赢，先别谈 alpha。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>一句话教训</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ML4T_way1_日频</code></td>
+<td style="text-align: right;">−12.3%</td>
+<td style="text-align: right;">−0.35</td>
+<td style="text-align: right;">54.7%</td>
+<td>日频换手 143~198×/年，税费吃光 alpha</td>
+</tr>
+<tr>
+<td><code>sm_garchvol_score</code></td>
+<td style="text-align: right;">−16.7%</td>
+<td style="text-align: right;">−0.35</td>
+<td style="text-align: right;">69.0%</td>
+<td>波动率预测 ≠ 收益信号</td>
+</tr>
+<tr>
+<td><code>ML4TStack_mom126_基准</code></td>
+<td style="text-align: right;">−15.5%</td>
+<td style="text-align: right;">−0.24</td>
+<td style="text-align: right;">54.9%</td>
+<td>动量风格 2022-24 回撤拖累</td>
+</tr>
+<tr>
+<td><code>HybridSeq_vlstm</code></td>
+<td style="text-align: right;">−10.3%</td>
+<td style="text-align: right;">−0.41</td>
+<td style="text-align: right;">52.7%</td>
+<td>结构复杂度 ≠ alpha</td>
+</tr>
+<tr>
+<td><code>panel_master</code></td>
+<td style="text-align: right;">−10.5%</td>
+<td style="text-align: right;">−0.36</td>
+<td style="text-align: right;">54.5%</td>
+<td>多 seed 集成仍失效</td>
+</tr>
+<tr>
+<td><code>sm_ou_mispricing</code></td>
+<td style="text-align: right;">−9.9%</td>
+<td style="text-align: right;">−0.30</td>
+<td style="text-align: right;">58.6%</td>
+<td>模型假设与市场结构不符</td>
+</tr>
+<tr>
+<td><code>sm_hmm_regime</code></td>
+<td style="text-align: right;">−8.7%</td>
+<td style="text-align: right;">−0.48</td>
+<td style="text-align: right;">56.9%</td>
+<td>自身不赚钱，只能当减震器</td>
+</tr>
+<tr>
+<td><code>CTA01_tsmom_cta</code></td>
+<td style="text-align: right;">−5.0%</td>
+<td style="text-align: right;">−0.24</td>
+<td style="text-align: right;">34.9%</td>
+<td>经典趋势在 2022-2026 失效</td>
+</tr>
+<tr>
+<td><code>FX_momentum_逐对</code></td>
+<td style="text-align: right;">−3.5%</td>
+<td style="text-align: right;">−0.69</td>
+<td style="text-align: right;">10.3%</td>
+<td>明确证伪的外汇动量</td>
+</tr>
+<tr>
+<td><code>MACD_S4_纯个股</code></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>−44.2%：alpha 全部来自指数择时</td>
+</tr>
+<tr>
+<td><code>HIER_fundpv25_25维</code></td>
+<td style="text-align: right;">−6.0%</td>
+<td style="text-align: right;">−0.25</td>
+<td style="text-align: right;">33.0%</td>
+<td>同特征 LGBM +82% / E2E −22%：架构失配</td>
+</tr>
+<tr>
+<td><code>ML4T_way3_分配器_等权v2</code></td>
+<td style="text-align: right;">−11.3%</td>
+<td style="text-align: right;">−0.94</td>
+<td style="text-align: right;">39.4%</td>
+<td>PBO=0.499 过拟合警戒</td>
+</tr>
+<tr>
+<td><code>st_C_lgbm_gated</code></td>
+<td style="text-align: right;">+1.9%</td>
+<td style="text-align: right;">0.09</td>
+<td style="text-align: right;">28.8%</td>
+<td>风险与收益倒挂；集中度 55.2%</td>
+</tr>
+<tr>
+<td><code>frontier_PCA残差多头</code></td>
+<td style="text-align: right;">+0.8%</td>
+<td style="text-align: right;">0.03</td>
+<td style="text-align: right;">42.6%</td>
+<td>中性化削弱反转溢价；18~45× 换手</td>
+</tr>
+<tr>
+<td><code>frontier_共形Kelly</code></td>
+<td style="text-align: right;">+7.9%</td>
+<td style="text-align: right;">0.28</td>
+<td style="text-align: right;">43.6%</td>
+<td>覆盖率精准（79.8%/80%），但只降风险不增收益</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>5. “降换手/降风险”也会失败</h2>
+<p>不要把“低换手、低波动、风险平价”当成万能药。实测：</p>
+<table>
+<thead>
+<tr>
+<th>改造</th>
+<th>结果</th>
+<th>教训</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>high_52w</code> 降换手</td>
+<td>累计 +58.9% → +19.8%（−39.1pp），Sharpe 0.89 → 0.48</td>
+<td>降换手可能砍掉主要收益来源</td>
+</tr>
+<tr>
+<td><code>dennis_turtles</code> 降换手</td>
+<td>+79.3% → +55.2%（−24.1pp）</td>
+<td>同上；趋势策略的低频不等于可降频</td>
+</tr>
+<tr>
+<td><code>minervini_sepa</code> 降换手</td>
+<td>仍 −38.9%（原 −32.1%）</td>
+<td><strong>降换手救不活坏策略</strong></td>
+</tr>
+<tr>
+<td><code>simons_reversal</code> 降换手</td>
+<td>+38.1% → +94.0%，费用 16.04% → 2.22%</td>
+<td>纯粹的成本改善可以翻倍</td>
+</tr>
+<tr>
+<td>降低仓位/分散 sleeve（R6）</td>
+<td>回撤 −38.9% → −30.6%，代价仅 −2.3% 年化</td>
+<td>比个股止损更高效的回撤管理</td>
+</tr>
+<tr>
+<td>个股 8% 止损（R5）</td>
+<td>年化 +16.5% → +10.9%，回撤仅 −38.9% → −35.4%</td>
+<td>个股止损不划算</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结论</strong>：</p>
+<blockquote>
+<p>降换手是 <strong>“信号半衰期”问题</strong>，不是“越低越好”。先估计 alpha 半衰期（微盘反转约 2~4 周），再定调仓频率。<br />
+回撤管理优先用 <strong>仓位/分散</strong>，而不是个股止损。</p>
+</blockquote>
+<hr />
+<h2>6. 直接判死的规则（建议）</h2>
+<p>出现以下任意组合，<strong>不要调参，直接归档为反例或退回研究</strong>：</p>
+<ol>
+<li>年化为负且样本 &gt;100 笔（不是运气差，是逻辑错）。</li>
+<li>MDD &gt; 40%，且回撤主要来自单一持仓/单一时段。</li>
+<li>胜率 × 盈亏比明显 &lt;1（数学期望为负）。</li>
+<li>收益对费率、敞口 <strong>都不敏感</strong>（先查会计 bug）。</li>
+<li>同特征换架构从大赚变大亏（先查架构匹配，不要硬训）。</li>
+<li>全截面 IC 为正但 Top-K 前瞻收益为负/零（模型学的是中尾部）。</li>
+<li>只有单窗口/单标的为正，其余窗口为负。</li>
+<li>网格最优格的邻档全部大幅变差（参数尖峰）。</li>
+<li>20bps 后 Sharpe 转负（成本不可行）。</li>
+<li>说不清“钱从哪来、风险从哪来、失效边界在哪”。</li>
+</ol>
+<hr />
+<h2>7. 证据索引</h2>
+<table>
+<thead>
+<tr>
+<th>结论</th>
+<th>原始文档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>91 模型风险排序、E 档反例</td>
+<td><code>ai_invest/ai_trading/doc/model_risk/02_全模型风险排序总表.md</code></td>
+</tr>
+<tr>
+<td>16 个主力模型参数卡、GARCH/配对/HMM 详解</td>
+<td><code>ai_invest/ai_trading/doc/model_risk/03_主力模型风险参数明细.md</code></td>
+</tr>
+<tr>
+<td>反例基线表</td>
+<td><code>ai_invest/ai_trading/doc/models_eval/08_模型排名总榜.md</code> 第七节</td>
+</tr>
+<tr>
+<td>盈利排名末位与失败原因</td>
+<td><code>ai_invest/ai_trading/doc/models_profitability/02_全模型盈利排名与参数总榜.md</code></td>
+</tr>
+<tr>
+<td>深度学习为什么年化一般</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_深度学习_04_为什么年化一般_通俗详解.md</code></td>
+</tr>
+<tr>
+<td>GNN 守门员失败、头部指标噪声</td>
+<td><code>ai_invest/ai_trading/doc/backtest/02_LGBM定名单_GNN守门员_实验报告.md</code></td>
+</tr>
+<tr>
+<td>配对 bug 与配对破裂</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-10_统计模型系列_01配对交易bug复盘.md</code></td>
+</tr>
+<tr>
+<td>四项改进负结果（q10/RMT/半协方差/softmin）</td>
+<td><code>ai_invest/doc/trading_models/2026-11-13_models_improve四项实验.md</code></td>
+</tr>
+<tr>
+<td>Top5 权重消融（IV/ERC/半协方差全证伪）</td>
+<td><code>ai_invest/doc/research/trading/01_Top5权重模式消融_诚实负结果.md</code></td>
+</tr>
+<tr>
+<td>降换手改造</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_降换手改造_高换手策略_4年回测.md</code></td>
+</tr>
+<tr>
+<td>六项改进（降频/择时/规模/冲击/止损/分散）</td>
+<td><code>ai_invest/ai_trading/doc/backtest/2026-11-19_改进措施_六项_4年回测.md</code></td>
+</tr>
+<tr>
+<td>L3 熔断、自适应权重、defend_combo 负结果</td>
+<td><code>ai_invest/ai_trading/doc/stategy/2026/11/04/06_策略全清单与H双擎对比.md</code>、<code>05_方法论与风险标注.md</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="20_trading_lab_013.html">← AI 量化失败经验库（总览）</a></span><span><a href="20_trading_lab_015.html">02 · PIT 与前视泄漏错误档案 →</a></span></div></main>
+</div></body></html>

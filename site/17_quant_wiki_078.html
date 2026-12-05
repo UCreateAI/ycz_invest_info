@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13-02 · 策略卡：18 个值得先研究的盈利策略 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body class="wiki">
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<ul>
+<li><a href="17_quant_wiki_000.html">AI 量化对冲基金知识库</a></li>
+<li><a href="17_quant_wiki_001.html">00 · 学习地图与能力模型</a></li>
+<li><a href="17_quant_wiki_002.html">01-00 · 量化对冲基金到底是什么</a></li>
+<li><a href="17_quant_wiki_003.html">01-01 · 全球资产 × 策略家族一张图</a></li>
+<li><a href="17_quant_wiki_004.html">01-02 · 模型家族地图：从线性回归到 LLM Agent</a></li>
+<li><a href="17_quant_wiki_005.html">01-03 · 从想法到实盘的十二道闸门</a></li>
+<li><a href="17_quant_wiki_006.html">01-04 · 知识图谱与术语表</a></li>
+<li><a href="17_quant_wiki_007.html">02-00 · 全球宏观四象限：增长、通胀、利率、流动性</a></li>
+<li><a href="17_quant_wiki_008.html">02-01 · 国家、地缘政治、行业轮动与产业链</a></li>
+<li><a href="17_quant_wiki_009.html">02-02 · 九类资产适用手册</a></li>
+<li><a href="17_quant_wiki_010.html">02-03 · 跨资产相关性、Regime 与危机传导</a></li>
+<li><a href="17_quant_wiki_011.html">02-04 · 全球数据地图与宏观案例复盘</a></li>
+<li><a href="17_quant_wiki_012.html">03-00 · 策略选择决策树 + 多因子选股</a></li>
+<li><a href="17_quant_wiki_013.html">03-01 · 趋势跟踪、时序动量与 CTA</a></li>
+<li><a href="17_quant_wiki_014.html">03-02 · 统计套利：配对、协整、OU 与 PCA</a></li>
+<li><a href="17_quant_wiki_015.html">03-03 · 事件驱动、文本信号、期权波动率与尾部</a></li>
+<li><a href="17_quant_wiki_016.html">03-04 · 做市、高频与订单簿</a></li>
+<li><a href="17_quant_wiki_017.html">03-05 · 机器学习、深度学习、强化学习与 LLM Agent</a></li>
+<li><a href="17_quant_wiki_018.html">03-06 · 策略适用性矩阵与负结果博物馆</a></li>
+<li><a href="17_quant_wiki_019.html">04-00 · 资产配置第一性原理、仓位与凯利</a></li>
+<li><a href="17_quant_wiki_020.html">04-01 · 组合优化 20 法：从均值方差到 HRP</a></li>
+<li><a href="17_quant_wiki_021.html">04-02 · 17 种风险度量、回撤控制与熔断</a></li>
+<li><a href="17_quant_wiki_022.html">04-03 · 压力测试、尾部风险、交易成本与容量</a></li>
+<li><a href="17_quant_wiki_023.html">04-04 · 组合层真实案例复盘</a></li>
+<li><a href="17_quant_wiki_024.html">05-00 · 评估总纲与收益/风险指标</a></li>
+<li><a href="17_quant_wiki_025.html">05-01 · 回测偏差、PIT 与前视审计</a></li>
+<li><a href="17_quant_wiki_026.html">05-02 · DSR、PBO 与多重检验：怎么判断“不是运气”</a></li>
+<li><a href="17_quant_wiki_027.html">05-03 · 稳健性三件套、准入评级、晋级与归因</a></li>
+<li><a href="17_quant_wiki_028.html">05-04 · 负结果的价值、模型葬礼与退役流程</a></li>
+<li><a href="17_quant_wiki_029.html">06-00 · AI 原生基金：组织、五闭环、权限与自治</a></li>
+<li><a href="17_quant_wiki_030.html">06-01 · 七层架构与接口契约</a></li>
+<li><a href="17_quant_wiki_031.html">06-02 · Agent 角色手册与多智能体协作模式</a></li>
+<li><a href="17_quant_wiki_032.html">06-03 · Prompt、记忆、工具、评测与重放</a></li>
+<li><a href="17_quant_wiki_033.html">06-04 · 数据工程、特征商店、因子工厂、模型工厂</a></li>
+<li><a href="17_quant_wiki_034.html">06-05 · 执行 OMS、监控运维、合规审计</a></li>
+<li><a href="17_quant_wiki_035.html">06-06 · AI Worker 时代的人机分工与 90 天落地路线</a></li>
+<li><a href="17_quant_wiki_036.html">07-00 · 四周模拟营：用 1000 万虚拟资金跑一遍基金全流程</a></li>
+<li><a href="17_quant_wiki_037.html">07-01 · 第 1 周：看懂一个策略</a></li>
+<li><a href="17_quant_wiki_038.html">07-02 · 第 2 周：跑通一次可复现回测</a></li>
+<li><a href="17_quant_wiki_039.html">07-03 · 第 3 周：组合构建与风控</a></li>
+<li><a href="17_quant_wiki_040.html">07-04 · 第 4 周：投委会答辩</a></li>
+<li><a href="17_quant_wiki_041.html">07-05 · 基金一日运行 + 危机周演习</a></li>
+<li><a href="17_quant_wiki_042.html">07-06 · 能力自评表与下一步</a></li>
+<li><a href="17_quant_wiki_043.html">08-00 · 项目全景：每个目录在基金里的位置</a></li>
+<li><a href="17_quant_wiki_044.html">08-01 · 数据、模型、策略资产清单</a></li>
+<li><a href="17_quant_wiki_045.html">08-02 · 关键回测结果索引（真实数字）</a></li>
+<li><a href="17_quant_wiki_046.html">08-03 · 运行手册、复现路径与已知坑</a></li>
+<li><a href="17_quant_wiki_047.html">09-00 · 文献地图与 30 篇必读</a></li>
+<li><a href="17_quant_wiki_048.html">09-01 · arXiv 检索、下载与精读模板</a></li>
+<li><a href="17_quant_wiki_049.html">09-02 · 经典书单、课程、数据源与工具</a></li>
+<li><a href="17_quant_wiki_050.html">10-00 · 公式与指标速查</a></li>
+<li><a href="17_quant_wiki_051.html">10-01 · 检查清单合集（可打印）</a></li>
+<li><a href="17_quant_wiki_052.html">10-02 · 面试题、模板与演练</a></li>
+<li><a href="17_quant_wiki_053.html">11-00 · 自上而下总框架：从全球宏观到基金组合</a></li>
+<li><a href="17_quant_wiki_054.html">11-01 · 全球增长与通胀：nowcast、surprise 与 regime 打分</a></li>
+<li><a href="17_quant_wiki_055.html">11-02 · 利率、收益率曲线与流动性：资产的“重力”</a></li>
+<li><a href="17_quant_wiki_056.html">11-03 · 汇率、资本流动与全球美元周期</a></li>
+<li><a href="17_quant_wiki_057.html">11-04 · 国家筛选：六张表、打分卡与可交易性</a></li>
+<li><a href="17_quant_wiki_058.html">11-05 · 行业轮动与产业链：从景气到瓶颈</a></li>
+<li><a href="17_quant_wiki_059.html">11-06 · 地缘政治事件图谱：从新闻到仓位</a></li>
+<li><a href="17_quant_wiki_060.html">11-07 · 战略配置 SAA 与战术偏离 TAA：从观点到权重</a></li>
+<li><a href="17_quant_wiki_061.html">11-08 · Regime 与策略匹配：什么市场用什么策略</a></li>
+<li><a href="17_quant_wiki_062.html">11-09 · 自上而下组合案例：从 2026 全球判断到 1000 万组合</a></li>
+<li><a href="17_quant_wiki_063.html">11-10 · 自上而下检查清单、数据字典与决策日志</a></li>
+<li><a href="17_quant_wiki_064.html">12-00 · 自下而上总框架：从数据/代码到基金</a></li>
+<li><a href="17_quant_wiki_065.html">12-01 · 数据管线实战：market.db、PIT 与数据证书</a></li>
+<li><a href="17_quant_wiki_066.html">12-02 · 因子研究实战：从表达式到 IC 报告</a></li>
+<li><a href="17_quant_wiki_067.html">12-03 · 模型训练实战：LightGBM、标签、走前验证与模型注册</a></li>
+<li><a href="17_quant_wiki_068.html">12-04 · 回测引擎实战：撮合、费用、T+1 与对账</a></li>
+<li><a href="17_quant_wiki_069.html">12-05 · 组合优化实战：从信号到权重与约束</a></li>
+<li><a href="17_quant_wiki_070.html">12-06 · 风险引擎实战：限额、预检、熔断与压力测试</a></li>
+<li><a href="17_quant_wiki_071.html">12-07 · 执行 OMS 实战：订单生命周期、切片与对账</a></li>
+<li><a href="17_quant_wiki_072.html">12-08 · Agent 编排实战：FundCycle、DAG、调度器与工具权限</a></li>
+<li><a href="17_quant_wiki_073.html">12-09 · 基金模拟实战：组织、多模型、资本分配与赛季</a></li>
+<li><a href="17_quant_wiki_074.html">12-10 · 从模型到基金：一个模型的“成人礼”</a></li>
+<li><a href="17_quant_wiki_075.html">12-11 · 自下而上检查清单：代码、复现、测试与发布</a></li>
+<li><a href="17_quant_wiki_076.html">13-00 · 盈利策略与模型实战榜（先读这页）</a></li>
+<li><a href="17_quant_wiki_077.html">13-01 · 资产实战手册：每类资产到底怎么赚钱</a></li>
+<li><a class="cur" href="17_quant_wiki_078.html">13-02 · 策略卡：18 个值得先研究的盈利策略</a></li>
+<li><a href="17_quant_wiki_079.html">13-03 · 模型卡：从线性回归到 LLM Agent，哪些模型真的能赚钱</a></li>
+<li><a href="17_quant_wiki_080.html">13-04 · 组合配方：为什么“拼起来”比“选最强”更赚钱</a></li>
+<li><a href="17_quant_wiki_081.html">13-05 · 风险与失败手册：先想清楚怎么亏，再想怎么赚</a></li>
+<li><a href="17_quant_wiki_082.html">13-06 · 运行手册：从回测到模拟盘，怎么跑、怎么复现</a></li>
+<li><a href="17_quant_wiki_083.html">13-07 · 数字审计：同一策略为什么会有三个收益？</a></li>
+<li><a href="17_quant_wiki_084.html">14 · 自有资金量化闭环</a></li>
+<li><a href="17_quant_wiki_085.html">14-00 · 自有资金闭环：定义、六环与七个常见错误</a></li>
+<li><a href="17_quant_wiki_086.html">14-01 · 资金分层、生存线与回撤承受力</a></li>
+<li><a href="17_quant_wiki_087.html">14-02 · 账户、券商与权限：自有资金的基础设施</a></li>
+<li><a href="17_quant_wiki_088.html">14-03 · 现金、流动性与资金效率</a></li>
+<li><a href="17_quant_wiki_089.html">14-04 · 杠杆、融资与资金成本</a></li>
+<li><a href="17_quant_wiki_090.html">14-05 · 税务、成本基准与盈亏台账</a></li>
+<li><a href="17_quant_wiki_091.html">14-06 · 绩效衡量：TWR、MWR 与机会成本</a></li>
+<li><a href="17_quant_wiki_092.html">14-07 · 个人风控与心理：人是最脆弱的环节</a></li>
+<li><a href="17_quant_wiki_093.html">14-08 · 小资金执行：成本、时点与故障处理</a></li>
+<li><a href="17_quant_wiki_094.html">14-09 · 法律边界：自有资金 vs 代客理财</a></li>
+<li><a href="17_quant_wiki_095.html">14-10 · 日常运行手册与复盘节奏</a></li>
+<li><a href="17_quant_wiki_096.html">14-11 · 从自有资金到家族办公室 / 私募基金</a></li>
+<li><a href="17_quant_wiki_097.html">14-12 · 知识缺口清单与补齐路线</a></li>
+<li><a href="17_quant_wiki_098.html">14-13 · 一页纸速查（打印版）</a></li>
+<li><a href="17_quant_wiki_099.html">14 · 模板使用说明</a></li>
+<li><a href="17_quant_wiki_100.html">月度报告模板（YYYY-MM）</a></li>
+</ul></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">17 · 量化基金知识库　·　第 79/101 篇　·　专题文库：ai_quant_fund_know/13_playbook/02_strategy_cards.md</div><h1>13-02 · 策略卡：18 个值得先研究的盈利策略</h1>
+<blockquote>
+<p>每张卡回答六个问题：<strong>思想是什么、目的是什么、怎么用、靠什么赚钱、实测如何、什么时候会亏。</strong><br />
+卡片按“组合角色”排序，不按收益排序。数字为 4 年回测报告值，口径见卡片与 <code>07_number_audit.md</code>。</p>
+<p>读法：先看“适合谁/定位”，再看“规则”，最后看“风险”。不要只看年化。</p>
+</blockquote>
+<hr />
+<h2>Card 01 · 债券 × 股指期货 50/50（全仓库风险调整第一）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>把“债券的票息/久期收益”和“股指期货的贴水/趋势收益”各放一半，用负相关把回撤压到极低。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>两类资产的驱动不同：债券吃利率下行/票息，股指期货吃贴水/β；相关性 ρ≈−0.07，组合波动远低于单腿。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>做一个<strong>低回撤、正收益、逐年稳定</strong>的底仓，而不是追求最高年化。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>中国国债（现券/ETF/期货）+ 股指期货 E2；月频再平衡。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>50% 债券子策略（B2/B3）+ 50% 股指期货 E2；每月/每季再平衡；单腿不加额外杠杆。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td>先跑 <code>Bond_models</code> 的 B2/B3 和 <code>stock_index_futures</code> 的 E2，再按 50/50 合成日净值；组合层可用 <code>portfolio/allocator.py</code> 做反波动/ERC。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>债券：票息 + 久期；股指期货：贴水收敛 + 趋势 + 风险平价。<strong>分散化本身贡献最大</strong>。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +30.4%，报告年化 +9.5%（口径疑为 3 年；4 年复合约 6.9%），Sharpe <strong>2.04</strong>，MDD <strong>2.7%</strong>，逐年全正。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 年化口径不统一；② 依赖两个子策略同时可用；③ 债券杠杆/期货保证金；④ 股债同跌（2022 年曾发生）；⑤ 贴水消失。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>核心压舱石</strong>；E1（但年化需重算）。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 02 · 债券 B2：曲线轮动 + 升息门控 + 定尺 3%</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>在收益率曲线上选“carry 最高 + 曲线最陡 + 利率动量最顺”的期限，利率上行时把久期砍到 30%。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>债券收益 ≈ carry + 久期×利率变化；曲线陡峭时长久期性价比高，倒挂/加息时短久期防守。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>把“收益率曲线形态”变成可交易的期限轮动，并用门控/波动定尺控制回撤。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>国债 1Y/3Y/5Y/7Y/10Y/30Y；月频/周频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td><code>score = 0.40·z(carry) + 0.35·z(shape) + 0.25·z(mom20)</code>；Top2 期限等权；<code>gate_floor=0.3</code>：10Y &gt; MA120 且 20 日 dy&gt;0 → 久期×0.3；波动定尺目标 3%（上限 3×）。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>python 02_curve_rotation/curve_rotation.py --timing --gate-floor 0.3</code>；杠杆研究用 <code>05_leverage/leverage_study.py --vol-targets 3</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>Carry（票息/持有收益）+ 曲线变陡/变平 + 利率下行资本利得；杠杆放大。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>裸策略 +4.81%/年、Sharpe 0.84、MDD 10.5%；门控+定尺 3% 后 +10.5%/年、Sharpe 1.66、MDD 9.8%。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 真实超额仅约 +2.4pp/年，其余是票息+杠杆；② 门控参数历史拟合、未 walk-forward；③ 利率急升时门控滞后；④ 杠杆/回购/保证金；⑤ 曲线信号在 QE/QT 时代噪声大。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>债券收益增强</strong>；E1/E2。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 03 · 债券 B3：TSMOM + 均值回归 + 门控 + 定尺 3%</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>利率有趋势也有超调：趋势期跟 TSMOM，超调期用均值回归抄底，合并成久期暴露。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td><code>s_tsmom = −sign(Δy10,L)</code>；<code>s_mr = −(y10 − MA60)/σ60</code>；两者各 50% 合成，映射到 10Y/30Y 暴露。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>比单一 TSMOM 或单一 MR 更稳，降低利率震荡期的来回打脸。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>10Y/30Y 国债；月频/周频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>回看 120 日 TSMOM + 60 日均值回归；5 分位映射到暴露 [0,1]；<code>gate_floor=0.3</code>；波动定尺 3%。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>python 03_tsmom_mom/tsmom_mom.py --vol-target 3 --gate-floor 0.3 --compare</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>利率趋势 + 超调回归 + 票息；低波动定尺让回撤更小。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>裸策略 +1.77%/年、Sharpe 0.65、MDD 4.8%；门控+定尺 3% 后 +6.0%/年、Sharpe 1.65、MDD <strong>3.7%</strong>。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 收益低；② 均值回归在趋势性加息中会“越跌越买”；③ 门控/杠杆；④ 债券样本期利率整体下行。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>最低回撤底仓</strong>；E1/E2。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 04 · 股指期货贴水收割（final model）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>中国股指期货长期贴水，做多期货等于收“空头付的保费”；用 SMA200 闸门避开下跌，用贴水深度加仓，用波动目标控风险。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>套保需求 &gt; 投机需求 → 期货价格 &lt; 现货；贴水随到期收敛，多头赚 carry。下跌趋势中贴水可能扩大，必须先关掉方向暴露。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>把“贴水”从研究指标变成可交易、回撤可控的绝对收益策略。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>IC/IM/IF/IH 股指期货；日频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td><code>pos = ma_ok × cw × vt</code>；<code>ma_ok = 1[现货 &gt; SMA200]</code>；<code>cw = clip(1 + 1.0×(0.5 − 基差120日分位), 0.5, 1.5)</code>；<code>vt = clip(15% / 20日年化波动, 0.5, 1.5)</code>；四品种 carry 加权组合。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>python 07_final/final_model.py</code>；展期必须用 <code>06_roll_true</code> 的真实收益，不要用 naive 主连。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>贴水收敛（主）+ 指数 β（被闸门控制）+ 展期/carry 加权。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +32.7%，年化 +7.3%，Sharpe 0.66，MDD <strong>9.5%</strong>；现货 B&amp;H +2.7%/0.14/−28.1%。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 贴水转升水/carry 消失；② SMA200 滞后，熊市初期仍吃跌；③ 保证金/追保；④ 展期跳空；⑤ L=4 时跌停日风险度 93%。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>独立收益引擎/分散件</strong>；E2。稳健杠杆 ≤2×。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 05 · sm_tsmom_l60（时序动量 + 波动定尺）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>过去 60 日涨的股票继续买，按 60 日波动定仓，让每笔仓位风险等价。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>时序动量（Moskowitz-Ooi-Pedersen）：资产自身趋势有持续性；波动定尺让高波动股票少买、低波动多买。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>做一个<strong>参数少、换手低、4 窗全正</strong>的 A 股截面动量策略。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>CSI300 PIT；日频信号，TopK 持有。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td><code>score = sign(ret_60) / σ60</code>；TopK 等权；指数 TSMOM 可选降仓；费用/涨跌停/停牌约束。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>cd ai_trading/statistical_model/05_tsmom; python tsmom_vol_target.py --lookback 60</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>趋势持续性 + 波动率风险溢价 + 分散化；不是“预测反转”。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +153.6%，年化 +26.4%，Sharpe 1.42，MDD 18.4%，4/4 窗正，换手 8.6×/年。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① <strong>参数高原 fail</strong>：L120 邻档只剩 28% 绩效；② 震荡市反复打脸；③ 4 年样本/网格多重比较（SPA p≈0.09）；④ 滑点未充分测试。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>A 股动量引擎</strong>；E2（B 级）。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 06 · 23 因子 LightGBM 多因子（A 股稳健核心）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>把价值、质量、成长、反转、低波、规模流动性六类因子喂给 LightGBM，做截面排序，买 Top30。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>股票收益有“因子指纹”；树模型能捕捉因子间的非线性/交互，比线性打分更灵活。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>在 CSI300 PIT 池里做<strong>月频、低换手、可解释</strong>的选股增强。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>A 股 CSI300 PIT；月频调仓，Top30。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>23 因子 → 截面 rank-z → LightGBM 回归/排序；5 年训练/1 年验证/1 年测试；4 窗滚动；T-1 信号/T 开盘；费用/涨跌停/停牌/ADV 约束。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>cd ai_invest/ai_trading_factors; python run_all.py</code>；单窗冒烟 <code>--windows W4 --models multifactor_ml</code>；成本敏感性 <code>--slippage-bps 10</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>因子风险溢价 + 行为偏差 + 非线性交互；Top30 分散掉个体风险。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +64.6%，年化 +13.3%，Sharpe 0.87，MDD 14.0%，月度胜率 55.1%；8/10 模型跑赢沪深300。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 因子拥挤/风格切换；② 树模型过拟合；③ 未做行业/市值中性；④ 小盘容量；⑤ 10bps 滑点后收益下降。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>A 股核心 alpha</strong>；E2。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 07 · HybridDual H2b_w60（LGBM + AFT + 仓位层）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>用 LightGBM 和 AFT 两条选股线做 60:40 融合，再叠加 trim、MA 坏日降仓、停买等仓位管理。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>AFT 选股上限高但回撤大；LGBM 仓位管理成熟但 alpha 上限低；两者信号相关性不高，融合互补。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>在控制回撤的前提下，把 A 股选股收益推到 28%~38% 档。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>CSI300 PIT；Top5；日频信号/开盘执行。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>信号 <code>S = 0.6·rank(AFT) + 0.4·rank(LGBM)</code>；L0 trim 剪仓（&gt;R+5% 卖回）；L2 坏日（MA5&lt;MA20 或跌 2%）→ 仓位上限 55% + 停买；SL −8%，无止盈；Top5。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td>入口见 <code>ai_trading/ai_model/HybridDual/DESIGN.md</code>；先复现 H2b_w60（不含 β 的稳定版），不要用含 β 的 H2_w60 旧数字。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>跨引擎选股 alpha + trim/MA 仓位层降低回撤；不是单纯“模型预测”。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>DESIGN：4 年 +265.1%，Sharpe 1.40，MDD 13.6%，4/4 正超额；另一次评测：年化 +28.3%、Sharpe 1.03、MDD 24.8%。<strong>两套口径冲突，见 07</strong>。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 口径/复现问题（H2_w60 的 β 快照已失效）；② 双引擎相关性与数据修订；③ Top5 集中度；④ 回撤 13.6%~24.8% 取决于评测；⑤ G3/G4 未完成。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>A 股进攻核心</strong>；E2（先用 H2b_w60）。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 08 · LGBM TP8/SL8 Top5 满仓（A 股高收益档）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>LightGBM 选 Top5，满仓持有，+8% 止盈、−8% 止损；用高集中度换高收益。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>集中持仓放大 alpha；TP/SL 快速兑现/止损，避免单票拖累。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>在 A 股做“高收益、可复现、规则简单”的进攻策略。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>CSI300 PIT；Top5；日频检查 TP/SL。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>Top5 等权/满仓；TP +8%、SL −8%、冷却 1 日；T-1 信号/T 开盘；费用/涨跌停/停牌/ADV。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>python ai_trading/my_trading/predict/predict_lgbm_w4_pit_csi300.py</code>（默认 tp/sl=±8%）。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>选股 alpha + 集中度 + 止损截断左尾；本质仍是 β+alpha。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>年化 +36.9%，Sharpe 1.18，MDD <strong>30.6%</strong>，PF 1.35，胜率 54.9%，大样本。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 回撤 30%+；② 满仓对冲击成本最敏感；③ TP/SL 在震荡市增加换手；④ 参数 cd/TopK 有“幸运格”嫌疑。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>高收益进攻档</strong>；E2。不要当稳健策略。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 09 · 低波 / 价值质量（A 股防御）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>买波动最低、估值便宜、质量好的股票，长期持有，靠低换手和防御性赚钱。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>低波异象：低风险股票风险调整后收益更高；价值/质量溢价：便宜的好公司长期跑赢。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>做一个<strong>低换手、低回撤、可解释</strong>的底仓，平衡 ML 进攻仓。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>CSI300 PIT；Top30；月频/季频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>低波：60 日波动/振幅最低；价值+质量：EP/BP + ROE/毛利/低杠杆 + 动量否决。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>python run_all.py --models low_vol value_quality</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>低波风险溢价 + 价值/质量风险溢价 + 低换手省成本。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>低波 +10.2%/年、Sharpe 0.77、MDD 14.1%；价值+质量 +7.8%/年、0.52、15.6%。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 价值陷阱；② 低波拥挤；③ 成长风格大年跑输；④ 质量因子在 A 股较慢。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>防御底仓</strong>；E2。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 10 · GEM 双动量（全球股票）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>美股和海外发达市场，过去 12 个月谁强买谁；如果赢家也跑不赢现金，就全持现金。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>相对动量选最强市场，绝对动量做危机开关；规则极简，适合月度操作。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>用最低换手获得“股票 β + 崩盘规避”。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>SPY / 发达市场篮子（DEV）/ SHY；月频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>每月末算 12 个月总收益；<code>pick = SPY if r_SPY ≥ r_DEV else DEV</code>；若 <code>r_pick &gt; r_SHY</code> 持有，否则 100% SHY；无杠杆/不做空。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>cd ai_invest/ai_history_fund; python run_all.py --only antonacci_gem --latest</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>股票风险溢价 + 相对动量 + 绝对动量避熊。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +99.8%，年化 +18.9%，Sharpe 1.29，MDD 19.1%，月度胜率 67%；4 年只有 2 笔交易。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 交易样本极少（2 笔），PF/胜率失真；② 12 个月动量滞后；③ 美股/黄金大牛市样本；④ 汇率/税务。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>全球股票配置</strong>；E2（样本短）。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 11 · 永久组合（Permanent Portfolio）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>股/长债/黄金/现金各 25%，长期持有，偏离 5% 才再平衡。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>繁荣→股票、通缩→长债、通胀→黄金、危机→现金；四种经济状态各有一类资产能活。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>极简、极低换手、长期抗通胀/抗危机的“睡得好”组合。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>SPY/TLT/GLD/SHY；月频检查，5% 带宽。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>目标 25/25/25/25；偏离 &gt;5pp 再平衡；无杠杆/无止损。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>python run_all.py --only browne_permanent</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>风险平价式的四资产暴露 + 再平衡收割波动 + 负相关。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +62.0%，年化 +12.8%，Sharpe 1.38，MDD 8.6%，月度胜率 71%；仅 12 笔交易。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 黄金/美股双牛样本；② 长债在加息周期大跌；③ 收益中枢低于纯股；④ 4 年样本。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>极简底仓/防守</strong>；E2。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 12 · 风险平价 / 全天候（M6、S02、S24）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>不预测谁涨，按“风险贡献相等”分配股/债/金/商品，让组合靠分散和再平衡赚钱。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>各类资产的风险贡献相等，避免股票主导；增长/通胀四象限各配资产。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>做一个<strong>低回撤、跨周期</strong>的压舱石；必要时用温和杠杆把 Sharpe 变成收益。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>M6：CSI300/TF0/AU0/CU0/SC0/AG0；S02：多资产 ETF；月频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>M6：逆波动率风险平价 + 宏观综合分 tilt + 10% 波动目标 + 动量 gate；S02：增长/利率/通胀/避险四桶风险平价。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>cd ai_invest/ai_trading/macro_models; python 06_meta/cross_asset_meta.py --k 0.3 --vol-target 0.10</code>；或 <code>ai_trading_diversity</code> 的 S02。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>债券/黄金/商品的风险溢价 + 低相关 + 再平衡 + 温和杠杆。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>M6 +9.0%/年、Sharpe 1.14、MDD 5.2%、Calmar 1.74；S02 +8.0%/年、1.99、2.1%；S24 +5.9%/年、1.11、4.2%。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 债券/黄金双牛样本；② 利率上行时股债同跌；③ 杠杆/保证金；④ 宏观 tilt 只贡献 +1.4pp；⑤ 实际波动低于目标（杠杆/上限先生效）。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>核心压舱石</strong>；E1/E2。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 13 · 股债金动量（Stock-Bond-Gold）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>股票/长债/黄金三类风险资产，只持有 12 个月动量为正的，按 60 日波动倒数分配，剩下放现金。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>三类资产分别对应增长、通缩、通胀；动量过滤掉下跌资产，逆波动让风险均衡。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>用极简规则改善 60/40 的尾部，同时保持低换手。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>SPY/TLT/GLD/SHY；月频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>12 个月动量 &gt;0 才保留；60 日波动倒数加权；单资产 ≤60%；剩余 SHY；三类都负 → 100% SHY。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>python run_all.py --only stock_bond_gold</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>资产风险溢价 + 动量过滤 + 逆波动 + 现金期权。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +70.5%，年化 +14.3%，Sharpe 1.33，MDD 7.6%，月度胜率 67%，费用 0.95%。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 2022–2026 黄金/美股/长债轮动友好；② 动量滞后；③ 三类资产同时下跌时仍亏；④ 4 年样本。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>多资产核心</strong>；E2。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 14 · 实际利率 → 黄金</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>实际利率越低，持有黄金的机会成本越低；用实际利率 z-score 定黄金仓位，跌破 200 日线强制减仓。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>黄金是无息实际资产，长期与实际利率负相关；央行购金/地缘会让关系短期失效，所以加趋势闸门。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>把“实际利率→黄金”的宏观传导做成可交易策略，作为通胀/尾部对冲。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>GLD/黄金 ETF；周频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td><code>z = 10Y 实际利率 3 年 z-score</code>；<code>w_GLD = clip(0.55 − 0.20z, 0.10, 0.75)</code>；GLD 在 200 日线下 → 10%；SPY 在 200 日线上 → 30%；余额 SHY。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>cd ai_trading/ai_models_global_type1; python run_all.py --only real_yield_gold</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>实际利率下行 + 美元走弱 + 避险/央行购金；黄金 β。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +69.5%，年化 +14.2%，Sharpe 1.66，MDD 7.5%，月度胜率 71%，费用 1.34% 本金。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 2022 后央行购金/地缘让金价脱离实际利率；② z-score 在结构断裂期给反向信号；③ 黄金大牛市样本；④ 美元/汇率。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>黄金配置</strong>；E2。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 15 · Thorp 配对收敛（只做多低估腿）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>同族 ETF 的价差长期回归；当价差 z-score &lt; −1.5，买相对便宜的那只，回归后离场。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>统计套利/收敛交易：同族资产（SPY/QQQ、GLD/SLV、TLT/IEF 等）价差偏离后回归。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>做一个<strong>与股债低相关</strong>的收益腿；散户版去掉融券空头腿和杠杆。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>8 组美股 ETF 配对；周频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>60 日 z-score；z&lt;−1.5 买 A，z&gt;1.5 买 B；z 回到 ±1.5 内离场；单腿 ≤20%，总仓位 ≤100%；无止损，靠回归。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>cd ai_history_fund; python run_all.py --only thorp_pairs --latest</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>相对价值回归 + 同族基本面锚 + 分散；不是市场中性。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +76.1%，年化 +15.2%，Sharpe 1.52，MDD <strong>7.4%</strong>，PF 2.37，月度胜率 69%，费用 5.01%。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 只做多低估腿 → 仍有方向风险；② 价差可能长期不回归；③ 配对关系破裂；④ 无止损；⑤ 融券不可行导致不是真中性。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>低相关分散件</strong>；E2。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 16 · 跨资产趋势 S23（股/金/海外，逆波动）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>7 个 ETF 上做 6/3 个月双动量，只买趋势向上的，按逆波动加权，目标波动 10%。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>跨市场趋势比单市场更稳；逆波动让高波动资产少配；危机时趋势策略提供正偏。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>做一个<strong>与 A 股/债券低相关</strong>的趋势 sleeve。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>沪深300、中证500、科创50、黄金、纳指、标普500、恒生科技；月频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td><code>m6&gt;0 且 m3&gt;0</code> 才买；权重 = 1/σ60 归一；组合波动缩放至 10%；ETF 100 份整手。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>cd ai_trading_hedge; python run_backtest.py S23</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>跨资产趋势 + 黄金/纳指/标普上涨 + 逆波动分散。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +50.6%，年化 +11.2%，Sharpe 0.90，MDD 8.9%，费用 2.11% 本金，换手 27.7×。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 样本内选腿（7 个 ETF 是研究者选的）；② 换手 27.7×；③ 趋势震荡期打脸；④ 黄金/美股双牛样本；⑤ ETF 溢价/汇率。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>趋势分散件</strong>；E3。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 17 · CN10 CVaR 尾部对冲（中国多资产）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>在中国权益/债券/黄金/商品上，用 250 日历史场景 + 压力场景做 95% CVaR 最小化，月度调仓。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>不预测收益，直接优化“最坏 5% 的平均损失”；压力场景加入权益 −8%/商品 −5% 的线性冲击。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>做一个<strong>极低回撤、低相关</strong>的中国多资产底仓。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>中国权益/债券/黄金/商品（ETF/期货）；月频。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>250 日场景 + 3 个压力场景；95% CVaR 最小化；单资产 ≤30%；目标波动 8%；杠杆 ≤2.5×。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>cd ai_invest/ai_trading_cn_hedge; python cn_run.py; python cn_portfolio.py</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>多资产分散 + 尾部风险控制 + 债券/黄金配置。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +11.4%，年化 +2.9%，Sharpe <strong>1.15</strong>，MDD <strong>2.4%</strong>，月度胜率 61%；10 策略组合 +32.0%、7.5%/年、Sharpe 1.13、MDD 8.7%。同系列 CN06 黄金尾部对冲 +9.1%/年、1.47、7.7%；CN05 股债风险平价 +4.9%/年、0.65、12.9%。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 线性压力场景不含相关性突变；② 收益低；③ 杠杆/保证金；④ 4 年样本；⑤ 中国资产同跌风险。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>极低回撤底仓</strong>；E2。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Card 18 · 跨境 ETF T+0（溢价 + 趋势）</h2>
+<table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一句话</strong></td>
+<td>QDII 额度受限时，场内 ETF 会相对净值溢价；用折溢价 + 趋势做 T+0，赚溢价回归的钱。</td>
+</tr>
+<tr>
+<td><strong>思想</strong></td>
+<td>跨境 ETF 的净值 T+1 披露、额度有限、散户情绪强 → 场内价格偏离净值；偏离会回归。</td>
+</tr>
+<tr>
+<td><strong>目的</strong></td>
+<td>在 A 股散户账户里做<strong>T+0、免印花税、可日内纠错</strong>的套利/趋势策略。</td>
+</tr>
+<tr>
+<td><strong>资产/频率</strong></td>
+<td>纳指/标普/恒生科技等 QDII ETF；日频/T+0。</td>
+</tr>
+<tr>
+<td><strong>规则</strong></td>
+<td>特征：溢价率（close/NAV−1，NAV 滞后 1 日）、动量、波动、流动性；LGBM 排序；TopK；日内止损；成本 1bp 佣金 + 2bp 滑点。</td>
+</tr>
+<tr>
+<td><strong>怎么用</strong></td>
+<td><code>cd ai_invest/ai_trading; python -m ai_trade_types.xborder_etf.run --market 纳指 标普 恒生科技</code>。</td>
+</tr>
+<tr>
+<td><strong>盈利来源</strong></td>
+<td>溢价均值回归 + 趋势 + T+0 纠错；不是“长期持有”。</td>
+</tr>
+<tr>
+<td><strong>实测</strong></td>
+<td>累计 +131.0%，年化 +25.3%，Sharpe 1.25，MDD 17.1%，月度胜率 <strong>72.9%</strong>，费用 23.0% 本金。</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>① 溢价崩溃/额度放开；② 费用极高；③ 容量小；④ 汇率；⑤ 数据/净值滞后；⑥ 监管限购。</td>
+</tr>
+<tr>
+<td><strong>定位/证据</strong></td>
+<td><strong>小资金特殊机会</strong>；E3。不可外推。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>19. 策略卡速查表</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">#</th>
+<th>策略</th>
+<th>角色</th>
+<th style="text-align: right;">年化</th>
+<th style="text-align: right;">Sharpe</th>
+<th style="text-align: right;">MDD</th>
+<th>证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">01</td>
+<td>债券×股 50/50</td>
+<td>压舱石</td>
+<td style="text-align: right;">报告 9.5%*</td>
+<td style="text-align: right;">2.04</td>
+<td style="text-align: right;">2.7%</td>
+<td>E1</td>
+</tr>
+<tr>
+<td style="text-align: right;">02</td>
+<td>B2 门控+定尺3%</td>
+<td>债券增强</td>
+<td style="text-align: right;">10.5%</td>
+<td style="text-align: right;">1.66</td>
+<td style="text-align: right;">9.8%</td>
+<td>E1/E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">03</td>
+<td>B3 门控+定尺3%</td>
+<td>低回撤</td>
+<td style="text-align: right;">6.0%</td>
+<td style="text-align: right;">1.65</td>
+<td style="text-align: right;">3.7%</td>
+<td>E1/E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">04</td>
+<td>股指期货贴水 final</td>
+<td>收益/分散</td>
+<td style="text-align: right;">7.3%</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">9.5%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">05</td>
+<td>sm_tsmom_l60</td>
+<td>A 股动量</td>
+<td style="text-align: right;">26.4%</td>
+<td style="text-align: right;">1.42</td>
+<td style="text-align: right;">18.4%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">06</td>
+<td>23 因子 LGBM</td>
+<td>A 股核心</td>
+<td style="text-align: right;">13.3%</td>
+<td style="text-align: right;">0.87</td>
+<td style="text-align: right;">14.0%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">07</td>
+<td>HybridDual H2b</td>
+<td>A 股进攻</td>
+<td style="text-align: right;">28~38%</td>
+<td style="text-align: right;">1.03~1.40</td>
+<td style="text-align: right;">13.6~24.8%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">08</td>
+<td>LGBM TP8/SL8</td>
+<td>A 股高收益</td>
+<td style="text-align: right;">36.9%</td>
+<td style="text-align: right;">1.18</td>
+<td style="text-align: right;">30.6%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">09</td>
+<td>低波/价值质量</td>
+<td>防御</td>
+<td style="text-align: right;">7.8~10.2%</td>
+<td style="text-align: right;">0.52~0.77</td>
+<td style="text-align: right;">14~16%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td>GEM</td>
+<td>全球股票</td>
+<td style="text-align: right;">18.9%</td>
+<td style="text-align: right;">1.29</td>
+<td style="text-align: right;">19.1%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td>永久组合</td>
+<td>极简底仓</td>
+<td style="text-align: right;">12.8%</td>
+<td style="text-align: right;">1.38</td>
+<td style="text-align: right;">8.6%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td>M6/全天候/风险平价</td>
+<td>压舱石</td>
+<td style="text-align: right;">5.9~9.0%</td>
+<td style="text-align: right;">1.11~1.99</td>
+<td style="text-align: right;">2.1~5.2%</td>
+<td>E1/E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">13</td>
+<td>股债金</td>
+<td>多资产</td>
+<td style="text-align: right;">14.3%</td>
+<td style="text-align: right;">1.33</td>
+<td style="text-align: right;">7.6%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">14</td>
+<td>实际利率→黄金</td>
+<td>黄金</td>
+<td style="text-align: right;">14.2%</td>
+<td style="text-align: right;">1.66</td>
+<td style="text-align: right;">7.5%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">15</td>
+<td>Thorp 配对</td>
+<td>低相关</td>
+<td style="text-align: right;">15.2%</td>
+<td style="text-align: right;">1.52</td>
+<td style="text-align: right;">7.4%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td>跨资产趋势 S23</td>
+<td>趋势分散</td>
+<td style="text-align: right;">11.2%</td>
+<td style="text-align: right;">0.90</td>
+<td style="text-align: right;">8.9%</td>
+<td>E3</td>
+</tr>
+<tr>
+<td style="text-align: right;">17</td>
+<td>CN10 CVaR</td>
+<td>极低回撤</td>
+<td style="text-align: right;">2.9%</td>
+<td style="text-align: right;">1.15</td>
+<td style="text-align: right;">2.4%</td>
+<td>E2</td>
+</tr>
+<tr>
+<td style="text-align: right;">18</td>
+<td>跨境 ETF T+0</td>
+<td>特殊机会</td>
+<td style="text-align: right;">25.3%</td>
+<td style="text-align: right;">1.25</td>
+<td style="text-align: right;">17.1%</td>
+<td>E3</td>
+</tr>
+</tbody>
+</table>
+<p>* 债券×股年化口径疑为 3 年，详见 <code>07_number_audit.md</code>。</p>
+<blockquote>
+<p>下一步：这些策略背后的模型怎么选 → <a href="17_quant_wiki_079.html">03_model_cards.md</a>；<br />
+怎么把它们拼成组合 → <a href="17_quant_wiki_080.html">04_portfolio_recipes.md</a>。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>本文来自专题文库 <code>ai_invest_wiki</code>，属研究笔记与叙事资料；数字以原文引用来源为准，不承诺可复现。主库的数据驱动章节见 <code>docs/</code> 前 16 部分。</p>
+</blockquote><div class="pager"><span><a href="17_quant_wiki_077.html">← 13-01 · 资产实战手册：每类资产到底怎么赚钱</a></span><span><a href="17_quant_wiki_079.html">13-03 · 模型卡：从线性回归到 LLM Agent，哪些模型真的能赚钱 →</a></span></div></main>
+</div></body></html>

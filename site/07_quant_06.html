@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>机器学习与深度学习 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="07_quant_index.html">07 · 量化投资</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<span class="cnt">10 篇</span></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<ul>
+<li><a href="07_quant_00.html">量化投资全景</a></li>
+<li><a href="07_quant_01.html">数据与PIT</a></li>
+<li><a href="07_quant_02.html">因子体系</a></li>
+<li><a href="07_quant_03.html">组合优化</a></li>
+<li><a href="07_quant_04.html">回测偏差与DSR</a></li>
+<li><a href="07_quant_05.html">交易成本与容量</a></li>
+<li><a class="cur" href="07_quant_06.html">机器学习与深度学习</a></li>
+<li><a href="07_quant_07.html">实盘运维与归因</a></li>
+</ul></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">07 · 量化投资　·　第 7/8 篇</div><h1>机器学习与深度学习</h1>
+<h2>1. 机器学习在量化中的位置</h2>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>传统方法</th>
+<th>ML 方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>因子构造</td>
+<td>手工公式</td>
+<td>自动特征</td>
+</tr>
+<tr>
+<td>因子合成</td>
+<td>线性加权</td>
+<td>非线性模型</td>
+</tr>
+<tr>
+<td>择时</td>
+<td>规则</td>
+<td>分类模型</td>
+</tr>
+<tr>
+<td>执行</td>
+<td>算法</td>
+<td>强化学习</td>
+</tr>
+</tbody>
+</table>
+<p>ML 的优势是<strong>处理高维非线性关系</strong>；劣势是<strong>可解释性差、易过拟合</strong>。</p>
+<h2>2. 特征工程</h2>
+<p>常用特征类别：</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>价量</td>
+<td>收益率、波动率、换手率、偏度、峰度</td>
+</tr>
+<tr>
+<td>基本面</td>
+<td>ROE、毛利率、增速、杠杆</td>
+</tr>
+<tr>
+<td>估值</td>
+<td>PE、PB、PS、FCF 收益率</td>
+</tr>
+<tr>
+<td>资金</td>
+<td>北向、融资余额、基金持仓</td>
+</tr>
+<tr>
+<td>文本</td>
+<td>新闻情绪、公告事件</td>
+</tr>
+<tr>
+<td>另类</td>
+<td>卫星、招聘、供应链</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="因子相关性：价值与动量负相关，是组合分散的来源" src="charts/07_quant/factor_corr.png" /></p>
+<p><em>图 1　因子相关性：价值与动量负相关，是组合分散的来源。日频因子收益相关系数矩阵。</em></p>
+<p>高相关特征是 ML 的常见陷阱：模型会把权重分配给噪声特征，导致过拟合。</p>
+<h2>3. 标签设计</h2>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>定义</th>
+<th>适用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>回归</td>
+<td>未来 N 日收益</td>
+<td>排序、打分</td>
+</tr>
+<tr>
+<td>分类</td>
+<td>涨/跌（或三分类）</td>
+<td>择时</td>
+</tr>
+<tr>
+<td>排序</td>
+<td>截面分位</td>
+<td>选股</td>
+</tr>
+<tr>
+<td>元标签</td>
+<td>是否执行主模型信号</td>
+<td>过滤</td>
+</tr>
+</tbody>
+</table>
+<p><strong>标签的持有期决定换手率</strong>：1 日标签 → 高换手；20 日标签 → 低换手。</p>
+<h2>4. 交叉验证：时间序列不能随机打乱</h2>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>说明</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>随机 K 折</td>
+<td>打乱数据</td>
+<td>前视偏差（严重错误）</td>
+</tr>
+<tr>
+<td>时间序列分割</td>
+<td>按时间切分</td>
+<td>数据利用率低</td>
+</tr>
+<tr>
+<td>滚动/扩展窗口</td>
+<td>逐步前进</td>
+<td>接近实盘</td>
+</tr>
+<tr>
+<td>Purged K-Fold</td>
+<td>剔除重叠样本</td>
+<td>复杂但更严谨</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 过拟合的五个信号</h2>
+<ol>
+<li><strong>训练集完美、验证集崩盘</strong>；</li>
+<li><strong>特征重要性不稳定</strong>（换一段数据就变）；</li>
+<li><strong>参数稍微变动，结果剧变</strong>；</li>
+<li><strong>样本外 IC 只有样本内的一半</strong>；</li>
+<li><strong>换手率异常高</strong>（模型在拟合噪声）。</li>
+</ol>
+<h2>6. 深度学习在量化的现实</h2>
+<table>
+<thead>
+<tr>
+<th>应用</th>
+<th>成熟度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>时序预测（LSTM/Transformer）</td>
+<td>低</td>
+<td>信噪比太低</td>
+</tr>
+<tr>
+<td>截面预测（树模型/MLP）</td>
+<td>中</td>
+<td>主流做法</td>
+</tr>
+<tr>
+<td>文本情绪</td>
+<td>中高</td>
+<td>LLM 显著提升</td>
+</tr>
+<tr>
+<td>强化学习执行</td>
+<td>中</td>
+<td>优化下单</td>
+</tr>
+<tr>
+<td>图神经网络（供应链）</td>
+<td>低</td>
+<td>数据稀疏</td>
+</tr>
+</tbody>
+</table>
+<p>结论：<strong>在金融时序上，简单模型 + 好特征，通常优于复杂模型 + 原始数据</strong>。</p>
+<h2>7. 本库的因子样本</h2>
+<table>
+<thead>
+<tr>
+<th>规模\价值</th>
+<th>Small</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Big</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Low BM</td>
+<td>—</td>
+<td>9.55</td>
+<td>10.13</td>
+<td>10.78</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2</td>
+<td>8.02</td>
+<td>12.91</td>
+<td>10.55</td>
+<td>11.43</td>
+<td>13.39</td>
+</tr>
+<tr>
+<td>3</td>
+<td>9.05</td>
+<td>11.16</td>
+<td>8.30</td>
+<td>12.51</td>
+<td>11.89</td>
+</tr>
+<tr>
+<td>4</td>
+<td>8.26</td>
+<td>9.40</td>
+<td>9.12</td>
+<td>9.63</td>
+<td>9.54</td>
+</tr>
+<tr>
+<td>High BM</td>
+<td>—</td>
+<td>9.17</td>
+<td>8.42</td>
+<td>9.23</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　FF25 组合年化收益（%）。5×5 规模/账面市值比组合，2014 年以来。　<a href="data/ff25_table.csv">下载 CSV</a></em></p>
+<p>这是最经典的"规模 × 价值"25 组合年化收益。它说明：即使不用 ML，简单的分组也能捕捉显著的结构性差异。ML 的价值是在此基础上做<strong>非线性组合</strong>，而不是替代经济逻辑。</p>
+<h2>8. 检查清单</h2>
+<ul>
+<li>[ ] 标签与持有期是否匹配？</li>
+<li>[ ] 交叉验证是否按时间切分？</li>
+<li>[ ] 特征是否高相关、是否用了未来信息？</li>
+<li>[ ] 样本外 IC 衰减多少？</li>
+<li>[ ] 模型可解释吗？能否定位失效原因？</li>
+</ul>
+<hr />
+<p><strong>上一篇</strong>：<a href="07_quant_05.html">交易成本与容量</a> · <strong>下一篇</strong>：<a href="07_quant_07.html">实盘运维与归因</a></p>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="07_quant_05.html">← 交易成本与容量</a></span><span><a href="07_quant_07.html">实盘运维与归因 →</a></span></div></main>
+</div></body></html>

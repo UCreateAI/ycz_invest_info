@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>龙头基本面与价量：五年 ROE、股价与回撤 · 投资资料库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+<a href="index.html">投资资料库</a>
+<span class="grow"></span>
+<a href="index.html">首页</a><span>/</span><a href="05_equity_index.html">05 · 股票</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="切换明暗主题">暗色</button>
+</div></div>
+<div class="layout">
+<nav class="side"><div class="grp">
+<a href="00_intro_index.html">00 · 导览</a>
+<span class="cnt">3 篇</span></div>
+<div class="grp">
+<a href="01_foundation_index.html">01 · 投资学基础</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="02_macro_index.html">02 · 宏观经济</a>
+<span class="cnt">9 篇</span></div>
+<div class="grp">
+<a href="03_financial_system_index.html">03 · 金融体系</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="04_rates_bonds_index.html">04 · 利率与债券</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="05_equity_index.html">05 · 股票</a>
+<ul>
+<li><a href="05_equity_00.html">股票与市场结构</a></li>
+<li><a href="05_equity_01.html">估值方法</a></li>
+<li><a href="05_equity_02.html">基本面分析</a></li>
+<li><a href="05_equity_03.html">行业与风格</a></li>
+<li><a href="05_equity_04.html">中国市场专题</a></li>
+<li><a href="05_equity_05.html">股息与股东回报</a></li>
+<li><a href="05_equity_06.html">行业领头羊：131 个行业里谁在赚钱</a></li>
+<li><a class="cur" href="05_equity_07.html">龙头基本面与价量：五年 ROE、股价与回撤</a></li>
+<li><a href="05_equity_08.html">中国政策与行业：宽松不是万能钥匙</a></li>
+<li><a href="05_equity_09.html">美股龙头：AI 算力链与平台股</a></li>
+</ul></div>
+<div class="grp">
+<a href="06_technical_index.html">06 · 技术分析</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="07_quant_index.html">07 · 量化投资</a>
+<span class="cnt">8 篇</span></div>
+<div class="grp">
+<a href="08_derivatives_index.html">08 · 衍生品</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="09_commodities_alts_index.html">09 · 商品与另类</a>
+<span class="cnt">7 篇</span></div>
+<div class="grp">
+<a href="10_global_index.html">10 · 全球宏观与资金流</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="11_risk_index.html">11 · 风险管理</a>
+<span class="cnt">6 篇</span></div>
+<div class="grp">
+<a href="12_portfolio_index.html">12 · 组合管理</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="13_cases_index.html">13 · 案例复盘</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="14_data_index.html">14 · 数据字典</a>
+<span class="cnt">5 篇</span></div>
+<div class="grp">
+<a href="15_reference_index.html">15 · 速查</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="16_wiki_guide_index.html">16 · 专题文库总览</a>
+<span class="cnt">4 篇</span></div>
+<div class="grp">
+<a href="17_quant_wiki_index.html">17 · 量化基金知识库</a>
+<span class="cnt">101 篇</span></div>
+<div class="grp">
+<a href="18_fund_life_index.html">18 · 量化基金的一生</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="19_model_ops_index.html">19 · 模型运维</a>
+<span class="cnt">14 篇</span></div>
+<div class="grp">
+<a href="20_trading_lab_index.html">20 · 策略与失败档案</a>
+<span class="cnt">21 篇</span></div>
+<div class="grp">
+<a href="21_org_wiki_index.html">21 · 金融机构图谱</a>
+<span class="cnt">135 篇</span></div>
+<div class="grp">
+<a href="22_people_wiki_index.html">22 · 投资人物志</a>
+<span class="cnt">68 篇</span></div>
+<div class="grp">
+<a href="23_history_wiki_index.html">23 · 投资史案例</a>
+<span class="cnt">23 篇</span></div>
+<div class="grp">
+<a href="24_future_wiki_index.html">24 · AI 与未来</a>
+<span class="cnt">187 篇</span></div></nav>
+<main><div class="meta">05 · 股票　·　第 8/10 篇</div><h1>龙头基本面与价量：五年 ROE、股价与回撤</h1>
+<blockquote>
+<p><strong>一句话</strong>：龙头的“强”要拆成三件事——<strong>赚钱能力（ROE/利润率）、增长质量（营收/净利同比）、价格与风险（收益/波动/回撤）</strong>。<br />
+只看股价，会把周期高点当成能力；只看 ROE，会把杠杆当成效率。</p>
+</blockquote>
+<h2>1. 样本：最新市值前 6 的行业龙头</h2>
+<p>按上一节的规则，取每个行业市值第一、再按总市值排序的前 6 家：<br />
+建设银行、中国石油、中国移动、贵州茅台、中国海油、中国神华。</p>
+<blockquote>
+<p>这个样本明显偏向<strong>金融、资源、通信、白酒</strong>，不代表全部行业。它的价值是“看大块头的共同规律”，不是“选 next winner”。</p>
+</blockquote>
+<h2>2. 五年 ROE：谁在维持高回报</h2>
+<p><img alt="龙头 ROE：白酒与资源类维持高位，银行受息差约束" src="charts/05_equity/cn_leader_roe.png" /></p>
+<p><em>图 1　龙头 ROE：白酒与资源类维持高位，银行受息差约束。最新总市值前 6 的行业龙头；年报口径 ROE（%）。</em></p>
+<p>读法：</p>
+<ul>
+<li>ROE 长期稳定在高位的，通常是品牌消费、资源龙头或垄断性基础设施；</li>
+<li>银行 ROE 受息差与信用成本约束，近年下行；</li>
+<li>ROE 的波动比绝对值更重要：周期顶部的 30% 可能不可持续。</li>
+</ul>
+<h2>3. 最新年报基本面</h2>
+<table>
+<thead>
+<tr>
+<th>公司</th>
+<th>行业</th>
+<th>营收(亿元)</th>
+<th>净利润(亿元)</th>
+<th>ROE(%)</th>
+<th>净利同比(%)</th>
+<th>营收同比(%)</th>
+<th>毛利率(%)</th>
+<th>净利润率(%)</th>
+<th>资产负债率(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>贵州茅台</td>
+<td>白酒Ⅱ</td>
+<td>1,720.54</td>
+<td>823.20</td>
+<td>32.53</td>
+<td>-4.53</td>
+<td>-1.20</td>
+<td>91.18</td>
+<td>47.85</td>
+<td>16.42</td>
+</tr>
+<tr>
+<td>中国海油</td>
+<td>油气开采Ⅱ</td>
+<td>3,982.20</td>
+<td>1,220.82</td>
+<td>15.64</td>
+<td>-11.50</td>
+<td>-5.30</td>
+<td>51.47</td>
+<td>30.66</td>
+<td>26.71</td>
+</tr>
+<tr>
+<td>中国移动</td>
+<td>通信服务</td>
+<td>10,501.87</td>
+<td>1,370.95</td>
+<td>9.90</td>
+<td>-0.90</td>
+<td>0.91</td>
+<td>28.87</td>
+<td>13.05</td>
+<td>33.22</td>
+</tr>
+<tr>
+<td>中国神华</td>
+<td>煤炭开采</td>
+<td>2,949.16</td>
+<td>528.49</td>
+<td>12.76</td>
+<td>-5.30</td>
+<td>-13.21</td>
+<td>35.08</td>
+<td>17.92</td>
+<td>33.21</td>
+</tr>
+<tr>
+<td>中国石油</td>
+<td>炼化及贸易</td>
+<td>28,644.69</td>
+<td>1,573.02</td>
+<td>10.10</td>
+<td>-4.50</td>
+<td>-2.50</td>
+<td>21.59</td>
+<td>5.49</td>
+<td>36.06</td>
+</tr>
+<tr>
+<td>建设银行</td>
+<td>国有大型银行Ⅱ</td>
+<td>7,610.49</td>
+<td>3,389.06</td>
+<td>10.04</td>
+<td>0.99</td>
+<td>1.88</td>
+<td>—</td>
+<td>44.53</td>
+<td>91.92</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 1　龙头年度基本面（最近年报）。最新总市值前 6 的行业龙头；年报口径，净利润为合并净利润。　<a href="data/cn_leader_fundamentals.csv">下载 CSV</a></em></p>
+<p>四列最值得对照：</p>
+<table>
+<thead>
+<tr>
+<th>列</th>
+<th>高意味着什么</th>
+<th>低意味着什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ROE</td>
+<td>股东资金使用效率高</td>
+<td>资产重、回报低或杠杆低</td>
+</tr>
+<tr>
+<td>净利同比</td>
+<td>盈利加速</td>
+<td>盈利放缓或基数高</td>
+</tr>
+<tr>
+<td>毛利率</td>
+<td>定价权或成本优势</td>
+<td>竞争激烈、成本压力</td>
+</tr>
+<tr>
+<td>资产负债率</td>
+<td>杠杆高、扩张激进</td>
+<td>保守，也可能资金利用不足</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>净利润率 = 净利润 / 营收，由本表计算；银行、保险的“营收”口径与制造业不同，不宜直接横比。</p>
+</blockquote>
+<h2>4. 股价路径：谁跑赢，谁只是波动</h2>
+<p><img alt="龙头股价：资源与高股息跑赢，白酒明显落后" src="charts/05_equity/cn_leader_price.png" /></p>
+<p><em>图 2　龙头股价：资源与高股息跑赢，白酒明显落后。最新总市值前 6 的行业龙头；月末收盘价，首个有效月=100。</em></p>
+<p>五年维度看，资源与高股息（石油、神华、海油）跑赢，白酒明显落后，银行居中。注意三点：</p>
+<ol>
+<li>这是<strong>价格指数</strong>，未含分红；高股息龙头的总回报会高于价格曲线；</li>
+<li>2021 年以来样本内包含资源涨价、AI 算力、地产下行等多轮结构行情；</li>
+<li>起点选择会显著影响结论，图中以首个有效月 = 100，不是同一天起算。</li>
+</ol>
+<h2>5. 价量与风险</h2>
+<table>
+<thead>
+<tr>
+<th>公司</th>
+<th>行业</th>
+<th>近1年(%)</th>
+<th>60日波动(%)</th>
+<th>20日成交额(亿元)</th>
+<th>换手Z20</th>
+<th>5年最大回撤(%)</th>
+<th>PE</th>
+<th>PB</th>
+<th>评分</th>
+<th>评级</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>建设银行</td>
+<td>国有大型银行Ⅱ</td>
+<td>34.92</td>
+<td>21.43</td>
+<td>13.23</td>
+<td>0.05</td>
+<td>-9.93</td>
+<td>8.79</td>
+<td>0.82</td>
+<td>63.21</td>
+<td>B</td>
+</tr>
+<tr>
+<td>中国石油</td>
+<td>炼化及贸易</td>
+<td>69.07</td>
+<td>26.08</td>
+<td>20.11</td>
+<td>0.25</td>
+<td>-26.95</td>
+<td>10.48</td>
+<td>1.40</td>
+<td>65.46</td>
+<td>B</td>
+</tr>
+<tr>
+<td>中国移动</td>
+<td>通信服务</td>
+<td>-0.55</td>
+<td>19.65</td>
+<td>12.58</td>
+<td>0.06</td>
+<td>-22.22</td>
+<td>16.65</td>
+<td>1.64</td>
+<td>63.99</td>
+<td>B</td>
+</tr>
+<tr>
+<td>贵州茅台</td>
+<td>白酒Ⅱ</td>
+<td>-0.59</td>
+<td>20.07</td>
+<td>49.89</td>
+<td>0.29</td>
+<td>-33.99</td>
+<td>21.25</td>
+<td>6.79</td>
+<td>77.45</td>
+<td>A</td>
+</tr>
+<tr>
+<td>中国海油</td>
+<td>油气开采Ⅱ</td>
+<td>43.54</td>
+<td>29.39</td>
+<td>15.81</td>
+<td>0.13</td>
+<td>-32.13</td>
+<td>9.70</td>
+<td>1.74</td>
+<td>75.33</td>
+<td>A</td>
+</tr>
+<tr>
+<td>中国神华</td>
+<td>煤炭开采</td>
+<td>31.67</td>
+<td>23.56</td>
+<td>18.30</td>
+<td>0.14</td>
+<td>-18.69</td>
+<td>15.35</td>
+<td>2.48</td>
+<td>67.55</td>
+<td>B</td>
+</tr>
+<tr>
+<td>招商银行</td>
+<td>股份制银行Ⅱ</td>
+<td>10.83</td>
+<td>18.80</td>
+<td>35.63</td>
+<td>0.28</td>
+<td>-48.14</td>
+<td>6.91</td>
+<td>0.78</td>
+<td>64.03</td>
+<td>B</td>
+</tr>
+<tr>
+<td>宁德时代</td>
+<td>电池</td>
+<td>-35.21</td>
+<td>41.24</td>
+<td>130.97</td>
+<td>0.21</td>
+<td>-59.55</td>
+<td>11.17</td>
+<td>2.58</td>
+<td>63.43</td>
+<td>B</td>
+</tr>
+<tr>
+<td>中国人寿</td>
+<td>保险</td>
+<td>-16.36</td>
+<td>22.53</td>
+<td>7.05</td>
+<td>-0.34</td>
+<td>-31.96</td>
+<td>4.69</td>
+<td>1.56</td>
+<td>61.69</td>
+<td>B</td>
+</tr>
+<tr>
+<td>工业富联</td>
+<td>消费电子</td>
+<td>-26.25</td>
+<td>54.22</td>
+<td>43.43</td>
+<td>-0.11</td>
+<td>-45.87</td>
+<td>17.48</td>
+<td>4.66</td>
+<td>54.79</td>
+<td>C</td>
+</tr>
+<tr>
+<td>中芯国际</td>
+<td>半导体</td>
+<td>-21.07</td>
+<td>39.83</td>
+<td>34.55</td>
+<td>-0.29</td>
+<td>-41.60</td>
+<td>87.21</td>
+<td>6.66</td>
+<td>53.98</td>
+<td>C</td>
+</tr>
+<tr>
+<td>比亚迪</td>
+<td>乘用车</td>
+<td>-21.59</td>
+<td>23.05</td>
+<td>20.38</td>
+<td>-0.25</td>
+<td>-48.56</td>
+<td>22.58</td>
+<td>2.61</td>
+<td>42.62</td>
+<td>D</td>
+</tr>
+<tr>
+<td>紫金矿业</td>
+<td>工业金属</td>
+<td>-4.68</td>
+<td>38.88</td>
+<td>49.15</td>
+<td>-0.16</td>
+<td>-36.44</td>
+<td>7.30</td>
+<td>3.11</td>
+<td>70.90</td>
+<td>A</td>
+</tr>
+<tr>
+<td>长江电力</td>
+<td>电力</td>
+<td>9.95</td>
+<td>14.62</td>
+<td>34.13</td>
+<td>0.23</td>
+<td>-15.51</td>
+<td>18.18</td>
+<td>3.34</td>
+<td>64.20</td>
+<td>B</td>
+</tr>
+<tr>
+<td>美的集团</td>
+<td>白色家电</td>
+<td>29.43</td>
+<td>20.99</td>
+<td>25.95</td>
+<td>0.14</td>
+<td>-43.80</td>
+<td>13.27</td>
+<td>3.17</td>
+<td>69.61</td>
+<td>B</td>
+</tr>
+</tbody>
+</table>
+<p><em>表 2　行业龙头的价量与风险（前 15）。近 1 年收益、60 日波动、成交额、换手与近 5 年最大回撤；用于横向比较，不构成建议。　<a href="data/cn_leader_risk.csv">下载 CSV</a></em></p>
+<ul>
+<li><strong>近 1 年收益</strong>：过去 12 个月的价格变化，不代表未来；</li>
+<li><strong>60 日波动率</strong>：日收益年化波动，越高说明短期不确定性越大；</li>
+<li><strong>5 年最大回撤</strong>：月频收盘价的最大峰谷跌幅，会低估日内回撤；</li>
+<li><strong>PE/PB</strong>：与行业和商业模式强相关，不能跨行业直接比较；</li>
+<li><strong>价格口径</strong>：月末收盘价，已按拆股跳变近似修正，未含分红。</li>
+</ul>
+<h2>6. 三个常见误读</h2>
+<ol>
+<li><strong>“ROE 高就是好公司”</strong>：高杠杆也能推高 ROE，要看资产负债率与现金流。</li>
+<li><strong>“股价涨得多就是龙头”</strong>：市值、份额、盈利才是龙头定义，股价是结果。</li>
+<li><strong>“回撤小就是风险低”</strong>：低波动可能来自流动性差、估值不敏感或数据频率低。</li>
+</ol>
+<blockquote>
+<p>本篇是历史数据描述，不构成任何买卖建议。数据口径与覆盖限制见 <a href="14_data_04.html">14 数据字典</a>。</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>数据截止：2026-11-17　｜　图表由 <code>tools/charts</code> 自动生成，数值可复现。</p>
+</blockquote><div class="pager"><span><a href="05_equity_06.html">← 行业领头羊：131 个行业里谁在赚钱</a></span><span><a href="05_equity_08.html">中国政策与行业：宽松不是万能钥匙 →</a></span></div></main>
+</div></body></html>
